@@ -1,0 +1,210 @@
+{
+    "name": "Bank and money",
+    "description": "Paying, saving and spending",
+    "words": [
+        [
+            "bank",
+            "The bank opens at nine."
+        ],
+        [
+            "money",
+            "The money is in the wallet."
+        ],
+        [
+            "rouble",
+            "The ticket costs a hundred roubles."
+        ],
+        [
+            "dinar",
+            "In Serbia you pay in dinars."
+        ],
+        [
+            "euro",
+            "How much is it in euros?"
+        ],
+        [
+            "dollar",
+            "The dollar rate went up today."
+        ],
+        [
+            "coin",
+            "I only have one coin."
+        ],
+        [
+            "banknote",
+            "This banknote is too large."
+        ],
+        [
+            "cash",
+            "Do you have cash?"
+        ],
+        [
+            "card",
+            "I am paying by card."
+        ],
+        [
+            "bank account",
+            "I would like to open an account."
+        ],
+        [
+            "deposit, savings",
+            "Grandma has savings in the bank."
+        ],
+        [
+            "loan, credit",
+            "They took out a loan for a flat."
+        ],
+        [
+            "debt",
+            "I paid him back the debt."
+        ],
+        [
+            "interest; per cent",
+            "The bank gives five per cent a year."
+        ],
+        [
+            "cash machine, ATM",
+            "Where is the nearest cash machine?"
+        ],
+        [
+            "money transfer",
+            "The transfer will arrive tomorrow."
+        ],
+        [
+            "payment",
+            "The payment went through successfully."
+        ],
+        [
+            "PIN code",
+            "Enter your PIN code."
+        ],
+        [
+            "exchange rate",
+            "What is the euro rate today?"
+        ],
+        [
+            "exchange",
+            "Currency exchange is on the ground floor."
+        ],
+        [
+            "currency",
+            "Which currency are you paying in?"
+        ],
+        [
+            "salary",
+            "The salary is paid onto the card."
+        ],
+        [
+            "pension",
+            "Grandpa receives a pension."
+        ],
+        [
+            "tax",
+            "Everyone has to pay taxes."
+        ],
+        [
+            "fine",
+            "He got a parking fine."
+        ],
+        [
+            "price",
+            "Prices have gone up this year."
+        ],
+        [
+            "discount",
+            "There is a discount with this card."
+        ],
+        [
+            "change (money back)",
+            "Take your change."
+        ],
+        [
+            "wallet",
+            "I lost my wallet."
+        ],
+        [
+            "budget",
+            "Our monthly budget is small."
+        ],
+        [
+            "expenses",
+            "Food expenses have gone up."
+        ],
+        [
+            "income",
+            "His income grew this year."
+        ],
+        [
+            "profit",
+            "The company made a big profit."
+        ],
+        [
+            "insurance",
+            "Do you have insurance?"
+        ],
+        [
+            "contract",
+            "Sign the contract here."
+        ],
+        [
+            "signature",
+            "Your signature is needed."
+        ],
+        [
+            "queue",
+            "There is a long queue at the bank."
+        ],
+        [
+            "cashier, teller",
+            "The cashier is counting the money."
+        ],
+        [
+            "to save, to economise",
+            "We are saving for a holiday."
+        ],
+        [
+            "to save up",
+            "I am saving up for a new car."
+        ],
+        [
+            "to spend",
+            "He spends too much."
+        ],
+        [
+            "to pay",
+            "Can I pay in instalments?"
+        ],
+        [
+            "to earn",
+            "She earns well."
+        ],
+        [
+            "to borrow",
+            "I do not like borrowing money."
+        ],
+        [
+            "to lend",
+            "Can you lend me a hundred roubles?"
+        ],
+        [
+            "to withdraw money",
+            "I need to withdraw money from the cash machine."
+        ],
+        [
+            "rich",
+            "He is a very rich man."
+        ],
+        [
+            "poor",
+            "This family lived poorly but happily together."
+        ],
+        [
+            "free of charge",
+            "Entry to the museum is free."
+        ]
+    ],
+    "story": {
+        "title": "At the bank",
+        "text": "Hoy{today} voy{I go} al{to the} banco{bank}. En{in} el{the} banco{bank} hay{there is} una{a} cola{queue} larga{long}. Espero{I wait} mi{my} turno{turn} y{and} hablo{I talk} con{with} el{the} cajero{cashier}.\n\nQuiero{I want} abrir{to open} una{a} cuenta{account} y{and} pedir{to ask for} una{a} tarjeta{card}. El{the} cajero{cashier} me{me} explica{explains} el{the} interés{interest} y{and} los{the} gastos{expenses}. Firmo{I sign} el{the} contrato{contract}.\n\nDespués{then} saco{I withdraw} dinero{money} del{from the} cajero{cash machine} automático{—} y{and} guardo{I put} los{the} billetes{banknotes} en{in} la{the} cartera{wallet}. Mi{my} abuela{grandmother} ahorra{saves} cada{every} mes{month} parte{part} de{of} su{her} pensión{pension}. ¡Ahorrar{to save} es{is} importante{important}!\n\nHoy{today} hay{there is} descuento{discount} en{in} el{the} precio{price} de{of} la{the} tarjeta{card} de{of} pago{payment}."
+    }
+}

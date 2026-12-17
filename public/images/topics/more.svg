@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#bae6fd"/>
+  <circle cx="58" cy="42" r="24" fill="#fde047"/>
+  <rect y="96" width="320" height="60" fill="#0ea5e9"/>
+  <path d="M0 110 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>
+  <path d="M0 130 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#fff" stroke-width="3" opacity=".4"/>
+  <path d="M0 150 q80 -14 160 -4 t160 -6 v60 h-320z" fill="#fde68a"/>
+  <!-- sailboat -->
+  <polygon points="228,62 228,104 196,104" fill="#fff"/>
+  <polygon points="234,70 234,104 258,104" fill="#fca5a5"/>
+  <rect x="229" y="58" width="3" height="50" fill="#78350f"/>
+  <path d="M190 108 h76 l-10 12 h-56z" fill="#1e3a8a"/>
+  <!-- umbrella -->
+  <rect x="98" y="100" width="4" height="78" fill="#78350f"/>
+  <path d="M40 104 a60 44 0 0 1 120 0z" fill="#ef4444"/>
+  <path d="M70 104 a30 44 0 0 1 30 -44 a30 44 0 0 1 30 44z" fill="#fff"/>
+  <!-- towel -->
+  <rect x="120" y="166" width="70" height="20" rx="3" fill="#22c55e" transform="skewX(-18)"/>
+  <!-- ball -->
+  <circle cx="250" cy="170" r="16" fill="#fff"/>
+  <path d="M250 154 a16 16 0 0 1 14 24 q-10 -10 -14 -24z" fill="#f97316"/>
+  <path d="M250 154 a16 16 0 0 0 -14 24 q10 -10 14 -24z" fill="#3b82f6"/>
+</svg>

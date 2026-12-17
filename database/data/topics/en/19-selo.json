@@ -1,0 +1,210 @@
+{
+    "name": "Village",
+    "description": "Farm, fields and country work",
+    "words": [
+        [
+            "village, countryside",
+            "In summer we live in the village."
+        ],
+        [
+            "farm",
+            "There are many cows on the farm."
+        ],
+        [
+            "field",
+            "Wheat grows in the field."
+        ],
+        [
+            "meadow",
+            "The cows graze in the meadow."
+        ],
+        [
+            "well",
+            "The water in the well is cold."
+        ],
+        [
+            "vegetable garden",
+            "Cucumbers grow in the vegetable garden."
+        ],
+        [
+            "orchard, garden",
+            "There are many apple trees in the orchard."
+        ],
+        [
+            "shed, barn",
+            "The spade is in the shed."
+        ],
+        [
+            "tractor",
+            "The tractor is working in the field."
+        ],
+        [
+            "plough",
+            "The land used to be ploughed with a plough."
+        ],
+        [
+            "scythe",
+            "Grandpa cuts the grass with a scythe."
+        ],
+        [
+            "spade",
+            "Give me the spade."
+        ],
+        [
+            "rake",
+            "Gather the leaves with a rake."
+        ],
+        [
+            "bucket",
+            "Bring a bucket of water."
+        ],
+        [
+            "hay",
+            "There is hay in the shed."
+        ],
+        [
+            "straw",
+            "The roof was covered with straw."
+        ],
+        [
+            "grain",
+            "Hens are fed with grain."
+        ],
+        [
+            "wheat",
+            "Flour is made from wheat."
+        ],
+        [
+            "maize, corn",
+            "The corn has grown tall."
+        ],
+        [
+            "harvest",
+            "The harvest is good this year."
+        ],
+        [
+            "seeds",
+            "In spring we buy seeds."
+        ],
+        [
+            "earth, soil, land",
+            "The soil here is very good."
+        ],
+        [
+            "grass",
+            "The grass is green after the rain."
+        ],
+        [
+            "apple tree",
+            "The apple tree blossoms in May."
+        ],
+        [
+            "sour cherry",
+            "Jam is made from cherries."
+        ],
+        [
+            "plum",
+            "The plums are already ripe."
+        ],
+        [
+            "pear",
+            "This pear is very sweet."
+        ],
+        [
+            "raspberry",
+            "Raspberries grow in the garden."
+        ],
+        [
+            "strawberry",
+            "The children eat strawberries with milk."
+        ],
+        [
+            "potatoes",
+            "Potatoes are dug up in autumn."
+        ],
+        [
+            "cabbage",
+            "Shchi soup is made from cabbage."
+        ],
+        [
+            "garlic",
+            "Garlic is good for you in winter."
+        ],
+        [
+            "pumpkin",
+            "The pumpkin has grown huge."
+        ],
+        [
+            "honey",
+            "Tea with honey is very tasty."
+        ],
+        [
+            "beehive",
+            "There are three beehives in the orchard."
+        ],
+        [
+            "shepherd",
+            "The shepherd leads the cows to the meadow."
+        ],
+        [
+            "farmer",
+            "The farmer gets up very early."
+        ],
+        [
+            "herd",
+            "The herd returns in the evening."
+        ],
+        [
+            "stove",
+            "There is a warm stove in the house."
+        ],
+        [
+            "firewood",
+            "The firewood is by the shed."
+        ],
+        [
+            "silence",
+            "It is silent in the village at night."
+        ],
+        [
+            "fresh air",
+            "Children need fresh air."
+        ],
+        [
+            "to plant",
+            "Tomatoes are planted in May."
+        ],
+        [
+            "to water",
+            "The vegetable garden needs watering in the evening."
+        ],
+        [
+            "to pick, to gather",
+            "We are picking apples in the orchard."
+        ],
+        [
+            "to dig",
+            "Dad digs the soil with a spade."
+        ],
+        [
+            "to milk",
+            "Grandma milks the cow in the morning."
+        ],
+        [
+            "to mow",
+            "The grass is mown in June."
+        ],
+        [
+            "to plough",
+            "The field is ploughed in spring."
+        ],
+        [
+            "to grow",
+            "Everything grows well in the vegetable garden."
+        ]
+    ],
+    "story": {
+        "title": "Summer in the village",
+        "text": "En{in} verano{summer} vivimos{we live} en{in} el{the} pueblo{village} con{with} la{the} abuela{grandmother}. Por{in} la{the} mañana{morning} ella{she} ordeña{milks} la{the} vaca{cow} y{and} yo{I} riego{water} la{the} huerta{vegetable garden}. Allí{there} crecen{grow} las{the} patatas{potatoes}, la{the} col{cabbage} y{and} la{the} calabaza{pumpkin}.\n\nDespués{then} cogemos{we pick} frambuesas{raspberries} y{and} fresas{strawberries} en{in} el{the} huerto{orchard}. Detrás{behind} está{is} el{the} cobertizo{shed} con{with} la{the} pala{spade} y{and} el{the} rastrillo{rake}. Cerca{nearby} hay{there are} tres{three} colmenas{beehives} y{and} el{the} té{tea} con{with} miel{honey} sabe{tastes} muy{very} bien{good}.\n\nPor{in} la{the} noche{night} hay{there is} silencio{silence} y{and} el{the} aire{air} es{is} fresco{fresh}. ¡Me{me} encanta{I love} el{the} pueblo{village}!"
+    }
+}

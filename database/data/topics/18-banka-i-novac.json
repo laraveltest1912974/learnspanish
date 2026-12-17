@@ -1,0 +1,313 @@
+{
+    "slug": "banka-i-novac",
+    "name_es": "El banco y el dinero",
+    "name_sr": "Banka i novac",
+    "description": "Plaćanje, štednja i troškovi",
+    "words": [
+        [
+            "el banco",
+            "banka",
+            "El banco abre a las nueve.",
+            "Banka se otvara u devet."
+        ],
+        [
+            "el dinero",
+            "novac",
+            "El dinero está en la cartera.",
+            "Novac je u novčaniku."
+        ],
+        [
+            "el rublo",
+            "rublja",
+            "La entrada cuesta cien rublos.",
+            "Karta košta sto rubalja."
+        ],
+        [
+            "el dinar",
+            "dinar",
+            "En Serbia se paga en dinares.",
+            "U Srbiji se plaća dinarima."
+        ],
+        [
+            "el euro",
+            "evro",
+            "¿Cuánto es en euros?",
+            "Koliko ovo košta u evrima?"
+        ],
+        [
+            "el dólar",
+            "dolar",
+            "Hoy ha subido el dólar.",
+            "Kurs dolara je danas porastao."
+        ],
+        [
+            "la moneda",
+            "novčić, kovanica",
+            "Solo tengo una moneda.",
+            "Imam samo jedan novčić."
+        ],
+        [
+            "el billete",
+            "novčanica",
+            "Este billete es demasiado grande.",
+            "Ova novčanica je prevelika."
+        ],
+        [
+            "el efectivo",
+            "gotovina",
+            "¿Tienes efectivo?",
+            "Imate li gotovinu?"
+        ],
+        [
+            "la tarjeta",
+            "kartica",
+            "Pago con tarjeta.",
+            "Plaćam karticom."
+        ],
+        [
+            "la cuenta bancaria",
+            "račun (u banci)",
+            "Quisiera abrir una cuenta.",
+            "Želim da otvorim račun."
+        ],
+        [
+            "el depósito",
+            "štedni ulog, depozit",
+            "La abuela tiene ahorros en el banco.",
+            "Baka ima štedni ulog u banci."
+        ],
+        [
+            "el préstamo",
+            "kredit",
+            "Pidieron un préstamo para un piso.",
+            "Uzeli su kredit za stan."
+        ],
+        [
+            "la deuda",
+            "dug",
+            "Le devolví la deuda.",
+            "Vratio sam mu dug."
+        ],
+        [
+            "el interés",
+            "kamata; procenat",
+            "El banco da un cinco por ciento anual.",
+            "Banka daje pet procenata godišnje."
+        ],
+        [
+            "el cajero automático",
+            "bankomat",
+            "¿Dónde está el cajero automático más cercano?",
+            "Gde je najbliži bankomat?"
+        ],
+        [
+            "la transferencia",
+            "uplata, prenos novca",
+            "La transferencia llegará mañana.",
+            "Uplata će stići sutra."
+        ],
+        [
+            "el pago",
+            "plaćanje, uplata",
+            "El pago se ha realizado correctamente.",
+            "Plaćanje je uspešno izvršeno."
+        ],
+        [
+            "el PIN",
+            "PIN",
+            "Introduce tu PIN.",
+            "Unesite vaš PIN."
+        ],
+        [
+            "el tipo de cambio",
+            "kurs",
+            "¿A cuánto está hoy el euro?",
+            "Koliki je danas kurs evra?"
+        ],
+        [
+            "el cambio de divisas",
+            "zamena, menjanje",
+            "El cambio de divisas está en la planta baja.",
+            "Menjačnica je u prizemlju."
+        ],
+        [
+            "la divisa",
+            "valuta",
+            "¿En qué moneda pagas?",
+            "U kojoj valuti plaćate?"
+        ],
+        [
+            "el sueldo",
+            "plata",
+            "El sueldo se paga en la tarjeta.",
+            "Plata leže na karticu."
+        ],
+        [
+            "la pensión",
+            "penzija",
+            "El abuelo cobra una pensión.",
+            "Deda prima penziju."
+        ],
+        [
+            "el impuesto",
+            "porez",
+            "Todos tienen que pagar impuestos.",
+            "Svi moraju da plaćaju porez."
+        ],
+        [
+            "la multa",
+            "kazna (novčana)",
+            "Le pusieron una multa de aparcamiento.",
+            "Dobio je kaznu za parkiranje."
+        ],
+        [
+            "el precio",
+            "cena",
+            "Este año han subido los precios.",
+            "Cene su ove godine porasle."
+        ],
+        [
+            "el descuento",
+            "popust",
+            "Con esta tarjeta hay descuento.",
+            "Uz ovu karticu postoji popust."
+        ],
+        [
+            "la vuelta",
+            "kusur",
+            "Tome la vuelta.",
+            "Uzmite kusur."
+        ],
+        [
+            "la cartera",
+            "novčanik",
+            "He perdido la cartera.",
+            "Izgubio sam novčanik."
+        ],
+        [
+            "el presupuesto",
+            "budžet",
+            "Nuestro presupuesto mensual es pequeño.",
+            "Naš mesečni budžet nije veliki."
+        ],
+        [
+            "los gastos",
+            "troškovi",
+            "Los gastos de comida han subido.",
+            "Troškovi za hranu su porasli."
+        ],
+        [
+            "los ingresos",
+            "prihod",
+            "Sus ingresos han aumentado este año.",
+            "Njegov prihod je porastao ove godine."
+        ],
+        [
+            "el beneficio",
+            "profit, dobit",
+            "La empresa obtuvo un gran beneficio.",
+            "Kompanija je ostvarila veliku dobit."
+        ],
+        [
+            "el seguro",
+            "osiguranje",
+            "¿Tienes seguro?",
+            "Imate li osiguranje?"
+        ],
+        [
+            "el contrato",
+            "ugovor",
+            "Firma el contrato aquí.",
+            "Potpišite ugovor ovde."
+        ],
+        [
+            "la firma",
+            "potpis",
+            "Hace falta su firma.",
+            "Potreban je vaš potpis."
+        ],
+        [
+            "la cola",
+            "red",
+            "En el banco hay una cola larga.",
+            "U banci je dugačak red."
+        ],
+        [
+            "el cajero",
+            "blagajnik",
+            "El cajero cuenta el dinero.",
+            "Blagajnik broji novac."
+        ],
+        [
+            "ahorrar",
+            "štedeti",
+            "Ahorramos para las vacaciones.",
+            "Štedimo za odmor."
+        ],
+        [
+            "juntar",
+            "skupljati novac",
+            "Estoy juntando dinero para un coche nuevo.",
+            "Skupljam novac za nov auto."
+        ],
+        [
+            "gastar",
+            "trošiti",
+            "Gasta demasiado.",
+            "On troši previše."
+        ],
+        [
+            "pagar",
+            "plaćati",
+            "¿Puedo pagar a plazos?",
+            "Može li da se plaća na rate?"
+        ],
+        [
+            "ganar",
+            "zarađivati",
+            "Ella gana bien.",
+            "Ona dobro zarađuje."
+        ],
+        [
+            "tomar prestado",
+            "pozajmljivati (od nekoga)",
+            "No me gusta pedir dinero prestado.",
+            "Ne volim da pozajmljujem novac."
+        ],
+        [
+            "prestar",
+            "pozajmiti (nekome)",
+            "¿Puedes prestarme cien rublos?",
+            "Možeš li da mi pozajmiš sto rubalja?"
+        ],
+        [
+            "sacar dinero",
+            "podići novac",
+            "Tengo que sacar dinero del cajero.",
+            "Treba da podignem novac na bankomatu."
+        ],
+        [
+            "rico",
+            "bogat",
+            "Es un hombre muy rico.",
+            "On je veoma bogat čovek."
+        ],
+        [
+            "pobre",
+            "siromašan",
+            "Esta familia vivía pobre pero feliz.",
+            "Ova porodica je živela siromašno, ali složno."
+        ],
+        [
+            "gratis",
+            "besplatno",
+            "La entrada al museo es gratis.",
+            "Ulaz u muzej je besplatan."
+        ]
+    ],
+    "story": {
+        "title_es": "En el banco",
+        "title_sr": "U banci",
+        "text": "Hoy{danas|hoy} voy{idem|ir} al{u|a} banco{banku|banco}. En{u|en} el{—|el} banco{banci|banco} hay{ima|haber} una{jedan|un} cola{red|cola} larga{dugačak|largo}. Espero{čekam|esperar} mi{svoj|mi} turno{red|turno} y{i|y} hablo{razgovaram|hablar} con{sa|con} el{—|el} cajero{blagajnikom|cajero}.\n\nQuiero{želim|querer} abrir{da otvorim|abrir} una{jedan|un} cuenta{račun|cuenta} y{i|y} pedir{da tražim|pedir} una{jednu|un} tarjeta{karticu|tarjeta}. El{—|el} cajero{blagajnik|cajero} me{mi|me} explica{objašnjava|explicar} el{—|el} interés{kamatu|interés} y{i|y} los{—|el} gastos{troškove|gasto}. Firmo{potpisujem|firmar} el{—|el} contrato{ugovor|contrato}.\n\nDespués{posle|después} saco{podižem|sacar} dinero{novac|dinero} del{iz|de} cajero{bankomata|cajero} automático{—|automático} y{i|y} guardo{stavljam|guardar} los{—|el} billetes{novčanice|billete} en{u|en} la{—|el} cartera{novčanik|cartera}. Mi{moja|mi} abuela{baka|abuela} ahorra{štedi|ahorrar} cada{svakog|cada} mes{meseca|mes} parte{deo|parte} de{od|de} su{svoje|su} pensión{penzije|pensión}. ¡Ahorrar{štedeti|ahorrar} es{je|ser} importante{važno|importante}!\n\nHoy{danas|hoy} hay{ima|haber} descuento{popust} en{u|en} el{—|el} precio{cena} de{—|de} la{—|el} tarjeta{kartica} de{—|de} pago{plaćanje}."
+    }
+}

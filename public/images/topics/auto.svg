@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#e0f2fe"/>
+  <circle cx="266" cy="40" r="20" fill="#fde047"/>
+  <path d="M0 126 q60 -40 130 -10 t190 -14 v98 h-320z" fill="#86efac"/>
+  <rect y="146" width="320" height="54" fill="#475569"/>
+  <g fill="#f8fafc">
+    <rect x="12" y="170" width="40" height="5"/><rect x="88" y="170" width="40" height="5"/><rect x="164" y="170" width="40" height="5"/><rect x="240" y="170" width="40" height="5"/>
+  </g>
+  <!-- car -->
+  <path d="M70 142 v-22 q0 -8 10 -8 h26 l20 -28 q4 -6 12 -6 h56 q8 0 12 6 l22 28 h18 q12 0 12 12 v18z" fill="#dc2626"/>
+  <path d="M116 110 l16 -22 q2 -3 6 -3 h22 v25z" fill="#bae6fd"/>
+  <path d="M168 85 h24 q4 0 6 3 l16 22 h-46z" fill="#bae6fd"/>
+  <rect x="70" y="134" width="188" height="8" fill="#991b1b"/>
+  <rect x="246" y="118" width="12" height="8" rx="2" fill="#fde047"/>
+  <rect x="70" y="118" width="8" height="8" rx="2" fill="#fca5a5"/>
+  <circle cx="112" cy="146" r="18" fill="#0f172a"/><circle cx="112" cy="146" r="8" fill="#cbd5e1"/>
+  <circle cx="216" cy="146" r="18" fill="#0f172a"/><circle cx="216" cy="146" r="8" fill="#cbd5e1"/>
+  <!-- sign -->
+  <rect x="34" y="78" width="4" height="64" fill="#64748b"/>
+  <circle cx="36" cy="70" r="16" fill="#fff" stroke="#dc2626" stroke-width="5"/>
+  <text x="36" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1c1917">50</text>
+</svg>

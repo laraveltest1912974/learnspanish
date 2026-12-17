@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#fee2e2"/>
+  <circle cx="290" cy="30" r="50" fill="#fff" opacity=".4"/>
+  <!-- guitar -->
+  <g transform="rotate(28 110 110)">
+    <rect x="104" y="6" width="12" height="88" fill="#78350f"/>
+    <rect x="100" y="0" width="20" height="16" rx="3" fill="#451a03"/>
+    <ellipse cx="110" cy="120" rx="34" ry="30" fill="#f59e0b"/>
+    <ellipse cx="110" cy="158" rx="42" ry="34" fill="#f59e0b"/>
+    <circle cx="110" cy="134" r="12" fill="#451a03"/>
+    <rect x="96" y="168" width="28" height="6" fill="#451a03"/>
+    <g stroke="#fef3c7" stroke-width="1">
+      <path d="M106 10 v160 M110 10 v160 M114 10 v160"/>
+    </g>
+  </g>
+  <!-- palette -->
+  <path d="M206 96 q0 -40 46 -40 q46 0 46 36 q0 22 -24 20 q-14 -2 -14 10 q0 16 -20 16 q-34 0 -34 -42z" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <circle cx="232" cy="78" r="8" fill="#ef4444"/>
+  <circle cx="258" cy="70" r="8" fill="#3b82f6"/>
+  <circle cx="280" cy="86" r="8" fill="#22c55e"/>
+  <circle cx="226" cy="104" r="8" fill="#a855f7"/>
+  <!-- brush -->
+  <g transform="rotate(-35 250 150)">
+    <rect x="210" y="146" width="70" height="7" rx="3" fill="#92400e"/>
+    <rect x="280" y="144" width="12" height="11" fill="#94a3b8"/>
+    <path d="M292 144 q16 5 0 11z" fill="#ef4444"/>
+  </g>
+  <!-- book -->
+  <path d="M190 166 q28 -12 56 0 v24 q-28 -12 -56 0z" fill="#fff" stroke="#be123c" stroke-width="3"/>
+  <path d="M246 166 q28 -12 56 0 v24 q-28 -12 -56 0z" fill="#fff" stroke="#be123c" stroke-width="3"/>
+</svg>

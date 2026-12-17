@@ -1,0 +1,210 @@
+{
+    "name": "Sea and beach",
+    "description": "Coast, swimming and summer holidays",
+    "words": [
+        [
+            "sea",
+            "The sea is calm today."
+        ],
+        [
+            "beach",
+            "The beach is near the hotel."
+        ],
+        [
+            "sand",
+            "The sand on the beach is very hot."
+        ],
+        [
+            "wave",
+            "The waves are big today."
+        ],
+        [
+            "shore, coast",
+            "We are walking along the shore."
+        ],
+        [
+            "island",
+            "A hundred people live on the island."
+        ],
+        [
+            "bay",
+            "There are yachts in the bay."
+        ],
+        [
+            "rock, cliff",
+            "The seagulls are sitting on the rock."
+        ],
+        [
+            "stone",
+            "Careful, there are stones under the water."
+        ],
+        [
+            "seashell",
+            "The children are collecting shells."
+        ],
+        [
+            "jellyfish",
+            "A jellyfish is floating in the water."
+        ],
+        [
+            "seagull",
+            "A seagull stole my sandwich."
+        ],
+        [
+            "dolphin",
+            "We saw dolphins from the boat."
+        ],
+        [
+            "crab",
+            "A crab is sitting under the stone."
+        ],
+        [
+            "ship",
+            "The ship is heading out to sea."
+        ],
+        [
+            "boat",
+            "We hired a boat for an hour."
+        ],
+        [
+            "yacht",
+            "A white yacht is in the port."
+        ],
+        [
+            "sail",
+            "The wind fills the sail."
+        ],
+        [
+            "anchor",
+            "The ship dropped anchor."
+        ],
+        [
+            "port, harbour",
+            "There are many ships in the port."
+        ],
+        [
+            "lighthouse",
+            "The lighthouse can be seen from afar."
+        ],
+        [
+            "captain",
+            "The captain is standing on the bridge."
+        ],
+        [
+            "sailor",
+            "His grandfather was a sailor."
+        ],
+        [
+            "lifeguard",
+            "The lifeguard watches over the beach."
+        ],
+        [
+            "swimsuit",
+            "Do not forget your swimsuit."
+        ],
+        [
+            "swimming trunks",
+            "I bought new swimming trunks."
+        ],
+        [
+            "towel",
+            "The towel is lying on the sand."
+        ],
+        [
+            "beach umbrella",
+            "It is not so hot under the beach umbrella."
+        ],
+        [
+            "sunbed",
+            "How much is a sunbed for the day?"
+        ],
+        [
+            "sun cream",
+            "Put sun cream on your back."
+        ],
+        [
+            "suntan",
+            "You have a lovely tan."
+        ],
+        [
+            "sunglasses",
+            "I left my sunglasses in the room."
+        ],
+        [
+            "hat",
+            "Put on a hat, the sun is strong."
+        ],
+        [
+            "flip-flops",
+            "People walk on the beach in flip-flops."
+        ],
+        [
+            "diving mask",
+            "With a mask you can see the seabed."
+        ],
+        [
+            "flippers",
+            "You swim faster with flippers."
+        ],
+        [
+            "swim ring",
+            "The little one swims with a swim ring."
+        ],
+        [
+            "ice cream",
+            "Ice cream is sold on the beach."
+        ],
+        [
+            "depth",
+            "It is very deep here."
+        ],
+        [
+            "bottom, seabed",
+            "The bottom is sandy here."
+        ],
+        [
+            "salt",
+            "After the sea there is salt on your skin."
+        ],
+        [
+            "high tide",
+            "At high tide the beach is narrow."
+        ],
+        [
+            "low tide",
+            "At low tide you can see the stones."
+        ],
+        [
+            "sunset",
+            "We watch the sunset on the shore."
+        ],
+        [
+            "sunrise, dawn",
+            "The fishermen go out to sea at dawn."
+        ],
+        [
+            "to bathe, to swim",
+            "The children swim all day."
+        ],
+        [
+            "to sunbathe",
+            "She likes sunbathing on the beach."
+        ],
+        [
+            "to dive",
+            "My brother is learning to dive."
+        ],
+        [
+            "to sail; to swim",
+            "The boat is sailing towards the island."
+        ],
+        [
+            "to holiday, to rest",
+            "We holiday by the sea every summer."
+        ]
+    ],
+    "story": {
+        "title": "A day by the sea",
+        "text": "Hoy{today} pasamos{we spend} el{the} día{day} en{at} la{the} playa{beach}. El{the} mar{sea} está{is} tranquilo{calm} y{and} la{the} arena{sand} está{is} caliente{hot}. Ponemos{we put} la{the} toalla{towel} bajo{under} la{the} sombrilla{beach umbrella}.\n\nMe{—} baño{I swim} con{with} las{the} gafas{glasses} de{for} buceo{diving} y{and} veo{I see} una{a} medusa{jellyfish} y{and} un{a} cangrejo{crab}. Los{the} niños{children} recogen{collect} conchas{shells} en{on} la{the} orilla{shore}. Una{a} gaviota{seagull} pasa{passes} cerca{nearby}.\n\nPor{in} la{the} tarde{afternoon} comemos{we eat} un{a} helado{ice cream} y{and} miramos{we watch} los{the} barcos{ships} del{in the} puerto{port}. Al{at the} final{end} vemos{we see} la{the} puesta{setting} de{of} sol{sun}. ¡Qué{what a} día{day} tan{so} bonito{beautiful}!"
+    }
+}

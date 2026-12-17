@@ -1,0 +1,210 @@
+{
+    "name": "Animals",
+    "description": "Pets, wild animals, birds and insects",
+    "words": [
+        [
+            "animal",
+            "What is your favourite animal?"
+        ],
+        [
+            "dog",
+            "The dog barks at passers-by."
+        ],
+        [
+            "cat",
+            "The cat is sleeping on the sofa."
+        ],
+        [
+            "kitten",
+            "The kitten is playing with a ball."
+        ],
+        [
+            "puppy",
+            "We were given a puppy."
+        ],
+        [
+            "horse",
+            "The horse is running across the field."
+        ],
+        [
+            "cow",
+            "A cow gives milk."
+        ],
+        [
+            "pig",
+            "The pig is lying in the mud."
+        ],
+        [
+            "sheep",
+            "The sheep graze in the meadow."
+        ],
+        [
+            "goat",
+            "Grandma has a goat."
+        ],
+        [
+            "hen",
+            "A hen lays eggs."
+        ],
+        [
+            "rooster",
+            "The rooster crows early in the morning."
+        ],
+        [
+            "duck",
+            "The ducks are swimming in the pond."
+        ],
+        [
+            "goose",
+            "The geese are walking to the river."
+        ],
+        [
+            "rabbit",
+            "The rabbit is eating a carrot."
+        ],
+        [
+            "mouse",
+            "The cat caught a mouse."
+        ],
+        [
+            "wolf",
+            "The wolf lives in the forest."
+        ],
+        [
+            "fox",
+            "The fox is very cunning."
+        ],
+        [
+            "bear",
+            "A bear sleeps all winter."
+        ],
+        [
+            "hare",
+            "A hare runs fast."
+        ],
+        [
+            "squirrel",
+            "The squirrel jumps from branch to branch."
+        ],
+        [
+            "hedgehog",
+            "The hedgehog found an apple."
+        ],
+        [
+            "deer",
+            "We saw a deer in the forest."
+        ],
+        [
+            "lion",
+            "The lion is the king of beasts."
+        ],
+        [
+            "tiger",
+            "The tiger lives in the taiga."
+        ],
+        [
+            "elephant",
+            "An elephant has a long trunk."
+        ],
+        [
+            "monkey",
+            "The monkey is eating a banana."
+        ],
+        [
+            "giraffe",
+            "A giraffe has a long neck."
+        ],
+        [
+            "bird",
+            "The birds are flying south."
+        ],
+        [
+            "sparrow",
+            "A sparrow is sitting on the window."
+        ],
+        [
+            "pigeon",
+            "There are many pigeons on the square."
+        ],
+        [
+            "crow",
+            "A crow is sitting in the tree."
+        ],
+        [
+            "eagle",
+            "The eagle flies high in the sky."
+        ],
+        [
+            "owl",
+            "An owl hunts at night."
+        ],
+        [
+            "fish",
+            "There are a lot of fish in the river."
+        ],
+        [
+            "frog",
+            "Frogs are croaking by the water."
+        ],
+        [
+            "snake",
+            "Careful, there is a snake in the grass!"
+        ],
+        [
+            "tortoise, turtle",
+            "A tortoise walks very slowly."
+        ],
+        [
+            "bee",
+            "Bees make honey."
+        ],
+        [
+            "fly",
+            "A fly is buzzing around the room."
+        ],
+        [
+            "butterfly",
+            "A butterfly landed on the flower."
+        ],
+        [
+            "spider",
+            "A spider is sitting in the corner."
+        ],
+        [
+            "ant",
+            "The ant is carrying a big leaf."
+        ],
+        [
+            "tail",
+            "The dog is wagging its tail."
+        ],
+        [
+            "paw",
+            "A cat has soft paws."
+        ],
+        [
+            "wing",
+            "The bird has a broken wing."
+        ],
+        [
+            "fur, coat; wool",
+            "This dog has long fur."
+        ],
+        [
+            "zoo",
+            "On Sunday we are going to the zoo."
+        ],
+        [
+            "to feed",
+            "Do not forget to feed the cat."
+        ],
+        [
+            "to bark",
+            "The dog barks all night."
+        ]
+    ],
+    "story": {
+        "title": "At the zoo",
+        "text": "El{the} domingo{on Sunday} vamos{we go} al{to the} zoo{zoo}. Hay{there are} muchos{many} animales{animals}: un{a} león{lion}, un{a} tigre{tiger}, un{a} elefante{elephant} y{and} una{a} jirafa{giraffe} con{with} el{the} cuello{neck} largo{long}.\n\nLos{the} monos{monkeys} comen{eat} plátanos{bananas} y{and} saltan{jump} de{from} rama{branch} en{to} rama{branch}. El{the} oso{bear} duerme{sleeps} y{and} el{the} lobo{wolf} camina{walks} por{around} su{its} bosque{forest}. Cerca{nearby} nadan{swim} los{the} patos{ducks}, y{and} un{a} águila{eagle} vuela{flies} alto{high} en{in} el{the} cielo{sky}.\n\nDamos{we give} de{—} comer{to eat} a{to} las{the} ovejas{sheep} y{and} a{to} las{the} cabras{goats}. A{to} los{the} niños{children} les{them} encantan{love} los{the} animales{animals}. ¡Es{it is} un{a} día{day} estupendo{great}!"
+    }
+}

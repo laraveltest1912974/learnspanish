@@ -1,0 +1,210 @@
+{
+    "name": "Technology",
+    "description": "Computer, phone and the internet",
+    "words": [
+        [
+            "computer",
+            "The computer is on the desk."
+        ],
+        [
+            "laptop",
+            "I work on a laptop."
+        ],
+        [
+            "tablet",
+            "The children watch cartoons on the tablet."
+        ],
+        [
+            "telephone",
+            "My phone battery is dead."
+        ],
+        [
+            "smartphone",
+            "A new smartphone is expensive."
+        ],
+        [
+            "screen",
+            "A message appeared on the screen."
+        ],
+        [
+            "keyboard",
+            "The keyboard does not work."
+        ],
+        [
+            "mouse",
+            "I need a new mouse."
+        ],
+        [
+            "charger",
+            "I left my charger at home."
+        ],
+        [
+            "battery",
+            "The battery lasts two days."
+        ],
+        [
+            "headphones",
+            "On the metro I listen to music on headphones."
+        ],
+        [
+            "camera",
+            "This phone has a good camera."
+        ],
+        [
+            "internet",
+            "The internet is fast at home."
+        ],
+        [
+            "network",
+            "The network is working badly today."
+        ],
+        [
+            "website",
+            "There is a lot of useful stuff on this website."
+        ],
+        [
+            "page",
+            "The page takes a long time to load."
+        ],
+        [
+            "link",
+            "Send me the link to the article."
+        ],
+        [
+            "browser",
+            "Open the site in a browser."
+        ],
+        [
+            "search",
+            "I found it through search."
+        ],
+        [
+            "password",
+            "Do not tell anyone your password."
+        ],
+        [
+            "username, login",
+            "Enter your username and password."
+        ],
+        [
+            "account",
+            "I created a new account."
+        ],
+        [
+            "email",
+            "Check your email."
+        ],
+        [
+            "message",
+            "I got your message."
+        ],
+        [
+            "app, application",
+            "This app helps you learn words."
+        ],
+        [
+            "program",
+            "This program runs fast."
+        ],
+        [
+            "file",
+            "The file is too big."
+        ],
+        [
+            "folder",
+            "Save the document in this folder."
+        ],
+        [
+            "photo",
+            "I sent you a photo."
+        ],
+        [
+            "video",
+            "Watch this funny video."
+        ],
+        [
+            "update",
+            "The phone is asking to install an update."
+        ],
+        [
+            "virus",
+            "A virus was found on the computer."
+        ],
+        [
+            "memory, storage",
+            "The phone has little storage."
+        ],
+        [
+            "button",
+            "Press the red button."
+        ],
+        [
+            "settings",
+            "You can change this in the settings."
+        ],
+        [
+            "notification",
+            "I got a notification."
+        ],
+        [
+            "social network",
+            "She spends a lot of time on social networks."
+        ],
+        [
+            "follower, subscriber",
+            "He has a thousand followers."
+        ],
+        [
+            "cloud (online storage)",
+            "The photos are stored in the cloud."
+        ],
+        [
+            "router",
+            "The router is in the corridor."
+        ],
+        [
+            "printer",
+            "The printer prints very slowly."
+        ],
+        [
+            "to download",
+            "Where can I download this program?"
+        ],
+        [
+            "to upload; to load",
+            "I uploaded a photo to the site."
+        ],
+        [
+            "to send",
+            "I sent the letter an hour ago."
+        ],
+        [
+            "to save",
+            "Do not forget to save the file."
+        ],
+        [
+            "to delete",
+            "I deleted the photo by accident."
+        ],
+        [
+            "to turn on",
+            "Turn on the computer, please."
+        ],
+        [
+            "to turn off",
+            "Turn off your phone in the theatre."
+        ],
+        [
+            "to type; to print",
+            "She types quickly on the keyboard."
+        ],
+        [
+            "to call (by phone)",
+            "I call my mum every day."
+        ]
+    ],
+    "story": {
+        "title": "The new phone",
+        "text": "Hoy{today} he{I have} comprado{bought} un{a} teléfono{phone} nuevo{new}. Tiene{it has} una{a} pantalla{screen} grande{big} y{and} una{a} cámara{camera} muy{very} buena{good}. Primero{first} enciendo{I turn on} el{the} teléfono{phone} y{and} creo{I create} una{a} cuenta{account}.\n\nDespués{then} descargo{I download} una{a} aplicación{app} para{for} aprender{learning} palabras{words}. Escribo{I write} una{a} contraseña{password} y{and} la{it} guardo{I save}. Envío{I send} un{a} mensaje{message} a{to} mi{my} madre{mother} con{with} una{a} foto{photo}.\n\nEntro{I go} en{on} internet{the internet} con{via} la{the} red{network} de{at} casa{home} y{and} busco{I look up} un{a} vídeo{video}. ¡Qué{how} bien{well} funciona{works} mi{my} teléfono{phone}! La{the} batería{battery} dura{lasts} dos{two} días{days}."
+    }
+}

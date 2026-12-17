@@ -1,0 +1,313 @@
+{
+    "slug": "praznici",
+    "name_es": "Fiestas y celebraciones",
+    "name_sr": "Praznici",
+    "description": "Slavlja, čestitke i običaji",
+    "words": [
+        [
+            "la fiesta",
+            "praznik",
+            "Mañana es una gran fiesta.",
+            "Sutra je veliki praznik."
+        ],
+        [
+            "el Año Nuevo",
+            "Nova godina",
+            "Recibimos el Año Nuevo en casa.",
+            "Novu godinu dočekujemo kod kuće."
+        ],
+        [
+            "la Navidad",
+            "Božić",
+            "En Rusia la Navidad se celebra en enero.",
+            "Božić se u Rusiji slavi u januaru."
+        ],
+        [
+            "la Pascua",
+            "Uskrs",
+            "En Pascua se pintan huevos.",
+            "Za Uskrs se farbaju jaja."
+        ],
+        [
+            "el cumpleaños",
+            "rođendan",
+            "Hoy es el cumpleaños de mi hijo.",
+            "Sinu je danas rođendan."
+        ],
+        [
+            "la boda",
+            "svadba",
+            "En la boda hubo cien invitados.",
+            "Na svadbi je bilo sto gostiju."
+        ],
+        [
+            "el aniversario redondo",
+            "jubilej",
+            "El abuelo cumple ochenta años, una fecha redonda.",
+            "Deda ima jubilej, osamdeset godina."
+        ],
+        [
+            "el aniversario",
+            "godišnjica",
+            "Hoy es nuestro aniversario de boda.",
+            "Danas je godišnjica našeg venčanja."
+        ],
+        [
+            "el árbol de Navidad",
+            "jelka",
+            "Toda la familia adorna el árbol.",
+            "Kitimo jelku cela porodica."
+        ],
+        [
+            "el adorno",
+            "igračka; ukras za jelku",
+            "En el árbol cuelgan bonitos adornos.",
+            "Na jelci vise lepi ukrasi."
+        ],
+        [
+            "las luces",
+            "lampice, girlanda",
+            "Las luces brillan de distintos colores.",
+            "Lampice svetle u raznim bojama."
+        ],
+        [
+            "la vela",
+            "sveća",
+            "Hay velas encendidas en la tarta.",
+            "Na torti gore sveće."
+        ],
+        [
+            "los fuegos artificiales",
+            "vatromet",
+            "Los fuegos artificiales empezaron a medianoche.",
+            "U ponoć je počeo vatromet."
+        ],
+        [
+            "el regalo",
+            "poklon",
+            "Los regalos están bajo el árbol.",
+            "Ispod jelke su pokloni."
+        ],
+        [
+            "la felicitación",
+            "čestitka",
+            "Le escribí una felicitación a la abuela.",
+            "Napisao sam baki čestitku."
+        ],
+        [
+            "el ramo",
+            "buket",
+            "Le regaló un ramo de rosas.",
+            "Poklonio joj je buket ruža."
+        ],
+        [
+            "la tarta",
+            "torta",
+            "Mamá hizo una tarta grande.",
+            "Mama je ispekla veliku tortu."
+        ],
+        [
+            "el champán",
+            "šampanjac",
+            "El champán se abre a medianoche.",
+            "U ponoć se otvara šampanjac."
+        ],
+        [
+            "el brindis",
+            "zdravica",
+            "Mi tío hizo un brindis precioso.",
+            "Ujak je održao lepu zdravicu."
+        ],
+        [
+            "el invitado",
+            "gost",
+            "Los invitados llegan sobre las siete.",
+            "Gosti dolaze oko sedam."
+        ],
+        [
+            "el anfitrión",
+            "domaćin",
+            "El anfitrión recibe a los invitados en la puerta.",
+            "Domaćin dočekuje goste na vratima."
+        ],
+        [
+            "la anfitriona",
+            "domaćica",
+            "La anfitriona preparó muchos platos.",
+            "Domaćica je spremila mnogo jela."
+        ],
+        [
+            "la invitación",
+            "pozivnica, poziv",
+            "Recibimos una invitación de boda.",
+            "Dobili smo pozivnicu za svadbu."
+        ],
+        [
+            "los buenos deseos",
+            "čestitka (reči)",
+            "¡Gracias por los buenos deseos!",
+            "Hvala na čestitki!"
+        ],
+        [
+            "el deseo",
+            "želja",
+            "¡Pide un deseo!",
+            "Zamisli želju!"
+        ],
+        [
+            "la sorpresa",
+            "iznenađenje",
+            "Preparamos una sorpresa para mamá.",
+            "Spremamo mami iznenađenje."
+        ],
+        [
+            "Papá Noel ruso",
+            "Deda Mraz",
+            "Papá Noel ruso trajo regalos a los niños.",
+            "Deda Mraz je doneo deci poklone."
+        ],
+        [
+            "la Nieta de la Nieve",
+            "Sneguročka, Deda Mrazova unuka",
+            "La Nieta de la Nieve ayuda a Papá Noel.",
+            "Sneguročka pomaže Deda Mrazu."
+        ],
+        [
+            "el copo de nieve",
+            "pahulja",
+            "En la ventana hay copos de nieve dibujados.",
+            "Na prozoru su nacrtane pahulje."
+        ],
+        [
+            "el muñeco de nieve",
+            "Sneško Belić",
+            "Los niños hacen un muñeco de nieve.",
+            "Deca prave Sneška Belića."
+        ],
+        [
+            "el disfraz",
+            "kostim",
+            "Mi hija se puso un disfraz de zorra.",
+            "Ćerka je obukla kostim lisice."
+        ],
+        [
+            "el antifaz",
+            "maska",
+            "En el carnaval todos llevan antifaz.",
+            "Na karnevalu su svi pod maskama."
+        ],
+        [
+            "el baile",
+            "ples, igranka",
+            "El baile empezó después de la cena.",
+            "Posle večere je počeo ples."
+        ],
+        [
+            "la medianoche",
+            "ponoć",
+            "El reloj da las doce a medianoche.",
+            "U ponoć otkucava sat."
+        ],
+        [
+            "el día libre",
+            "slobodan dan",
+            "En un día festivo todos tienen día libre.",
+            "Na praznik je svima slobodan dan."
+        ],
+        [
+            "la tradición",
+            "tradicija",
+            "Es una vieja tradición familiar.",
+            "Ovo je stara porodična tradicija."
+        ],
+        [
+            "la costumbre",
+            "običaj",
+            "Cada país tiene sus costumbres.",
+            "Svaka zemlja ima svoje običaje."
+        ],
+        [
+            "la alegría",
+            "radost",
+            "Los regalos dan alegría a los niños.",
+            "Pokloni donose deci radost."
+        ],
+        [
+            "la felicidad",
+            "sreća",
+            "¡Te deseo felicidad y salud!",
+            "Želim vam sreću i zdravlje!"
+        ],
+        [
+            "felicitar",
+            "čestitati",
+            "¡Felicidades en tu cumpleaños!",
+            "Čestitam ti rođendan!"
+        ],
+        [
+            "celebrar",
+            "slaviti",
+            "Celebramos el Año Nuevo juntos.",
+            "Slavimo Novu godinu zajedno."
+        ],
+        [
+            "regalar",
+            "poklanjati",
+            "¿Qué se regala en una boda?",
+            "Šta se poklanja za svadbu?"
+        ],
+        [
+            "invitar",
+            "pozivati",
+            "Os invitamos a visitarnos.",
+            "Pozivamo vas u goste."
+        ],
+        [
+            "decorar",
+            "ukrašavati, kititi",
+            "Los niños decoran la habitación.",
+            "Deca ukrašavaju sobu."
+        ],
+        [
+            "desear",
+            "želeti (nekome)",
+            "¡Te deseo mucha suerte!",
+            "Želim ti sreću!"
+        ],
+        [
+            "recibir",
+            "dočekivati",
+            "¿Dónde recibís el Año Nuevo?",
+            "Gde dočekujete Novu godinu?"
+        ],
+        [
+            "divertirse",
+            "veseliti se, zabavljati se",
+            "Los invitados se divierten hasta la mañana.",
+            "Gosti se zabavljaju do jutra."
+        ],
+        [
+            "festejar",
+            "obeležavati, proslavljati",
+            "¿Cómo festejas tu cumpleaños?",
+            "Kako proslavljate rođendan?"
+        ],
+        [
+            "elegante",
+            "svečan, lepo obučen",
+            "Hoy todos los niños van elegantes.",
+            "Sva deca su danas svečano obučena."
+        ],
+        [
+            "feliz fiesta",
+            "srećan praznik",
+            "¡Feliz fiesta, queridos amigos!",
+            "Srećan praznik, dragi prijatelji!"
+        ]
+    ],
+    "story": {
+        "title_es": "Año Nuevo",
+        "title_sr": "Nova godina",
+        "text": "En{u|en} Nochevieja{novogodišnjoj noći|Nochevieja} toda{cela|todo} la{—|el} familia{porodica|familia} adorna{kiti|adornar} el{—|el} árbol{jelku|árbol}. Colgamos{kačimo|colgar} bonitos{lepe|bonito} adornos{ukrase|adorno} y{i|y} encendemos{palimo|encender} las{—|el} luces{lampice|luz}. Mamá{mama|mamá} hace{pravi|hacer} una{jednu|un} tarta{tortu|tarta} grande{veliku|grande} y{i|y} los{—|el} invitados{gosti|invitado} llegan{stižu|llegar} sobre{oko|sobre} las{—|el} siete{sedam|siete}.\n\nLos{—|el} regalos{pokloni|regalo} están{su|estar} bajo{ispod|bajo} el{—|el} árbol{jelke|árbol}. Mi{moj|mi} tío{ujak|tío} hace{drži|hacer} un{jednu|un} brindis{zdravicu|brindis} y{i|y} todos{svi|todo} desean{žele|desear} felicidad{sreću|felicidad}. A{u|a} medianoche{ponoć|medianoche} abrimos{otvaramo|abrir} el{—|el} champán{šampanjac|champán}.\n\nDespués{posle|después} vemos{gledamo|ver} los{—|el} fuegos{vatromet|fuego} artificiales{—|artificial} y{i|y} bailamos{plešemo|bailar}. Los{—|el} niños{deca|niño} hacen{prave|hacer} un{jednog|un} muñeco{sneška|muñeco} de{—|de} nieve{—|nieve}. ¡Es{je|ser} una{jedna|un} fiesta{proslava|fiesta} preciosa{prelepa|precioso}!\n\nLa{—|el} Navidad{Božić} y{i|y} el{—|el} cumpleaños{rođendan} son{su|ser} una{jednoj|un} tradición{tradicija} y{i|y} una{jednoj|un} alegría{radost}. Escribo{pišem|escribir} una{jednoj|un} felicitación{čestitka} con{sa|con} un{jedna|un} deseo{želja}."
+    }
+}

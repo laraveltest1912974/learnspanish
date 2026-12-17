@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="xmas" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#3730a3"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#xmas)"/>
+  <g fill="#fff">
+    <circle cx="30" cy="28" r="2.5"/><circle cx="70" cy="60" r="2"/><circle cx="250" cy="30" r="2.5"/><circle cx="292" cy="72" r="2"/>
+    <circle cx="210" cy="56" r="2"/><circle cx="46" cy="108" r="2.5"/><circle cx="278" cy="120" r="2"/><circle cx="110" cy="24" r="2"/>
+  </g>
+  <path d="M0 172 q80 -16 160 0 t160 0 v28 h-320z" fill="#e0e7ff"/>
+  <rect x="152" y="156" width="16" height="20" fill="#78350f"/>
+  <polygon points="160,26 196,78 124,78" fill="#15803d"/>
+  <polygon points="160,58 208,120 112,120" fill="#16a34a"/>
+  <polygon points="160,94 220,160 100,160" fill="#15803d"/>
+  <polygon points="160,12 164,24 176,24 166,31 170,43 160,36 150,43 154,31 144,24 156,24" fill="#fde047"/>
+  <circle cx="148" cy="70" r="5" fill="#ef4444"/><circle cx="174" cy="92" r="5" fill="#fde047"/><circle cx="140" cy="110" r="5" fill="#38bdf8"/>
+  <circle cx="182" cy="132" r="5" fill="#ef4444"/><circle cx="130" cy="146" r="5" fill="#fde047"/><circle cx="160" cy="124" r="5" fill="#f472b6"/><circle cx="196" cy="150" r="5" fill="#38bdf8"/>
+  <!-- gifts -->
+  <rect x="48" y="150" width="44" height="32" fill="#ef4444"/>
+  <rect x="66" y="150" width="8" height="32" fill="#fde047"/>
+  <path d="M70 150 q-16 -18 -18 -4 q4 6 18 4 q16 -18 18 -4 q-4 6 -18 4" fill="#fde047"/>
+  <rect x="232" y="158" width="38" height="26" fill="#22c55e"/>
+  <rect x="247" y="158" width="8" height="26" fill="#fff"/>
+  <rect x="232" y="167" width="38" height="6" fill="#fff"/>
+</svg>

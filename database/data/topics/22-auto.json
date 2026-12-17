@@ -1,0 +1,313 @@
+{
+    "slug": "auto",
+    "name_es": "El coche",
+    "name_sr": "Auto",
+    "description": "Vožnja, delovi auta i saobraćaj",
+    "words": [
+        [
+            "el coche",
+            "auto, kola",
+            "Mi coche está en el garaje.",
+            "Moj auto je u garaži."
+        ],
+        [
+            "el automóvil",
+            "automobil",
+            "Es un automóvil alemán.",
+            "Ovo je nemački automobil."
+        ],
+        [
+            "el conductor",
+            "vozač",
+            "Un conductor debe ser atento.",
+            "Vozač mora da bude pažljiv."
+        ],
+        [
+            "el carné de conducir",
+            "vozačka dozvola",
+            "Saqué el carné de conducir el año pasado.",
+            "Dobio sam vozačku dozvolu prošle godine."
+        ],
+        [
+            "el volante",
+            "volan",
+            "Sujeta el volante con las dos manos.",
+            "Drži volan sa obe ruke."
+        ],
+        [
+            "el pedal",
+            "pedala",
+            "Pisa el pedal con suavidad.",
+            "Pritisni pedalu lagano."
+        ],
+        [
+            "el freno",
+            "kočnica",
+            "Revisa los frenos antes del viaje.",
+            "Proveri kočnice pre puta."
+        ],
+        [
+            "el acelerador",
+            "gas",
+            "No pises el acelerador en la ciudad.",
+            "Ne dodaji gas u gradu."
+        ],
+        [
+            "la caja de cambios",
+            "menjač",
+            "Este coche tiene caja de cambios automática.",
+            "Ovaj auto ima automatski menjač."
+        ],
+        [
+            "el motor",
+            "motor",
+            "El motor funciona en silencio.",
+            "Motor radi tiho."
+        ],
+        [
+            "la rueda",
+            "točak",
+            "Hay que cambiar la rueda.",
+            "Treba zameniti točak."
+        ],
+        [
+            "el neumático",
+            "guma",
+            "En invierno hacen falta neumáticos de invierno.",
+            "Zimi su potrebne zimske gume."
+        ],
+        [
+            "el maletero",
+            "prtljažnik",
+            "Las maletas están en el maletero.",
+            "Koferi su u prtljažniku."
+        ],
+        [
+            "el capó",
+            "hauba",
+            "Abre el capó, voy a mirar.",
+            "Otvori haubu, pogledaću."
+        ],
+        [
+            "el parabrisas",
+            "staklo",
+            "El parabrisas está sucio.",
+            "Vetrobransko staklo je prljavo."
+        ],
+        [
+            "el retrovisor",
+            "retrovizor",
+            "Mira por el retrovisor antes de girar.",
+            "Pogledaj u retrovizor pre skretanja."
+        ],
+        [
+            "el faro",
+            "far",
+            "Por la noche se encienden los faros.",
+            "Noću se pale farovi."
+        ],
+        [
+            "los limpiaparabrisas",
+            "brisači",
+            "Los limpiaparabrisas funcionan con la lluvia.",
+            "Po kiši rade brisači."
+        ],
+        [
+            "el cinturón de seguridad",
+            "sigurnosni pojas",
+            "Abróchate el cinturón de seguridad.",
+            "Vežite sigurnosni pojas."
+        ],
+        [
+            "el asiento",
+            "sedište",
+            "El niño va en el asiento de atrás.",
+            "Dete sedi na zadnjem sedištu."
+        ],
+        [
+            "la gasolina",
+            "benzin",
+            "La gasolina ha vuelto a subir.",
+            "Benzin je opet poskupeo."
+        ],
+        [
+            "la gasolinera",
+            "benzinska pumpa",
+            "Paremos en la gasolinera.",
+            "Stanimo na pumpi."
+        ],
+        [
+            "el aceite",
+            "ulje (motorno)",
+            "Es hora de cambiar el aceite.",
+            "Vreme je za zamenu ulja."
+        ],
+        [
+            "la batería",
+            "akumulator",
+            "En invierno la batería se descarga rápido.",
+            "Zimi se akumulator brzo prazni."
+        ],
+        [
+            "el claxon",
+            "sirena",
+            "El conductor tocó el claxon.",
+            "Vozač je pritisnuo sirenu."
+        ],
+        [
+            "el navegador",
+            "navigacija",
+            "El navegador indica el camino.",
+            "Navigacija pokazuje put."
+        ],
+        [
+            "la carretera",
+            "put",
+            "Hoy la carretera está resbaladiza.",
+            "Put je danas klizav."
+        ],
+        [
+            "la autopista",
+            "auto-put, magistrala",
+            "En la autopista vamos rápido.",
+            "Auto-putem vozimo brzo."
+        ],
+        [
+            "el giro",
+            "skretanje, krivina",
+            "A cien metros hay un giro a la derecha.",
+            "Za sto metara je skretanje desno."
+        ],
+        [
+            "el cruce",
+            "raskrsnica",
+            "Para en el cruce.",
+            "Na raskrsnici stani."
+        ],
+        [
+            "el semáforo",
+            "semafor",
+            "El semáforo no funciona.",
+            "Semafor ne radi."
+        ],
+        [
+            "la señal de tráfico",
+            "saobraćajni znak",
+            "Esta señal prohíbe aparcar.",
+            "Ovaj znak zabranjuje parkiranje."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad está limitada en la ciudad.",
+            "U gradu je brzina ograničena."
+        ],
+        [
+            "el atasco",
+            "saobraćajna gužva",
+            "Llevamos una hora en un atasco.",
+            "Stojimo u gužvi već sat vremena."
+        ],
+        [
+            "el aparcamiento",
+            "parking",
+            "El aparcamiento junto a la casa es de pago.",
+            "Parking pored kuće se plaća."
+        ],
+        [
+            "la multa",
+            "kazna",
+            "Hay una multa grande por exceso de velocidad.",
+            "Za brzu vožnju je velika kazna."
+        ],
+        [
+            "el accidente",
+            "saobraćajna nesreća",
+            "Hubo un accidente en la autopista.",
+            "Na auto-putu se desila nesreća."
+        ],
+        [
+            "la reparación",
+            "popravka",
+            "El coche está en reparación.",
+            "Auto je sada na popravci."
+        ],
+        [
+            "el taller",
+            "auto-servis",
+            "Llevé el coche al taller.",
+            "Odvezao sam auto u servis."
+        ],
+        [
+            "el mecánico",
+            "mehaničar",
+            "El mecánico encontró la avería.",
+            "Mehaničar je pronašao kvar."
+        ],
+        [
+            "el repuesto",
+            "rezervni deo",
+            "El repuesto llegará mañana.",
+            "Potreban rezervni deo stiže sutra."
+        ],
+        [
+            "el seguro",
+            "osiguranje",
+            "El seguro cubre la reparación.",
+            "Osiguranje pokriva popravku."
+        ],
+        [
+            "ir en coche",
+            "voziti se, ići vozilom",
+            "Vamos al mar en coche.",
+            "Idemo na more autom."
+        ],
+        [
+            "conducir",
+            "voziti, upravljati",
+            "Ella conduce bien.",
+            "Ona dobro vozi auto."
+        ],
+        [
+            "frenar",
+            "kočiti",
+            "Frena con cuidado sobre el hielo.",
+            "Na ledu koči pažljivo."
+        ],
+        [
+            "girar",
+            "skrenuti",
+            "Aquí hay que girar a la izquierda.",
+            "Ovde treba skrenuti levo."
+        ],
+        [
+            "adelantar",
+            "preticati",
+            "Aquí no se puede adelantar.",
+            "Ovde nije dozvoljeno preticanje."
+        ],
+        [
+            "aparcar",
+            "parkirati se",
+            "¿Puedo aparcar aquí?",
+            "Može li ovde da se parkira?"
+        ],
+        [
+            "repostar",
+            "sipati gorivo",
+            "Hay que repostar el coche.",
+            "Treba sipati gorivo."
+        ],
+        [
+            "averiarse",
+            "pokvariti se",
+            "El coche se averió en la carretera.",
+            "Auto se pokvario na putu."
+        ]
+    ],
+    "story": {
+        "title_es": "El camino a la casa de campo",
+        "title_sr": "Put do vikendice",
+        "text": "El{—|el} sábado{u subotu|sábado} vamos{idemo|ir} en{—|en} coche{kolima|coche} a{u|a} la{—|el} casa{kuću|casa} de{—|de} campo{na selu|campo}. Papá{tata|papá} es{je|ser} el{—|el} conductor{vozač|conductor}. Primero{prvo|primero} paramos{stajemo|parar} en{na|en} la{—|el} gasolinera{benzinskoj pumpi|gasolinera} porque{jer|porque} hay{treba|haber} que{da|que} repostar{natočimo gorivo|repostar}.\n\nTodos{svi|todo} nos{se|nos} abrochamos{vezujemo|abrochar} el{—|el} cinturón{pojas|cinturón} de{—|de} seguridad{sigurnosni|seguridad}. En{na|en} la{—|el} autopista{auto-putu|autopista} la{—|el} velocidad{brzina|velocidad} es{je|ser} alta{velika|alto}, pero{ali|pero} cerca{blizu|cerca} de{—|de} la{—|el} ciudad{grada|ciudad} hay{ima|haber} un{jedna|un} atasco{gužva|atasco}. En{na|en} el{—|el} cruce{raskrsnici|cruce} el{—|el} semáforo{semafor|semáforo} está{je|estar} en{—|en} rojo{crven|rojo}.\n\nMamá{mama|mamá} mira{gleda|mirar} el{—|el} navegador{navigaciju|navegador} y{i|y} nos{nam|nos} dice{kaže|decir} cuándo{kada|cuándo} hay{treba|haber} que{da|que} girar{skrenemo|girar}. ¡El{—|el} coche{auto|coche} funciona{radi|funcionar} muy{veoma|muy} bien{dobro|bien}! Llegamos{stižemo|llegar} a{u|a} la{—|el} casa{kuću|casa} a{u|a} las{—|el} diez{deset|diez}.\n\nEl{—|el} motor{motor} es{je|ser} nuevo{nov|nuevo} y{i|y} el{—|el} conductor{vozač} tiene{ima|tener} el{—|el} carné{dozvola|carné} de{—|de} conducir{voziti}. En{u|en} el{—|el} maletero{prtljažnik} hay{ima|haber} una{jednoj|un} rueda{točak} y{i|y} un{jedna|un} cubo{kofa|cubo}."
+    }
+}

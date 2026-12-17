@@ -1,0 +1,313 @@
+{
+    "slug": "zivotinje",
+    "name_es": "Los animales",
+    "name_sr": "Životinje",
+    "description": "Domaće i divlje životinje, ptice i insekti",
+    "words": [
+        [
+            "el animal",
+            "životinja",
+            "¿Cuál es tu animal favorito?",
+            "Koja ti je omiljena životinja?"
+        ],
+        [
+            "el perro",
+            "pas",
+            "El perro ladra a los transeúntes.",
+            "Pas laje na prolaznike."
+        ],
+        [
+            "el gato",
+            "mačka",
+            "El gato duerme en el sofá.",
+            "Mačka spava na kauču."
+        ],
+        [
+            "el gatito",
+            "mače",
+            "El gatito juega con una pelota.",
+            "Mače se igra loptom."
+        ],
+        [
+            "el cachorro",
+            "štene",
+            "Nos han regalado un cachorro.",
+            "Poklonili su nam štene."
+        ],
+        [
+            "el caballo",
+            "konj",
+            "El caballo corre por el campo.",
+            "Konj trči po polju."
+        ],
+        [
+            "la vaca",
+            "krava",
+            "La vaca da leche.",
+            "Krava daje mleko."
+        ],
+        [
+            "el cerdo",
+            "svinja",
+            "El cerdo está tumbado en el barro.",
+            "Svinja leži u blatu."
+        ],
+        [
+            "la oveja",
+            "ovca",
+            "Las ovejas pastan en el prado.",
+            "Ovce pasu na livadi."
+        ],
+        [
+            "la cabra",
+            "koza",
+            "La abuela tiene una cabra.",
+            "Baka ima kozu."
+        ],
+        [
+            "la gallina",
+            "kokoška",
+            "La gallina pone huevos.",
+            "Kokoška nosi jaja."
+        ],
+        [
+            "el gallo",
+            "petao",
+            "El gallo canta muy temprano.",
+            "Petao kukuriče rano ujutru."
+        ],
+        [
+            "el pato",
+            "patka",
+            "Los patos nadan en el estanque.",
+            "Patke plivaju u bari."
+        ],
+        [
+            "el ganso",
+            "guska",
+            "Los gansos caminan hacia el río.",
+            "Guske idu ka reci."
+        ],
+        [
+            "el conejo",
+            "kunić, pitomi zec",
+            "El conejo come una zanahoria.",
+            "Kunić jede šargarepu."
+        ],
+        [
+            "el ratón",
+            "miš",
+            "El gato cazó un ratón.",
+            "Mačka je uhvatila miša."
+        ],
+        [
+            "el lobo",
+            "vuk",
+            "El lobo vive en el bosque.",
+            "Vuk živi u šumi."
+        ],
+        [
+            "la zorra",
+            "lisica",
+            "La zorra es muy astuta.",
+            "Lisica je veoma lukava."
+        ],
+        [
+            "el oso",
+            "medved",
+            "El oso duerme todo el invierno.",
+            "Medved spava celu zimu."
+        ],
+        [
+            "la liebre",
+            "zec",
+            "La liebre corre rápido.",
+            "Zec brzo trči."
+        ],
+        [
+            "la ardilla",
+            "veverica",
+            "La ardilla salta de rama en rama.",
+            "Veverica skače po granama."
+        ],
+        [
+            "el erizo",
+            "jež",
+            "El erizo encontró una manzana.",
+            "Jež je našao jabuku."
+        ],
+        [
+            "el ciervo",
+            "jelen",
+            "Vimos un ciervo en el bosque.",
+            "U šumi smo videli jelena."
+        ],
+        [
+            "el león",
+            "lav",
+            "El león es el rey de los animales.",
+            "Lav je car životinja."
+        ],
+        [
+            "el tigre",
+            "tigar",
+            "El tigre vive en la taiga.",
+            "Tigar živi u tajgi."
+        ],
+        [
+            "el elefante",
+            "slon",
+            "El elefante tiene una trompa larga.",
+            "Slon ima dugačku surlu."
+        ],
+        [
+            "el mono",
+            "majmun",
+            "El mono come un plátano.",
+            "Majmun jede bananu."
+        ],
+        [
+            "la jirafa",
+            "žirafa",
+            "La jirafa tiene el cuello largo.",
+            "Žirafa ima dugačak vrat."
+        ],
+        [
+            "el ave",
+            "ptica",
+            "Las aves vuelan hacia el sur.",
+            "Ptice lete na jug."
+        ],
+        [
+            "el gorrión",
+            "vrabac",
+            "Un gorrión está posado en la ventana.",
+            "Vrabac sedi na prozoru."
+        ],
+        [
+            "la paloma",
+            "golub",
+            "Hay muchas palomas en la plaza.",
+            "Na trgu ima mnogo golubova."
+        ],
+        [
+            "el cuervo",
+            "vrana",
+            "Un cuervo está posado en el árbol.",
+            "Vrana sedi na drvetu."
+        ],
+        [
+            "el águila",
+            "orao",
+            "El águila vuela alto en el cielo.",
+            "Orao leti visoko na nebu."
+        ],
+        [
+            "el búho",
+            "sova",
+            "El búho caza por la noche.",
+            "Sova lovi noću."
+        ],
+        [
+            "el pez",
+            "riba",
+            "Hay muchos peces en el río.",
+            "U reci ima mnogo ribe."
+        ],
+        [
+            "la rana",
+            "žaba",
+            "Las ranas croan junto al agua.",
+            "Žabe krekeću pored vode."
+        ],
+        [
+            "la serpiente",
+            "zmija",
+            "¡Cuidado, hay una serpiente en la hierba!",
+            "Pazi, u travi je zmija!"
+        ],
+        [
+            "la tortuga",
+            "kornjača",
+            "La tortuga camina muy despacio.",
+            "Kornjača ide veoma sporo."
+        ],
+        [
+            "la abeja",
+            "pčela",
+            "Las abejas hacen miel.",
+            "Pčele prave med."
+        ],
+        [
+            "la mosca",
+            "muva",
+            "Una mosca zumba por la habitación.",
+            "U sobi leti muva."
+        ],
+        [
+            "la mariposa",
+            "leptir",
+            "Una mariposa se posó en la flor.",
+            "Leptir je sleteo na cvet."
+        ],
+        [
+            "la araña",
+            "pauk",
+            "Una araña está en el rincón.",
+            "U uglu je pauk."
+        ],
+        [
+            "la hormiga",
+            "mrav",
+            "La hormiga lleva una hoja grande.",
+            "Mrav nosi veliki list."
+        ],
+        [
+            "la cola",
+            "rep",
+            "El perro mueve la cola.",
+            "Pas maše repom."
+        ],
+        [
+            "la pata",
+            "šapa",
+            "El gato tiene las patas suaves.",
+            "Mačka ima meke šape."
+        ],
+        [
+            "el ala",
+            "krilo",
+            "El pájaro tiene un ala rota.",
+            "Ptici je slomljeno krilo."
+        ],
+        [
+            "el pelaje",
+            "dlaka, krzno; vuna",
+            "Este perro tiene el pelaje largo.",
+            "Ovaj pas ima dugu dlaku."
+        ],
+        [
+            "el zoo",
+            "zoološki vrt",
+            "El domingo vamos al zoo.",
+            "U nedelju idemo u zoološki vrt."
+        ],
+        [
+            "alimentar",
+            "hraniti",
+            "No olvides alimentar al gato.",
+            "Ne zaboravi da nahraniš mačku."
+        ],
+        [
+            "ladrar",
+            "lajati",
+            "El perro ladra toda la noche.",
+            "Pas laje celu noć."
+        ]
+    ],
+    "story": {
+        "title_es": "En el zoo",
+        "title_sr": "U zoološkom vrtu",
+        "text": "El{—|el} domingo{u nedelju|domingo} vamos{idemo|ir} al{u|a} zoo{zoološki vrt|zoo}. Hay{ima|haber} muchos{mnogo|mucho} animales{životinja|animal}: un{jedan|un} león{lav|león}, un{jedan|un} tigre{tigar|tigre}, un{jedan|un} elefante{slon|elefante} y{i|y} una{jedna|un} jirafa{žirafa|jirafa} con{sa|con} el{—|el} cuello{vratom|cuello} largo{dugim|largo}.\n\nLos{—|el} monos{majmuni|mono} comen{jedu|comer} plátanos{banane|plátano} y{i|y} saltan{skaču|saltar} de{sa|de} rama{grane|rama} en{na|en} rama{granu|rama}. El{—|el} oso{medved|oso} duerme{spava|dormir} y{i|y} el{—|el} lobo{vuk|lobo} camina{hoda|caminar} por{po|por} su{svom|su} bosque{šumi|bosque}. Cerca{blizu|cerca} nadan{plivaju|nadar} los{—|el} patos{patke|pato}, y{i|y} un{jedan|un} águila{orao|águila} vuela{leti|volar} alto{visoko|alto} en{na|en} el{—|el} cielo{nebu|cielo}.\n\nDamos{dajemo|dar} de{—|de} comer{da jedu|comer} a{—|a} las{—|el} ovejas{ovcama|oveja} y{i|y} a{—|a} las{—|el} cabras{kozama|cabra}. A{—|a} los{—|el} niños{deci|niño} les{im|les} encantan{sviđaju se|encantar} los{—|el} animales{životinje|animal}. ¡Es{je|ser} un{jedan|un} día{dan|día} estupendo{sjajan|estupendo}!"
+    }
+}

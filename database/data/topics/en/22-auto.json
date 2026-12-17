@@ -1,0 +1,210 @@
+{
+    "name": "Car",
+    "description": "Driving, car parts and traffic",
+    "words": [
+        [
+            "car",
+            "My car is in the garage."
+        ],
+        [
+            "automobile",
+            "This is a German car."
+        ],
+        [
+            "driver",
+            "A driver must be attentive."
+        ],
+        [
+            "driving licence",
+            "I got my driving licence last year."
+        ],
+        [
+            "steering wheel",
+            "Hold the wheel with both hands."
+        ],
+        [
+            "pedal",
+            "Press the pedal gently."
+        ],
+        [
+            "brake",
+            "Check the brakes before the trip."
+        ],
+        [
+            "accelerator, gas",
+            "Do not step on the gas in town."
+        ],
+        [
+            "gearbox",
+            "This car has an automatic gearbox."
+        ],
+        [
+            "engine",
+            "The engine runs quietly."
+        ],
+        [
+            "wheel",
+            "The wheel needs changing."
+        ],
+        [
+            "tyre",
+            "You need winter tyres in winter."
+        ],
+        [
+            "boot, trunk",
+            "The suitcases are in the boot."
+        ],
+        [
+            "bonnet, hood",
+            "Open the bonnet, I will have a look."
+        ],
+        [
+            "glass, windscreen",
+            "The windscreen is dirty."
+        ],
+        [
+            "mirror",
+            "Look in the mirror before turning."
+        ],
+        [
+            "headlight",
+            "Headlights are switched on at night."
+        ],
+        [
+            "windscreen wipers",
+            "The wipers work in the rain."
+        ],
+        [
+            "seat belt",
+            "Fasten your seat belt."
+        ],
+        [
+            "seat",
+            "The child sits on the back seat."
+        ],
+        [
+            "petrol",
+            "Petrol has gone up in price again."
+        ],
+        [
+            "petrol station",
+            "Let's stop at the petrol station."
+        ],
+        [
+            "engine oil",
+            "It is time to change the oil."
+        ],
+        [
+            "car battery",
+            "In winter the battery runs down quickly."
+        ],
+        [
+            "horn",
+            "The driver sounded the horn."
+        ],
+        [
+            "sat nav",
+            "The sat nav shows the way."
+        ],
+        [
+            "road",
+            "The road is slippery today."
+        ],
+        [
+            "motorway, highway",
+            "We drive fast on the motorway."
+        ],
+        [
+            "turn, bend",
+            "There is a right turn in a hundred metres."
+        ],
+        [
+            "crossroads, junction",
+            "Stop at the crossroads."
+        ],
+        [
+            "traffic lights",
+            "The traffic lights are not working."
+        ],
+        [
+            "road sign",
+            "This sign forbids parking."
+        ],
+        [
+            "speed",
+            "Speed is limited in town."
+        ],
+        [
+            "traffic jam",
+            "We have been stuck in a traffic jam for an hour."
+        ],
+        [
+            "car park, parking",
+            "Parking by the house is paid."
+        ],
+        [
+            "fine",
+            "There is a big fine for speeding."
+        ],
+        [
+            "accident",
+            "There was an accident on the motorway."
+        ],
+        [
+            "repair",
+            "The car is being repaired."
+        ],
+        [
+            "garage, car service",
+            "I took the car to the garage."
+        ],
+        [
+            "mechanic",
+            "The mechanic found the problem."
+        ],
+        [
+            "spare part",
+            "The spare part will arrive tomorrow."
+        ],
+        [
+            "insurance",
+            "The insurance covers the repair."
+        ],
+        [
+            "to go (by vehicle)",
+            "We are going to the seaside by car."
+        ],
+        [
+            "to drive",
+            "She drives well."
+        ],
+        [
+            "to brake",
+            "Brake carefully on ice."
+        ],
+        [
+            "to turn",
+            "You need to turn left here."
+        ],
+        [
+            "to overtake",
+            "You must not overtake here."
+        ],
+        [
+            "to park",
+            "Can I park here?"
+        ],
+        [
+            "to fill up (with fuel)",
+            "The car needs filling up."
+        ],
+        [
+            "to break down",
+            "The car broke down on the road."
+        ]
+    ],
+    "story": {
+        "title": "The road to the dacha",
+        "text": "El{the} sábado{on Saturday} vamos{we go} en{by} coche{car} a{to} la{the} casa{house} de{of} campo{country}. Papá{Dad} es{is} el{the} conductor{driver}. Primero{first} paramos{we stop} en{at} la{the} gasolinera{petrol station} porque{because} hay{we need} que{to} repostar{fill up}.\n\nTodos{everyone} nos{—} abrochamos{fasten} el{the} cinturón{belt} de{—} seguridad{safety}. En{on} la{the} autopista{motorway} la{the} velocidad{speed} es{is} alta{high}, pero{but} cerca{near} de{—} la{the} ciudad{city} hay{there is} un{a} atasco{traffic jam}. En{at} el{the} cruce{crossroads} el{the} semáforo{traffic light} está{is} en{—} rojo{red}.\n\nMamá{Mum} mira{looks} el{the} navegador{sat nav} y{and} nos{us} dice{tells} cuándo{when} hay{we need} que{to} girar{turn}. ¡El{the} coche{car} funciona{works} muy{very} bien{well}! Llegamos{we arrive} a{at} la{the} casa{house} a{at} las{the} diez{ten}.\n\nEl{the} motor{engine} es{is} nuevo{new} y{and} el{the} conductor{driver} tiene{has} el{the} carné{licence} de{of} conducir{to drive}. En{in} el{the} maletero{boot} hay{there is} una{a} rueda{wheel} y{and} un{a} cubo{bucket}."
+    }
+}

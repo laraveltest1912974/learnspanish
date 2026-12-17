@@ -1,0 +1,210 @@
+{
+    "name": "Hobbies and leisure",
+    "description": "Fun, art and relaxation",
+    "words": [
+        [
+            "hobby",
+            "My hobby is photography."
+        ],
+        [
+            "free time",
+            "I read in my free time."
+        ],
+        [
+            "rest, relaxation",
+            "The best rest is in nature."
+        ],
+        [
+            "book",
+            "This book is very interesting."
+        ],
+        [
+            "magazine",
+            "I am reading a travel magazine."
+        ],
+        [
+            "newspaper",
+            "Grandpa reads the newspaper every morning."
+        ],
+        [
+            "film",
+            "Yesterday we watched a good film."
+        ],
+        [
+            "TV series",
+            "She watches this series every evening."
+        ],
+        [
+            "music",
+            "I like listening to music."
+        ],
+        [
+            "song",
+            "This is my favourite song."
+        ],
+        [
+            "guitar",
+            "My brother plays the guitar."
+        ],
+        [
+            "piano",
+            "My daughter is learning to play the piano."
+        ],
+        [
+            "dance",
+            "The tango is a beautiful dance."
+        ],
+        [
+            "drawing",
+            "I like your drawing."
+        ],
+        [
+            "paints",
+            "I bought paints and paper."
+        ],
+        [
+            "paintbrush",
+            "The artist took a thin brush."
+        ],
+        [
+            "photography",
+            "Photography is his main passion."
+        ],
+        [
+            "chess",
+            "Grandpa and I play chess."
+        ],
+        [
+            "playing cards",
+            "In the evening we play cards."
+        ],
+        [
+            "game",
+            "This is a fun game for the whole family."
+        ],
+        [
+            "computer game",
+            "My son loves computer games."
+        ],
+        [
+            "walk",
+            "After lunch we go for a walk."
+        ],
+        [
+            "picnic",
+            "On Saturday we have a picnic by the river."
+        ],
+        [
+            "fishing",
+            "Dad goes fishing every week."
+        ],
+        [
+            "hunting",
+            "Hunting is forbidden in this forest."
+        ],
+        [
+            "hike",
+            "We are going hiking in the mountains."
+        ],
+        [
+            "knitting",
+            "Grandma loves knitting."
+        ],
+        [
+            "sewing",
+            "Sewing takes patience."
+        ],
+        [
+            "collection",
+            "He has a large coin collection."
+        ],
+        [
+            "postage stamp",
+            "Grandpa collects stamps."
+        ],
+        [
+            "flowers",
+            "Mum grows flowers."
+        ],
+        [
+            "yoga",
+            "She does yoga in the mornings."
+        ],
+        [
+            "cinema; film",
+            "Shall we go to the cinema today?"
+        ],
+        [
+            "theatre",
+            "We like going to the theatre."
+        ],
+        [
+            "concert",
+            "The concert starts at eight."
+        ],
+        [
+            "exhibition",
+            "A new exhibition has opened at the museum."
+        ],
+        [
+            "museum",
+            "This museum is worth visiting."
+        ],
+        [
+            "party",
+            "There is a party at my friends' on Friday."
+        ],
+        [
+            "friends",
+            "I meet my friends at a café."
+        ],
+        [
+            "passion, pastime",
+            "Music has been his passion since childhood."
+        ],
+        [
+            "to read",
+            "I read a book before going to sleep."
+        ],
+        [
+            "to draw, to paint",
+            "She draws well."
+        ],
+        [
+            "to sing",
+            "We sing along to the guitar."
+        ],
+        [
+            "to dance",
+            "They dance all evening."
+        ],
+        [
+            "to go for a walk",
+            "We walk in the park in the evenings."
+        ],
+        [
+            "to collect",
+            "He collects old postcards."
+        ],
+        [
+            "to rest, to relax",
+            "I relax at the weekend."
+        ],
+        [
+            "to take photographs",
+            "I like photographing nature."
+        ],
+        [
+            "to be keen on",
+            "He is keen on chess."
+        ],
+        [
+            "to play",
+            "The children are playing in the yard."
+        ]
+    ],
+    "story": {
+        "title": "Free time",
+        "text": "En{in} mi{my} tiempo{time} libre{free} me{me} gusta{I like} leer{to read}. Los{the} sábados{on Saturdays} voy{I go} al{to the} cine{cinema} con{with} mis{my} amigos{friends} o{or} al{to the} teatro{theatre}. A{—} veces{sometimes} vamos{we go} a{to} un{a} concierto{concert}.\n\nMi{my} padre{father} sale{goes out} de{—} pesca{fishing} y{and} mi{my} abuela{grandmother} hace{does} punto{knitting}. Yo{I} toco{I play} la{the} guitarra{guitar} y{and} canto{I sing} mis{my} canciones{songs} favoritas{favourite}. Mi{my} hermano{brother} juega{plays} al{—} ajedrez{chess} con{with} el{the} abuelo{grandfather}.\n\nEn{in} verano{summer} hacemos{we have} un{a} picnic{picnic} y{and} damos{we take} un{a} paseo{walk} por{through} el{the} parque{park}. Sacamos{we take} muchas{many} fotos{photos}. ¡Qué{how} bonita{beautiful} es{is} la{the} vida{life}!"
+    }
+}

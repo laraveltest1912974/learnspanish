@@ -1,0 +1,313 @@
+{
+    "slug": "tehnologija",
+    "name_es": "La tecnología",
+    "name_sr": "Tehnologija",
+    "description": "Računar, telefon i internet",
+    "words": [
+        [
+            "el ordenador",
+            "računar",
+            "El ordenador está sobre la mesa.",
+            "Računar je na stolu."
+        ],
+        [
+            "el portátil",
+            "laptop",
+            "Trabajo con un portátil.",
+            "Radim na laptopu."
+        ],
+        [
+            "la tableta",
+            "tablet",
+            "Los niños ven dibujos animados en la tableta.",
+            "Deca gledaju crtane filmove na tabletu."
+        ],
+        [
+            "el teléfono",
+            "telefon",
+            "Se me ha agotado la batería del teléfono.",
+            "Telefon mi se ispraznio."
+        ],
+        [
+            "el smartphone",
+            "pametni telefon",
+            "Un smartphone nuevo es caro.",
+            "Novi pametni telefon je skup."
+        ],
+        [
+            "la pantalla",
+            "ekran",
+            "En la pantalla apareció un mensaje.",
+            "Na ekranu se pojavila poruka."
+        ],
+        [
+            "el teclado",
+            "tastatura",
+            "El teclado no funciona.",
+            "Tastatura ne radi."
+        ],
+        [
+            "el ratón",
+            "miš",
+            "Necesito un ratón nuevo.",
+            "Treba mi nov miš."
+        ],
+        [
+            "el cargador",
+            "punjač",
+            "Me he dejado el cargador en casa.",
+            "Zaboravio sam punjač kod kuće."
+        ],
+        [
+            "la batería",
+            "baterija",
+            "La batería dura dos días.",
+            "Baterija traje dva dana."
+        ],
+        [
+            "los auriculares",
+            "slušalice",
+            "En el metro escucho música con auriculares.",
+            "U metrou slušam muziku na slušalice."
+        ],
+        [
+            "la cámara",
+            "kamera",
+            "Este teléfono tiene una buena cámara.",
+            "Ovaj telefon ima dobru kameru."
+        ],
+        [
+            "internet",
+            "internet",
+            "En casa internet va rápido.",
+            "Kod kuće je brz internet."
+        ],
+        [
+            "la red",
+            "mreža",
+            "Hoy la red funciona mal.",
+            "Mreža danas loše radi."
+        ],
+        [
+            "el sitio web",
+            "sajt",
+            "En este sitio web hay muchas cosas útiles.",
+            "Na ovom sajtu ima mnogo korisnog."
+        ],
+        [
+            "la página",
+            "stranica",
+            "La página tarda mucho en cargar.",
+            "Stranica se dugo učitava."
+        ],
+        [
+            "el enlace",
+            "link",
+            "Envíame el enlace del artículo.",
+            "Pošalji mi link ka članku."
+        ],
+        [
+            "el navegador",
+            "pregledač",
+            "Abre el sitio en el navegador.",
+            "Otvorite sajt u pregledaču."
+        ],
+        [
+            "la búsqueda",
+            "pretraga",
+            "Lo encontré con la búsqueda.",
+            "Našao sam to preko pretrage."
+        ],
+        [
+            "la contraseña",
+            "lozinka",
+            "No le digas a nadie tu contraseña.",
+            "Nikome ne govorite svoju lozinku."
+        ],
+        [
+            "el nombre de usuario",
+            "korisničko ime",
+            "Introduce tu nombre de usuario y la contraseña.",
+            "Unesite korisničko ime i lozinku."
+        ],
+        [
+            "la cuenta",
+            "nalog",
+            "He creado una cuenta nueva.",
+            "Napravio sam nov nalog."
+        ],
+        [
+            "el correo electrónico",
+            "elektronska pošta",
+            "Revisa tu correo electrónico.",
+            "Proveri elektronsku poštu."
+        ],
+        [
+            "el mensaje",
+            "poruka",
+            "He recibido tu mensaje.",
+            "Dobio sam tvoju poruku."
+        ],
+        [
+            "la aplicación",
+            "aplikacija",
+            "Esta aplicación te ayuda a aprender palabras.",
+            "Ova aplikacija pomaže u učenju reči."
+        ],
+        [
+            "el programa",
+            "program",
+            "Este programa funciona rápido.",
+            "Ovaj program radi brzo."
+        ],
+        [
+            "el archivo",
+            "fajl",
+            "El archivo es demasiado grande.",
+            "Fajl je previše veliki."
+        ],
+        [
+            "la carpeta",
+            "folder",
+            "Guarda el documento en esta carpeta.",
+            "Sačuvaj dokument u ovaj folder."
+        ],
+        [
+            "la foto",
+            "fotografija, slika",
+            "Te he enviado una foto.",
+            "Poslao sam ti sliku."
+        ],
+        [
+            "el vídeo",
+            "video",
+            "Mira este vídeo tan gracioso.",
+            "Pogledaj ovaj smešni video."
+        ],
+        [
+            "la actualización",
+            "ažuriranje",
+            "El teléfono pide instalar una actualización.",
+            "Telefon traži da se instalira ažuriranje."
+        ],
+        [
+            "el virus",
+            "virus",
+            "Se ha encontrado un virus en el ordenador.",
+            "Na računaru je pronađen virus."
+        ],
+        [
+            "la memoria",
+            "memorija",
+            "El teléfono tiene poca memoria.",
+            "U telefonu ima malo memorije."
+        ],
+        [
+            "el botón",
+            "dugme, taster",
+            "Pulsa el botón rojo.",
+            "Pritisnite crveno dugme."
+        ],
+        [
+            "los ajustes",
+            "podešavanja",
+            "Esto se puede cambiar en los ajustes.",
+            "To može da se promeni u podešavanjima."
+        ],
+        [
+            "la notificación",
+            "obaveštenje",
+            "He recibido una notificación.",
+            "Stiglo mi je obaveštenje."
+        ],
+        [
+            "la red social",
+            "društvena mreža",
+            "Pasa mucho tiempo en las redes sociales.",
+            "Ona provodi mnogo vremena na društvenim mrežama."
+        ],
+        [
+            "el seguidor",
+            "pratilac",
+            "Tiene mil seguidores.",
+            "On ima hiljadu pratilaca."
+        ],
+        [
+            "la nube",
+            "oblak (skladište na internetu)",
+            "Las fotos están guardadas en la nube.",
+            "Fotografije se čuvaju u oblaku."
+        ],
+        [
+            "el router",
+            "ruter",
+            "El router está en el pasillo.",
+            "Ruter je u hodniku."
+        ],
+        [
+            "la impresora",
+            "štampač",
+            "La impresora imprime muy despacio.",
+            "Štampač štampa veoma sporo."
+        ],
+        [
+            "descargar",
+            "preuzeti",
+            "¿Dónde puedo descargar este programa?",
+            "Gde može da se preuzme ovaj program?"
+        ],
+        [
+            "subir",
+            "otpremiti; učitati",
+            "He subido una foto al sitio.",
+            "Otpremio sam sliku na sajt."
+        ],
+        [
+            "enviar",
+            "poslati",
+            "Envié la carta hace una hora.",
+            "Poslao sam pismo pre sat vremena."
+        ],
+        [
+            "guardar",
+            "sačuvati",
+            "No olvides guardar el archivo.",
+            "Ne zaboravi da sačuvaš fajl."
+        ],
+        [
+            "borrar",
+            "obrisati",
+            "He borrado la foto sin querer.",
+            "Slučajno sam obrisao sliku."
+        ],
+        [
+            "encender",
+            "uključiti",
+            "Enciende el ordenador, por favor.",
+            "Uključi računar, molim te."
+        ],
+        [
+            "apagar",
+            "isključiti",
+            "Apaga el teléfono en el teatro.",
+            "Isključite telefon u pozorištu."
+        ],
+        [
+            "teclear",
+            "kucati; štampati",
+            "Ella teclea rápido en el teclado.",
+            "Ona brzo kuca na tastaturi."
+        ],
+        [
+            "llamar",
+            "zvati telefonom",
+            "Llamo a mi madre todos los días.",
+            "Zovem mamu svaki dan."
+        ]
+    ],
+    "story": {
+        "title_es": "El teléfono nuevo",
+        "title_sr": "Novi telefon",
+        "text": "Hoy{danas|hoy} he{sam|haber} comprado{kupio|comprar} un{jedan|un} teléfono{telefon|teléfono} nuevo{nov|nuevo}. Tiene{ima|tener} una{jednu|un} pantalla{ekran|pantalla} grande{veliki|grande} y{i|y} una{jednu|un} cámara{kameru|cámara} muy{veoma|muy} buena{dobru|bueno}. Primero{prvo|primero} enciendo{palim|encender} el{—|el} teléfono{telefon|teléfono} y{i|y} creo{pravim|crear} una{jedan|un} cuenta{nalog|cuenta}.\n\nDespués{posle|después} descargo{preuzimam|descargar} una{jednu|un} aplicación{aplikaciju|aplicación} para{za|para} aprender{učenje|aprender} palabras{reči|palabra}. Escribo{pišem|escribir} una{jednu|un} contraseña{lozinku|contraseña} y{i|y} la{je|la} guardo{čuvam|guardar}. Envío{šaljem|enviar} un{jedan|un} mensaje{poruku|mensaje} a{—|a} mi{mojoj|mi} madre{majci|madre} con{sa|con} una{jednom|un} foto{fotografijom|foto}.\n\nEntro{ulazim|entrar} en{na|en} internet{internet|internet} con{preko|con} la{—|el} red{mreže|red} de{u|de} casa{kući|casa} y{i|y} busco{tražim|buscar} un{jedan|un} vídeo{video|vídeo}. ¡Qué{kako|qué} bien{dobro|bien} funciona{radi|funcionar} mi{moj|mi} teléfono{telefon|teléfono}! La{—|el} batería{baterija|batería} dura{traje|durar} dos{dva|dos} días{dana|día}."
+    }
+}

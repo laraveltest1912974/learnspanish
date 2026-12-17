@@ -1,0 +1,313 @@
+{
+    "slug": "more",
+    "name_es": "El mar y la playa",
+    "name_sr": "More i plaža",
+    "description": "Obala, kupanje i letovanje",
+    "words": [
+        [
+            "el mar",
+            "more",
+            "Hoy el mar está tranquilo.",
+            "More je danas mirno."
+        ],
+        [
+            "la playa",
+            "plaža",
+            "La playa está cerca del hotel.",
+            "Plaža je blizu hotela."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "La arena de la playa está muy caliente.",
+            "Pesak na plaži je veoma vreo."
+        ],
+        [
+            "la ola",
+            "talas",
+            "Hoy las olas son grandes.",
+            "Danas su veliki talasi."
+        ],
+        [
+            "la orilla",
+            "obala",
+            "Caminamos por la orilla.",
+            "Šetamo obalom."
+        ],
+        [
+            "la isla",
+            "ostrvo",
+            "En la isla viven cien personas.",
+            "Na ostrvu živi sto ljudi."
+        ],
+        [
+            "la bahía",
+            "zaliv",
+            "En la bahía hay yates.",
+            "U zalivu su jahte."
+        ],
+        [
+            "la roca",
+            "stena",
+            "Las gaviotas están posadas en la roca.",
+            "Galebovi sede na steni."
+        ],
+        [
+            "la piedra",
+            "kamen",
+            "Cuidado, hay piedras bajo el agua.",
+            "Pazi, pod vodom je kamenje."
+        ],
+        [
+            "la concha",
+            "školjka",
+            "Los niños recogen conchas.",
+            "Deca skupljaju školjke."
+        ],
+        [
+            "la medusa",
+            "meduza",
+            "Una medusa flota en el agua.",
+            "U vodi pliva meduza."
+        ],
+        [
+            "la gaviota",
+            "galeb",
+            "Una gaviota me robó el bocadillo.",
+            "Galeb mi je ukrao sendvič."
+        ],
+        [
+            "el delfín",
+            "delfin",
+            "Vimos delfines desde el barco.",
+            "Videli smo delfine iz čamca."
+        ],
+        [
+            "el cangrejo",
+            "kraba",
+            "Un cangrejo está bajo la piedra.",
+            "Ispod kamena je kraba."
+        ],
+        [
+            "el barco",
+            "brod",
+            "El barco sale al mar.",
+            "Brod isplovljava na more."
+        ],
+        [
+            "la barca",
+            "čamac",
+            "Alquilamos una barca por una hora.",
+            "Iznajmili smo čamac na sat vremena."
+        ],
+        [
+            "el yate",
+            "jahta",
+            "Un yate blanco está en el puerto.",
+            "Bela jahta je u luci."
+        ],
+        [
+            "la vela",
+            "jedro",
+            "El viento llena la vela.",
+            "Vetar puni jedro."
+        ],
+        [
+            "el ancla",
+            "sidro",
+            "El barco echó el ancla.",
+            "Brod je bacio sidro."
+        ],
+        [
+            "el puerto",
+            "luka",
+            "Hay muchos barcos en el puerto.",
+            "U luci ima mnogo brodova."
+        ],
+        [
+            "el faro",
+            "svetionik",
+            "El faro se ve desde lejos.",
+            "Svetionik se vidi izdaleka."
+        ],
+        [
+            "el capitán",
+            "kapetan",
+            "El capitán está en el puente.",
+            "Kapetan stoji na mostu broda."
+        ],
+        [
+            "el marinero",
+            "mornar",
+            "Su abuelo era marinero.",
+            "Njegov deda je bio mornar."
+        ],
+        [
+            "el socorrista",
+            "spasilac",
+            "El socorrista vigila la playa.",
+            "Spasilac nadgleda plažu."
+        ],
+        [
+            "el traje de baño",
+            "kupaći kostim",
+            "No olvides el traje de baño.",
+            "Ne zaboravi kupaći kostim."
+        ],
+        [
+            "el bañador de hombre",
+            "kupaće gaće",
+            "Me he comprado un bañador nuevo.",
+            "Kupio sam nove kupaće gaće."
+        ],
+        [
+            "la toalla",
+            "peškir",
+            "La toalla está sobre la arena.",
+            "Peškir je na pesku."
+        ],
+        [
+            "la sombrilla",
+            "suncobran",
+            "Bajo la sombrilla no hace tanto calor.",
+            "Pod suncobranom nije toliko vruće."
+        ],
+        [
+            "la tumbona",
+            "ležaljka",
+            "¿Cuánto cuesta una tumbona por el día?",
+            "Koliko košta ležaljka za jedan dan?"
+        ],
+        [
+            "la crema solar",
+            "krema za sunčanje",
+            "Ponte crema solar en la espalda.",
+            "Namaži leđa kremom za sunčanje."
+        ],
+        [
+            "el bronceado",
+            "ten, preplanulost",
+            "Tienes un bronceado precioso.",
+            "Imaš lep ten."
+        ],
+        [
+            "las gafas de sol",
+            "naočare za sunce",
+            "He dejado las gafas de sol en la habitación.",
+            "Zaboravio sam naočare za sunce u sobi."
+        ],
+        [
+            "el sombrero",
+            "šešir",
+            "Ponte un sombrero, el sol es fuerte.",
+            "Stavi šešir, sunce je jako."
+        ],
+        [
+            "las chanclas",
+            "japanke",
+            "En la playa se camina con chanclas.",
+            "Po plaži se hoda u japankama."
+        ],
+        [
+            "las gafas de buceo",
+            "maska za ronjenje",
+            "Con gafas de buceo se ve el fondo.",
+            "Sa maskom se vidi morsko dno."
+        ],
+        [
+            "las aletas",
+            "peraja",
+            "Con aletas se nada más rápido.",
+            "Sa perajima se pliva brže."
+        ],
+        [
+            "el flotador",
+            "šlauf, pojas za plivanje",
+            "El pequeño nada con flotador.",
+            "Mališan pliva sa šlaufom."
+        ],
+        [
+            "el helado",
+            "sladoled",
+            "En la playa se vende helado.",
+            "Na plaži se prodaje sladoled."
+        ],
+        [
+            "la profundidad",
+            "dubina",
+            "Aquí hay mucha profundidad.",
+            "Ovde je velika dubina."
+        ],
+        [
+            "el fondo",
+            "dno",
+            "Aquí el fondo es de arena.",
+            "Dno je ovde peščano."
+        ],
+        [
+            "la sal",
+            "so",
+            "Después del mar hay sal en la piel.",
+            "Posle mora je na koži so."
+        ],
+        [
+            "la marea alta",
+            "plima",
+            "Con la marea alta la playa es estrecha.",
+            "Za vreme plime je plaža uska."
+        ],
+        [
+            "la marea baja",
+            "oseka",
+            "Con la marea baja se ven las piedras.",
+            "Za vreme oseke se vidi kamenje."
+        ],
+        [
+            "la puesta de sol",
+            "zalazak sunca",
+            "Miramos la puesta de sol en la orilla.",
+            "Gledamo zalazak sunca na obali."
+        ],
+        [
+            "el amanecer",
+            "svitanje",
+            "Los pescadores salen al mar al amanecer.",
+            "Ribari isplovljavaju u svitanje."
+        ],
+        [
+            "bañarse",
+            "kupati se",
+            "Los niños se bañan todo el día.",
+            "Deca se kupaju ceo dan."
+        ],
+        [
+            "tomar el sol",
+            "sunčati se",
+            "A ella le gusta tomar el sol en la playa.",
+            "Ona voli da se sunča na plaži."
+        ],
+        [
+            "bucear",
+            "roniti",
+            "Mi hermano está aprendiendo a bucear.",
+            "Brat uči da roni."
+        ],
+        [
+            "navegar",
+            "ploviti; plivati",
+            "El barco navega hacia la isla.",
+            "Čamac plovi ka ostrvu."
+        ],
+        [
+            "veranear",
+            "odmarati se, letovati",
+            "Veraneamos junto al mar todos los años.",
+            "Letujemo na moru svake godine."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día junto al mar",
+        "title_sr": "Dan na moru",
+        "text": "Hoy{danas|hoy} pasamos{provodimo|pasar} el{—|el} día{dan|día} en{na|en} la{—|el} playa{plaži|playa}. El{—|el} mar{more|mar} está{je|estar} tranquilo{mirno|tranquilo} y{i|y} la{—|el} arena{pesak|arena} está{je|estar} caliente{vruć|caliente}. Ponemos{stavljamo|poner} la{—|el} toalla{peškir|toalla} bajo{ispod|bajo} la{—|el} sombrilla{suncobrana|sombrilla}.\n\nMe{se|me} baño{kupam|bañarse} con{sa|con} las{—|el} gafas{naočarima|gafa} de{za|de} buceo{ronjenje|buceo} y{i|y} veo{vidim|ver} una{jednu|un} medusa{meduzu|medusa} y{i|y} un{jednog|un} cangrejo{kraba|cangrejo}. Los{—|el} niños{deca|niño} recogen{skupljaju|recoger} conchas{školjke|concha} en{na|en} la{—|el} orilla{obali|orilla}. Una{jedna|un} gaviota{galeb|gaviota} pasa{prolazi|pasar} cerca{blizu|cerca}.\n\nPor{popodne|por} la{—|el} tarde{popodne|tarde} comemos{jedemo|comer} un{jedan|un} helado{sladoled|helado} y{i|y} miramos{gledamo|mirar} los{—|el} barcos{brodove|barco} del{u|de} puerto{luci|puerto}. Al{na|a} final{kraju|final} vemos{vidimo|ver} la{—|el} puesta{zalazak|puesta} de{—|de} sol{sunca|sol}. ¡Qué{kakav|qué} día{dan|día} tan{tako|tan} bonito{lep|bonito}!"
+    }
+}

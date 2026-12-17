@@ -1,0 +1,313 @@
+{
+    "slug": "hobi",
+    "name_es": "Las aficiones y el ocio",
+    "name_sr": "Hobi i slobodno vreme",
+    "description": "Zabava, umetnost i odmor",
+    "words": [
+        [
+            "la afición",
+            "hobi",
+            "Mi afición es la fotografía.",
+            "Moj hobi je fotografija."
+        ],
+        [
+            "el tiempo libre",
+            "slobodno vreme",
+            "En mi tiempo libre leo.",
+            "U slobodno vreme čitam."
+        ],
+        [
+            "el descanso",
+            "odmor",
+            "El mejor descanso es en la naturaleza.",
+            "Najbolji odmor je u prirodi."
+        ],
+        [
+            "el libro",
+            "knjiga",
+            "Este libro es muy interesante.",
+            "Ova knjiga je veoma zanimljiva."
+        ],
+        [
+            "la revista",
+            "časopis",
+            "Estoy leyendo una revista de viajes.",
+            "Čitam časopis o putovanjima."
+        ],
+        [
+            "el periódico",
+            "novine",
+            "El abuelo lee el periódico todas las mañanas.",
+            "Deda čita novine svako jutro."
+        ],
+        [
+            "la película",
+            "film",
+            "Ayer vimos una buena película.",
+            "Juče smo gledali dobar film."
+        ],
+        [
+            "la serie",
+            "serija",
+            "Ella ve esta serie todas las noches.",
+            "Ona gleda ovu seriju svako veče."
+        ],
+        [
+            "la música",
+            "muzika",
+            "Me gusta escuchar música.",
+            "Volim da slušam muziku."
+        ],
+        [
+            "la canción",
+            "pesma",
+            "Esta es mi canción favorita.",
+            "Ovo je moja omiljena pesma."
+        ],
+        [
+            "la guitarra",
+            "gitara",
+            "Mi hermano toca la guitarra.",
+            "Brat svira gitaru."
+        ],
+        [
+            "el piano",
+            "klavir, pijanino",
+            "Mi hija aprende a tocar el piano.",
+            "Ćerka uči da svira klavir."
+        ],
+        [
+            "el baile",
+            "ples",
+            "El tango es un baile precioso.",
+            "Tango je lep ples."
+        ],
+        [
+            "el dibujo",
+            "crtež",
+            "Me gusta tu dibujo.",
+            "Sviđa mi se tvoj crtež."
+        ],
+        [
+            "las pinturas",
+            "boje (za slikanje)",
+            "He comprado pinturas y papel.",
+            "Kupio sam boje i papir."
+        ],
+        [
+            "el pincel",
+            "četkica (slikarska)",
+            "El artista cogió un pincel fino.",
+            "Slikar je uzeo tanku četkicu."
+        ],
+        [
+            "la fotografía",
+            "fotografija",
+            "La fotografía es su pasión principal.",
+            "Fotografija je njegova glavna strast."
+        ],
+        [
+            "el ajedrez",
+            "šah",
+            "El abuelo y yo jugamos al ajedrez.",
+            "Deda i ja igramo šah."
+        ],
+        [
+            "las cartas",
+            "karte (za igranje)",
+            "Por la noche jugamos a las cartas.",
+            "Uveče igramo karte."
+        ],
+        [
+            "el juego",
+            "igra",
+            "Es un juego divertido para toda la familia.",
+            "Ovo je vesela igra za celu porodicu."
+        ],
+        [
+            "el videojuego",
+            "video-igra",
+            "A mi hijo le encantan los videojuegos.",
+            "Sin voli video-igre."
+        ],
+        [
+            "el paseo",
+            "šetnja",
+            "Después de comer damos un paseo.",
+            "Posle ručka idemo u šetnju."
+        ],
+        [
+            "el picnic",
+            "piknik",
+            "El sábado hacemos un picnic junto al río.",
+            "U subotu imamo piknik pored reke."
+        ],
+        [
+            "la pesca",
+            "pecanje",
+            "Papá va de pesca cada semana.",
+            "Tata ide na pecanje svake nedelje."
+        ],
+        [
+            "la caza",
+            "lov",
+            "La caza está prohibida en este bosque.",
+            "Lov je u ovoj šumi zabranjen."
+        ],
+        [
+            "el senderismo",
+            "pešačenje, izlet u prirodu",
+            "Vamos de senderismo a la montaña.",
+            "Idemo na pešačenje u planine."
+        ],
+        [
+            "el punto",
+            "pletenje",
+            "A la abuela le encanta hacer punto.",
+            "Baka voli pletenje."
+        ],
+        [
+            "la costura",
+            "šivenje",
+            "La costura requiere paciencia.",
+            "Šivenje traži strpljenje."
+        ],
+        [
+            "la colección",
+            "kolekcija",
+            "Tiene una gran colección de monedas.",
+            "On ima veliku kolekciju novčića."
+        ],
+        [
+            "el sello",
+            "poštanska marka",
+            "El abuelo colecciona sellos.",
+            "Deda skuplja marke."
+        ],
+        [
+            "las flores",
+            "cveće",
+            "Mamá cultiva flores.",
+            "Mama gaji cveće."
+        ],
+        [
+            "el yoga",
+            "joga",
+            "Ella hace yoga por las mañanas.",
+            "Ujutru vežba jogu."
+        ],
+        [
+            "el cine",
+            "bioskop; film",
+            "¿Vamos hoy al cine?",
+            "Hoćemo li danas u bioskop?"
+        ],
+        [
+            "el teatro",
+            "pozorište",
+            "Nos gusta ir al teatro.",
+            "Volimo da idemo u pozorište."
+        ],
+        [
+            "el concierto",
+            "koncert",
+            "El concierto empieza a las ocho.",
+            "Koncert počinje u osam."
+        ],
+        [
+            "la exposición",
+            "izložba",
+            "Se ha inaugurado una nueva exposición en el museo.",
+            "U muzeju je otvorena nova izložba."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "Vale la pena visitar este museo.",
+            "Ovaj muzej vredi posetiti."
+        ],
+        [
+            "la fiesta",
+            "žurka",
+            "El viernes hay una fiesta en casa de mis amigos.",
+            "U petak je žurka kod prijatelja."
+        ],
+        [
+            "los amigos",
+            "prijatelji",
+            "Quedo con mis amigos en un café.",
+            "Nalazim se sa prijateljima u kafiću."
+        ],
+        [
+            "la pasión",
+            "strast, zanimacija",
+            "La música es su pasión desde la infancia.",
+            "Muzika je njegova strast od detinjstva."
+        ],
+        [
+            "leer",
+            "čitati",
+            "Leo un libro antes de dormir.",
+            "Pred spavanje čitam knjigu."
+        ],
+        [
+            "dibujar",
+            "crtati, slikati",
+            "Ella dibuja bien.",
+            "Ona dobro crta."
+        ],
+        [
+            "cantar",
+            "pevati",
+            "Cantamos al son de la guitarra.",
+            "Pevamo uz gitaru."
+        ],
+        [
+            "bailar",
+            "plesati",
+            "Bailan toda la noche.",
+            "Oni plešu celo veče."
+        ],
+        [
+            "pasear",
+            "šetati",
+            "Por las tardes paseamos por el parque.",
+            "Šetamo u parku uveče."
+        ],
+        [
+            "coleccionar",
+            "skupljati",
+            "Colecciona postales antiguas.",
+            "On skuplja stare razglednice."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "El fin de semana descanso.",
+            "Vikendom se odmaram."
+        ],
+        [
+            "hacer fotos",
+            "fotografisati",
+            "Me gusta hacer fotos a la naturaleza.",
+            "Volim da fotografišem prirodu."
+        ],
+        [
+            "ser aficionado",
+            "baviti se nečim iz ljubavi",
+            "Es aficionado al ajedrez.",
+            "On se strastveno bavi šahom."
+        ],
+        [
+            "jugar",
+            "igrati; svirati",
+            "Los niños juegan en el patio.",
+            "Deca se igraju u dvorištu."
+        ]
+    ],
+    "story": {
+        "title_es": "Tiempo libre",
+        "title_sr": "Slobodno vreme",
+        "text": "En{u|en} mi{moje|mi} tiempo{vreme|tiempo} libre{slobodno|libre} me{mi|me} gusta{sviđa se|gustar} leer{da čitam|leer}. Los{—|el} sábados{subotom|sábado} voy{idem|ir} al{u|a} cine{bioskop|cine} con{sa|con} mis{mojim|mi} amigos{prijateljima|amigo} o{ili|o} al{u|a} teatro{pozorište|teatro}. A{—|a} veces{ponekad|vez} vamos{idemo|ir} a{na|a} un{jedan|un} concierto{koncert|concierto}.\n\nMi{moj|mi} padre{otac|padre} sale{izlazi|salir} de{—|de} pesca{na pecanje|pesca} y{i|y} mi{moja|mi} abuela{baka|abuela} hace{plete|hacer} punto{—|punto}. Yo{ja|yo} toco{sviram|tocar} la{—|el} guitarra{gitaru|guitarra} y{i|y} canto{pevam|cantar} mis{svoje|mi} canciones{pesme|canción} favoritas{omiljene|favorito}. Mi{moj|mi} hermano{brat|hermano} juega{igra|jugar} al{—|a} ajedrez{šah|ajedrez} con{sa|con} el{—|el} abuelo{dedom|abuelo}.\n\nEn{u|en} verano{leto|verano} hacemos{pravimo|hacer} un{jedan|un} picnic{piknik|picnic} y{i|y} damos{šetamo|dar} un{jednu|un} paseo{šetnju|paseo} por{kroz|por} el{—|el} parque{park|parque}. Sacamos{pravimo|sacar} muchas{mnogo|mucho} fotos{fotografija|foto}. ¡Qué{kako|qué} bonita{lep|bonito} es{je|ser} la{—|el} vida{život|vida}!"
+    }
+}

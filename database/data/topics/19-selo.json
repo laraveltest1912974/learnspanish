@@ -1,0 +1,313 @@
+{
+    "slug": "selo",
+    "name_es": "El pueblo",
+    "name_sr": "Selo",
+    "description": "Farma, polje i poslovi na selu",
+    "words": [
+        [
+            "el pueblo",
+            "selo",
+            "En verano vivimos en el pueblo.",
+            "Leti živimo na selu."
+        ],
+        [
+            "la granja",
+            "farma",
+            "Hay muchas vacas en la granja.",
+            "Na farmi ima mnogo krava."
+        ],
+        [
+            "el campo",
+            "polje, njiva",
+            "En el campo crece el trigo.",
+            "U polju raste pšenica."
+        ],
+        [
+            "el prado",
+            "livada",
+            "Las vacas pastan en el prado.",
+            "Krave pasu na livadi."
+        ],
+        [
+            "el pozo",
+            "bunar",
+            "El agua del pozo está fría.",
+            "Voda u bunaru je hladna."
+        ],
+        [
+            "la huerta",
+            "povrtnjak",
+            "En la huerta crecen los pepinos.",
+            "U povrtnjaku rastu krastavci."
+        ],
+        [
+            "el huerto frutal",
+            "voćnjak, bašta",
+            "En el huerto hay muchos manzanos.",
+            "U voćnjaku ima mnogo stabala jabuke."
+        ],
+        [
+            "el cobertizo",
+            "šupa",
+            "La pala está en el cobertizo.",
+            "Lopata je u šupi."
+        ],
+        [
+            "el tractor",
+            "traktor",
+            "El tractor trabaja en el campo.",
+            "Traktor radi u polju."
+        ],
+        [
+            "el arado",
+            "plug",
+            "Antes la tierra se araba con un arado.",
+            "Ranije se zemlja orala plugom."
+        ],
+        [
+            "la guadaña",
+            "kosa (alat)",
+            "El abuelo corta la hierba con la guadaña.",
+            "Deda kosi travu kosom."
+        ],
+        [
+            "la pala",
+            "lopata",
+            "Dame la pala.",
+            "Daj mi lopatu."
+        ],
+        [
+            "el rastrillo",
+            "grablje",
+            "Recoge las hojas con el rastrillo.",
+            "Skupi lišće grabljama."
+        ],
+        [
+            "el cubo",
+            "kanta, vedro",
+            "Trae un cubo de agua.",
+            "Donesi kantu vode."
+        ],
+        [
+            "el heno",
+            "seno",
+            "En el cobertizo hay heno.",
+            "U šupi je seno."
+        ],
+        [
+            "la paja",
+            "slama",
+            "El tejado estaba cubierto de paja.",
+            "Krov su pokrili slamom."
+        ],
+        [
+            "el grano",
+            "zrno, žito",
+            "A las gallinas se les da grano.",
+            "Kokoške se hrane žitom."
+        ],
+        [
+            "el trigo",
+            "pšenica",
+            "La harina se hace con trigo.",
+            "Od pšenice se pravi brašno."
+        ],
+        [
+            "el maíz",
+            "kukuruz",
+            "El maíz ha crecido alto.",
+            "Kukuruz je narastao visok."
+        ],
+        [
+            "la cosecha",
+            "rod, žetva",
+            "Este año la cosecha es buena.",
+            "Ove godine je dobar rod."
+        ],
+        [
+            "las semillas",
+            "seme",
+            "En primavera compramos semillas.",
+            "U proleće kupujemo seme."
+        ],
+        [
+            "la tierra",
+            "zemlja",
+            "La tierra aquí es muy buena.",
+            "Zemlja je ovde veoma dobra."
+        ],
+        [
+            "la hierba",
+            "trava",
+            "La hierba está verde después de la lluvia.",
+            "Trava je posle kiše zelena."
+        ],
+        [
+            "el manzano",
+            "jabuka (drvo)",
+            "El manzano florece en mayo.",
+            "Jabuka cveta u maju."
+        ],
+        [
+            "el cerezo",
+            "višnja",
+            "De las cerezas se hace mermelada.",
+            "Od višanja se kuva slatko."
+        ],
+        [
+            "el ciruelo",
+            "šljiva",
+            "Las ciruelas ya están maduras.",
+            "Šljive su već sazrele."
+        ],
+        [
+            "el peral",
+            "kruška",
+            "Esta pera es muy dulce.",
+            "Ova kruška je veoma slatka."
+        ],
+        [
+            "la frambuesa",
+            "malina",
+            "En el huerto crecen frambuesas.",
+            "U bašti rastu maline."
+        ],
+        [
+            "la fresa",
+            "jagoda",
+            "Los niños comen fresas con leche.",
+            "Deca jedu jagode sa mlekom."
+        ],
+        [
+            "las patatas",
+            "krompir",
+            "Las patatas se cavan en otoño.",
+            "U jesen se vadi krompir."
+        ],
+        [
+            "la col",
+            "kupus",
+            "La sopa de col es típica rusa.",
+            "Od kupusa se kuva čorba šči."
+        ],
+        [
+            "el ajo",
+            "beli luk",
+            "El ajo es bueno en invierno.",
+            "Beli luk je zdrav zimi."
+        ],
+        [
+            "la calabaza",
+            "bundeva",
+            "La calabaza ha crecido enorme.",
+            "Bundeva je narasla ogromna."
+        ],
+        [
+            "la miel",
+            "med",
+            "El té con miel está muy rico.",
+            "Čaj sa medom je veoma ukusan."
+        ],
+        [
+            "la colmena",
+            "košnica",
+            "Hay tres colmenas en el huerto.",
+            "U voćnjaku su tri košnice."
+        ],
+        [
+            "el pastor",
+            "pastir",
+            "El pastor lleva las vacas al prado.",
+            "Pastir vodi krave na livadu."
+        ],
+        [
+            "el granjero",
+            "farmer",
+            "El granjero se levanta muy temprano.",
+            "Farmer ustaje veoma rano."
+        ],
+        [
+            "el rebaño",
+            "stado",
+            "El rebaño vuelve por la tarde.",
+            "Stado se vraća uveče."
+        ],
+        [
+            "la estufa",
+            "peć",
+            "En la casa hay una estufa caliente.",
+            "U kući je topla peć."
+        ],
+        [
+            "la leña",
+            "drva",
+            "La leña está junto al cobertizo.",
+            "Drva su pored šupe."
+        ],
+        [
+            "el silencio",
+            "tišina",
+            "Por la noche en el pueblo hay silencio.",
+            "Na selu je noću tišina."
+        ],
+        [
+            "el aire fresco",
+            "svež vazduh",
+            "Los niños necesitan aire fresco.",
+            "Deci je potreban svež vazduh."
+        ],
+        [
+            "plantar",
+            "saditi",
+            "Los tomates se plantan en mayo.",
+            "U maju se sadi paradajz."
+        ],
+        [
+            "regar",
+            "zalivati",
+            "Por la tarde hay que regar la huerta.",
+            "Uveče treba zalivati povrtnjak."
+        ],
+        [
+            "recoger",
+            "brati, skupljati",
+            "Recogemos manzanas en el huerto.",
+            "Beremo jabuke u voćnjaku."
+        ],
+        [
+            "cavar",
+            "kopati",
+            "Papá cava la tierra con la pala.",
+            "Tata kopa zemlju lopatom."
+        ],
+        [
+            "ordeñar",
+            "musti",
+            "La abuela ordeña la vaca por la mañana.",
+            "Baka muze kravu ujutru."
+        ],
+        [
+            "segar",
+            "kositi",
+            "La hierba se siega en junio.",
+            "Trava se kosi u junu."
+        ],
+        [
+            "arar",
+            "orati",
+            "El campo se ara en primavera.",
+            "U proleće se ore njiva."
+        ],
+        [
+            "crecer",
+            "rasti",
+            "En la huerta todo crece bien.",
+            "U povrtnjaku sve dobro raste."
+        ]
+    ],
+    "story": {
+        "title_es": "El verano en el pueblo",
+        "title_sr": "Leto na selu",
+        "text": "En{u|en} verano{leto|verano} vivimos{živimo|vivir} en{u|en} el{—|el} pueblo{selu|pueblo} con{kod|con} la{—|el} abuela{bake|abuela}. Por{ujutru|por} la{—|el} mañana{jutro|mañana} ella{ona|ella} ordeña{muze|ordeñar} la{—|el} vaca{kravu|vaca} y{i|y} yo{ja|yo} riego{zalivam|regar} la{—|el} huerta{baštu|huerta}. Allí{tamo|allí} crecen{rastu|crecer} las{—|el} patatas{krompir|patata}, la{—|el} col{kupus|col} y{i|y} la{—|el} calabaza{bundeva|calabaza}.\n\nDespués{posle|después} cogemos{beremo|coger} frambuesas{maline|frambuesa} y{i|y} fresas{jagode|fresa} en{u|en} el{—|el} huerto{voćnjaku|huerto}. Detrás{iza|detrás} está{je|estar} el{—|el} cobertizo{šupa|cobertizo} con{sa|con} la{—|el} pala{lopatom|pala} y{i|y} el{—|el} rastrillo{grabljama|rastrillo}. Cerca{blizu|cerca} hay{ima|haber} tres{tri|tres} colmenas{košnice|colmena} y{i|y} el{—|el} té{čaj|té} con{sa|con} miel{medom|miel} sabe{ima ukus|saber} muy{veoma|muy} bien{dobro|bien}.\n\nPor{uveče|por} la{—|el} noche{noć|noche} hay{vlada|haber} silencio{tišina|silencio} y{i|y} el{—|el} aire{vazduh|aire} es{je|ser} fresco{svež|fresco}. ¡Me{mi|me} encanta{sviđa se|encantar} el{—|el} pueblo{selo|pueblo}!"
+    }
+}
