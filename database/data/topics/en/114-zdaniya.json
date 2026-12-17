@@ -1,0 +1,210 @@
+{
+    "name": "Buildings and architecture",
+    "description": "Buildings in the city, parts of a building and styles",
+    "words": [
+        [
+            "building",
+            "This is an old building."
+        ],
+        [
+            "house",
+            "This house was built long ago."
+        ],
+        [
+            "skyscraper",
+            "The skyscraper is very tall."
+        ],
+        [
+            "tower",
+            "There is a clock on the tower."
+        ],
+        [
+            "cathedral",
+            "The cathedral stands in the square."
+        ],
+        [
+            "church",
+            "The church is white."
+        ],
+        [
+            "temple",
+            "The ancient temple is very beautiful."
+        ],
+        [
+            "mosque",
+            "A mosque with a tall minaret."
+        ],
+        [
+            "synagogue",
+            "The synagogue is in the centre."
+        ],
+        [
+            "castle",
+            "The castle stands on a hill."
+        ],
+        [
+            "palace",
+            "A tsar lived in the palace."
+        ],
+        [
+            "fortress",
+            "The fortress defended the city."
+        ],
+        [
+            "museum",
+            "The museum is open every day."
+        ],
+        [
+            "theatre",
+            "The theatre is nearby."
+        ],
+        [
+            "station",
+            "The station is big and noisy."
+        ],
+        [
+            "hospital",
+            "The hospital is next to the park."
+        ],
+        [
+            "school",
+            "The school is new."
+        ],
+        [
+            "university",
+            "The university is old."
+        ],
+        [
+            "library",
+            "It is quiet in the library."
+        ],
+        [
+            "bank",
+            "The bank works until six."
+        ],
+        [
+            "shop",
+            "The shop is on the ground floor."
+        ],
+        [
+            "market",
+            "The market is near the station."
+        ],
+        [
+            "hotel",
+            "The hotel is in the city centre."
+        ],
+        [
+            "restaurant",
+            "The restaurant is on the corner."
+        ],
+        [
+            "fountain",
+            "The fountain splashes."
+        ],
+        [
+            "monument",
+            "The monument is in the park."
+        ],
+        [
+            "bridge",
+            "A bridge leads across the river."
+        ],
+        [
+            "square",
+            "There are many people in the square."
+        ],
+        [
+            "street",
+            "The street is narrow."
+        ],
+        [
+            "arch",
+            "A road passes under the arch."
+        ],
+        [
+            "column",
+            "Columns hold up the roof."
+        ],
+        [
+            "dome",
+            "The dome is golden."
+        ],
+        [
+            "spire",
+            "The spire is visible from afar."
+        ],
+        [
+            "facade",
+            "The facade of the building is yellow."
+        ],
+        [
+            "balcony",
+            "There are flowers on the balcony."
+        ],
+        [
+            "window",
+            "The window faces the yard."
+        ],
+        [
+            "door",
+            "The door is heavy."
+        ],
+        [
+            "gate",
+            "The gate is open."
+        ],
+        [
+            "staircase",
+            "The staircase leads up."
+        ],
+        [
+            "roof",
+            "The roof is red."
+        ],
+        [
+            "wall",
+            "The wall is very thick."
+        ],
+        [
+            "floor",
+            "The building has five floors."
+        ],
+        [
+            "style",
+            "This is an old style."
+        ],
+        [
+            "era",
+            "The building is from the age of tsars."
+        ],
+        [
+            "ancient",
+            "The ancient city has survived."
+        ],
+        [
+            "old-fashioned",
+            "The old house is beautiful."
+        ],
+        [
+            "modern",
+            "This is a modern building."
+        ],
+        [
+            "tall",
+            "The tall tower can be seen from afar."
+        ],
+        [
+            "beautiful",
+            "The beautiful cathedral attracts tourists."
+        ],
+        [
+            "stone",
+            "The stone bridge is very old."
+        ]
+    ],
+    "story": {
+        "title": "A walk through the old town",
+        "text": "Hoy{today} paseamos{we walk} por{through} el{the} casco{old town} antiguo{—} de{—} la{the} ciudad{—}. En{in} la{the} plaza{square} hay{there is} una{a} catedral{cathedral} blanca{white} con{with} una{a} cúpula{dome} dorada{golden}. Su{its} torre{tower} se{—} ve{can be seen} desde{from} lejos{afar}.\n\nCerca{nearby} hay{there is} un{a} palacio{palace} y{and} una{a} fortaleza{fortress} antigua{ancient}. Cruzamos{we cross} un{a} puente{bridge} de{of} piedra{stone} y{and} pasamos{we pass} bajo{under} un{a} arco{arch}. En{in} la{the} calle{street} estrecha{narrow} hay{there are} casas{houses} con{with} balcones{balconies} llenos{full} de{of} flores{flowers}.\n\nLa{the} fachada{facade} del{of the} museo{museum} es{is} amarilla{yellow} y{and} el{the} estilo{style} es{is} antiguo{old}. En{at} la{the} fuente{fountain} los{the} niños{children} beben{drink} agua{water}. ¡Qué{what a} edificio{building} tan{so} hermoso{beautiful}!"
+    }
+}

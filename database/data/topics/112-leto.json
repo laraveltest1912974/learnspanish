@@ -1,0 +1,313 @@
+{
+    "slug": "leto",
+    "name_es": "El verano",
+    "name_sr": "Leto",
+    "description": "Vrućina, more, odmor i letnje voće",
+    "words": [
+        [
+            "el verano",
+            "leto",
+            "El verano es mi estación favorita.",
+            "Leto je moje omiljeno godišnje doba."
+        ],
+        [
+            "junio",
+            "jun",
+            "Las vacaciones empiezan en junio.",
+            "U junu počinje raspust."
+        ],
+        [
+            "julio",
+            "jul",
+            "Julio es el mes más caluroso.",
+            "Jul je najtopliji mesec."
+        ],
+        [
+            "agosto",
+            "avgust",
+            "La sandía madura en agosto.",
+            "U avgustu sazrevaju lubenice."
+        ],
+        [
+            "el calor",
+            "vrućina",
+            "Fuera hace calor.",
+            "Napolju je vrućina."
+        ],
+        [
+            "el bochorno",
+            "žega",
+            "De día hace bochorno.",
+            "Danju je žega."
+        ],
+        [
+            "el sol",
+            "sunce",
+            "El sol abrasa.",
+            "Sunce prži."
+        ],
+        [
+            "el bronceado",
+            "preplanulost",
+            "Tiene un buen bronceado.",
+            "On je lepo preplanuo."
+        ],
+        [
+            "la playa",
+            "plaža",
+            "En la playa hay mucha gente.",
+            "Na plaži ima mnogo ljudi."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "La arena está caliente.",
+            "Pesak je vruć."
+        ],
+        [
+            "el mar",
+            "more",
+            "El mar está templado.",
+            "More je toplo."
+        ],
+        [
+            "el río",
+            "reka",
+            "Nos bañamos en el río.",
+            "Kupamo se u reci."
+        ],
+        [
+            "el lago",
+            "jezero",
+            "Junto al lago hace fresco.",
+            "Kraj jezera je prijatno."
+        ],
+        [
+            "bañarse",
+            "kupati se",
+            "A los niños les encanta bañarse.",
+            "Deca vole da se kupaju."
+        ],
+        [
+            "nadar",
+            "plivati",
+            "Sé nadar.",
+            "Ja umem da plivam."
+        ],
+        [
+            "tomar el sol",
+            "sunčati se",
+            "Tomamos el sol en la playa.",
+            "Sunčamo se na plaži."
+        ],
+        [
+            "las vacaciones",
+            "odmor",
+            "Papá tiene vacaciones en agosto.",
+            "Tata ima odmor u avgustu."
+        ],
+        [
+            "las vacaciones escolares",
+            "raspust",
+            "Los niños tienen vacaciones escolares en verano.",
+            "Leti deca imaju raspust."
+        ],
+        [
+            "el viaje",
+            "putovanje",
+            "Planeamos un viaje.",
+            "Planiramo putovanje."
+        ],
+        [
+            "la tienda de campaña",
+            "šator",
+            "Montamos una tienda de campaña junto al lago.",
+            "Postavljamo šator kraj jezera."
+        ],
+        [
+            "la hoguera",
+            "logorska vatra",
+            "Por la noche encendemos una hoguera.",
+            "Uveče palimo logorsku vatru."
+        ],
+        [
+            "el helado",
+            "sladoled",
+            "El helado se derrite con el calor.",
+            "Sladoled se topi na vrućini."
+        ],
+        [
+            "la limonada",
+            "limunada",
+            "La limonada fría refresca.",
+            "Hladna limunada osvežava."
+        ],
+        [
+            "la sandía",
+            "lubenica",
+            "La sandía es dulce y jugosa.",
+            "Lubenica je slatka i sočna."
+        ],
+        [
+            "el melón",
+            "dinja",
+            "El melón huele a miel.",
+            "Dinja miriše na med."
+        ],
+        [
+            "la fresa",
+            "jagoda",
+            "La fresa ya está madura.",
+            "Jagoda je već sazrela."
+        ],
+        [
+            "la cereza",
+            "trešnja",
+            "La cereza es roja y dulce.",
+            "Trešnja je crvena i slatka."
+        ],
+        [
+            "el melocotón",
+            "breskva",
+            "El melocotón es blando.",
+            "Breskva je mekana."
+        ],
+        [
+            "el albaricoque",
+            "kajsija",
+            "El albaricoque es anaranjado.",
+            "Kajsija je narandžasta."
+        ],
+        [
+            "el pepino",
+            "krastavac",
+            "El pepino es fresco y crujiente.",
+            "Krastavac je svež i hrskav."
+        ],
+        [
+            "el tomate",
+            "paradajz",
+            "El tomate crece en el bancal.",
+            "Paradajz raste na leji."
+        ],
+        [
+            "la tormenta",
+            "grmljavina",
+            "Por la tarde hubo tormenta.",
+            "Uveče je bila grmljavina."
+        ],
+        [
+            "el chaparrón",
+            "pljusak",
+            "El chaparrón empezó de repente.",
+            "Pljusak je počeo iznenada."
+        ],
+        [
+            "la sombra",
+            "senka",
+            "Nos sentamos a la sombra.",
+            "Sedimo u senci."
+        ],
+        [
+            "el sombrero",
+            "šešir",
+            "Un sombrero protege del sol.",
+            "Šešir štiti od sunca."
+        ],
+        [
+            "las gafas de sol",
+            "naočare",
+            "Las gafas de sol están en el bolso.",
+            "Sunčane naočare su u torbi."
+        ],
+        [
+            "la crema solar",
+            "krem",
+            "Hace falta crema solar todos los días.",
+            "Krem za sunčanje treba svaki dan."
+        ],
+        [
+            "las sandalias",
+            "sandale",
+            "En verano llevo sandalias.",
+            "Leti nosim sandale."
+        ],
+        [
+            "los pantalones cortos",
+            "šorc",
+            "Con pantalones cortos no se pasa calor.",
+            "U šortsu nije vruće."
+        ],
+        [
+            "la camiseta de tirantes",
+            "majica bez rukava",
+            "La camiseta de tirantes es ligera.",
+            "Majica bez rukava je lagana."
+        ],
+        [
+            "la camiseta",
+            "majica",
+            "La camiseta es blanca.",
+            "Majica je bela."
+        ],
+        [
+            "la bicicleta",
+            "bicikl",
+            "En verano es agradable ir en bicicleta.",
+            "Leti je udobno voziti bicikl."
+        ],
+        [
+            "el fútbol",
+            "fudbal",
+            "Los chicos juegan al fútbol.",
+            "Dečaci igraju fudbal."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Descansamos junto al mar.",
+            "Odmaramo se na moru."
+        ],
+        [
+            "sudar",
+            "znojiti se",
+            "Con el calor todos sudan.",
+            "Na vrućini se svi znoje."
+        ],
+        [
+            "beber",
+            "piti",
+            "Con el calor hay que beber mucho.",
+            "Po vrućini treba mnogo piti."
+        ],
+        [
+            "caluroso",
+            "vruć",
+            "El día es caluroso.",
+            "Dan je vruć."
+        ],
+        [
+            "sofocante",
+            "zagušljiv",
+            "En la habitación hace un calor sofocante.",
+            "U sobi je zagušljivo."
+        ],
+        [
+            "claro",
+            "svetao",
+            "Las noches de verano son claras.",
+            "Leti su noći svetle."
+        ],
+        [
+            "fresco",
+            "prijatno hladan",
+            "La tarde es fresca.",
+            "Veče je prijatno hladno."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día caluroso",
+        "title_sr": "Vreo dan",
+        "text": "Hoy{danas|hoy} hace{je|hacer} mucho{veoma|mucho} calor{vruće|calor}. Es{je|ser} julio{jul|julio} y{i|y} el{—|el} sol{sunce|sol} abrasa{prži|abrasar}. En{u|en} la{—|el} habitación{sobi|habitación} hace{je|hacer} un{sparno|un} calor{—|calor} sofocante{—|sofocante}, así{zato|así} que{—|que} vamos{idemo|ir} a{na|a} la{—|el} playa{plažu|playa}.\n\nEn{na|en} la{—|el} playa{plaži|playa} hay{ima|haber} mucha{mnogo|mucho} arena{peska|arena}. Me{se|me} pongo{mažem|poner} crema{kremom|crema} solar{—|solar} y{i|y} un{jedan|un} sombrero{šešir|sombrero}. Nado{plivam|nadar} en{u|en} el{—|el} mar{moru|mar} y{i|y} tomo{sunčam se|tomar} el{—|el} sol{—|sol}. Los{—|el} niños{deca|niño} se{se|se} bañan{kupaju|bañarse} y{i|y} juegan{igraju se|jugar} con{sa|con} la{—|el} arena{peskom|arena}.\n\nComemos{jedemo|comer} sandía{lubenicu|sandía}, melocotones{breskve|melocotón} y{i|y} helado{sladoled|helado}. Bebemos{pijemo|beber} limonada{limunadu|limonada} fría{hladnu|frío}. Por{uveče|por} la{—|el} tarde{veče|tarde} hace{je|hacer} fresco{prijatno hladno|fresco}. ¡Me{mi|me} encanta{sviđa se|encantar} el{—|el} verano{leto|verano}!"
+    }
+}

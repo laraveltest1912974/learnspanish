@@ -1,0 +1,313 @@
+{
+    "slug": "vesna",
+    "name_es": "La primavera",
+    "name_sr": "Proleće",
+    "description": "Otapanje snega, ptice selice i buđenje prirode",
+    "words": [
+        [
+            "la primavera",
+            "proleće",
+            "La primavera llegó temprano.",
+            "Proleće je stiglo rano."
+        ],
+        [
+            "marzo",
+            "mart",
+            "En marzo se derrite la nieve.",
+            "U martu se topi sneg."
+        ],
+        [
+            "abril",
+            "april",
+            "Abril es un mes cálido.",
+            "April je topao mesec."
+        ],
+        [
+            "mayo",
+            "maj",
+            "En mayo florece la lila.",
+            "U maju cveta jorgovan."
+        ],
+        [
+            "la calidez",
+            "toplota",
+            "Vuelve la calidez.",
+            "Toplota se vraća."
+        ],
+        [
+            "el sol",
+            "sunce",
+            "El sol brilla con fuerza.",
+            "Sunce jako sija."
+        ],
+        [
+            "el goteo",
+            "kapanje",
+            "Se oye el goteo de los tejados.",
+            "Sa krovova se čuje kapanje."
+        ],
+        [
+            "el arroyo",
+            "potok",
+            "Por el patio corre un arroyo.",
+            "Potok teče kroz dvorište."
+        ],
+        [
+            "el charco",
+            "bara",
+            "En la carretera hay un gran charco.",
+            "Na putu je velika bara."
+        ],
+        [
+            "el hielo",
+            "led",
+            "El hielo del río se derrite.",
+            "Led na reci se topi."
+        ],
+        [
+            "derretirse",
+            "topiti se",
+            "La nieve se derrite rápido.",
+            "Sneg se topi brzo."
+        ],
+        [
+            "el capullo",
+            "pupoljak",
+            "En la rama se han hinchado los capullos.",
+            "Na grani su nabubrili pupoljci."
+        ],
+        [
+            "la hoja",
+            "list",
+            "Apareció la primera hoja.",
+            "Pojavio se prvi list."
+        ],
+        [
+            "la hierba",
+            "trava",
+            "La hierba ya está verde.",
+            "Trava je već zelena."
+        ],
+        [
+            "la campanilla de invierno",
+            "visibaba",
+            "La campanilla de invierno es la primera flor.",
+            "Visibaba je prvi cvet."
+        ],
+        [
+            "la flor",
+            "cvet",
+            "Se abrió la flor.",
+            "Cvet se otvorio."
+        ],
+        [
+            "el tulipán",
+            "lala",
+            "Los tulipanes florecen en abril.",
+            "Lale cvetaju u aprilu."
+        ],
+        [
+            "la golondrina",
+            "lasta",
+            "La golondrina volvió del sur.",
+            "Lasta se vratila sa juga."
+        ],
+        [
+            "el estornino",
+            "čvorak",
+            "Un estornino canta en el árbol.",
+            "Čvorak peva na drvetu."
+        ],
+        [
+            "la graja",
+            "gavran",
+            "Las grajas construyen nidos.",
+            "Gavrani prave gnezda."
+        ],
+        [
+            "el nidal",
+            "kućica za ptice",
+            "Colgamos un nidal.",
+            "Okačili smo kućicu za ptice."
+        ],
+        [
+            "el nido",
+            "gnezdo",
+            "En el nido hay huevos.",
+            "U gnezdu leže jaja."
+        ],
+        [
+            "el pájaro",
+            "ptica",
+            "Un pájaro construye un nido.",
+            "Ptica gradi gnezdo."
+        ],
+        [
+            "el canto",
+            "pevanje",
+            "Por la mañana se oye el canto de los pájaros.",
+            "Ujutru se čuje pevanje ptica."
+        ],
+        [
+            "el viento",
+            "vetar",
+            "Sopla un viento cálido del sur.",
+            "Topao vetar duva sa juga."
+        ],
+        [
+            "la lluvia",
+            "kiša",
+            "La lluvia de primavera es cálida.",
+            "Prolećna kiša je topla."
+        ],
+        [
+            "la tormenta",
+            "grmljavina",
+            "En mayo llega la primera tormenta.",
+            "U maju je prva grmljavina."
+        ],
+        [
+            "el arcoíris",
+            "duga",
+            "Tras la lluvia apareció un arcoíris.",
+            "Posle kiše se pojavila duga."
+        ],
+        [
+            "la luz",
+            "svetlost",
+            "Hay más luz.",
+            "Svetlosti je sve više."
+        ],
+        [
+            "el día",
+            "dan",
+            "El día se alarga.",
+            "Dan postaje duži."
+        ],
+        [
+            "largo",
+            "dugačak",
+            "Los días son largos.",
+            "Dani su dugi."
+        ],
+        [
+            "cálido",
+            "topao",
+            "La tarde es cálida.",
+            "Veče je toplo."
+        ],
+        [
+            "fresco",
+            "svež",
+            "El aire es fresco.",
+            "Vazduh je svež."
+        ],
+        [
+            "verde",
+            "zelen",
+            "El bosque reverdece.",
+            "Šuma postaje zelena."
+        ],
+        [
+            "mojado",
+            "mokar",
+            "La tierra está mojada.",
+            "Zemlja je mokra."
+        ],
+        [
+            "el barro",
+            "blato",
+            "Fuera hay barro.",
+            "Napolju je blato."
+        ],
+        [
+            "el huerto",
+            "povrtnjak",
+            "Es hora de cavar el huerto.",
+            "Vreme je da se kopa povrtnjak."
+        ],
+        [
+            "plantar",
+            "saditi",
+            "Plantamos patatas.",
+            "Sadimo krompir."
+        ],
+        [
+            "cavar",
+            "kopati",
+            "Papá cava los bancales.",
+            "Tata kopa leje."
+        ],
+        [
+            "limpiar",
+            "čistiti",
+            "Limpiamos las hojas viejas.",
+            "Čistimo staro lišće."
+        ],
+        [
+            "despertarse",
+            "buditi se",
+            "La naturaleza se despierta.",
+            "Priroda se budi."
+        ],
+        [
+            "revivir",
+            "oživljavati",
+            "El jardín revive.",
+            "Bašta oživljava."
+        ],
+        [
+            "florecer",
+            "cvetati",
+            "Los manzanos empiezan a florecer.",
+            "Jabuke počinju da cvetaju."
+        ],
+        [
+            "alegrarse",
+            "radovati se",
+            "Los niños se alegran con el calor.",
+            "Deca se raduju toploti."
+        ],
+        [
+            "pasear",
+            "šetati",
+            "Paseamos por el parque.",
+            "Šetamo po parku."
+        ],
+        [
+            "quitarse",
+            "skidati",
+            "Se puede quitar la chaqueta.",
+            "Može se skinuti jakna."
+        ],
+        [
+            "el ánimo",
+            "raspoloženje",
+            "El ánimo es primaveral.",
+            "Raspoloženje je prolećno."
+        ],
+        [
+            "la esperanza",
+            "nada",
+            "La primavera da esperanza.",
+            "Proleće daje nadu."
+        ],
+        [
+            "la fiesta",
+            "praznik",
+            "El ocho de marzo es una fiesta.",
+            "Osmi mart je praznik."
+        ],
+        [
+            "el regalo",
+            "poklon",
+            "A mamá le dan un regalo.",
+            "Mami poklanjaju poklon."
+        ]
+    ],
+    "story": {
+        "title_es": "La llegada de la primavera",
+        "title_sr": "Dolazak proleća",
+        "text": "Llegó{stigla je|llegar} la{—|el} primavera{proleće|primavera}. Brilla{sija|brillar} el{—|el} sol{sunce|sol} y{i|y} la{—|el} nieve{sneg|nieve} se{se|se} derrite{topi|derretirse}. Se{se|se} oye{čuje|oír} el{—|el} goteo{kapanje|goteo} de{sa|de} los{—|el} tejados{krovova|tejado}, y{i|y} por{kroz|por} el{—|el} patio{dvorište|patio} corre{teče|correr} un{jedan|un} arroyo{potok|arroyo}. En{na|en} la{—|el} carretera{putu|carretera} hay{ima|haber} charcos{bara|charco} y{i|y} barro{blata|barro}.\n\nEn{na|en} las{—|el} ramas{granama|rama} se{se|se} hinchan{nabubre|hincharse} los{—|el} capullos{pupoljci|capullo}. La{—|el} hierba{trava|hierba} ya{već|ya} está{je|estar} verde{zelena|verde} y{i|y} aparecen{pojavljuju se|aparecer} las{—|el} primeras{prve|primero} flores{cvetove|flor}: campanillas{visibabe|campanilla} de{—|de} invierno{—|invierno} y{i|y} tulipanes{lale|tulipán}.\n\nVuelven{vraćaju se|volver} las{—|el} golondrinas{lasta|golondrina} y{i|y} los{—|el} estorninos{čvorci|estornino}. Los{—|el} pájaros{ptice|pájaro} construyen{grade|construir} nidos{gnezda|nido}, y{i|y} su{njihovo|su} canto{pevanje|canto} se{se|se} oye{čuje|oír} por{ujutru|por} la{—|el} mañana{—|mañana}. ¡La{—|el} naturaleza{priroda|naturaleza} se{se|se} despierta{budi|despertarse}! El{—|el} ánimo{raspoloženje|ánimo} es{je|ser} primaveral{prolećno|primaveral}."
+    }
+}

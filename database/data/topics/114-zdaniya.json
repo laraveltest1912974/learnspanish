@@ -1,0 +1,313 @@
+{
+    "slug": "zdaniya",
+    "name_es": "Edificios y arquitectura",
+    "name_sr": "Zgrade i arhitektura",
+    "description": "Zgrade u gradu, delovi zgrade i stilovi",
+    "words": [
+        [
+            "el edificio",
+            "zgrada",
+            "Es un edificio antiguo.",
+            "Ovo je stara zgrada."
+        ],
+        [
+            "la casa",
+            "kuća",
+            "Esta casa se construyó hace mucho.",
+            "Ova kuća je sagrađena davno."
+        ],
+        [
+            "el rascacielos",
+            "neboder",
+            "El rascacielos es muy alto.",
+            "Neboder je veoma visok."
+        ],
+        [
+            "la torre",
+            "kula",
+            "En la torre hay un reloj.",
+            "Na kuli je sat."
+        ],
+        [
+            "la catedral",
+            "sabor",
+            "La catedral está en la plaza.",
+            "Sabor stoji na trgu."
+        ],
+        [
+            "la iglesia",
+            "crkva",
+            "La iglesia es blanca.",
+            "Crkva je bela."
+        ],
+        [
+            "el templo",
+            "hram",
+            "El templo antiguo es muy hermoso.",
+            "Drevni hram je veoma lep."
+        ],
+        [
+            "la mezquita",
+            "džamija",
+            "Una mezquita con un alto minarete.",
+            "Džamija sa visokim minaretom."
+        ],
+        [
+            "la sinagoga",
+            "sinagoga",
+            "La sinagoga está en el centro.",
+            "Sinagoga stoji u centru."
+        ],
+        [
+            "el castillo",
+            "dvorac",
+            "El castillo está en una colina.",
+            "Dvorac stoji na brdu."
+        ],
+        [
+            "el palacio",
+            "palata",
+            "Un zar vivía en el palacio.",
+            "U palati je živeo car."
+        ],
+        [
+            "la fortaleza",
+            "tvrđava",
+            "La fortaleza defendía la ciudad.",
+            "Tvrđava je branila grad."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "El museo abre todos los días.",
+            "Muzej je otvoren svakog dana."
+        ],
+        [
+            "el teatro",
+            "pozorište",
+            "El teatro está cerca.",
+            "Pozorište je blizu."
+        ],
+        [
+            "la estación",
+            "stanica",
+            "La estación es grande y ruidosa.",
+            "Stanica je velika i bučna."
+        ],
+        [
+            "el hospital",
+            "bolnica",
+            "El hospital está junto al parque.",
+            "Bolnica je pored parka."
+        ],
+        [
+            "la escuela",
+            "škola",
+            "La escuela es nueva.",
+            "Škola je nova."
+        ],
+        [
+            "la universidad",
+            "univerzitet",
+            "La universidad es antigua.",
+            "Univerzitet je star."
+        ],
+        [
+            "la biblioteca",
+            "biblioteka",
+            "En la biblioteca hay silencio.",
+            "U biblioteci je tiho."
+        ],
+        [
+            "el banco",
+            "banka",
+            "El banco trabaja hasta las seis.",
+            "Banka radi do šest."
+        ],
+        [
+            "la tienda",
+            "prodavnica",
+            "La tienda está en la planta baja.",
+            "Prodavnica je u prizemlju."
+        ],
+        [
+            "el mercado",
+            "pijaca",
+            "El mercado está cerca de la estación.",
+            "Pijaca je pored stanice."
+        ],
+        [
+            "el hotel",
+            "hotel",
+            "El hotel está en el centro de la ciudad.",
+            "Hotel je u centru grada."
+        ],
+        [
+            "el restaurante",
+            "restoran",
+            "El restaurante está en la esquina.",
+            "Restoran je na uglu."
+        ],
+        [
+            "la fuente",
+            "fontana",
+            "La fuente salpica.",
+            "Fontana šumi."
+        ],
+        [
+            "el monumento",
+            "spomenik",
+            "El monumento está en el parque.",
+            "Spomenik stoji u parku."
+        ],
+        [
+            "el puente",
+            "most",
+            "Un puente cruza el río.",
+            "Preko reke vodi most."
+        ],
+        [
+            "la plaza",
+            "trg",
+            "En la plaza hay mucha gente.",
+            "Na trgu ima mnogo ljudi."
+        ],
+        [
+            "la calle",
+            "ulica",
+            "La calle es estrecha.",
+            "Ulica je uska."
+        ],
+        [
+            "el arco",
+            "luk",
+            "Bajo el arco pasa una carretera.",
+            "Ispod luka prolazi put."
+        ],
+        [
+            "la columna",
+            "stub",
+            "Las columnas sostienen el tejado.",
+            "Stubovi drže krov."
+        ],
+        [
+            "la cúpula",
+            "kupola",
+            "La cúpula es dorada.",
+            "Kupola je zlatna."
+        ],
+        [
+            "la aguja",
+            "toranj sa šiljkom",
+            "La aguja se ve desde lejos.",
+            "Šiljak tornja se vidi izdaleka."
+        ],
+        [
+            "la fachada",
+            "fasada",
+            "La fachada del edificio es amarilla.",
+            "Fasada zgrade je žuta."
+        ],
+        [
+            "el balcón",
+            "balkon",
+            "En el balcón hay flores.",
+            "Na balkonu je cveće."
+        ],
+        [
+            "la ventana",
+            "prozor",
+            "La ventana da al patio.",
+            "Prozor gleda na dvorište."
+        ],
+        [
+            "la puerta",
+            "vrata",
+            "La puerta es pesada.",
+            "Vrata su teška."
+        ],
+        [
+            "el portón",
+            "kapija",
+            "El portón está abierto.",
+            "Kapija je otvorena."
+        ],
+        [
+            "la escalera",
+            "stepenište",
+            "La escalera sube.",
+            "Stepenište vodi gore."
+        ],
+        [
+            "el tejado",
+            "krov",
+            "El tejado es rojo.",
+            "Krov je crven."
+        ],
+        [
+            "el muro",
+            "zid",
+            "El muro es muy grueso.",
+            "Zid je veoma debeo."
+        ],
+        [
+            "la planta",
+            "sprat",
+            "El edificio tiene cinco plantas.",
+            "Kuća ima pet spratova."
+        ],
+        [
+            "el estilo",
+            "stil",
+            "Es un estilo antiguo.",
+            "Ovo je stari stil."
+        ],
+        [
+            "la época",
+            "epoha",
+            "El edificio es de la época de los zares.",
+            "Zgrada je iz epohe careva."
+        ],
+        [
+            "antiguo",
+            "drevni",
+            "La ciudad antigua se ha conservado.",
+            "Drevni grad se očuvao."
+        ],
+        [
+            "viejo",
+            "star",
+            "La casa vieja es hermosa.",
+            "Stara kuća je lepa."
+        ],
+        [
+            "moderno",
+            "savremen",
+            "Es un edificio moderno.",
+            "Ovo je savremena zgrada."
+        ],
+        [
+            "alto",
+            "visok",
+            "La torre alta se ve desde lejos.",
+            "Visoka kula se vidi izdaleka."
+        ],
+        [
+            "hermoso",
+            "lep",
+            "La hermosa catedral atrae a los turistas.",
+            "Lep sabor privlači turiste."
+        ],
+        [
+            "de piedra",
+            "kameni",
+            "El puente de piedra es muy antiguo.",
+            "Kameni most je veoma star."
+        ]
+    ],
+    "story": {
+        "title_es": "Un paseo por el casco antiguo",
+        "title_sr": "Šetnja starim gradom",
+        "text": "Hoy{danas|hoy} paseamos{šetamo|pasear} por{po|por} el{—|el} casco{starom|casco} antiguo{delu grada|antiguo} de{—|de} la{—|el} ciudad{—|ciudad}. En{na|en} la{—|el} plaza{trgu|plaza} hay{ima|haber} una{jedna|un} catedral{katedrala|catedral} blanca{bela|blanco} con{sa|con} una{jednom|un} cúpula{kupolom|cúpula} dorada{zlatnom|dorado}. Su{njena|su} torre{kula|torre} se{se|se} ve{vidi|ver} desde{iz|desde} lejos{daleka|lejos}.\n\nCerca{blizu|cerca} hay{ima|haber} un{jedan|un} palacio{dvorac|palacio} y{i|y} una{jedna|un} fortaleza{tvrđava|fortaleza} antigua{drevna|antiguo}. Cruzamos{prelazimo|cruzar} un{jedan|un} puente{most|puente} de{od|de} piedra{kamena|piedra} y{i|y} pasamos{prolazimo|pasar} bajo{ispod|bajo} un{jednog|un} arco{luka|arco}. En{u|en} la{—|el} calle{ulici|calle} estrecha{uskoj|estrecho} hay{ima|haber} casas{kuća|casa} con{sa|con} balcones{balkonima|balcón} llenos{punim|lleno} de{—|de} flores{cveća|flor}.\n\nLa{—|el} fachada{fasada|fachada} del{—|de} museo{muzeja|museo} es{je|ser} amarilla{žuta|amarillo} y{i|y} el{—|el} estilo{stil|estilo} es{je|ser} antiguo{star|antiguo}. En{u|en} la{—|el} fuente{fontani|fuente} los{—|el} niños{deca|niño} beben{piju|beber} agua{vodu|agua}. ¡Qué{kakav|qué} edificio{zgrada|edificio} tan{tako|tan} hermoso{lepa|hermoso}!"
+    }
+}

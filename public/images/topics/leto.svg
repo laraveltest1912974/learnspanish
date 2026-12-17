@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="250" cy="46" r="30" fill="#fde047"/>
+  <g stroke="#facc15" stroke-width="4" stroke-linecap="round"><path d="M250 6 v-6 M250 92 v6 M210 46 h-8 M290 46 h8 M222 18 l-6 -6 M278 18 l6 -6 M222 74 l-6 6 M278 74 l6 6"/></g>
+  <rect y="118" width="320" height="82" fill="#38bdf8"/>
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M20 140 q10 -8 20 0 t20 0 M120 156 q10 -8 20 0 t20 0 M220 140 q10 -8 20 0 t20 0"/></g>
+  <path d="M0 150 q80 -24 160 -4 t160 -8 V200 H0z" fill="#fde68a"/>
+  <!-- umbrella -->
+  <g transform="translate(70 130)">
+    <path d="M-40 0 q0 -44 40 -44 q40 0 40 44 q-10 -8 -20 0 q-10 -8 -20 0 q-10 -8 -20 0 q-10 -8 -20 0z" fill="#ef4444"/>
+    <path d="M0 -44 v76" stroke="#78350f" stroke-width="4"/>
+    <path d="M-20 -38 l20 38 M20 -38 l-20 38" stroke="#fff" stroke-width="2" opacity=".7"/>
+  </g>
+  <!-- watermelon -->
+  <g transform="translate(176 170)">
+    <path d="M-34 -6 a34 34 0 0 0 68 0z" fill="#16a34a"/>
+    <path d="M-30 -6 a30 30 0 0 0 60 0z" fill="#ef4444"/>
+    <g fill="#1e293b"><ellipse cx="-12" cy="6" rx="2" ry="3.5"/><ellipse cx="2" cy="12" rx="2" ry="3.5"/><ellipse cx="14" cy="4" rx="2" ry="3.5"/></g>
+  </g>
+  <!-- sunglasses -->
+  <g transform="translate(262 168)" fill="#1e293b"><rect x="-26" y="-8" width="22" height="14" rx="6"/><rect x="4" y="-8" width="22" height="14" rx="6"/><rect x="-6" y="-4" width="12" height="3"/></g>
+  <!-- ice cream -->
+  <g transform="translate(120 176)"><path d="M-8 -14 h16 l-8 28z" fill="#d97706"/><circle cy="-22" r="11" fill="#f9a8d4"/><circle cy="-34" r="8" fill="#fde68a"/></g>
+</svg>

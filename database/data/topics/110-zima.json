@@ -1,0 +1,313 @@
+{
+    "slug": "zima",
+    "name_es": "El invierno",
+    "name_sr": "Zima",
+    "description": "Sneg, led, zimska odeća i zabava na hladnoći",
+    "words": [
+        [
+            "el invierno",
+            "zima",
+            "El invierno en Rusia es largo.",
+            "Zima u Rusiji je duga."
+        ],
+        [
+            "la nieve",
+            "sneg",
+            "La nieve cubre los tejados.",
+            "Sneg leži na krovovima."
+        ],
+        [
+            "el copo de nieve",
+            "pahuljica",
+            "Un copo de nieve se derrite en la palma.",
+            "Pahuljica se topi na dlanu."
+        ],
+        [
+            "el montón de nieve",
+            "nanos",
+            "Junto a la casa hay un gran montón de nieve.",
+            "Kraj kuće je veliki nanos."
+        ],
+        [
+            "la helada",
+            "mraz",
+            "La helada es de veinte grados.",
+            "Mraz je dvadeset stepeni."
+        ],
+        [
+            "el hielo",
+            "led",
+            "El hielo del río es grueso.",
+            "Na reci je debeo led."
+        ],
+        [
+            "el carámbano",
+            "ledenica",
+            "Del tejado cuelga un carámbano.",
+            "Sa krova visi ledenica."
+        ],
+        [
+            "la ventisca",
+            "mećava",
+            "Por la noche hubo ventisca.",
+            "Noću je bila mećava."
+        ],
+        [
+            "la tormenta de nieve",
+            "vejavica",
+            "La tormenta de nieve aúlla fuera de la ventana.",
+            "Vejavica zavija za prozorom."
+        ],
+        [
+            "el frío",
+            "hladnoća",
+            "El frío cala hasta los huesos.",
+            "Hladnoća prožima do kostiju."
+        ],
+        [
+            "enero",
+            "januar",
+            "Enero es el mes más frío.",
+            "Januar je najhladniji mesec."
+        ],
+        [
+            "febrero",
+            "februar",
+            "En febrero aún hay nieve.",
+            "U februaru je još sneg."
+        ],
+        [
+            "diciembre",
+            "decembar",
+            "El invierno empieza en diciembre.",
+            "U decembru počinje zima."
+        ],
+        [
+            "el abeto de Navidad",
+            "jelka",
+            "El abeto de Navidad está en un rincón de la habitación.",
+            "Jelka stoji u uglu sobe."
+        ],
+        [
+            "el regalo",
+            "poklon",
+            "Bajo el árbol hay regalos.",
+            "Ispod jelke su pokloni."
+        ],
+        [
+            "las vacaciones",
+            "raspust",
+            "Los escolares tienen vacaciones en invierno.",
+            "Zimi đaci imaju raspust."
+        ],
+        [
+            "el trineo",
+            "sanke",
+            "Los niños se deslizan en trineo.",
+            "Deca se sankaju."
+        ],
+        [
+            "los esquís",
+            "skije",
+            "Los esquís están en el pasillo.",
+            "Skije stoje u hodniku."
+        ],
+        [
+            "los patines",
+            "klizaljke",
+            "Vamos a la pista con los patines.",
+            "Idemo na klizalište sa klizaljkama."
+        ],
+        [
+            "la pista de hielo",
+            "klizalište",
+            "La pista de hielo abre hasta las diez.",
+            "Klizalište radi do deset."
+        ],
+        [
+            "el muñeco de nieve",
+            "sneško",
+            "Los niños hacen un muñeco de nieve.",
+            "Deca prave sneška."
+        ],
+        [
+            "la bola de nieve",
+            "grudva",
+            "El niño lanzó una bola de nieve.",
+            "Dečak je bacio grudvu."
+        ],
+        [
+            "la pendiente",
+            "tobogan",
+            "La gente baja la pendiente en trineo.",
+            "Niz tobogan se spuštaju sankama."
+        ],
+        [
+            "el abrigo de piel",
+            "bunda",
+            "El abrigo de piel es muy cálido.",
+            "Bunda je veoma topla."
+        ],
+        [
+            "el gorro",
+            "kapa",
+            "Ponte un gorro.",
+            "Stavi kapu."
+        ],
+        [
+            "las manoplas",
+            "rukavice",
+            "La abuela tejió las manoplas.",
+            "Rukavice je isplela baka."
+        ],
+        [
+            "las botas de fieltro",
+            "valenki",
+            "Con botas de fieltro no se pasa frío.",
+            "U valenkama nije hladno."
+        ],
+        [
+            "la bufanda",
+            "šal",
+            "La bufanda cubre el cuello.",
+            "Šal pokriva vrat."
+        ],
+        [
+            "el abrigo",
+            "kaput",
+            "El abrigo es cálido.",
+            "Kaput je topao."
+        ],
+        [
+            "la chaqueta",
+            "jakna",
+            "Una chaqueta forrada de piel.",
+            "Jakna je postavljena krznom."
+        ],
+        [
+            "cálido",
+            "topao",
+            "Hace falta ropa cálida.",
+            "Potrebna je topla odeća."
+        ],
+        [
+            "la estufa",
+            "peć",
+            "La estufa zumba.",
+            "Peć huči."
+        ],
+        [
+            "la chimenea",
+            "kamin",
+            "Junto a la chimenea hace calor.",
+            "Kod kamina je toplo."
+        ],
+        [
+            "el té",
+            "čaj",
+            "El té caliente da calor.",
+            "Vruć čaj greje."
+        ],
+        [
+            "la mermelada",
+            "džem",
+            "Con el té se sirve mermelada.",
+            "Uz čaj se služi džem."
+        ],
+        [
+            "caliente",
+            "vruć",
+            "La sopa está caliente.",
+            "Supa je vruća."
+        ],
+        [
+            "helarse",
+            "smrzavati se",
+            "El río se hiela en noviembre.",
+            "Reka se smrzava u novembru."
+        ],
+        [
+            "derretirse",
+            "topiti se",
+            "La nieve se derrite en primavera.",
+            "Sneg se topi u proleće."
+        ],
+        [
+            "caer",
+            "padati",
+            "Cae una nieve suave.",
+            "Pada mek sneg."
+        ],
+        [
+            "esquiar",
+            "voziti se",
+            "Vamos a esquiar.",
+            "Skijamo."
+        ],
+        [
+            "hacer",
+            "praviti",
+            "Los niños hacen un muñeco de nieve.",
+            "Deca prave sneška."
+        ],
+        [
+            "calentarse",
+            "grejati se",
+            "Nos calentamos junto a la estufa.",
+            "Grejemo se kraj peći."
+        ],
+        [
+            "abrigarse",
+            "oblačiti se",
+            "En invierno hay que abrigarse.",
+            "Zimi se treba toplo oblačiti."
+        ],
+        [
+            "deslizarse",
+            "klizati",
+            "Los patines se deslizan fácilmente por el hielo.",
+            "Klizaljke lako klize po ledu."
+        ],
+        [
+            "resbaladizo",
+            "klizav",
+            "La carretera está resbaladiza.",
+            "Put je klizav."
+        ],
+        [
+            "blanco",
+            "beo",
+            "Todo alrededor es blanco.",
+            "Sve oko nas je belo."
+        ],
+        [
+            "gélido",
+            "mrazan",
+            "El día es gélido y soleado.",
+            "Dan je mrazan i sunčan."
+        ],
+        [
+            "esponjoso",
+            "paperjast",
+            "La nieve es esponjosa.",
+            "Sneg je paperjast."
+        ],
+        [
+            "punzante",
+            "bockav",
+            "Un viento punzante da en la cara.",
+            "Bockav vetar bije u lice."
+        ],
+        [
+            "invernal",
+            "zimski",
+            "El bosque invernal es muy hermoso.",
+            "Zimska šuma je veoma lepa."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día de invierno",
+        "title_sr": "Zimski dan",
+        "text": "Hoy{danas|hoy} es{je|ser} un{jedan|un} día{dan|día} de{—|de} invierno{zime|invierno}. Afuera{napolju|afuera} hay{ima|haber} mucha{mnogo|mucho} nieve{snega|nieve} y{i|y} la{—|el} helada{mraz|helada} es{je|ser} fuerte{jak|fuerte}. El{—|el} hielo{led|hielo} cubre{prekriva|cubrir} el{—|el} río{reku|río}, y{i|y} de{sa|de} los{—|el} tejados{krovova|tejado} cuelgan{vise|colgar} carámbanos{ledenice|carámbano}.\n\nMe{se|me} abrigo{oblačim|abrigarse}: me{mi|me} pongo{stavljam|poner} el{—|el} abrigo{kaput|abrigo}, el{—|el} gorro{kapu|gorro}, la{—|el} bufanda{šal|bufanda} y{i|y} las{—|el} manoplas{rukavice|manopla}. Con{sa|con} los{—|el} niños{decom|niño} hacemos{pravimo|hacer} un{jednog|un} muñeco{sneška|muñeco} de{—|de} nieve{—|nieve} y{i|y} nos{se|nos} deslizamos{spuštamo|deslizarse} en{na|en} trineo{sankama|trineo} por{niz|por} la{—|el} pendiente{padinu|pendiente}.\n\nDespués{posle|después} volvemos{vraćamo se|volver} a{u|a} casa{kuću|casa} y{i|y} nos{se|nos} calentamos{grejemo|calentarse} junto{pored|junto} a{—|a} la{—|el} estufa{peći|estufa}. Bebemos{pijemo|beber} té{čaj|té} caliente{vruć|caliente} con{sa|con} mermelada{džemom|mermelada}. ¡El{—|el} bosque{šuma|bosque} invernal{zimska|invernal} es{je|ser} muy{veoma|muy} hermoso{lepa|hermoso}!"
+    }
+}

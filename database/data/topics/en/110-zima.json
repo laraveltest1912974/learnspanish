@@ -1,0 +1,210 @@
+{
+    "name": "Winter",
+    "description": "Snow, ice, winter clothes and fun in the cold",
+    "words": [
+        [
+            "winter",
+            "Winter in Russia is long."
+        ],
+        [
+            "snow",
+            "Snow lies on the roofs."
+        ],
+        [
+            "snowflake",
+            "A snowflake melts on the palm."
+        ],
+        [
+            "snowdrift",
+            "There is a big snowdrift by the house."
+        ],
+        [
+            "frost",
+            "The frost is twenty degrees."
+        ],
+        [
+            "ice",
+            "The ice on the river is thick."
+        ],
+        [
+            "icicle",
+            "An icicle hangs from the roof."
+        ],
+        [
+            "blizzard",
+            "There was a blizzard at night."
+        ],
+        [
+            "snowstorm",
+            "The snowstorm howls outside the window."
+        ],
+        [
+            "cold",
+            "The cold chills you to the bone."
+        ],
+        [
+            "January",
+            "January is the coldest month."
+        ],
+        [
+            "February",
+            "There is still snow in February."
+        ],
+        [
+            "December",
+            "Winter begins in December."
+        ],
+        [
+            "fir tree",
+            "The fir tree stands in the corner of the room."
+        ],
+        [
+            "gift",
+            "There are gifts under the tree."
+        ],
+        [
+            "holidays",
+            "Schoolchildren have holidays in winter."
+        ],
+        [
+            "sledge",
+            "The children ride on sledges."
+        ],
+        [
+            "skis",
+            "The skis stand in the hallway."
+        ],
+        [
+            "skates",
+            "We go to the rink in skates."
+        ],
+        [
+            "rink",
+            "The rink is open until ten."
+        ],
+        [
+            "snowman",
+            "The children build a snowman."
+        ],
+        [
+            "snowball",
+            "The boy threw a snowball."
+        ],
+        [
+            "slope",
+            "People slide down the slope on sledges."
+        ],
+        [
+            "fur coat",
+            "The fur coat is very warm."
+        ],
+        [
+            "hat",
+            "Put on a hat."
+        ],
+        [
+            "mittens",
+            "Grandma knitted the mittens."
+        ],
+        [
+            "felt boots",
+            "You aren't cold in felt boots."
+        ],
+        [
+            "scarf",
+            "The scarf covers the neck."
+        ],
+        [
+            "coat",
+            "The coat is warm."
+        ],
+        [
+            "jacket",
+            "A fur-lined jacket."
+        ],
+        [
+            "warm",
+            "You need warm clothes."
+        ],
+        [
+            "stove",
+            "The stove hums."
+        ],
+        [
+            "fireplace",
+            "It is warm by the fireplace."
+        ],
+        [
+            "tea",
+            "Hot tea warms you up."
+        ],
+        [
+            "jam",
+            "Jam is served with tea."
+        ],
+        [
+            "hot",
+            "The soup is hot."
+        ],
+        [
+            "to freeze",
+            "The river freezes in November."
+        ],
+        [
+            "to melt",
+            "Snow melts in spring."
+        ],
+        [
+            "to fall",
+            "Soft snow is falling."
+        ],
+        [
+            "to ride",
+            "We go skiing."
+        ],
+        [
+            "to make",
+            "The children build a snowman."
+        ],
+        [
+            "to warm up",
+            "We warm ourselves by the stove."
+        ],
+        [
+            "to get dressed",
+            "In winter you must dress warmly."
+        ],
+        [
+            "to slide",
+            "Skates glide easily over ice."
+        ],
+        [
+            "slippery",
+            "The road is slippery."
+        ],
+        [
+            "white",
+            "Everything around is white."
+        ],
+        [
+            "frosty",
+            "The day is frosty and sunny."
+        ],
+        [
+            "fluffy",
+            "The snow is fluffy."
+        ],
+        [
+            "prickly",
+            "A prickly wind hits the face."
+        ],
+        [
+            "winter",
+            "The winter forest is very beautiful."
+        ]
+    ],
+    "story": {
+        "title": "A winter day",
+        "text": "Hoy{today} es{is} un{a} día{day} de{of} invierno{winter}. Afuera{outside} hay{there is} mucha{a lot of} nieve{snow} y{and} la{the} helada{frost} es{is} fuerte{strong}. El{the} hielo{ice} cubre{covers} el{the} río{river}, y{and} de{from} los{the} tejados{roofs} cuelgan{hang} carámbanos{icicles}.\n\nMe{myself} abrigo{I dress warmly}: me{me} pongo{I put on} el{the} abrigo{coat}, el{the} gorro{hat}, la{the} bufanda{scarf} y{and} las{the} manoplas{mittens}. Con{with} los{the} niños{children} hacemos{we make} un{a} muñeco{snowman} de{—} nieve{—} y{and} nos{ourselves} deslizamos{we slide} en{on} trineo{sledges} por{down} la{the} pendiente{slope}.\n\nDespués{then} volvemos{we go back} a{to} casa{the house} y{and} nos{ourselves} calentamos{we warm up} junto{by} a{—} la{the} estufa{stove}. Bebemos{we drink} té{tea} caliente{hot} con{with} mermelada{jam}. ¡El{the} bosque{forest} invernal{winter} es{is} muy{very} hermoso{beautiful}!"
+    }
+}

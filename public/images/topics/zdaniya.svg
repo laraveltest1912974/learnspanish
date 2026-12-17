@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="168" width="320" height="32" fill="#a8a29e"/>
+  <!-- skyscraper -->
+  <rect x="20" y="40" width="52" height="130" fill="#64748b"/>
+  <g fill="#bae6fd"><rect x="28" y="52" width="10" height="10"/><rect x="46" y="52" width="10" height="10"/><rect x="28" y="72" width="10" height="10"/><rect x="46" y="72" width="10" height="10"/><rect x="28" y="92" width="10" height="10"/><rect x="46" y="92" width="10" height="10"/><rect x="28" y="112" width="10" height="10"/><rect x="46" y="112" width="10" height="10"/></g>
+  <path d="M46 40 V22" stroke="#475569" stroke-width="3"/>
+  <!-- cathedral -->
+  <g transform="translate(150 168)">
+    <rect x="-46" y="-80" width="92" height="80" fill="#fff" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M-30 -80 q30 -60 60 0z" fill="#facc15" stroke="#a16207" stroke-width="3"/>
+    <path d="M0 -122 v-14 M-6 -130 h12" stroke="#a16207" stroke-width="3"/>
+    <rect x="-12" y="-44" width="24" height="44" rx="12" fill="#78350f"/>
+    <rect x="-38" y="-62" width="12" height="22" rx="6" fill="#7dd3fc"/><rect x="26" y="-62" width="12" height="22" rx="6" fill="#7dd3fc"/>
+    <path d="M-60 0 v-70 l14 -16 l14 16 v70z" fill="#fff" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M60 0 v-70 l-14 -16 l-14 16 v70z" fill="#fff" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M-60 -70 l14 -16 l14 16" fill="#ef4444"/><path d="M60 -70 l-14 -16 l-14 16" fill="#ef4444"/>
+  </g>
+  <!-- house with arch -->
+  <g transform="translate(250 168)">
+    <rect x="-28" y="-70" width="68" height="70" fill="#fdba74" stroke="#c2410c" stroke-width="3"/>
+    <path d="M-34 -70 l40 -30 l40 30z" fill="#b91c1c"/>
+    <path d="M-12 0 v-26 a14 14 0 0 1 28 0 v26z" fill="#78350f"/>
+    <rect x="-20" y="-58" width="14" height="16" fill="#bae6fd"/><rect x="14" y="-58" width="14" height="16" fill="#bae6fd"/>
+  </g>
+  <!-- fountain -->
+  <g transform="translate(228 170)" fill="#7dd3fc"><ellipse cx="0" cy="-2" rx="0" ry="0"/></g>
+</svg>

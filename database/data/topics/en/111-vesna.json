@@ -1,0 +1,210 @@
+{
+    "name": "Spring",
+    "description": "Melting snow, migrating birds and nature waking up",
+    "words": [
+        [
+            "spring",
+            "Spring came early."
+        ],
+        [
+            "March",
+            "Snow melts in March."
+        ],
+        [
+            "April",
+            "April is a warm month."
+        ],
+        [
+            "May",
+            "Lilac blooms in May."
+        ],
+        [
+            "warmth",
+            "Warmth is coming back."
+        ],
+        [
+            "sun",
+            "The sun shines brightly."
+        ],
+        [
+            "dripping",
+            "Dripping can be heard from the roofs."
+        ],
+        [
+            "stream",
+            "A stream runs through the yard."
+        ],
+        [
+            "puddle",
+            "There is a big puddle on the road."
+        ],
+        [
+            "ice",
+            "The ice on the river is melting."
+        ],
+        [
+            "to melt",
+            "Snow melts fast."
+        ],
+        [
+            "bud",
+            "Buds have swollen on the branch."
+        ],
+        [
+            "leaf",
+            "The first leaf appeared."
+        ],
+        [
+            "grass",
+            "The grass is already green."
+        ],
+        [
+            "snowdrop",
+            "The snowdrop is the first flower."
+        ],
+        [
+            "flower",
+            "The flower opened."
+        ],
+        [
+            "tulip",
+            "Tulips bloom in April."
+        ],
+        [
+            "swallow",
+            "The swallow returned from the south."
+        ],
+        [
+            "starling",
+            "A starling sings in the tree."
+        ],
+        [
+            "rook",
+            "Rooks build nests."
+        ],
+        [
+            "birdhouse",
+            "We hung a birdhouse."
+        ],
+        [
+            "nest",
+            "Eggs lie in the nest."
+        ],
+        [
+            "bird",
+            "A bird builds a nest."
+        ],
+        [
+            "singing",
+            "Birdsong can be heard in the morning."
+        ],
+        [
+            "wind",
+            "A warm wind blows from the south."
+        ],
+        [
+            "rain",
+            "Spring rain is warm."
+        ],
+        [
+            "thunderstorm",
+            "The first thunderstorm comes in May."
+        ],
+        [
+            "rainbow",
+            "A rainbow appeared after the rain."
+        ],
+        [
+            "light",
+            "There is more light."
+        ],
+        [
+            "day",
+            "The day is getting longer."
+        ],
+        [
+            "long",
+            "The days are long."
+        ],
+        [
+            "warm",
+            "The evening is warm."
+        ],
+        [
+            "fresh",
+            "The air is fresh."
+        ],
+        [
+            "green",
+            "The forest turns green."
+        ],
+        [
+            "wet",
+            "The ground is wet."
+        ],
+        [
+            "mud",
+            "There is mud outside."
+        ],
+        [
+            "vegetable garden",
+            "It is time to dig the vegetable garden."
+        ],
+        [
+            "to plant",
+            "We plant potatoes."
+        ],
+        [
+            "to dig",
+            "Dad digs the beds."
+        ],
+        [
+            "to clear",
+            "We clear away old leaves."
+        ],
+        [
+            "to wake up",
+            "Nature wakes up."
+        ],
+        [
+            "to come alive",
+            "The garden comes alive."
+        ],
+        [
+            "to bloom",
+            "Apple trees start to bloom."
+        ],
+        [
+            "to rejoice",
+            "Children rejoice in the warmth."
+        ],
+        [
+            "to walk",
+            "We walk in the park."
+        ],
+        [
+            "to take off",
+            "You can take off your jacket."
+        ],
+        [
+            "mood",
+            "The mood is spring-like."
+        ],
+        [
+            "hope",
+            "Spring gives hope."
+        ],
+        [
+            "holiday",
+            "The eighth of March is a holiday."
+        ],
+        [
+            "gift",
+            "Mom is given a gift."
+        ]
+    ],
+    "story": {
+        "title": "The arrival of spring",
+        "text": "Llegó{has come} la{the} primavera{spring}. Brilla{shines} el{the} sol{sun} y{and} la{the} nieve{snow} se{—} derrite{melts}. Se{—} oye{can be heard} el{the} goteo{dripping} de{from} los{the} tejados{roofs}, y{and} por{through} el{the} patio{yard} corre{runs} un{a} arroyo{stream}. En{on} la{the} carretera{road} hay{there are} charcos{puddles} y{and} barro{mud}.\n\nEn{on} las{the} ramas{branches} se{—} hinchan{swell} los{the} capullos{buds}. La{the} hierba{grass} ya{already} está{is} verde{green} y{and} aparecen{appear} las{the} primeras{first} flores{flowers}: campanillas{snowdrops} de{—} invierno{—} y{and} tulipanes{tulips}.\n\nVuelven{return} las{the} golondrinas{swallows} y{and} los{the} estorninos{starlings}. Los{the} pájaros{birds} construyen{build} nidos{nests}, y{and} su{their} canto{singing} se{—} oye{is heard} por{in} la{the} mañana{morning}. ¡La{the} naturaleza{nature} se{—} despierta{wakes up}! El{the} ánimo{mood} es{is} primaveral{spring-like}."
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Birthday",
+    "description": "The party, cake, gifts and greetings",
+    "words": [
+        [
+            "birthday boy",
+            "The birthday boy sits at the head of the table."
+        ],
+        [
+            "birthday girl",
+            "The birthday girl blows out the candles."
+        ],
+        [
+            "cake",
+            "The cake is decorated with candles."
+        ],
+        [
+            "candle",
+            "There are seven candles on the cake."
+        ],
+        [
+            "party",
+            "We are having a party at home."
+        ],
+        [
+            "gift",
+            "I was given a present."
+        ],
+        [
+            "guest",
+            "The guests came at six."
+        ],
+        [
+            "invitation",
+            "I wrote the invitations."
+        ],
+        [
+            "card",
+            "A card with flowers."
+        ],
+        [
+            "greeting",
+            "The greeting is read aloud."
+        ],
+        [
+            "wish",
+            "Best wishes to you!"
+        ],
+        [
+            "toast",
+            "Dad makes a toast."
+        ],
+        [
+            "balloon",
+            "There are many balloons in the room."
+        ],
+        [
+            "garland",
+            "A garland hangs on the wall."
+        ],
+        [
+            "confetti",
+            "Confetti flies up."
+        ],
+        [
+            "music",
+            "The music plays loudly."
+        ],
+        [
+            "dance",
+            "We dance a cheerful dance."
+        ],
+        [
+            "game",
+            "The children play a game."
+        ],
+        [
+            "contest",
+            "The contest is very funny."
+        ],
+        [
+            "photo",
+            "The photo will remain as a keepsake."
+        ],
+        [
+            "age",
+            "I am turning ten."
+        ],
+        [
+            "year",
+            "I turned one year old."
+        ],
+        [
+            "anniversary",
+            "Grandpa has an anniversary."
+        ],
+        [
+            "surprise",
+            "It was a surprise."
+        ],
+        [
+            "treats",
+            "There are enough treats for everyone."
+        ],
+        [
+            "table",
+            "The table is laid."
+        ],
+        [
+            "pie",
+            "Mom baked a pie."
+        ],
+        [
+            "sweets",
+            "The children eat sweets."
+        ],
+        [
+            "juice",
+            "Apple juice is tasty."
+        ],
+        [
+            "lemonade",
+            "The lemonade is cold."
+        ],
+        [
+            "ice cream",
+            "There is ice cream for dessert."
+        ],
+        [
+            "clown",
+            "The clown makes the children laugh."
+        ],
+        [
+            "entertainer",
+            "The entertainer runs the games."
+        ],
+        [
+            "magic trick",
+            "Everyone liked the magic trick."
+        ],
+        [
+            "song",
+            "We sing a song."
+        ],
+        [
+            "to clap",
+            "Everyone claps their hands."
+        ],
+        [
+            "to blow out",
+            "You must blow out all the candles."
+        ],
+        [
+            "to make (a wish)",
+            "Don't forget to make a wish."
+        ],
+        [
+            "wish",
+            "My wish will come true."
+        ],
+        [
+            "to congratulate",
+            "Everyone congratulates the birthday boy."
+        ],
+        [
+            "to give",
+            "Friends give gifts."
+        ],
+        [
+            "to invite",
+            "I invite my friends."
+        ],
+        [
+            "to celebrate",
+            "We celebrate at home."
+        ],
+        [
+            "to sing",
+            "We love singing."
+        ],
+        [
+            "to dance",
+            "The children dance around the tree."
+        ],
+        [
+            "to play",
+            "We play hide and seek."
+        ],
+        [
+            "to rejoice",
+            "I rejoice at the gifts."
+        ],
+        [
+            "to laugh",
+            "The guests laugh."
+        ],
+        [
+            "cheerful",
+            "We have a cheerful evening."
+        ],
+        [
+            "happy",
+            "I am very happy."
+        ]
+    ],
+    "story": {
+        "title": "My birthday",
+        "text": "¡Hoy{today} es{is} mi{my} cumpleaños{birthday}! Cumplo{I turn} diez{ten} años{years}. Mamá{Mum} preparó{prepared} una{a} tarta{cake} con{with} diez{ten} velitas{candles} y{and} un{a} pastel{pie}. En{in} la{the} habitación{room} hay{there are} globos{balloons} y{and} una{a} guirnalda{garland}.\n\nLos{the} invitados{guests} llegan{arrive} a{at} las{the} seis{six} y{and} me{me} traen{bring} regalos{presents}. Papá{Dad} hace{makes} un{a} brindis{toast}: «¡Que{may}  todos{all} tus{your} deseos{wishes} se{—} cumplan{come true}!» Soplo{I blow} las{the} velas{candles} y{and} pido{make} un{a} deseo{wish}.\n\nDespués{then} jugamos{we play}, cantamos{we sing} y{and} bailamos{we dance}. Un{a} payaso{clown} hace{does} un{a} truco{trick} de{—} magia{—} y{and} todos{everyone} aplauden{clap}. Comemos{we eat} la{the} tarta{cake} y{and} bebemos{we drink} zumo{juice}. ¡Estoy{I am} muy{very} feliz{happy}!"
+    }
+}

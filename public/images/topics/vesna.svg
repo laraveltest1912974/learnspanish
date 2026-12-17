@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#ecfccb"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="270" cy="38" r="22" fill="#fde047"/>
+  <path d="M0 150 q80 -30 160 -6 t160 -10 V200 H0z" fill="#86efac"/>
+  <path d="M0 150 q60 -10 120 8 q60 14 100 0 q50 -14 100 6 V200 H0z" fill="#4ade80"/>
+  <!-- melting snow patch -->
+  <path d="M20 176 q30 -14 64 -4 q18 6 10 14 q-34 8 -74 -2z" fill="#fff"/>
+  <!-- stream -->
+  <path d="M190 200 q-10 -20 14 -34 q28 -16 8 -34" stroke="#60a5fa" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- tree with buds -->
+  <rect x="118" y="86" width="10" height="70" fill="#78350f"/>
+  <path d="M123 100 q-30 -14 -40 -36 M123 94 q32 -12 46 -34 M123 120 q-24 -6 -34 -22" stroke="#78350f" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <g fill="#f9a8d4"><circle cx="82" cy="62" r="9"/><circle cx="168" cy="58" r="9"/><circle cx="90" cy="98" r="8"/><circle cx="106" cy="76" r="8"/><circle cx="142" cy="72" r="8"/></g>
+  <!-- flowers -->
+  <g stroke="#16a34a" stroke-width="3"><path d="M50 160 v-22 M70 164 v-26 M240 158 v-24 M264 162 v-28"/></g>
+  <g fill="#ef4444"><circle cx="50" cy="134" r="8"/><circle cx="240" cy="130" r="8"/></g>
+  <g fill="#facc15"><circle cx="70" cy="134" r="8"/><circle cx="264" cy="130" r="8"/></g>
+  <!-- bird -->
+  <g transform="translate(200 76)"><ellipse rx="12" ry="8" fill="#334155"/><circle cx="10" cy="-5" r="6" fill="#334155"/><path d="M16 -5 l8 2 l-8 2z" fill="#f59e0b"/><path d="M-10 0 l-12 6 l12 2z" fill="#1e293b"/></g>
+</svg>

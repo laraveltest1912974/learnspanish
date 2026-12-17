@@ -1,0 +1,313 @@
+{
+    "slug": "den-rozhdeniya",
+    "name_es": "El cumpleaños",
+    "name_sr": "Rođendan",
+    "description": "Slavlje, torta, pokloni i čestitke",
+    "words": [
+        [
+            "el cumpleañero",
+            "slavljenik",
+            "El cumpleañero se sienta a la cabecera de la mesa.",
+            "Slavljenik sedi na čelu stola."
+        ],
+        [
+            "la cumpleañera",
+            "slavljenica",
+            "La cumpleañera sopla las velas.",
+            "Slavljenica duva svećice."
+        ],
+        [
+            "la tarta",
+            "torta",
+            "La tarta está decorada con velas.",
+            "Torta je ukrašena svećicama."
+        ],
+        [
+            "la velita",
+            "svećica",
+            "En la tarta hay siete velitas.",
+            "Na torti je sedam svećica."
+        ],
+        [
+            "la fiesta",
+            "slavlje",
+            "Hacemos una fiesta en casa.",
+            "Kod nas je slavlje."
+        ],
+        [
+            "el regalo",
+            "poklon",
+            "Me hicieron un regalo.",
+            "Dobio sam poklon."
+        ],
+        [
+            "el invitado",
+            "gost",
+            "Los invitados llegaron a las seis.",
+            "Gosti su došli u šest."
+        ],
+        [
+            "la invitación",
+            "pozivnica",
+            "Escribí las invitaciones.",
+            "Napisao sam pozivnice."
+        ],
+        [
+            "la tarjeta",
+            "čestitka",
+            "Una tarjeta con flores.",
+            "Čestitka sa cvećem."
+        ],
+        [
+            "la felicitación",
+            "čestitanje",
+            "Se lee la felicitación en voz alta.",
+            "Čestitanje se čita naglas."
+        ],
+        [
+            "los buenos deseos",
+            "želja",
+            "¡Te deseamos lo mejor!",
+            "Najbolje želje tebi!"
+        ],
+        [
+            "el brindis",
+            "zdravica",
+            "Papá hace un brindis.",
+            "Tata izgovara zdravicu."
+        ],
+        [
+            "el globo",
+            "balon",
+            "En la habitación hay muchos globos.",
+            "U sobi je mnogo balona."
+        ],
+        [
+            "la guirnalda",
+            "girlanda",
+            "En la pared cuelga una guirnalda.",
+            "Girlanda visi na zidu."
+        ],
+        [
+            "el confeti",
+            "konfete",
+            "El confeti vuela por el aire.",
+            "Konfete lete uvis."
+        ],
+        [
+            "la música",
+            "muzika",
+            "La música suena fuerte.",
+            "Muzika svira glasno."
+        ],
+        [
+            "el baile",
+            "ples",
+            "Hacemos un baile alegre.",
+            "Plešemo veseo ples."
+        ],
+        [
+            "el juego",
+            "igra",
+            "Los niños hacen un juego.",
+            "Deca se igraju igre."
+        ],
+        [
+            "el concurso",
+            "takmičenje",
+            "El concurso es muy divertido.",
+            "Takmičenje je veoma smešno."
+        ],
+        [
+            "la foto",
+            "fotografija",
+            "La foto quedará de recuerdo.",
+            "Fotografija će ostati za uspomenu."
+        ],
+        [
+            "la edad",
+            "godine",
+            "Voy a cumplir diez años.",
+            "Punim deset godina."
+        ],
+        [
+            "el año",
+            "godina",
+            "Cumplí un año.",
+            "Napunio sam godinu dana."
+        ],
+        [
+            "el aniversario",
+            "jubilej",
+            "El abuelo celebra un aniversario.",
+            "Deda ima jubilej."
+        ],
+        [
+            "la sorpresa",
+            "iznenađenje",
+            "Fue una sorpresa.",
+            "To je bilo iznenađenje."
+        ],
+        [
+            "los manjares",
+            "poslastice",
+            "Hay manjares para todos.",
+            "Poslastica ima dovoljno za sve."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "La mesa está puesta.",
+            "Sto je postavljen."
+        ],
+        [
+            "el pastel",
+            "pita",
+            "Mamá hizo un pastel.",
+            "Mama je ispekla pitu."
+        ],
+        [
+            "los caramelos",
+            "bombone",
+            "Los niños comen caramelos.",
+            "Deca jedu bombone."
+        ],
+        [
+            "el zumo",
+            "sok",
+            "El zumo de manzana está rico.",
+            "Sok od jabuke je ukusan."
+        ],
+        [
+            "la limonada",
+            "limunada",
+            "La limonada está fría.",
+            "Limunada je hladna."
+        ],
+        [
+            "el helado",
+            "sladoled",
+            "De postre hay helado.",
+            "Za dezert je sladoled."
+        ],
+        [
+            "el payaso",
+            "klovn",
+            "El payaso hace reír a los niños.",
+            "Klovn nasmejava decu."
+        ],
+        [
+            "el animador",
+            "animator",
+            "El animador dirige los juegos.",
+            "Animator vodi igre."
+        ],
+        [
+            "el truco de magia",
+            "trik",
+            "A todos les gustó el truco de magia.",
+            "Trik se svima dopao."
+        ],
+        [
+            "la canción",
+            "pesma",
+            "Cantamos una canción.",
+            "Pevamo pesmu."
+        ],
+        [
+            "aplaudir",
+            "tapšati",
+            "Todos aplauden.",
+            "Svi tapšu rukama."
+        ],
+        [
+            "apagar",
+            "ugasiti",
+            "Hay que apagar todas las velas.",
+            "Treba ugasiti sve svećice."
+        ],
+        [
+            "pedir",
+            "zaželeti",
+            "No olvides pedir un deseo.",
+            "Ne zaboravi da zaželiš želju."
+        ],
+        [
+            "el deseo",
+            "želja",
+            "Mi deseo se cumplirá.",
+            "Moja želja će se ostvariti."
+        ],
+        [
+            "felicitar",
+            "čestitati",
+            "Todos felicitan al cumpleañero.",
+            "Svi čestitaju slavljeniku."
+        ],
+        [
+            "regalar",
+            "poklanjati",
+            "Los amigos regalan cosas.",
+            "Prijatelji poklanjaju poklone."
+        ],
+        [
+            "invitar",
+            "pozivati",
+            "Invito a mis amigos.",
+            "Pozivam prijatelje."
+        ],
+        [
+            "celebrar",
+            "slaviti",
+            "Celebramos en casa.",
+            "Slavimo kod kuće."
+        ],
+        [
+            "cantar",
+            "pevati",
+            "Nos encanta cantar.",
+            "Volimo da pevamo."
+        ],
+        [
+            "bailar",
+            "plesati",
+            "Los niños bailan alrededor del árbol.",
+            "Deca plešu oko jelke."
+        ],
+        [
+            "jugar",
+            "igrati se",
+            "Jugamos al escondite.",
+            "Igramo se žmurke."
+        ],
+        [
+            "alegrarse",
+            "radovati se",
+            "Me alegro de los regalos.",
+            "Radujem se poklonima."
+        ],
+        [
+            "reír",
+            "smejati se",
+            "Los invitados ríen.",
+            "Gosti se smeju."
+        ],
+        [
+            "alegre",
+            "veseo",
+            "Tenemos una tarde alegre.",
+            "Imamo veselo veče."
+        ],
+        [
+            "feliz",
+            "srećan",
+            "Estoy muy feliz.",
+            "Veoma sam srećan."
+        ]
+    ],
+    "story": {
+        "title_es": "Mi cumpleaños",
+        "title_sr": "Moj rođendan",
+        "text": "¡Hoy{danas|hoy} es{je|ser} mi{moj|mi} cumpleaños{rođendan|cumpleaños}! Cumplo{punim|cumplir} diez{deset|diez} años{godina|año}. Mamá{mama|mamá} preparó{pripremila je|preparar} una{jednu|un} tarta{tortu|tarta} con{sa|con} diez{deset|diez} velitas{svećica|velita} y{i|y} un{jedan|un} pastel{pitu|pastel}. En{u|en} la{—|el} habitación{sobi|habitación} hay{ima|haber} globos{balona|globo} y{i|y} una{jedna|un} guirnalda{girlanda|guirnalda}.\n\nLos{—|el} invitados{gosti|invitado} llegan{stižu|llegar} a{u|a} las{—|el} seis{šest|seis} y{i|y} me{mi|me} traen{donose|traer} regalos{poklone|regalo}. Papá{tata|papá} hace{drži|hacer} un{jednu|un} brindis{zdravicu|brindis}: «¡Que{da|que}  todos{svi|todo} tus{tvoji|tu} deseos{snovi|deseo} se{se|se} cumplan{ostvare|cumplir}!» Soplo{duvam|soplar} las{—|el} velas{svećice|vela} y{i|y} pido{poželim|pedir} un{jednu|un} deseo{želju|deseo}.\n\nDespués{posle|después} jugamos{igramo se|jugar}, cantamos{pevamo|cantar} y{i|y} bailamos{plešemo|bailar}. Un{jedan|un} payaso{klovn|payaso} hace{pravi|hacer} un{jedan|un} truco{trik|truco} de{—|de} magia{—|magia} y{i|y} todos{svi|todo} aplauden{aplaudiraju|aplaudir}. Comemos{jedemo|comer} la{—|el} tarta{tortu|tarta} y{i|y} bebemos{pijemo|beber} zumo{sok|zumo}. ¡Estoy{ja sam|estar} muy{veoma|muy} feliz{srećan|feliz}!"
+    }
+}
