@@ -1,0 +1,210 @@
+{
+    "name": "Colours and shapes",
+    "description": "Colours, shapes and sizes",
+    "words": [
+        [
+            "colour",
+            "What colour is your car?"
+        ],
+        [
+            "red",
+            "There is a red apple on the table."
+        ],
+        [
+            "dark blue",
+            "He has blue jeans."
+        ],
+        [
+            "light blue",
+            "The sky is light blue today."
+        ],
+        [
+            "green",
+            "The grass is green in spring."
+        ],
+        [
+            "yellow",
+            "The leaves are yellow in autumn."
+        ],
+        [
+            "orange",
+            "A carrot is orange."
+        ],
+        [
+            "purple, violet",
+            "She bought a purple scarf."
+        ],
+        [
+            "pink",
+            "My daughter loves pink."
+        ],
+        [
+            "brown",
+            "A bear has brown fur."
+        ],
+        [
+            "black",
+            "I drink black coffee."
+        ],
+        [
+            "white",
+            "In winter everything is white."
+        ],
+        [
+            "grey",
+            "The sky is grey today."
+        ],
+        [
+            "golden, gold",
+            "She has a gold ring."
+        ],
+        [
+            "silver",
+            "There are silver spoons on the table."
+        ],
+        [
+            "light (in colour)",
+            "I like light walls."
+        ],
+        [
+            "dark",
+            "The curtains in the room are too dark."
+        ],
+        [
+            "bright, vivid",
+            "Children love bright colours."
+        ],
+        [
+            "pale",
+            "You are very pale today."
+        ],
+        [
+            "multicoloured",
+            "There are multicoloured baubles on the tree."
+        ],
+        [
+            "shape",
+            "This vase has a beautiful shape."
+        ],
+        [
+            "circle",
+            "The children are standing in a circle."
+        ],
+        [
+            "square",
+            "Draw a square."
+        ],
+        [
+            "triangle",
+            "A triangle has three angles."
+        ],
+        [
+            "rectangle",
+            "A door has the shape of a rectangle."
+        ],
+        [
+            "oval",
+            "The mirror is oval."
+        ],
+        [
+            "line",
+            "Draw a straight line."
+        ],
+        [
+            "dot, point; full stop",
+            "Put a full stop at the end."
+        ],
+        [
+            "corner, angle",
+            "There is an armchair in the corner."
+        ],
+        [
+            "side",
+            "A square has four sides."
+        ],
+        [
+            "centre, middle",
+            "The table is in the middle of the room."
+        ],
+        [
+            "edge",
+            "Do not put the glass on the edge of the table."
+        ],
+        [
+            "ball, sphere",
+            "The Earth has the shape of a sphere."
+        ],
+        [
+            "cube",
+            "The little one is building a tower from cubes."
+        ],
+        [
+            "size",
+            "The boxes come in different sizes."
+        ],
+        [
+            "big, large",
+            "We have a big garden."
+        ],
+        [
+            "small, little",
+            "This is a very small flat."
+        ],
+        [
+            "long",
+            "She has long hair."
+        ],
+        [
+            "short",
+            "The days are short in winter."
+        ],
+        [
+            "wide",
+            "The river is very wide here."
+        ],
+        [
+            "narrow",
+            "This street is too narrow."
+        ],
+        [
+            "thick; fat",
+            "There is a thick book on the table."
+        ],
+        [
+            "thin",
+            "The ice is still thin."
+        ],
+        [
+            "round",
+            "We have a round table."
+        ],
+        [
+            "straight",
+            "The road is straight here."
+        ],
+        [
+            "crooked, curved",
+            "This line is crooked."
+        ],
+        [
+            "sharp",
+            "The pencil has a sharp point."
+        ],
+        [
+            "smooth",
+            "The stone has a smooth surface."
+        ],
+        [
+            "striped",
+            "A zebra has a striped coat."
+        ],
+        [
+            "checked",
+            "He wears a checked shirt."
+        ]
+    ],
+    "story": {
+        "title": "The drawing",
+        "text": "Dibujo{I draw} una{a} casa{house} con{with} un{a} cuadrado{square} y{and} un{a} triángulo{triangle}. La{the} casa{house} es{is} grande{big} y{and} la{the} puerta{door} es{is} un{a} rectángulo{rectangle}. Pinto{I paint} la{the} casa{house} de{—} color{colour} amarillo{yellow} y{and} el{the} techo{roof} de{—} rojo{red}.\n\nEl{the} sol{sun} es{is} un{a} círculo{circle} naranja{orange} y{and} el{the} cielo{sky} es{is} celeste{light blue}. La{the} hierba{grass} es{is} verde{green}. En{on} la{the} esquina{corner} del{of the} papel{paper} dibujo{I draw} un{a} árbol{tree} alto{tall} y{and} una{a} flor{flower} morada{purple}.\n\nMi{my} dibujo{drawing} tiene{has} muchos{many} colores{colours} vivos{bright}. Mamá{Mum} dice{says}: ¡qué{how} bonito{beautiful}! Es{it is} una{a} línea{line} recta{straight} y{and} una{a} forma{shape} muy{very} bonita{beautiful}."
+    }
+}

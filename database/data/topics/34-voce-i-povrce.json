@@ -1,0 +1,313 @@
+{
+    "slug": "voce-i-povrce",
+    "name_es": "Frutas y verduras",
+    "name_sr": "Voće i povrće",
+    "description": "Plodovi iz bašte i sa pijace",
+    "words": [
+        [
+            "la fruta",
+            "voće",
+            "En verano hay mucha fruta fresca.",
+            "Leti ima mnogo svežeg voća."
+        ],
+        [
+            "la verdura",
+            "povrće",
+            "La verdura es buena para la salud.",
+            "Povrće je dobro za zdravlje."
+        ],
+        [
+            "la manzana",
+            "jabuka",
+            "Me como una manzana todos los días.",
+            "Svaki dan jedem jabuku."
+        ],
+        [
+            "la pera",
+            "kruška",
+            "Esta pera es blanda y dulce.",
+            "Ova kruška je meka i slatka."
+        ],
+        [
+            "la ciruela",
+            "šljiva",
+            "La mermelada se hace con ciruelas.",
+            "Od šljiva se pravi džem."
+        ],
+        [
+            "la guinda",
+            "višnja",
+            "Este año las guindas están ácidas.",
+            "Višnja je ove godine kisela."
+        ],
+        [
+            "la cereza",
+            "trešnja",
+            "Las cerezas maduran en junio.",
+            "Trešnja sazreva u junu."
+        ],
+        [
+            "el melocotón",
+            "breskva",
+            "El melocotón es muy jugoso.",
+            "Breskva je veoma sočna."
+        ],
+        [
+            "el albaricoque",
+            "kajsija",
+            "La abuela seca albaricoques.",
+            "Baka suši kajsije."
+        ],
+        [
+            "las uvas",
+            "grožđe",
+            "El vino se hace con uvas.",
+            "Od grožđa se pravi vino."
+        ],
+        [
+            "la naranja",
+            "pomorandža",
+            "Bebo zumo de naranja.",
+            "Pijem sok od pomorandže."
+        ],
+        [
+            "la mandarina",
+            "mandarina",
+            "Las mandarinas se comen en Año Nuevo.",
+            "Za Novu godinu se jedu mandarine."
+        ],
+        [
+            "el limón",
+            "limun",
+            "Echa un poco de limón al té.",
+            "Stavi limun u čaj."
+        ],
+        [
+            "el plátano",
+            "banana",
+            "A los niños les encantan los plátanos.",
+            "Deca vole banane."
+        ],
+        [
+            "la piña",
+            "ananas",
+            "La piña crece en países cálidos.",
+            "Ananas raste u toplim zemljama."
+        ],
+        [
+            "la sandía",
+            "lubenica",
+            "La sandía está fría y dulce.",
+            "Lubenica je hladna i slatka."
+        ],
+        [
+            "el melón",
+            "dinja",
+            "Este melón huele bien.",
+            "Ova dinja lepo miriše."
+        ],
+        [
+            "la fresa",
+            "jagoda",
+            "Las fresas con nata son mi postre favorito.",
+            "Jagode sa šlagom su moj omiljeni desert."
+        ],
+        [
+            "la frambuesa",
+            "malina",
+            "El té de frambuesa ayuda con el resfriado.",
+            "Čaj sa malinom pomaže kod prehlade."
+        ],
+        [
+            "la mora",
+            "kupina",
+            "Encontramos moras en el bosque.",
+            "U šumi smo našli kupine."
+        ],
+        [
+            "el arándano",
+            "borovnica",
+            "Los arándanos te ponen la lengua azul.",
+            "Od borovnica je jezik plav."
+        ],
+        [
+            "la grosella",
+            "ribizla",
+            "En el jardín crecen grosellas negras.",
+            "U bašti raste crna ribizla."
+        ],
+        [
+            "la granada",
+            "nar",
+            "Una granada está llena de semillas rojas.",
+            "Nar je pun crvenih zrna."
+        ],
+        [
+            "el higo",
+            "smokva",
+            "Los higos frescos son muy dulces.",
+            "Sveža smokva je veoma slatka."
+        ],
+        [
+            "la nuez",
+            "orah",
+            "La ardilla roe una nuez.",
+            "Veverica gricka orah."
+        ],
+        [
+            "el tomate",
+            "paradajz",
+            "Una ensalada de tomate y pepino.",
+            "Salata od paradajza i krastavaca."
+        ],
+        [
+            "el pepino",
+            "krastavac",
+            "Los pepinos están crujientes.",
+            "Krastavci krckaju pod zubima."
+        ],
+        [
+            "el pimiento",
+            "paprika",
+            "El pimiento rojo es dulce.",
+            "Crvena paprika je slatka."
+        ],
+        [
+            "la berenjena",
+            "plavi patlidžan",
+            "Las berenjenas se fríen con ajo.",
+            "Patlidžan se prži sa belim lukom."
+        ],
+        [
+            "el calabacín",
+            "tikvica",
+            "Con calabacín se hacen tortitas.",
+            "Od tikvica se prave uštipci."
+        ],
+        [
+            "la calabaza",
+            "bundeva",
+            "Con calabaza se hace sopa.",
+            "Od bundeve se kuva supa."
+        ],
+        [
+            "la col",
+            "kupus",
+            "El chucrut se come en invierno.",
+            "Zimi se jede kiseli kupus."
+        ],
+        [
+            "la zanahoria",
+            "šargarepa",
+            "Ralla la zanahoria.",
+            "Izrendaj šargarepu."
+        ],
+        [
+            "la remolacha",
+            "cvekla",
+            "El borsch se hace con remolacha.",
+            "Boršč se kuva od cvekle."
+        ],
+        [
+            "las patatas",
+            "krompir",
+            "Las patatas son el segundo pan.",
+            "Krompir je drugi hleb."
+        ],
+        [
+            "la cebolla",
+            "luk",
+            "La cebolla hace llorar.",
+            "Od luka teku suze."
+        ],
+        [
+            "el ajo",
+            "beli luk",
+            "Añade ajo a la sopa.",
+            "Dodaj beli luk u supu."
+        ],
+        [
+            "los guisantes",
+            "grašak",
+            "A los niños les gustan los guisantes verdes.",
+            "Deca vole zeleni grašak."
+        ],
+        [
+            "las judías",
+            "pasulj",
+            "La sopa de judías es muy contundente.",
+            "Čorba od pasulja je veoma zasitna."
+        ],
+        [
+            "el maíz",
+            "kukuruz",
+            "En la playa se vende maíz cocido.",
+            "Na plaži se prodaje kuvani kukuruz."
+        ],
+        [
+            "la lechuga",
+            "zelena salata",
+            "Lava las hojas de lechuga.",
+            "Operi listove zelene salate."
+        ],
+        [
+            "las espinacas",
+            "spanać",
+            "Las espinacas son buenas para los niños.",
+            "Spanać je zdrav za decu."
+        ],
+        [
+            "el eneldo",
+            "mirođija",
+            "El eneldo se pone en la ensalada.",
+            "U salatu se stavlja mirođija."
+        ],
+        [
+            "el perejil",
+            "peršun",
+            "Espolvorea la sopa con perejil.",
+            "Pospi supu peršunom."
+        ],
+        [
+            "el rábano",
+            "rotkvica",
+            "Los primeros rábanos están en el mercado en primavera.",
+            "U proleće su na pijaci prve rotkvice."
+        ],
+        [
+            "la seta",
+            "pečurka",
+            "Las setas se fríen con cebolla.",
+            "Pečurke se prže sa lukom."
+        ],
+        [
+            "maduro",
+            "zreo",
+            "Elige una sandía madura.",
+            "Izaberi zrelu lubenicu."
+        ],
+        [
+            "dulce",
+            "sladak",
+            "Estas uvas son muy dulces.",
+            "Ovo grožđe je veoma slatko."
+        ],
+        [
+            "ácido",
+            "kiseo",
+            "El limón está demasiado ácido.",
+            "Limun je previše kiseo."
+        ],
+        [
+            "jugoso",
+            "sočan",
+            "¡Qué melocotón tan jugoso!",
+            "Kakva sočna breskva!"
+        ]
+    ],
+    "story": {
+        "title_es": "En el mercado",
+        "title_sr": "Na pijaci",
+        "text": "Hoy{danas|hoy} voy{idem|ir} al{na|a} mercado{pijacu|mercado} con{sa|con} mi{mojom|mi} abuela{bakom|abuela}. Hay{ima|haber} mucha{mnogo|mucho} fruta{voća|fruta} fresca{svežeg|fresco}: manzanas{jabuka|manzana}, peras{krušaka|pera}, ciruelas{šljiva|ciruela}, uvas{grožđa|uva} y{i|y} melocotones{breskvi|melocotón}. Todo{sve|todo} huele{miriše|oler} muy{veoma|muy} bien{lepo|bien}.\n\nCompramos{kupujemo|comprar} una{jednu|un} sandía{lubenicu|sandía} madura{zrelu|maduro} y{i|y} un{jedan|un} melón{dinju|melón}. También{takođe|también} compramos{kupujemo|comprar} verdura{povrće|verdura}: tomates{paradajz|tomate}, pepinos{krastavce|pepino}, zanahorias{šargarepe|zanahoria} y{i|y} cebollas{crni luk|cebolla}. La{—|el} abuela{baka|abuela} elige{bira|elegir} también{takođe|también} eneldo{mirođiju|eneldo} y{i|y} perejil{peršun|perejil}.\n\nEn{kod|en} casa{kuće|casa} hacemos{pravimo|hacer} una{jednu|un} ensalada{salatu|ensalada} con{sa|con} tomate{paradajzom|tomate}, pepino{krastavcem|pepino} y{i|y} limón{limunom|limón}. De{za|de} postre{dezert|postre} comemos{jedemo|comer} fresas{jagode|fresa} y{i|y} un{jedan|un} melocotón{breskva|melocotón} muy{veoma|muy} jugoso{sočna|jugoso}. ¡Qué{kako|qué} dulce{slatko|dulce}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Greetings and phrases",
+    "description": "Everyday expressions for conversation",
+    "words": [
+        [
+            "hello (polite)",
+            "Hello, doctor!"
+        ],
+        [
+            "hi",
+            "Hi, how are you?"
+        ],
+        [
+            "good morning",
+            "Good morning, children!"
+        ],
+        [
+            "good afternoon",
+            "Good afternoon, who are you here to see?"
+        ],
+        [
+            "good evening",
+            "Good evening, come in."
+        ],
+        [
+            "good night",
+            "Good night, mum."
+        ],
+        [
+            "goodbye",
+            "Goodbye, see you tomorrow!"
+        ],
+        [
+            "bye",
+            "Bye, I will call you."
+        ],
+        [
+            "see you",
+            "See you on Saturday!"
+        ],
+        [
+            "thank you",
+            "Thank you for your help."
+        ],
+        [
+            "please; you are welcome",
+            "The menu, please."
+        ],
+        [
+            "not at all, you are welcome",
+            "Thank you! — Not at all."
+        ],
+        [
+            "excuse me, sorry",
+            "Sorry, I am late."
+        ],
+        [
+            "forgive me, pardon",
+            "Excuse me, this is my seat."
+        ],
+        [
+            "never mind, no problem",
+            "No problem, it happens."
+        ],
+        [
+            "yes",
+            "Yes, I agree."
+        ],
+        [
+            "no",
+            "No, thank you."
+        ],
+        [
+            "of course",
+            "Of course, I will help."
+        ],
+        [
+            "maybe",
+            "Maybe tomorrow."
+        ],
+        [
+            "good, fine, all right",
+            "All right, I will come."
+        ],
+        [
+            "okay",
+            "Okay, let's go together."
+        ],
+        [
+            "how are you, how are things",
+            "How is your mum?"
+        ],
+        [
+            "fine, okay",
+            "How are you? — Fine."
+        ],
+        [
+            "my name is",
+            "My name is Nikola."
+        ],
+        [
+            "what is your name",
+            "Excuse me, what is your name?"
+        ],
+        [
+            "pleased to meet you",
+            "Very pleased to meet you."
+        ],
+        [
+            "where are you from",
+            "Where have you come from?"
+        ],
+        [
+            "I am from Serbia",
+            "I am from Serbia, from Belgrade."
+        ],
+        [
+            "I do not understand",
+            "Sorry, I do not understand."
+        ],
+        [
+            "repeat (please)",
+            "Please repeat that once more."
+        ],
+        [
+            "more slowly",
+            "Please speak more slowly."
+        ],
+        [
+            "in Russian",
+            "I speak a little Russian."
+        ],
+        [
+            "a little",
+            "I am a little tired."
+        ],
+        [
+            "help (me)",
+            "Help me, please."
+        ],
+        [
+            "how much is",
+            "How much is this ticket?"
+        ],
+        [
+            "where is",
+            "Where is the railway station?"
+        ],
+        [
+            "may, it is allowed",
+            "May I come in?"
+        ],
+        [
+            "must not, it is forbidden",
+            "You must not smoke here."
+        ],
+        [
+            "need to, have to",
+            "I need to go."
+        ],
+        [
+            "I want",
+            "I want some tea."
+        ],
+        [
+            "I know",
+            "I know this city."
+        ],
+        [
+            "I do not know",
+            "I do not know where he is."
+        ],
+        [
+            "congratulations",
+            "Happy birthday!"
+        ],
+        [
+            "good luck",
+            "Good luck in the exam!"
+        ],
+        [
+            "bless you (after a sneeze)",
+            "Achoo! — Bless you!"
+        ],
+        [
+            "welcome",
+            "Welcome to Moscow!"
+        ],
+        [
+            "with pleasure",
+            "I will come with pleasure."
+        ],
+        [
+            "I am sorry (regret)",
+            "I am sorry it turned out that way."
+        ],
+        [
+            "all the best",
+            "Goodbye, all the best!"
+        ],
+        [
+            "how do you say",
+            "How do you say this in Russian?"
+        ]
+    ],
+    "story": {
+        "title": "Getting acquainted",
+        "text": "Buenos{good} días{morning}. Me{my name is} llamo{call} Ana{Ana}. ¿Y{and} tú{you}? Mucho{much} gusto{pleasure}. Soy{I am} de{from} Serbia{Serbia}.\n\nHablo{I speak} un{a} poco{little} en{in} ruso{Russian}, pero{but} no{do not} entiendo{understand} todo{everything}. Habla{speak} más{more} despacio{slowly}, por{please} favor{—}.\n\nPor{of} supuesto{course}. Gracias{thank you}. De{—} nada{not at all}. Hasta{until} luego{later}, ¡buena{good} suerte{luck}!"
+    }
+}

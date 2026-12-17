@@ -1,0 +1,210 @@
+{
+    "name": "Human body",
+    "description": "Parts of the body and appearance",
+    "words": [
+        [
+            "body",
+            "Sport strengthens the body."
+        ],
+        [
+            "head",
+            "He shook his head."
+        ],
+        [
+            "face",
+            "She has a kind face."
+        ],
+        [
+            "forehead",
+            "He has a high forehead."
+        ],
+        [
+            "eye",
+            "The child has blue eyes."
+        ],
+        [
+            "eyebrow",
+            "She raised her eyebrows."
+        ],
+        [
+            "eyelashes",
+            "She has long eyelashes."
+        ],
+        [
+            "nose",
+            "My nose is frozen."
+        ],
+        [
+            "mouth",
+            "Open your mouth, please."
+        ],
+        [
+            "lip",
+            "He bit his lip."
+        ],
+        [
+            "tooth",
+            "The baby's first tooth is coming through."
+        ],
+        [
+            "tongue",
+            "Show the doctor your tongue."
+        ],
+        [
+            "ear",
+            "He whispers in my ear."
+        ],
+        [
+            "cheek",
+            "The girl has red cheeks."
+        ],
+        [
+            "chin",
+            "He has a scar on his chin."
+        ],
+        [
+            "neck",
+            "My neck hurts."
+        ],
+        [
+            "shoulder",
+            "He put his hand on my shoulder."
+        ],
+        [
+            "arm, hand",
+            "Wash your hands before eating."
+        ],
+        [
+            "elbow",
+            "I hit my elbow on the table."
+        ],
+        [
+            "palm",
+            "The coin lies in the palm."
+        ],
+        [
+            "finger",
+            "There are five fingers on a hand."
+        ],
+        [
+            "nail",
+            "Do not bite your nails."
+        ],
+        [
+            "chest",
+            "He held the child to his chest."
+        ],
+        [
+            "back",
+            "Keep your back straight."
+        ],
+        [
+            "belly, stomach",
+            "The cat is lying on its belly."
+        ],
+        [
+            "waist",
+            "She has a slim waist."
+        ],
+        [
+            "thigh, hip",
+            "My thighs ache after running."
+        ],
+        [
+            "leg, foot",
+            "He is standing on one leg."
+        ],
+        [
+            "knee",
+            "The boy grazed his knee."
+        ],
+        [
+            "foot (sole)",
+            "He has big feet."
+        ],
+        [
+            "heel",
+            "The new shoes rubbed my heel."
+        ],
+        [
+            "skin",
+            "Skin darkens in the sun."
+        ],
+        [
+            "bone",
+            "He broke a bone in his arm."
+        ],
+        [
+            "muscle",
+            "The heart is a muscle too."
+        ],
+        [
+            "blood",
+            "Blood flows through the veins."
+        ],
+        [
+            "heart",
+            "The heart beats steadily."
+        ],
+        [
+            "lungs",
+            "Smoking harms the lungs."
+        ],
+        [
+            "stomach",
+            "My stomach hurts."
+        ],
+        [
+            "brain",
+            "The brain needs rest."
+        ],
+        [
+            "hair",
+            "He has curly hair."
+        ],
+        [
+            "height",
+            "How tall are you?"
+        ],
+        [
+            "weight",
+            "The doctor measured my weight."
+        ],
+        [
+            "tall, high",
+            "My brother is very tall."
+        ],
+        [
+            "short, low",
+            "She is short."
+        ],
+        [
+            "thin",
+            "After the illness he became thin."
+        ],
+        [
+            "plump",
+            "Grandpa is a little plump."
+        ],
+        [
+            "strong",
+            "He has strong arms."
+        ],
+        [
+            "weak",
+            "I am still weak after the flu."
+        ],
+        [
+            "to breathe",
+            "Breathe more deeply."
+        ],
+        [
+            "to move",
+            "You need to move more."
+        ]
+    ],
+    "story": {
+        "title": "Grandpa's portrait",
+        "text": "Mi{my} abuelo{grandfather} es{is} un{a} hombre{man} alto{tall} y{and} fuerte{strong}. Tiene{he has} el{the} pelo{hair} blanco{white}, la{the} frente{forehead} alta{high} y{and} los{the} ojos{eyes} azules{blue}. Su{his} cara{face} es{is} amable{kind}.\n\nTiene{he has} un{a} bigote{moustache} y{and} las{the} cejas{eyebrows} gruesas{thick}. Sus{his} manos{hands} son{are} grandes{big}, con{with} dedos{fingers} largos{long} y{and} uñas{nails} fuertes{strong}. Camina{he walks} con{with} la{the} espalda{back} recta{straight}.\n\nYo{I} dibujo{I draw} su{his} retrato{portrait}: la{the} cabeza{head}, el{the} cuello{neck}, los{the} hombros{shoulders} y{and} los{the} brazos{arms}. ¡Mi{my} abuelo{grandfather} es{is} un{a} hombre{man} muy{very} guapo{handsome}!"
+    }
+}

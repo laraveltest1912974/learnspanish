@@ -1,0 +1,313 @@
+{
+    "slug": "pozdravi-i-fraze",
+    "name_es": "Saludos y frases",
+    "name_sr": "Pozdravi i fraze",
+    "description": "Svakodnevni izrazi za razgovor",
+    "words": [
+        [
+            "hola",
+            "dobar dan, zdravo (učtivo)",
+            "¡Hola, doctor!",
+            "Dobar dan, doktore!"
+        ],
+        [
+            "¡buenas!",
+            "ćao, zdravo",
+            "¡Buenas! ¿Qué tal?",
+            "Ćao, kako si?"
+        ],
+        [
+            "buenos días",
+            "dobro jutro",
+            "¡Buenos días, niños!",
+            "Dobro jutro, deco!"
+        ],
+        [
+            "buenas tardes",
+            "dobar dan",
+            "Buenas tardes, ¿a quién busca?",
+            "Dobar dan, kod koga ste došli?"
+        ],
+        [
+            "buenas noches",
+            "dobro veče",
+            "Buenas noches, pase.",
+            "Dobro veče, izvolite uđite."
+        ],
+        [
+            "dulces sueños",
+            "laku noć",
+            "Dulces sueños, mamá.",
+            "Laku noć, mama."
+        ],
+        [
+            "adiós",
+            "doviđenja",
+            "¡Adiós, hasta mañana!",
+            "Doviđenja, vidimo se sutra!"
+        ],
+        [
+            "chao",
+            "ćao (pri odlasku)",
+            "Chao, te llamo.",
+            "Ćao, zvaću te."
+        ],
+        [
+            "hasta luego",
+            "vidimo se",
+            "¡Hasta el sábado!",
+            "Vidimo se u subotu!"
+        ],
+        [
+            "gracias",
+            "hvala",
+            "Gracias por tu ayuda.",
+            "Hvala na pomoći."
+        ],
+        [
+            "por favor",
+            "molim; izvolite",
+            "El menú, por favor.",
+            "Dajte mi jelovnik, molim vas."
+        ],
+        [
+            "de nada",
+            "nema na čemu",
+            "—¡Gracias! —De nada.",
+            "Hvala! — Nema na čemu."
+        ],
+        [
+            "perdone",
+            "izvinite",
+            "Perdone, llego tarde.",
+            "Izvinite, zakasnio sam."
+        ],
+        [
+            "disculpe",
+            "oprostite",
+            "Disculpe, este es mi asiento.",
+            "Oprostite, ovo je moje mesto."
+        ],
+        [
+            "no pasa nada",
+            "ništa strašno",
+            "No pasa nada, es normal.",
+            "Ništa strašno, dešava se."
+        ],
+        [
+            "sí",
+            "da",
+            "Sí, estoy de acuerdo.",
+            "Da, slažem se."
+        ],
+        [
+            "no",
+            "ne",
+            "No, gracias.",
+            "Ne, hvala."
+        ],
+        [
+            "por supuesto",
+            "naravno",
+            "Por supuesto, te ayudaré.",
+            "Naravno, pomoći ću."
+        ],
+        [
+            "quizás",
+            "možda",
+            "Quizás mañana.",
+            "Možda sutra."
+        ],
+        [
+            "bien",
+            "dobro, u redu",
+            "Bien, iré.",
+            "Dobro, doći ću."
+        ],
+        [
+            "vale",
+            "važi",
+            "Vale, vamos juntos.",
+            "Važi, idemo zajedno."
+        ],
+        [
+            "¿cómo estás?",
+            "kako si, kako ste",
+            "¿Cómo está tu madre?",
+            "Kako je tvoja mama?"
+        ],
+        [
+            "muy bien",
+            "dobro, onako",
+            "—¿Qué tal? —Muy bien.",
+            "Kako si? — Dobro."
+        ],
+        [
+            "me llamo",
+            "zovem se",
+            "Me llamo Nikola.",
+            "Zovem se Nikola."
+        ],
+        [
+            "¿cómo se llama?",
+            "kako se zovete",
+            "Perdone, ¿cómo se llama?",
+            "Oprostite, kako se zovete?"
+        ],
+        [
+            "mucho gusto",
+            "drago mi je",
+            "Mucho gusto en conocerle.",
+            "Drago mi je što smo se upoznali."
+        ],
+        [
+            "¿de dónde es?",
+            "odakle ste",
+            "¿De dónde viene usted?",
+            "Odakle ste došli?"
+        ],
+        [
+            "soy de Serbia",
+            "ja sam iz Srbije",
+            "Soy de Serbia, de Belgrado.",
+            "Ja sam iz Srbije, iz Beograda."
+        ],
+        [
+            "no entiendo",
+            "ne razumem",
+            "Perdone, no entiendo.",
+            "Izvinite, ne razumem."
+        ],
+        [
+            "repita",
+            "ponovite",
+            "Repita eso una vez más, por favor.",
+            "Ponovite još jednom, molim vas."
+        ],
+        [
+            "más despacio",
+            "sporije",
+            "Hable más despacio, por favor.",
+            "Govorite sporije, molim vas."
+        ],
+        [
+            "en ruso",
+            "na ruskom, ruski",
+            "Hablo un poco de ruso.",
+            "Pomalo govorim ruski."
+        ],
+        [
+            "un poco",
+            "malo, pomalo",
+            "Estoy un poco cansado.",
+            "Malo sam umoran."
+        ],
+        [
+            "ayúdeme",
+            "pomozite",
+            "Ayúdeme, por favor.",
+            "Pomozite mi, molim vas."
+        ],
+        [
+            "¿cuánto cuesta?",
+            "koliko košta",
+            "¿Cuánto cuesta este billete?",
+            "Koliko košta ova karta?"
+        ],
+        [
+            "¿dónde está?",
+            "gde se nalazi",
+            "¿Dónde está la estación?",
+            "Gde se nalazi železnička stanica?"
+        ],
+        [
+            "¿se puede?",
+            "može, sme se",
+            "¿Se puede entrar?",
+            "Mogu li da uđem?"
+        ],
+        [
+            "no se puede",
+            "ne sme se",
+            "Aquí no se puede fumar.",
+            "Ovde se ne sme pušiti."
+        ],
+        [
+            "hay que",
+            "treba",
+            "Hay que irse.",
+            "Treba da idem."
+        ],
+        [
+            "quiero",
+            "hoću, želim",
+            "Quiero un té.",
+            "Hoću čaj."
+        ],
+        [
+            "sé",
+            "znam",
+            "Conozco esta ciudad.",
+            "Znam ovaj grad."
+        ],
+        [
+            "no sé",
+            "ne znam",
+            "No sé dónde está.",
+            "Ne znam gde je on."
+        ],
+        [
+            "felicidades",
+            "čestitam",
+            "¡Felicidades por tu cumpleaños!",
+            "Čestitam rođendan!"
+        ],
+        [
+            "buena suerte",
+            "srećno",
+            "¡Buena suerte en el examen!",
+            "Srećno na ispitu!"
+        ],
+        [
+            "salud",
+            "nazdravlje (kad neko kine)",
+            "¡Achís! —¡Salud!",
+            "Apćiha! — Nazdravlje!"
+        ],
+        [
+            "bienvenido",
+            "dobro došli",
+            "¡Bienvenido a Moscú!",
+            "Dobro došli u Moskvu!"
+        ],
+        [
+            "con mucho gusto",
+            "sa zadovoljstvom",
+            "Iré con mucho gusto.",
+            "Doći ću sa zadovoljstvom."
+        ],
+        [
+            "lo siento",
+            "žao mi je",
+            "Lo siento, ha salido así.",
+            "Žao mi je što je tako ispalo."
+        ],
+        [
+            "todo lo mejor",
+            "sve najbolje",
+            "Adiós, ¡todo lo mejor!",
+            "Doviđenja, sve najbolje!"
+        ],
+        [
+            "¿cómo se dice?",
+            "kako se kaže",
+            "¿Cómo se dice esto en ruso?",
+            "Kako se ovo kaže na ruskom?"
+        ]
+    ],
+    "story": {
+        "title_es": "Conociéndonos",
+        "title_sr": "Upoznavanje",
+        "text": "Buenos{dobro|buenos días} días{jutro|buenos días}. Me{ja se|me llamo} llamo{zovem|me llamo} Ana{Ana|Ana}. ¿Y{a|y} tú{ti|tú}? Mucho{mnogo|mucho gusto} gusto{zadovoljstvo|mucho gusto}. Soy{ja sam|soy de Serbia} de{iz|soy de Serbia} Serbia{Srbije|soy de Serbia}.\n\nHablo{govorim|hablar} un{malo|un poco} poco{malo|un poco} en{na|en ruso} ruso{ruskom|en ruso}, pero{ali|pero} no{ne|no entiendo} entiendo{razumem|no entiendo} todo{sve|todo}. Habla{govori|hablar} más{sporije|más despacio} despacio{—|más despacio}, por{molim|por favor} favor{—|por favor}.\n\nPor{naravno|por supuesto} supuesto{—|por supuesto}. Gracias{hvala|gracias}. De{—|de nada} nada{nema na čemu|de nada}. Hasta{do|hasta luego} luego{viđenja|hasta luego}, ¡buena{srećno|buena suerte} suerte{—|buena suerte}!"
+    }
+}

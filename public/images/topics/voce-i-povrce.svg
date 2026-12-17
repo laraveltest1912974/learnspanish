@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#fef9c3"/>
+  <rect y="150" width="320" height="50" fill="#d6a56a"/>
+  <rect y="150" width="320" height="6" fill="#92400e"/>
+  <!-- watermelon slice -->
+  <path d="M20 150 a62 62 0 0 1 124 0z" fill="#16a34a"/>
+  <path d="M30 150 a52 52 0 0 1 104 0z" fill="#ef4444"/>
+  <g fill="#1c1917"><ellipse cx="62" cy="128" rx="3" ry="5"/><ellipse cx="82" cy="116" rx="3" ry="5"/><ellipse cx="102" cy="128" rx="3" ry="5"/><ellipse cx="82" cy="138" rx="3" ry="5"/></g>
+  <!-- apple -->
+  <circle cx="176" cy="118" r="32" fill="#dc2626"/>
+  <path d="M176 88 q2 -16 14 -20" fill="none" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="196" cy="70" rx="12" ry="6" fill="#16a34a" transform="rotate(-20 196 70)"/>
+  <ellipse cx="164" cy="106" rx="6" ry="10" fill="#fff" opacity=".35"/>
+  <!-- carrot -->
+  <polygon points="232,86 262,82 252,152" fill="#f97316" transform="rotate(18 247 117)"/>
+  <g fill="#16a34a" transform="rotate(18 247 117)">
+    <path d="M240 84 q-10 -26 2 -34 q6 14 2 34z"/><path d="M248 84 q2 -30 16 -32 q0 16 -10 32z"/>
+  </g>
+  <!-- grapes -->
+  <g fill="#7c3aed">
+    <circle cx="278" cy="96" r="10"/><circle cx="296" cy="96" r="10"/><circle cx="287" cy="112" r="10"/><circle cx="270" cy="112" r="10"/><circle cx="304" cy="112" r="10"/><circle cx="279" cy="128" r="10"/><circle cx="296" cy="128" r="10"/><circle cx="288" cy="144" r="10"/>
+  </g>
+  <path d="M288 86 v-14" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
+  <!-- tomato & cucumber on table -->
+  <circle cx="60" cy="174" r="16" fill="#ef4444"/>
+  <path d="M52 160 l8 6 l8 -6 l-2 8 h-12z" fill="#16a34a"/>
+  <rect x="100" y="164" width="76" height="20" rx="10" fill="#22c55e"/>
+  <g fill="#15803d"><circle cx="118" cy="174" r="2"/><circle cx="138" cy="170" r="2"/><circle cx="158" cy="176" r="2"/></g>
+  <circle cx="218" cy="176" r="14" fill="#fde047"/>
+</svg>

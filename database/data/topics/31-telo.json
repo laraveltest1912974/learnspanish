@@ -1,0 +1,313 @@
+{
+    "slug": "telo",
+    "name_es": "El cuerpo humano",
+    "name_sr": "Ljudsko telo",
+    "description": "Delovi tela i izgled",
+    "words": [
+        [
+            "el cuerpo",
+            "telo",
+            "El deporte fortalece el cuerpo.",
+            "Sport jača telo."
+        ],
+        [
+            "la cabeza",
+            "glava",
+            "Negó con la cabeza.",
+            "Odmahnuo je glavom."
+        ],
+        [
+            "la cara",
+            "lice",
+            "Tiene una cara amable.",
+            "Ona ima dobroćudno lice."
+        ],
+        [
+            "la frente",
+            "čelo",
+            "Tiene la frente alta.",
+            "On ima visoko čelo."
+        ],
+        [
+            "el ojo",
+            "oko",
+            "El niño tiene los ojos azules.",
+            "Dete ima plave oči."
+        ],
+        [
+            "la ceja",
+            "obrva",
+            "Levantó las cejas.",
+            "Podigla je obrve."
+        ],
+        [
+            "las pestañas",
+            "trepavice",
+            "Tiene las pestañas largas.",
+            "Ona ima duge trepavice."
+        ],
+        [
+            "la nariz",
+            "nos",
+            "Tengo la nariz helada.",
+            "Smrzao mi se nos."
+        ],
+        [
+            "la boca",
+            "usta",
+            "Abre la boca, por favor.",
+            "Otvori usta, molim te."
+        ],
+        [
+            "el labio",
+            "usna",
+            "Se mordió el labio.",
+            "Ugrizao se za usnu."
+        ],
+        [
+            "el diente",
+            "zub",
+            "Al bebé le sale el primer diente.",
+            "Mališanu raste prvi zub."
+        ],
+        [
+            "la lengua",
+            "jezik",
+            "Enséñale la lengua al médico.",
+            "Pokaži lekaru jezik."
+        ],
+        [
+            "la oreja",
+            "uvo",
+            "Me susurra al oído.",
+            "Šapuće mi na uvo."
+        ],
+        [
+            "la mejilla",
+            "obraz",
+            "La niña tiene las mejillas rojas.",
+            "Devojčica ima crvene obraze."
+        ],
+        [
+            "la barbilla",
+            "brada (deo lica)",
+            "Tiene una cicatriz en la barbilla.",
+            "On ima ožiljak na bradi."
+        ],
+        [
+            "el cuello",
+            "vrat",
+            "Me duele el cuello.",
+            "Boli me vrat."
+        ],
+        [
+            "el hombro",
+            "rame",
+            "Me puso la mano en el hombro.",
+            "Stavio mi je ruku na rame."
+        ],
+        [
+            "el brazo",
+            "ruka",
+            "Lávate las manos antes de comer.",
+            "Operi ruke pre jela."
+        ],
+        [
+            "el codo",
+            "lakat",
+            "Me di un golpe en el codo contra la mesa.",
+            "Udario sam lakat o sto."
+        ],
+        [
+            "la palma",
+            "dlan",
+            "La moneda está en la palma de la mano.",
+            "Novčić je na dlanu."
+        ],
+        [
+            "el dedo",
+            "prst",
+            "En una mano hay cinco dedos.",
+            "Na ruci je pet prstiju."
+        ],
+        [
+            "la uña",
+            "nokat",
+            "No te muerdas las uñas.",
+            "Ne grizi nokte."
+        ],
+        [
+            "el pecho",
+            "grudi",
+            "Se apretó al niño contra el pecho.",
+            "Privio je dete na grudi."
+        ],
+        [
+            "la espalda",
+            "leđa",
+            "Mantén la espalda recta.",
+            "Drži leđa pravo."
+        ],
+        [
+            "la barriga",
+            "stomak",
+            "El gato está tumbado boca abajo.",
+            "Mačka leži na stomaku."
+        ],
+        [
+            "la cintura",
+            "struk",
+            "Ella tiene la cintura fina.",
+            "Ona ima tanak struk."
+        ],
+        [
+            "el muslo",
+            "butina, kuk",
+            "Me duelen los muslos después de correr.",
+            "Posle trčanja bole butine."
+        ],
+        [
+            "la pierna",
+            "noga",
+            "Está de pie sobre una pierna.",
+            "On stoji na jednoj nozi."
+        ],
+        [
+            "la rodilla",
+            "koleno",
+            "El niño se raspó la rodilla.",
+            "Dečak je razbio koleno."
+        ],
+        [
+            "el pie",
+            "stopalo",
+            "Tiene los pies grandes.",
+            "On ima veliko stopalo."
+        ],
+        [
+            "el talón",
+            "peta",
+            "Los zapatos nuevos me rozan el talón.",
+            "Nove cipele su nažuljale petu."
+        ],
+        [
+            "la piel",
+            "koža",
+            "La piel se oscurece con el sol.",
+            "Na suncu koža tamni."
+        ],
+        [
+            "el hueso",
+            "kost",
+            "Se rompió un hueso del brazo.",
+            "Slomio je kost ruke."
+        ],
+        [
+            "el músculo",
+            "mišić",
+            "El corazón también es un músculo.",
+            "I srce je mišić."
+        ],
+        [
+            "la sangre",
+            "krv",
+            "La sangre corre por las venas.",
+            "Krv teče venama."
+        ],
+        [
+            "el corazón",
+            "srce",
+            "El corazón late con regularidad.",
+            "Srce kuca ravnomerno."
+        ],
+        [
+            "los pulmones",
+            "pluća",
+            "Fumar daña los pulmones.",
+            "Pušenje šteti plućima."
+        ],
+        [
+            "el estómago",
+            "želudac",
+            "Me duele el estómago.",
+            "Boli me želudac."
+        ],
+        [
+            "el cerebro",
+            "mozak",
+            "El cerebro necesita descanso.",
+            "Mozgu je potreban odmor."
+        ],
+        [
+            "el pelo",
+            "kosa",
+            "Tiene el pelo rizado.",
+            "On ima kovrdžavu kosu."
+        ],
+        [
+            "la estatura",
+            "visina",
+            "¿Cuánto mides?",
+            "Kolika ti je visina?"
+        ],
+        [
+            "el peso",
+            "težina",
+            "El médico me midió el peso.",
+            "Lekar mi je izmerio težinu."
+        ],
+        [
+            "alto",
+            "visok",
+            "Mi hermano es muy alto.",
+            "Moj brat je veoma visok."
+        ],
+        [
+            "bajo",
+            "nizak",
+            "Ella es baja.",
+            "Ona je niskog rasta."
+        ],
+        [
+            "delgado",
+            "mršav",
+            "Después de la enfermedad se quedó delgado.",
+            "Posle bolesti je postao mršav."
+        ],
+        [
+            "rellenito",
+            "punačak",
+            "El abuelo está un poco rellenito.",
+            "Deda je malo punačak."
+        ],
+        [
+            "fuerte",
+            "jak",
+            "Tiene los brazos fuertes.",
+            "On ima jake ruke."
+        ],
+        [
+            "débil",
+            "slab",
+            "Todavía estoy débil después de la gripe.",
+            "Posle gripa sam još slab."
+        ],
+        [
+            "respirar",
+            "disati",
+            "Respira más hondo.",
+            "Dišite dublje."
+        ],
+        [
+            "moverse",
+            "kretati se",
+            "Hay que moverse más.",
+            "Treba se više kretati."
+        ]
+    ],
+    "story": {
+        "title_es": "El retrato del abuelo",
+        "title_sr": "Dedin portret",
+        "text": "Mi{moj|mi} abuelo{deda|abuelo} es{je|ser} un{jedan|un} hombre{čovek|hombre} alto{visok|alto} y{i|y} fuerte{jak|fuerte}. Tiene{ima|tener} el{—|el} pelo{kosu|pelo} blanco{belu|blanco}, la{—|el} frente{čelo|frente} alta{visoko|alto} y{i|y} los{—|el} ojos{oči|ojo} azules{plave|azul}. Su{njegova|su} cara{lice|cara} es{je|ser} amable{ljubazno|amable}.\n\nTiene{ima|tener} un{jedan|un} bigote{brkove|bigote} y{i|y} las{—|el} cejas{obrve|ceja} gruesas{guste|grueso}. Sus{njegove|su} manos{ruke|mano} son{su|ser} grandes{velike|grande}, con{sa|con} dedos{prstima|dedo} largos{dugim|largo} y{i|y} uñas{noktima|uña} fuertes{jakim|fuerte}. Camina{hoda|caminar} con{sa|con} la{—|el} espalda{leđima|espalda} recta{pravim|recto}.\n\nYo{ja|yo} dibujo{crtam|dibujar} su{njegov|su} retrato{portret|retrato}: la{—|el} cabeza{glavu|cabeza}, el{—|el} cuello{vrat|cuello}, los{—|el} hombros{ramena|hombro} y{i|y} los{—|el} brazos{ruke|brazo}. ¡Mi{moj|mi} abuelo{deda|abuelo} es{je|ser} un{jedan|un} hombre{čovek|hombre} muy{veoma|muy} guapo{lep|guapo}!"
+    }
+}

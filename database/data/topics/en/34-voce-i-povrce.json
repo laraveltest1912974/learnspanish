@@ -1,0 +1,210 @@
+{
+    "name": "Fruit and vegetables",
+    "description": "Produce from the garden and the market",
+    "words": [
+        [
+            "fruit",
+            "There is a lot of fresh fruit in summer."
+        ],
+        [
+            "vegetables",
+            "Vegetables are good for your health."
+        ],
+        [
+            "apple",
+            "I eat an apple every day."
+        ],
+        [
+            "pear",
+            "This pear is soft and sweet."
+        ],
+        [
+            "plum",
+            "Jam is made from plums."
+        ],
+        [
+            "sour cherry",
+            "The cherries are sour this year."
+        ],
+        [
+            "sweet cherry",
+            "Sweet cherries ripen in June."
+        ],
+        [
+            "peach",
+            "The peach is very juicy."
+        ],
+        [
+            "apricot",
+            "Grandma dries apricots."
+        ],
+        [
+            "grapes",
+            "Wine is made from grapes."
+        ],
+        [
+            "orange",
+            "I drink orange juice."
+        ],
+        [
+            "mandarin, tangerine",
+            "Mandarins are eaten at New Year."
+        ],
+        [
+            "lemon",
+            "Put some lemon in the tea."
+        ],
+        [
+            "banana",
+            "Children love bananas."
+        ],
+        [
+            "pineapple",
+            "Pineapple grows in hot countries."
+        ],
+        [
+            "watermelon",
+            "The watermelon is cold and sweet."
+        ],
+        [
+            "melon",
+            "This melon smells good."
+        ],
+        [
+            "strawberry",
+            "Strawberries with cream are my favourite dessert."
+        ],
+        [
+            "raspberry",
+            "Raspberry tea helps with a cold."
+        ],
+        [
+            "blackberry",
+            "We found blackberries in the forest."
+        ],
+        [
+            "blueberry, bilberry",
+            "Blueberries turn your tongue blue."
+        ],
+        [
+            "currant",
+            "Blackcurrants grow in the garden."
+        ],
+        [
+            "pomegranate",
+            "A pomegranate is full of red seeds."
+        ],
+        [
+            "fig",
+            "Fresh figs are very sweet."
+        ],
+        [
+            "nut",
+            "The squirrel is gnawing a nut."
+        ],
+        [
+            "tomato",
+            "A salad of tomatoes and cucumbers."
+        ],
+        [
+            "cucumber",
+            "The cucumbers are crunchy."
+        ],
+        [
+            "pepper",
+            "Red pepper is sweet."
+        ],
+        [
+            "aubergine, eggplant",
+            "Aubergines are fried with garlic."
+        ],
+        [
+            "courgette, zucchini",
+            "Fritters are made from courgettes."
+        ],
+        [
+            "pumpkin",
+            "Soup is made from pumpkin."
+        ],
+        [
+            "cabbage",
+            "Sauerkraut is eaten in winter."
+        ],
+        [
+            "carrot",
+            "Grate the carrot."
+        ],
+        [
+            "beetroot",
+            "Borscht is made from beetroot."
+        ],
+        [
+            "potatoes",
+            "Potatoes are the second bread."
+        ],
+        [
+            "onion",
+            "Onions make your eyes water."
+        ],
+        [
+            "garlic",
+            "Add garlic to the soup."
+        ],
+        [
+            "peas",
+            "Children love green peas."
+        ],
+        [
+            "beans",
+            "Bean soup is very filling."
+        ],
+        [
+            "maize, corn",
+            "Boiled corn is sold on the beach."
+        ],
+        [
+            "lettuce",
+            "Wash the lettuce leaves."
+        ],
+        [
+            "spinach",
+            "Spinach is good for children."
+        ],
+        [
+            "dill",
+            "Dill is put in salad."
+        ],
+        [
+            "parsley",
+            "Sprinkle the soup with parsley."
+        ],
+        [
+            "radish",
+            "The first radishes are at the market in spring."
+        ],
+        [
+            "mushroom",
+            "Mushrooms are fried with onion."
+        ],
+        [
+            "ripe",
+            "Choose a ripe watermelon."
+        ],
+        [
+            "sweet",
+            "These grapes are very sweet."
+        ],
+        [
+            "sour",
+            "The lemon is too sour."
+        ],
+        [
+            "juicy",
+            "What a juicy peach!"
+        ]
+    ],
+    "story": {
+        "title": "At the market",
+        "text": "Hoy{today} voy{I go} al{to the} mercado{market} con{with} mi{my} abuela{grandmother}. Hay{there is} mucha{a lot of} fruta{fruit} fresca{fresh}: manzanas{apples}, peras{pears}, ciruelas{plums}, uvas{grapes} y{and} melocotones{peaches}. Todo{everything} huele{smells} muy{very} bien{good}.\n\nCompramos{we buy} una{a} sandía{watermelon} madura{ripe} y{and} un{a} melón{melon}. También{also} compramos{we buy} verdura{vegetables}: tomates{tomatoes}, pepinos{cucumbers}, zanahorias{carrots} y{and} cebollas{onions}. La{the} abuela{grandmother} elige{chooses} también{also} eneldo{dill} y{and} perejil{parsley}.\n\nEn{at} casa{home} hacemos{we make} una{a} ensalada{salad} con{with} tomate{tomato}, pepino{cucumber} y{and} limón{lemon}. De{for} postre{dessert} comemos{we eat} fresas{strawberries} y{and} un{a} melocotón{peach} muy{very} jugoso{juicy}. ¡Qué{how} dulce{sweet}!"
+    }
+}

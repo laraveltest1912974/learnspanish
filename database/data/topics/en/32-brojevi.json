@@ -1,0 +1,210 @@
+{
+    "name": "Numbers and quantity",
+    "description": "Counting, order and how much there is",
+    "words": [
+        [
+            "zero",
+            "It is zero degrees outside."
+        ],
+        [
+            "one",
+            "I have one brother."
+        ],
+        [
+            "two",
+            "Two tickets, please."
+        ],
+        [
+            "three",
+            "There are three windows in the room."
+        ],
+        [
+            "four",
+            "A table has four legs."
+        ],
+        [
+            "five",
+            "The lesson starts in five minutes."
+        ],
+        [
+            "six",
+            "I get up at six o'clock."
+        ],
+        [
+            "seven",
+            "There are seven days in a week."
+        ],
+        [
+            "eight",
+            "The shop opens at eight."
+        ],
+        [
+            "nine",
+            "My son is nine years old."
+        ],
+        [
+            "ten",
+            "Count to ten."
+        ],
+        [
+            "eleven",
+            "There are eleven players in a team."
+        ],
+        [
+            "twelve",
+            "There are twelve months in a year."
+        ],
+        [
+            "twenty",
+            "She is twenty years old."
+        ],
+        [
+            "thirty",
+            "There are thirty days in a month."
+        ],
+        [
+            "forty",
+            "Father is forty years old."
+        ],
+        [
+            "fifty",
+            "The ticket costs fifty roubles."
+        ],
+        [
+            "a hundred",
+            "There are a hundred people in the hall."
+        ],
+        [
+            "a thousand",
+            "It costs a thousand roubles."
+        ],
+        [
+            "a million",
+            "A million people live in the city."
+        ],
+        [
+            "first",
+            "This is my first lesson."
+        ],
+        [
+            "second",
+            "We live on the first floor."
+        ],
+        [
+            "third",
+            "He came third."
+        ],
+        [
+            "last",
+            "This is the last bus."
+        ],
+        [
+            "half",
+            "I ate half of the pizza."
+        ],
+        [
+            "quarter",
+            "It is a quarter past four."
+        ],
+        [
+            "a third",
+            "A third of the class is ill."
+        ],
+        [
+            "pair",
+            "I need a pair of socks."
+        ],
+        [
+            "ten (a set of ten)",
+            "Buy ten eggs."
+        ],
+        [
+            "number; date",
+            "What is the date today?"
+        ],
+        [
+            "digit, figure",
+            "The number has six digits."
+        ],
+        [
+            "number (phone, room)",
+            "Write down my phone number."
+        ],
+        [
+            "quantity, amount",
+            "The number of seats is limited."
+        ],
+        [
+            "sum, total",
+            "The total to pay is a hundred roubles."
+        ],
+        [
+            "many, much, a lot",
+            "I have a lot of work."
+        ],
+        [
+            "little, few",
+            "There is little sugar in the tea."
+        ],
+        [
+            "several, a few",
+            "Wait a few minutes."
+        ],
+        [
+            "how many, how much",
+            "How old are you?"
+        ],
+        [
+            "so many, that much",
+            "I do not have that much money."
+        ],
+        [
+            "more",
+            "I need more time."
+        ],
+        [
+            "less, fewer",
+            "Eat fewer sweets."
+        ],
+        [
+            "enough",
+            "Thank you, that is enough for me."
+        ],
+        [
+            "approximately, about",
+            "It is about an hour to the city."
+        ],
+        [
+            "exactly",
+            "The train leaves at exactly five."
+        ],
+        [
+            "both",
+            "Both brothers live in Moscow."
+        ],
+        [
+            "every, each",
+            "Every day I learn words."
+        ],
+        [
+            "time (occasion), once",
+            "I have been there once."
+        ],
+        [
+            "twice",
+            "I have read this book twice."
+        ],
+        [
+            "to count",
+            "The child is learning to count."
+        ],
+        [
+            "to divide",
+            "We divide the cake into eight pieces."
+        ]
+    ],
+    "story": {
+        "title": "How much is it?",
+        "text": "¿Cuánto{how much} cuesta{costs} este{this} libro{book}? Cuesta{it costs} mil{a thousand} rublos{roubles}. Es{it is} mucho{a lot}, pero{but} tengo{I have} suficiente{enough} dinero{money}.\n\nCompro{I buy} dos{two} entradas{tickets} de{for} cine{cinema} por{for} cincuenta{fifty} rublos{roubles} cada{each} una{one}. Somos{we are} tres{three}: mi{my} hermano{brother}, mi{my} madre{mother} y{and} yo{I}. Nos{—} falta{is missing} una{a} entrada{ticket}.\n\nLa{the} película{film} empieza{starts} a{at} las{the} ocho{eight}. Dura{lasts} dos{two} horas{hours}, es{that is} decir{to say}, hasta{until} las{the} diez{ten}. Ahora{now} son{it is} las{the} seis{six}. ¡Tenemos{we have} dos{two} horas{hours} libres{free}!"
+    }
+}

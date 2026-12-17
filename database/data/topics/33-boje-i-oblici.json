@@ -1,0 +1,313 @@
+{
+    "slug": "boje-i-oblici",
+    "name_es": "Colores y formas",
+    "name_sr": "Boje i oblici",
+    "description": "Boje, oblici i veličine",
+    "words": [
+        [
+            "el color",
+            "boja",
+            "¿De qué color es tu coche?",
+            "Koje je boje tvoj auto?"
+        ],
+        [
+            "rojo",
+            "crven",
+            "En la mesa hay una manzana roja.",
+            "Na stolu je crvena jabuka."
+        ],
+        [
+            "azul",
+            "plav (tamniji)",
+            "Lleva unos vaqueros azules.",
+            "On ima plave farmerke."
+        ],
+        [
+            "celeste",
+            "svetloplav",
+            "Hoy el cielo está celeste.",
+            "Nebo je danas svetloplavo."
+        ],
+        [
+            "verde",
+            "zelen",
+            "En primavera la hierba es verde.",
+            "U proleće je trava zelena."
+        ],
+        [
+            "amarillo",
+            "žut",
+            "En otoño las hojas son amarillas.",
+            "U jesen je lišće žuto."
+        ],
+        [
+            "naranja",
+            "narandžast",
+            "La zanahoria es naranja.",
+            "Šargarepa je narandžaste boje."
+        ],
+        [
+            "morado",
+            "ljubičast",
+            "Se compró una bufanda morada.",
+            "Kupila je ljubičast šal."
+        ],
+        [
+            "rosa",
+            "ružičast",
+            "A mi hija le encanta el rosa.",
+            "Ćerka voli ružičastu boju."
+        ],
+        [
+            "marrón",
+            "braon",
+            "El oso tiene el pelaje marrón.",
+            "Medved ima braon krzno."
+        ],
+        [
+            "negro",
+            "crn",
+            "Tomo el café negro.",
+            "Pijem crnu kafu."
+        ],
+        [
+            "blanco",
+            "beo",
+            "En invierno todo es blanco.",
+            "Zimi je sve belo."
+        ],
+        [
+            "gris",
+            "siv",
+            "Hoy el cielo está gris.",
+            "Danas je nebo sivo."
+        ],
+        [
+            "dorado",
+            "zlatan",
+            "Lleva un anillo dorado.",
+            "Ona ima zlatan prsten."
+        ],
+        [
+            "plateado",
+            "srebrn",
+            "En la mesa hay cucharas plateadas.",
+            "Na stolu su srebrne kašike."
+        ],
+        [
+            "claro",
+            "svetao",
+            "Me gustan las paredes claras.",
+            "Sviđaju mi se svetli zidovi."
+        ],
+        [
+            "oscuro",
+            "taman",
+            "Las cortinas de la habitación son demasiado oscuras.",
+            "U sobi su previše tamne zavese."
+        ],
+        [
+            "vivo",
+            "jarkih boja, upadljiv",
+            "A los niños les gustan los colores vivos.",
+            "Deca vole jarke boje."
+        ],
+        [
+            "pálido",
+            "bled",
+            "Hoy estás muy pálido.",
+            "Danas si veoma bled."
+        ],
+        [
+            "multicolor",
+            "šaren",
+            "En el árbol hay bolas multicolores.",
+            "Na jelci su šarene kugle."
+        ],
+        [
+            "la forma",
+            "oblik",
+            "Este jarrón tiene una forma bonita.",
+            "Ova vaza ima lep oblik."
+        ],
+        [
+            "el círculo",
+            "krug",
+            "Los niños están en círculo.",
+            "Deca stoje u krugu."
+        ],
+        [
+            "el cuadrado",
+            "kvadrat",
+            "Dibuja un cuadrado.",
+            "Nacrtaj kvadrat."
+        ],
+        [
+            "el triángulo",
+            "trougao",
+            "Un triángulo tiene tres ángulos.",
+            "Trougao ima tri ugla."
+        ],
+        [
+            "el rectángulo",
+            "pravougaonik",
+            "Una puerta tiene forma de rectángulo.",
+            "Vrata imaju oblik pravougaonika."
+        ],
+        [
+            "el óvalo",
+            "oval",
+            "El espejo es un óvalo.",
+            "Ogledalo je ovalnog oblika."
+        ],
+        [
+            "la línea",
+            "linija",
+            "Dibuja una línea recta.",
+            "Povuci pravu liniju."
+        ],
+        [
+            "el punto",
+            "tačka",
+            "Pon un punto al final.",
+            "Stavi tačku na kraju."
+        ],
+        [
+            "la esquina",
+            "ugao",
+            "En la esquina hay un sillón.",
+            "U uglu je fotelja."
+        ],
+        [
+            "el lado",
+            "strana",
+            "Un cuadrado tiene cuatro lados.",
+            "Kvadrat ima četiri strane."
+        ],
+        [
+            "el centro",
+            "centar, sredina",
+            "La mesa está en el centro de la habitación.",
+            "Sto je na sredini sobe."
+        ],
+        [
+            "el borde",
+            "ivica",
+            "No pongas el vaso en el borde de la mesa.",
+            "Ne stavljaj čašu na ivicu stola."
+        ],
+        [
+            "la esfera",
+            "lopta, kugla",
+            "La Tierra tiene forma de esfera.",
+            "Zemlja ima oblik lopte."
+        ],
+        [
+            "el cubo",
+            "kocka",
+            "El pequeño construye una torre con cubos.",
+            "Mališan gradi kulu od kocaka."
+        ],
+        [
+            "el tamaño",
+            "veličina",
+            "Las cajas son de distintos tamaños.",
+            "Kutije su različitih veličina."
+        ],
+        [
+            "grande",
+            "veliki",
+            "Tenemos un jardín grande.",
+            "Imamo veliku baštu."
+        ],
+        [
+            "pequeño",
+            "mali",
+            "Es un piso muy pequeño.",
+            "Ovo je veoma mali stan."
+        ],
+        [
+            "largo",
+            "dug, dugačak",
+            "Ella tiene el pelo largo.",
+            "Ona ima dugu kosu."
+        ],
+        [
+            "corto",
+            "kratak",
+            "En invierno los días son cortos.",
+            "Zimi su dani kratki."
+        ],
+        [
+            "ancho",
+            "širok",
+            "Aquí el río es muy ancho.",
+            "Ovde je reka veoma široka."
+        ],
+        [
+            "estrecho",
+            "uzak",
+            "Esta calle es demasiado estrecha.",
+            "Ova ulica je previše uska."
+        ],
+        [
+            "grueso",
+            "debeo",
+            "En la mesa hay un libro grueso.",
+            "Na stolu je debela knjiga."
+        ],
+        [
+            "fino",
+            "tanak",
+            "El hielo aún es fino.",
+            "Led je još tanak."
+        ],
+        [
+            "redondo",
+            "okrugao",
+            "Tenemos una mesa redonda.",
+            "Imamo okrugao sto."
+        ],
+        [
+            "recto",
+            "prav",
+            "Aquí la carretera es recta.",
+            "Put je ovde prav."
+        ],
+        [
+            "torcido",
+            "kriv",
+            "Esta línea está torcida.",
+            "Ova linija je kriva."
+        ],
+        [
+            "afilado",
+            "oštar",
+            "El lápiz tiene la punta afilada.",
+            "Olovka ima oštar vrh."
+        ],
+        [
+            "liso",
+            "gladak",
+            "La piedra tiene la superficie lisa.",
+            "Kamen ima glatku površinu."
+        ],
+        [
+            "rayado",
+            "prugast",
+            "La cebra tiene el pelaje rayado.",
+            "Zebra ima prugastu kožu."
+        ],
+        [
+            "de cuadros",
+            "kariran",
+            "Lleva una camisa de cuadros.",
+            "On nosi kariranu košulju."
+        ]
+    ],
+    "story": {
+        "title_es": "El dibujo",
+        "title_sr": "Crtež",
+        "text": "Dibujo{crtam|dibujar} una{jednu|un} casa{kuću|casa} con{sa|con} un{jednim|un} cuadrado{kvadratom|cuadrado} y{i|y} un{jednim|un} triángulo{trouglom|triángulo}. La{—|el} casa{kuća|casa} es{je|ser} grande{velika|grande} y{i|y} la{—|el} puerta{vrata|puerta} es{su|ser} un{jedan|un} rectángulo{pravougaonik|rectángulo}. Pinto{farbam|pintar} la{—|el} casa{kuću|casa} de{u|de} color{boju|color} amarillo{žutu|amarillo} y{i|y} el{—|el} techo{krov|techo} de{u|de} rojo{crveno|rojo}.\n\nEl{—|el} sol{sunce|sol} es{je|ser} un{jedan|un} círculo{krug|círculo} naranja{narandžast|naranja} y{i|y} el{—|el} cielo{nebo|cielo} es{je|ser} celeste{svetloplavo|celeste}. La{—|el} hierba{trava|hierba} es{je|ser} verde{zelena|verde}. En{na|en} la{—|el} esquina{uglu|esquina} del{—|de} papel{papira|papel} dibujo{crtam|dibujar} un{jedan|un} árbol{drvo|árbol} alto{visok|alto} y{i|y} una{jednu|un} flor{cvet|flor} morada{ljubičast|morado}.\n\nMi{moj|mi} dibujo{crtež|dibujo} tiene{ima|tener} muchos{mnogo|mucho} colores{boja|color} vivos{jarkih|vivo}. Mamá{mama|mamá} dice{kaže|decir}: ¡qué{kako|qué} bonito{lep|bonito}! Es{je|ser} una{jedan|un} línea{linija|línea} recta{prava|recto} y{i|y} una{jedna|un} forma{forma|forma} muy{veoma|muy} bonita{lepa|bonito}."
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "brojevi",
+    "name_es": "Números y cantidad",
+    "name_sr": "Brojevi i količine",
+    "description": "Brojanje, redosled i koliko čega ima",
+    "words": [
+        [
+            "cero",
+            "nula",
+            "Fuera hay cero grados.",
+            "Napolju je nula stepeni."
+        ],
+        [
+            "uno",
+            "jedan",
+            "Tengo un hermano.",
+            "Imam jednog brata."
+        ],
+        [
+            "dos",
+            "dva",
+            "Dos entradas, por favor.",
+            "Dajte dve karte."
+        ],
+        [
+            "tres",
+            "tri",
+            "En la habitación hay tres ventanas.",
+            "U sobi su tri prozora."
+        ],
+        [
+            "cuatro",
+            "četiri",
+            "Una mesa tiene cuatro patas.",
+            "Sto ima četiri noge."
+        ],
+        [
+            "cinco",
+            "pet",
+            "La clase empieza dentro de cinco minutos.",
+            "Čas počinje za pet minuta."
+        ],
+        [
+            "seis",
+            "šest",
+            "Me levanto a las seis.",
+            "Ustajem u šest sati."
+        ],
+        [
+            "siete",
+            "sedam",
+            "La semana tiene siete días.",
+            "Nedelja ima sedam dana."
+        ],
+        [
+            "ocho",
+            "osam",
+            "La tienda abre a las ocho.",
+            "Prodavnica se otvara u osam."
+        ],
+        [
+            "nueve",
+            "devet",
+            "Mi hijo tiene nueve años.",
+            "Sin ima devet godina."
+        ],
+        [
+            "diez",
+            "deset",
+            "Cuenta hasta diez.",
+            "Broj do deset."
+        ],
+        [
+            "once",
+            "jedanaest",
+            "En un equipo hay once jugadores.",
+            "U timu je jedanaest igrača."
+        ],
+        [
+            "doce",
+            "dvanaest",
+            "El año tiene doce meses.",
+            "Godina ima dvanaest meseci."
+        ],
+        [
+            "veinte",
+            "dvadeset",
+            "Ella tiene veinte años.",
+            "Ona ima dvadeset godina."
+        ],
+        [
+            "treinta",
+            "trideset",
+            "El mes tiene treinta días.",
+            "Mesec ima trideset dana."
+        ],
+        [
+            "cuarenta",
+            "četrdeset",
+            "Mi padre tiene cuarenta años.",
+            "Otac ima četrdeset godina."
+        ],
+        [
+            "cincuenta",
+            "pedeset",
+            "La entrada cuesta cincuenta rublos.",
+            "Karta košta pedeset rubalja."
+        ],
+        [
+            "cien",
+            "sto",
+            "En la sala hay cien personas.",
+            "U sali je sto ljudi."
+        ],
+        [
+            "mil",
+            "hiljada",
+            "Cuesta mil rublos.",
+            "Ovo košta hiljadu rubalja."
+        ],
+        [
+            "un millón",
+            "milion",
+            "En la ciudad viven un millón de personas.",
+            "U gradu živi milion ljudi."
+        ],
+        [
+            "primero",
+            "prvi",
+            "Esta es mi primera clase.",
+            "Ovo je moj prvi čas."
+        ],
+        [
+            "segundo",
+            "drugi",
+            "Vivimos en el primer piso.",
+            "Živimo na drugom spratu."
+        ],
+        [
+            "tercero",
+            "treći",
+            "Llegó el tercero.",
+            "Stigao je treći."
+        ],
+        [
+            "último",
+            "poslednji",
+            "Este es el último autobús.",
+            "Ovo je poslednji autobus."
+        ],
+        [
+            "la mitad",
+            "polovina",
+            "Me comí la mitad de la pizza.",
+            "Pojeo sam polovinu pice."
+        ],
+        [
+            "el cuarto",
+            "četvrtina",
+            "Son las cuatro y cuarto.",
+            "Sada je četiri i petnaest."
+        ],
+        [
+            "el tercio",
+            "trećina",
+            "Un tercio de la clase está enfermo.",
+            "Trećina razreda je bolesna."
+        ],
+        [
+            "el par",
+            "par",
+            "Necesito un par de calcetines.",
+            "Treba mi par čarapa."
+        ],
+        [
+            "la decena",
+            "desetak, deset komada",
+            "Compra una decena de huevos.",
+            "Kupi deset jaja."
+        ],
+        [
+            "el número",
+            "broj; datum",
+            "¿Qué número de día es hoy?",
+            "Koji je danas datum?"
+        ],
+        [
+            "la cifra",
+            "cifra",
+            "El número tiene seis cifras.",
+            "Broj ima šest cifara."
+        ],
+        [
+            "el número de teléfono",
+            "broj (redni, telefonski)",
+            "Apunta mi número de teléfono.",
+            "Zapiši moj broj telefona."
+        ],
+        [
+            "la cantidad",
+            "količina",
+            "La cantidad de plazas es limitada.",
+            "Broj mesta je ograničen."
+        ],
+        [
+            "la suma",
+            "zbir, iznos",
+            "La suma a pagar es de cien rublos.",
+            "Iznos za plaćanje je sto rubalja."
+        ],
+        [
+            "mucho",
+            "mnogo",
+            "Tengo mucho trabajo.",
+            "Imam mnogo posla."
+        ],
+        [
+            "poco",
+            "malo",
+            "Hay poco azúcar en el té.",
+            "U čaju ima malo šećera."
+        ],
+        [
+            "varios",
+            "nekoliko",
+            "Espera unos minutos.",
+            "Sačekaj nekoliko minuta."
+        ],
+        [
+            "cuánto",
+            "koliko",
+            "¿Cuántos años tienes?",
+            "Koliko imaš godina?"
+        ],
+        [
+            "tanto",
+            "toliko",
+            "No tengo tanto dinero.",
+            "Nemam toliko novca."
+        ],
+        [
+            "más",
+            "više",
+            "Necesito más tiempo.",
+            "Treba mi više vremena."
+        ],
+        [
+            "menos",
+            "manje",
+            "Come menos dulces.",
+            "Jedi manje slatkog."
+        ],
+        [
+            "suficiente",
+            "dovoljno",
+            "Gracias, ya tengo suficiente.",
+            "Hvala, dovoljno mi je."
+        ],
+        [
+            "aproximadamente",
+            "otprilike",
+            "Hasta la ciudad hay aproximadamente una hora.",
+            "Do grada ima otprilike sat vremena."
+        ],
+        [
+            "exactamente",
+            "tačno",
+            "El tren sale exactamente a las cinco.",
+            "Voz polazi tačno u pet."
+        ],
+        [
+            "ambos",
+            "oba, obojica",
+            "Ambos hermanos viven en Moscú.",
+            "Oba brata žive u Moskvi."
+        ],
+        [
+            "cada",
+            "svaki",
+            "Cada día aprendo palabras.",
+            "Svaki dan učim reči."
+        ],
+        [
+            "la vez",
+            "put",
+            "He estado allí una vez.",
+            "Bio sam tamo jedanput."
+        ],
+        [
+            "dos veces",
+            "dvaput",
+            "He leído este libro dos veces.",
+            "Čitao sam ovu knjigu dvaput."
+        ],
+        [
+            "contar",
+            "brojati",
+            "El niño aprende a contar.",
+            "Dete uči da broji."
+        ],
+        [
+            "dividir",
+            "deliti",
+            "Dividimos la tarta en ocho trozos.",
+            "Delimo tortu na osam delova."
+        ]
+    ],
+    "story": {
+        "title_es": "¿Cuánto cuesta?",
+        "title_sr": "Koliko košta?",
+        "text": "¿Cuánto{koliko|cuánto} cuesta{košta|costar} este{ovaj|este} libro{knjiga|libro}? Cuesta{košta|costar} mil{hiljadu|mil} rublos{rubalja|rublo}. Es{je|ser} mucho{mnogo|mucho}, pero{ali|pero} tengo{imam|tener} suficiente{dovoljno|suficiente} dinero{novca|dinero}.\n\nCompro{kupujem|comprar} dos{dve|dos} entradas{karte|entrada} de{za|de} cine{bioskop|cine} por{za|por} cincuenta{pedeset|cincuenta} rublos{rubalja|rublo} cada{svaku|cada} una{—|uno}. Somos{nas je|ser} tres{troje|tres}: mi{moj|mi} hermano{brat|hermano}, mi{moja|mi} madre{majka|madre} y{i|y} yo{ja|yo}. Nos{se|nos} falta{fali|faltar} una{jedna|un} entrada{karta|entrada}.\n\nLa{—|el} película{film|película} empieza{počinje|empezar} a{u|a} las{—|el} ocho{osam|ocho}. Dura{traje|durar} dos{dva|dos} horas{sata|hora}, es{to je|ser} decir{reći|decir}, hasta{do|hasta} las{—|el} diez{deset|diez}. Ahora{sada|ahora} son{je|ser} las{—|el} seis{šest|seis}. ¡Tenemos{imamo|tener} dos{dva|dos} horas{sata|hora} libres{slobodna|libre}!"
+    }
+}
