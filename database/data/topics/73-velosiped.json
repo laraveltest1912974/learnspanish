@@ -1,0 +1,313 @@
+{
+    "slug": "velosiped",
+    "name_es": "La bicicleta",
+    "name_sr": "Bicikl",
+    "description": "Delovi bicikla, vožnja, staze i popravka",
+    "words": [
+        [
+            "la bicicleta",
+            "bicikl",
+            "Tengo una bicicleta nueva.",
+            "Imam nov bicikl."
+        ],
+        [
+            "el manillar",
+            "volan",
+            "Sujeta el manillar con las dos manos.",
+            "Drži volan sa obe ruke."
+        ],
+        [
+            "el pedal",
+            "pedala",
+            "Se ha roto el pedal.",
+            "Pedala se slomila."
+        ],
+        [
+            "la rueda",
+            "točak",
+            "La rueda delantera se ha pinchado.",
+            "Prednji točak je izgubio vazduh."
+        ],
+        [
+            "el neumático",
+            "guma",
+            "El neumático está demasiado blando.",
+            "Guma je previše meka."
+        ],
+        [
+            "la bomba",
+            "pumpa",
+            "La bomba está en el garaje.",
+            "Pumpa je u garaži."
+        ],
+        [
+            "la cadena",
+            "lanac",
+            "La cadena necesita aceite.",
+            "Lanac treba podmazati."
+        ],
+        [
+            "el timbre",
+            "zvonce",
+            "El timbre suena fuerte.",
+            "Zvonce glasno zvoni."
+        ],
+        [
+            "el sillín",
+            "sedište",
+            "El sillín está demasiado alto.",
+            "Sedište je previsoko."
+        ],
+        [
+            "el freno",
+            "kočnica",
+            "El freno funciona bien.",
+            "Kočnica dobro radi."
+        ],
+        [
+            "el radio",
+            "žbica",
+            "Se ha roto un radio.",
+            "Jedna žbica je slomljena."
+        ],
+        [
+            "el faro",
+            "far",
+            "El faro brilla con fuerza.",
+            "Far jako svetli."
+        ],
+        [
+            "el portaequipajes",
+            "nosač",
+            "En el portaequipajes hay una mochila.",
+            "Na nosaču je ranac."
+        ],
+        [
+            "el casco",
+            "kaciga",
+            "Ponte el casco.",
+            "Stavi kacigu."
+        ],
+        [
+            "el candado",
+            "katanac",
+            "El candado de la bicicleta es nuevo.",
+            "Katanac na biciklu je nov."
+        ],
+        [
+            "el ciclista",
+            "biciklista",
+            "El ciclista va por el carril bici.",
+            "Biciklista vozi stazom."
+        ],
+        [
+            "el carril bici",
+            "staza",
+            "El carril bici pasa por el parque.",
+            "Staza vodi kroz park."
+        ],
+        [
+            "la carretera",
+            "put",
+            "La carretera va junto al río.",
+            "Put ide duž reke."
+        ],
+        [
+            "la subida",
+            "uspon",
+            "La subida es muy empinada.",
+            "Uspon je veoma strm."
+        ],
+        [
+            "la bajada",
+            "spust",
+            "En la bajada voy rápido.",
+            "Na spustu vozim brzo."
+        ],
+        [
+            "la curva",
+            "skretanje",
+            "Más adelante hay una curva.",
+            "Ispred je skretanje."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad aumenta.",
+            "Brzina raste."
+        ],
+        [
+            "la distancia",
+            "rastojanje",
+            "La distancia es de diez kilómetros.",
+            "Rastojanje je deset kilometara."
+        ],
+        [
+            "la ruta",
+            "ruta",
+            "Elegimos una ruta preciosa.",
+            "Izabrali smo lepu rutu."
+        ],
+        [
+            "el paseo",
+            "vožnja",
+            "El paseo duró dos horas.",
+            "Vožnja je trajala dva sata."
+        ],
+        [
+            "la excursión",
+            "šetnja",
+            "Es una excursión agradable.",
+            "Ovo je prijatna šetnja."
+        ],
+        [
+            "la carrera",
+            "trka",
+            "La carrera es mañana.",
+            "Sutra je trka."
+        ],
+        [
+            "la reparación",
+            "popravka",
+            "La reparación no es cara.",
+            "Popravka ne košta mnogo."
+        ],
+        [
+            "el pinchazo",
+            "probušena guma",
+            "Tengo un pinchazo.",
+            "Probušila mi se guma."
+        ],
+        [
+            "montar en bici",
+            "voziti se",
+            "Me encanta montar en bici.",
+            "Volim da se vozim biciklom."
+        ],
+        [
+            "ir",
+            "ići",
+            "Vamos por el bosque.",
+            "Vozimo se kroz šumu."
+        ],
+        [
+            "pedalear",
+            "pedalirati",
+            "Hay que pedalear más fuerte.",
+            "Treba jače pedalirati."
+        ],
+        [
+            "frenar",
+            "kočiti",
+            "Hay que frenar antes de una curva.",
+            "Pred skretanje treba kočiti."
+        ],
+        [
+            "girar",
+            "skretati",
+            "En el cruce giro a la izquierda.",
+            "Na raskrsnici skrećem levo."
+        ],
+        [
+            "caer",
+            "padati",
+            "No tengas miedo de caer.",
+            "Ne boj se pada."
+        ],
+        [
+            "inflar",
+            "napumpavati",
+            "Estoy inflando los neumáticos.",
+            "Napumpavam gume."
+        ],
+        [
+            "arreglar",
+            "popravljati",
+            "Papá arregla la bicicleta.",
+            "Tata popravlja bicikl."
+        ],
+        [
+            "cansarse",
+            "umarati se",
+            "Me canso rápido en una cuesta.",
+            "Na usponu se brzo umaram."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Descansamos junto al río.",
+            "Odmaramo se kraj reke."
+        ],
+        [
+            "el viento",
+            "vetar",
+            "El viento me sopla en la cara.",
+            "Vetar duva u lice."
+        ],
+        [
+            "la cuesta",
+            "brdo",
+            "Subimos la cuesta.",
+            "Vozimo se uz brdo."
+        ],
+        [
+            "llano",
+            "ravan",
+            "La carretera es llana y lisa.",
+            "Put je ravan i gladak."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "Es una curva peligrosa.",
+            "Ovo je opasna krivina."
+        ],
+        [
+            "rápido",
+            "brz",
+            "Es un ciclista muy rápido.",
+            "On je veoma brz biciklista."
+        ],
+        [
+            "lento",
+            "spor",
+            "Una subida lenta es agotadora.",
+            "Spor uspon zamara."
+        ],
+        [
+            "la salud",
+            "zdravlje",
+            "Ir en bici es bueno para la salud.",
+            "Bicikl je dobar za zdravlje."
+        ],
+        [
+            "las zapatillas",
+            "patike",
+            "Hacen falta zapatillas cómodas.",
+            "Potrebne su udobne patike."
+        ],
+        [
+            "el bosque",
+            "šuma",
+            "Pasamos por el bosque.",
+            "Vozimo se kroz šumu."
+        ],
+        [
+            "el río",
+            "reka",
+            "Junto al río hace fresco.",
+            "Kraj reke je prijatno hladno."
+        ],
+        [
+            "el puente",
+            "most",
+            "Cruzamos el puente.",
+            "Prelazimo most."
+        ]
+    ],
+    "story": {
+        "title_es": "Un paseo fuera de la ciudad",
+        "title_sr": "Vožnja izvan grada",
+        "text": "Los{—|el} domingos{nedeljom|domingo} salimos{izlazimo|salir} en{na|en} bicicleta{biciklu|bicicleta}. Me{mi|me} pongo{stavljam|poner} el{—|el} casco{kacigu|casco} y{i|y} reviso{proveravam|revisar} los{—|el} frenos{kočnice|freno}, la{—|el} cadena{lanac|cadena} y{i|y} los{—|el} neumáticos{gume|neumático}. Inflo{naduvam|inflar} una{jednu|un} rueda{točak|rueda} con{sa|con} la{—|el} bomba{pumpom|bomba}.\n\nSalimos{polazimo|salir} por{po|por} el{—|el} carril{biciklističkoj|carril} bici{stazi|bici} y{i|y} seguimos{idemo|seguir} la{—|el} carretera{put|carretera} junto{pored|junto} al{—|a} río{reke|río}. En{na|en} la{—|el} subida{usponu|subida} pedaleo{pedaliram|pedalear} más{jače|más} fuerte{—|fuerte} y{i|y} me{se|me} canso{umaram|cansarse}. En{na|en} la{—|el} bajada{spustu|bajada} voy{idem|ir} rápido{brzo|rápido}.\n\nAntes{pre|antes} de{—|de} cada{svake|cada} curva{krivine|curva} freno{kočim|frenar} despacio{polako|despacio}. Descansamos{odmaramo se|descansar} en{kod|en} el{—|el} puente{mosta|puente} y{i|y} miramos{gledamo|mirar} el{—|el} bosque{šumu|bosque}. ¡Ir{vožnja|ir} en{na|en} bici{biciklu|bici} es{je|ser} bueno{dobra|bueno} para{za|para} la{—|el} salud{zdravlje|salud}!"
+    }
+}

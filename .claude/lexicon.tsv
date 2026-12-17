@@ -12,6 +12,7 @@ abrocho	vezujem	abrochar	I fasten
 abuela	baka	abuela	grandmother
 abuelo	deda	abuelo	grandfather
 abuelos	deda i baka	abuelo	grandparents
+acróbata	akrobata	acróbata	acrobat
 actor	glumac	actor	actor
 actores	glumci	actor	actors
 acuesto	ležem	acostarse	go to bed
@@ -24,6 +25,7 @@ adornos	ukrase	adorno	decorations
 aeropuerto	aerodrom	aeropuerto	airport
 afeita	brije	afeitarse	shaves
 aficionados	navijača	aficionado	fans
+afuera	napolju	afuera	outside
 agosto	avgustu	agosto	August
 agua	vodu	agua	water
 ahora	sada	ahora	now
@@ -106,6 +108,7 @@ baikal	Bajkal	Baikal	Baikal
 bailamos	plešemo	bailar	we dance
 bailan	plešu	bailar	dance
 baile	ples	baile	dance
+bajada	spustu	bajada	descent
 bajan	se spuštaju	bajar	go down
 bajo	silazim	bajar	I get off
 balcón	balkona	balcón	balcony
@@ -132,6 +135,8 @@ beso	poljubac	beso	kiss
 biberón	flašice	biberón	bottle
 biblioteca	biblioteku	biblioteca	library
 bibliotecario	bibliotekar	bibliotecario	librarian
+bici	stazi	bici	bike
+bicicleta	biciklu	bicicleta	a bike ride
 bien	lepo	bien	good
 bigote	brkove	bigote	moustache
 billete	kartu	billete	ticket
@@ -144,6 +149,7 @@ bolas	grudve	bola	balls
 bollos	kiflica	bollo	buns
 bolsas	kese	bolsa	bags
 bolsillo	džepu	bolsillo	pocket
+bomba	pumpom	bomba	pump
 bombero	vatrogasac	bombero	firefighter
 bomberos	vatrogasce	bombero	firefighters
 bombilla	sijalicu	bombilla	bulb
@@ -163,6 +169,7 @@ brocha	četkom	brocha	brush
 buceo	ronjenje	buceo	diving
 buen	lepo	bueno	good
 buena	dobru	bueno	good
+bueno	dobra	bueno	good
 buenos	dobro	buenos días	good
 bufanda	šal	bufanda	scarf
 bufé	švedski sto	bufé	buffet
@@ -173,6 +180,7 @@ busco	tražim	buscar	I look for
 cabeza	glavi	cabeza	head
 cabras	kozama	cabra	goats
 cada	svakog	cada	every
+cadena	lanac	cadena	chain
 cae	pada	caer	falls
 cafetería	kafiću	cafetería	café
 café	kafu	café	coffee
@@ -203,11 +211,13 @@ canciones	pesme	canción	songs
 cangrejo	kraba	cangrejo	crab
 cansado	umoran	cansado	tired
 cansados	umorni	cansado	tired
+canso	umaram	cansarse	get tired
 canta	peva	cantar	sings
 cantamos	pevamo	cantar	we sing
 cantan	pevaju	cantar	sing
 cantante	pevačica	cantante	singer
 canto	pevam	cantar	I sing
+capa	pelerinu	capa	cape
 capataz	poslovođa	capataz	foreman
 capital	glavni grad	capital	capital
 capítulo	poglavlje	capítulo	chapter
@@ -217,7 +227,9 @@ carnicería	mesara	carnicería	butcher's
 carné	dozvola	carné	licence
 carpa	šarana	carpa	carp
 carrera	karijeru	carrera	career
+carretera	put	carretera	road
 carretillas	kolicima	carretilla	wheelbarrows
+carril	biciklističkoj	carril	lane
 carrito	kolica	carrito	trolley
 carta	jelovnik	carta	menu
 cartera	novčanik	cartera	wallet
@@ -260,6 +272,7 @@ cincuenta	pedeset	cincuenta	fifty
 cine	bioskop	cine	cinema
 cinta	selotejpom	cinta	tape
 cinturón	pojas	cinturón	belt
+circo	cirkus	circo	circus
 ciruelas	šljiva	ciruela	plums
 cisne	labud	cisne	swan
 cita	sastanak	cita	date
@@ -362,6 +375,7 @@ culpable	kriv	culpable	guilty
 cumple	puni	cumplir	turns
 cura	leči	curar	treats
 curso	godini	curso	year
+curva	krivine	curva	bend
 cuándo	kada	cuándo	when
 cuánto	koliko	cuánto	how much
 cálido	topla	cálido	warm
@@ -424,6 +438,7 @@ dirección	adresom	dirección	address
 director	reditelj	director	director
 distintas	različite	distinto	different
 divertida	zabavno	divertido	fun
+divertido	zabavan	divertido	fun
 divertimos	zabavljamo	divertirse	we have fun
 doble	dvokrevetnu	doble	double
 documento	dokumenta	documento	document
@@ -435,6 +450,7 @@ dormimos	spavamo	dormir	we sleep
 dormir	za spavanje	dormir	sleeping
 dormitorio	spavaća soba	dormitorio	bedroom
 dos	dve	dos	two
+dosis	dozu	dosis	dose
 doy	dajem	dar	give
 ducha	tuš	ducha	shower
 ducho	tuširam	ducharse	shower
@@ -473,11 +489,13 @@ eneldo	mirođiju	eneldo	dill
 enfadamos	ljutimo	enfadarse	we get angry
 enfado	ljutnja	enfado	anger
 enfermera	medicinska sestra	enfermera	nurse
+enfermo	bolestan	enfermo	ill
 enfrente	preko puta	enfrente	opposite
 enorme	ogroman	enorme	enormous
 enormes	ogromne	enorme	enormous
 ensalada	salatu	ensalada	salad
 ensayo	vežbam	ensayar	I rehearse
+enseña	pokazuje	enseñar	shows
 enseño	pokazujem	enseñar	I show
 entiendo	razumem	entender	understand
 entonces	tada	entonces	then
@@ -556,6 +574,7 @@ falta	fali	faltar	is missing
 faltan	nedostaju	faltar	are missing
 familia	porodica	familia	family
 farmacia	apoteci	farmacia	pharmacy
+farmacéutico	farmaceut	farmacéutico	pharmacist
 favor	—	favor	—
 favoritas	omiljene	favorito	favourite
 favorito	omiljeni	favorito	favourite
@@ -588,6 +607,8 @@ fotos	fotografija	foto	photos
 frambuesas	maline	frambuesa	raspberries
 francés	Francuzom	francés	Frenchman
 fregona	džogerom	fregona	mop
+freno	kočim	frenar	I brake
+frenos	kočnice	freno	brakes
 frente	čelo	frente	forehead
 fresas	jagode	fresa	strawberries
 fresca	svežeg	fresco	fresh
@@ -597,6 +618,7 @@ friega	briše	fregar	mops
 frontera	granica	frontera	border
 fruta	voća	fruta	fruit
 fría	hladnom	frío	cold
+fríe	prži	freír	she fries
 frío	hladno	frío	cold
 fue	je bila	ser	was
 fuego	ringli	fuego	burner
@@ -607,6 +629,7 @@ fuertes	jakim	fuerte	strong
 funciona	radi	funcionar	works
 funcionario	službenik	funcionario	official
 fútbol	fudbal	fútbol	football
+gachas	kašu	gacha	porridge
 gafas	naočarima	gafa	glasses
 galería	galeriju	galería	gallery
 galletas	keksa	galleta	biscuits
@@ -633,6 +656,7 @@ grados	stepeni	grado	degrees
 gran	velika	grande	great
 grande	velika	grande	big
 grandes	velike	grande	big
+granja	farmi	granja	farm
 granos	zrna	grano	grains
 grifo	slavinu	grifo	tap
 gripe	grip	gripe	flu
@@ -651,6 +675,7 @@ gusanos	crve	gusano	worms
 gusta	sviđa se	gustar	likes
 gustan	sviđaju	gustar	I like
 gusto	zadovoljstvo	gusto	pleasure
+guía	vodič	guía	guide
 ha	je	haber	has
 habitaciones	sobe	habitación	rooms
 habitación	sobe	habitación	room
@@ -723,6 +748,7 @@ incluido	uključen	incluido	included
 infancia	detinjstvo	infancia	childhood
 infantil	dečji	infantil	children's
 infinito	beskrajna	infinito	infinite
+inflo	naduvam	inflar	I pump up
 informe	izveštaj	informe	report
 ingeniero	inženjer	ingeniero	engineer
 inglés	engleski	inglés	English
@@ -758,6 +784,7 @@ junto	pored	junto	next
 justicia	pravda	justicia	justice
 júpiter	Jupiter	Júpiter	Jupiter
 kamchatka	Kamčatke	Kamchatka	Kamchatka
+kéfir	kefira	kéfir	kefir
 la	—	el	the
 laborables	radni	laborable	working
 laboratorio	laboratoriji	laboratorio	laboratory
@@ -780,6 +807,7 @@ lavo	perem	lavarse	wash
 le	joj	le	her
 lección	lekciju	lección	lesson
 leche	mleko	leche	milk
+lechera	kanti	lechera	churn
 lectura	—	lectura	—
 lee	čita	leer	reads
 leen	čitaju	leer	read
@@ -867,6 +895,7 @@ mañana	jutro	mañana	morning
 me	se	me	me
 mecánico	mehaničar	mecánico	mechanic
 medianoche	ponoć	medianoche	midnight
+medicamento	lek	medicamento	medicine
 medicina	medicine	medicina	Medicine
 medimos	merimo	medir	we measure
 medusa	meduzu	medusa	jellyfish
@@ -885,6 +914,8 @@ metro	metro	metro	underground
 mezcla	meša	mezclar	she mixes
 mi	mojom	mi	my
 mide	meri	medir	measures
+mido	merim	medir	I measure
+miedo	strah	miedo	fear
 miel	medom	miel	honey
 mil	hiljadu	mil	a thousand
 miles	hiljade	mil	thousands
@@ -894,6 +925,7 @@ miro	gledam	mirar	I look
 mis	mojim	mi	my
 miércoles	u sredu	miércoles	on Wednesday
 mochila	ranac	mochila	backpack
+moderno	modernu	moderno	modern
 monos	majmuni	mono	monkeys
 monta	postavlja	montar	pitches
 montaña	planini	montaña	mountains
@@ -922,12 +954,14 @@ nadan	plivaju	nadar	swim
 nadie	niko	nadie	nobody
 naranja	narandžast	naranja	orange
 naranjas	pomorandže	naranja	oranges
+nata	pavlaka	nata	cream
 naturaleza	prirode	naturaleza	nature
 nave	letelica	nave	ship
 navegador	navigaciju	navegador	sat nav
 navidad	Božić	Navidad	Christmas
 necesito	treba mi	necesitar	I need
 nervioso	nervozan	nervioso	nervous
+neumáticos	gume	neumático	tyres
 nevera	frižider	nevera	fridge
 ni	ni	ni	not even
 niebla	magle	niebla	fog
@@ -1029,17 +1063,21 @@ pasillo	hodnika	pasillo	corridor
 pasión	strast	pasión	passion
 paso	provodim	pasar	I spend
 pasta	pastom	pasta	paste
+pastan	pasu	pastar	graze
 pastillas	tableta	pastilla	pills
 patatas	krompir	patata	potatoes
 patio	dvorištu	patio	yard
 patos	patke	pato	ducks
 patria	domovina	patria	homeland
+payaso	klovn	payaso	clown
 país	zemlja	país	country
 países	zemalja	país	countries
 peatones	pešake	peatón	pedestrians
 pecho	grudi	pecho	chest
+pedaleo	pedaliram	pedalear	I pedal
 pedimos	naručujemo	pedir	we order
 pedir	da tražim	pedir	to ask for
+peina	češlja	peinar	combs
 peinado	frizuru	peinado	hairstyle
 peine	češljem	peine	comb
 peligro	opasnosti	peligro	danger
@@ -1078,6 +1116,7 @@ piensa	misli	pensar	thinks
 pies	nogama	pie	feet
 piloto	pilot	piloto	pilot
 pimienta	biberom	pimienta	pepper
+pingüino	pingvin	pingüino	penguin
 pinta	farba	pintarse	paints
 pintamos	farbamo	pintar	we paint
 pinto	farbam	pintar	I paint
@@ -1108,6 +1147,7 @@ portero	golman	portero	goalkeeper
 portería	golu	portería	goal
 postal	poštanskim	postal	postal
 postre	dezert	postre	dessert
+prado	livadi	prado	meadow
 precio	ceni	precio	price
 preciosa	prelepa	precioso	lovely
 precioso	prelepu	precioso	lovely
@@ -1147,6 +1187,7 @@ puerta	vrata	puerta	door
 puertas	vrata	puerta	doors
 puerto	luci	puerto	port
 puesta	zalazak	puesta	setting
+puntas	vrhove	punta	ends
 punto	—	punto	knitting
 puntual	na vreme	puntual	on time
 pájaros	ptice	pájaro	birds
@@ -1173,14 +1214,17 @@ recepción	recepciji	recepción	reception
 receta	recept	receta	prescription
 recibe	prima	recibir	receives
 recibo	dobijam	recibir	I receive
+recinto	obor	recinto	enclosure
 recién	mladenci	recién	newly
 recogen	skupljaju	recoger	collect
 recojo	skupljam	recoger	collect
+recorta	potkraćuje	recortar	trims
 recreo	odmoru	recreo	break
 recta	pravim	recto	straight
 recto	—	todo recto	straight
 rectángulo	pravougaonik	rectángulo	rectangle
 recuerdo	sećanje	recuerdo	memory
+recupero	oporavljam	recuperarse	I recover
 red	mreže	red	network
 reforma	renoviranje	reforma	renovation
 regadera	kantom	regadera	watering can
@@ -1192,6 +1236,7 @@ relleno	popunjavam	rellenar	I fill in
 remitente	pošiljaoca	remitente	sender
 repostar	natočimo gorivo	repostar	fill up
 representación	predstava	representación	performance
+requesón	svež sir	requesón	cottage cheese
 requiere	traži	requerir	requires
 reserva	rezervaciju	reserva	reservation
 reservado	rezervisali	reservar	booked
@@ -1208,6 +1253,7 @@ revisa	proverava	revisar	checks
 reviso	proveravam	revisar	I check
 revisor	kondukter	revisor	conductor
 reímos	smejemo	reír	we laugh
+reír	—	reír	laugh
 rica	ukusna	rico	tasty
 rico	ukusno	rico	tasty
 riega	zaliva	regar	waters
@@ -1223,6 +1269,8 @@ romántica	romantičnu	romántico	romantic
 ropa	odeću	ropa	clothes
 rosas	ruža	rosa	roses
 rublos	rubalja	rublo	roubles
+rueda	točak	rueda	wheel
+rugir	riče	rugir	roar
 ruiseñor	slavuj	ruiseñor	nightingale
 rusia	Rusija	Rusia	Russia
 ruso	ruski	ruso	Russian
@@ -1262,6 +1310,7 @@ sección	odeljenju	sección	section
 seco	brišem	secarse	dry
 secretaria	sekretarica	secretaria	secretary
 seguimiento	praćenje	seguimiento	tracking
+seguimos	idemo	seguir	we follow
 segundo	drugo jelo	segundo	main course
 seguridad	sigurnosni	seguridad	safety
 seis	šest	seis	six
@@ -1308,6 +1357,7 @@ soy	sam	ser	am
 su	svom	su	its
 suave	nežno	suave	gentle
 sube	penje	subir	he goes
+subida	usponu	subida	climb
 subimos	penjemo se	subir	we go up
 suelo	podu	suelo	floor
 suena	zvuči	sonar	sounds
@@ -1388,6 +1438,7 @@ tomo	uzimam	tomar	I take
 tormenta	oluja	tormenta	storm
 tormentas	oluja	tormenta	storms
 tornillos	šrafove	tornillo	screws
+tortilla	omlet	tortilla	omelette
 tos	kašalj	tos	a cough
 trabaja	radi	trabajar	she works
 trabajador	vredan	trabajador	hard-working
@@ -1434,6 +1485,7 @@ uñas	nokte	uña	nails
 va	ide	ir	it goes
 vaca	kravu	vaca	cow
 vacaciones	praznici	vacaciones	holidays
+vacas	krave	vaca	cows
 vagón	vagon	vagón	carriage
 valla	ograde	valla	fence
 vamos	idemo	ir	we go
@@ -1477,6 +1529,7 @@ visado	viza	visado	visa
 visitamos	posećujemo	visitar	we visit
 vistas	pogledom	vista	a view
 visto	oblačim	vestirse	get dressed
+vitaminas	vitamine	vitamina	vitamins
 vive	živi	vivir	she lives
 viven	žive	vivir	live
 vivimos	živimo	vivir	we live
@@ -1498,6 +1551,7 @@ vídeo	video	vídeo	video
 y	i	y	and
 ya	već	ya	already
 yo	ja	yo	I
+yogur	jogurt	yogur	yoghurt
 zanahorias	šargarepe	zanahoria	carrots
 zoo	zoološki vrt	zoo	zoo
 zumban	zuje	zumbar	buzz

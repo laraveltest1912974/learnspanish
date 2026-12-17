@@ -1,0 +1,210 @@
+{
+    "name": "Zoo and circus",
+    "description": "Animals, cages, clowns and circus shows",
+    "words": [
+        [
+            "zoo",
+            "We are going to the zoo."
+        ],
+        [
+            "circus",
+            "Children love the circus."
+        ],
+        [
+            "elephant",
+            "The elephant is very big."
+        ],
+        [
+            "giraffe",
+            "The giraffe has a long neck."
+        ],
+        [
+            "lion",
+            "The lion sleeps on a rock."
+        ],
+        [
+            "tiger",
+            "The tiger paces in the cage."
+        ],
+        [
+            "bear",
+            "The bear loves honey."
+        ],
+        [
+            "monkey",
+            "The monkey eats a banana."
+        ],
+        [
+            "zebra",
+            "The zebra has black and white stripes."
+        ],
+        [
+            "hippo",
+            "The hippo sits in the water."
+        ],
+        [
+            "crocodile",
+            "The crocodile opened its jaws."
+        ],
+        [
+            "rhino",
+            "The rhino is very heavy."
+        ],
+        [
+            "camel",
+            "The camel lives in the desert."
+        ],
+        [
+            "penguin",
+            "The penguin swims fast."
+        ],
+        [
+            "seal",
+            "The seal catches fish."
+        ],
+        [
+            "boa",
+            "The boa lies on a branch."
+        ],
+        [
+            "snake",
+            "The snake crawls on the ground."
+        ],
+        [
+            "panda",
+            "The panda eats bamboo."
+        ],
+        [
+            "kangaroo",
+            "The kangaroo jumps far."
+        ],
+        [
+            "wolf",
+            "The wolf howls at night."
+        ],
+        [
+            "fox",
+            "The fox is red and cunning."
+        ],
+        [
+            "deer",
+            "The deer stands in the forest."
+        ],
+        [
+            "cage",
+            "The bird sits in a cage."
+        ],
+        [
+            "enclosure",
+            "The enclosure is very big."
+        ],
+        [
+            "ticket",
+            "A ticket to the zoo is cheap."
+        ],
+        [
+            "guide",
+            "The guide tells about elephants."
+        ],
+        [
+            "feed",
+            "Animal feed is in the box."
+        ],
+        [
+            "animal trainer",
+            "The trainer works with a tiger."
+        ],
+        [
+            "clown",
+            "The clown is funny."
+        ],
+        [
+            "magician",
+            "The magician pulls out a rabbit."
+        ],
+        [
+            "acrobat",
+            "The acrobat jumps high."
+        ],
+        [
+            "juggler",
+            "The juggler throws balls."
+        ],
+        [
+            "rope",
+            "The rope is stretched over the arena."
+        ],
+        [
+            "arena",
+            "Performers appear on the arena."
+        ],
+        [
+            "big top",
+            "The circus is in a big top."
+        ],
+        [
+            "drum",
+            "The drum thunders."
+        ],
+        [
+            "show",
+            "The show starts at six."
+        ],
+        [
+            "trick",
+            "This is a difficult trick."
+        ],
+        [
+            "balloon",
+            "The child has a red balloon."
+        ],
+        [
+            "ice cream",
+            "We are eating ice cream."
+        ],
+        [
+            "to watch",
+            "Children love watching animals."
+        ],
+        [
+            "to feed",
+            "You must not feed the animals."
+        ],
+        [
+            "to train",
+            "He trains dogs."
+        ],
+        [
+            "to jump",
+            "Monkeys jump along the branches."
+        ],
+        [
+            "to roar",
+            "The lion began to roar."
+        ],
+        [
+            "to laugh",
+            "The spectators laugh at the clown."
+        ],
+        [
+            "to clap",
+            "Everyone claps for the performers."
+        ],
+        [
+            "to be afraid",
+            "The little one is afraid of the lion."
+        ],
+        [
+            "big",
+            "The elephant has big ears."
+        ],
+        [
+            "small",
+            "Nearby is a small monkey."
+        ]
+    ],
+    "story": {
+        "title": "A day at the zoo",
+        "text": "Hoy{today} vamos{we go} al{to the} zoo{zoo} con{with} los{the} abuelos{grandparents}. Compramos{we buy} las{the} entradas{tickets} y{and} un{a} guía{guide} nos{us} enseña{shows} los{the} animales{animals}. Vemos{we see} un{a} elefante{elephant}, una{a} jirafa{giraffe} y{and} un{a} león{lion} que{that} empieza{starts} a{to} rugir{roar}.\n\nLos{the} monos{monkeys} saltan{jump} y{and} el{the} oso{bear} come{eats} miel{honey}. El{the} tigre{tiger} camina{walks} en{in} su{his} recinto{enclosure}. El{the} pingüino{penguin} nada{swims} muy{very} rápido{fast}. El{the} pequeño{little} tiene{has} miedo{fear}.\n\nPor{in} la{the} tarde{afternoon} vamos{we go} al{to the} circo{circus}. El{the} payaso{clown} nos{us} hace{makes} reír{laugh} y{and} el{the} acróbata{acrobat} salta{jumps} muy{very} alto{high}. Todos{everyone} aplauden{applaud}. ¡Qué{what a} día{day} tan{so} divertido{fun}!"
+    }
+}

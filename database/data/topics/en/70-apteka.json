@@ -1,0 +1,210 @@
+{
+    "name": "Pharmacy",
+    "description": "Medicines, vitamins, bandages and the pharmacist's advice",
+    "words": [
+        [
+            "pharmacy",
+            "The pharmacy is near the house."
+        ],
+        [
+            "pharmacist",
+            "The pharmacist gives advice."
+        ],
+        [
+            "medicine",
+            "This is a cough medicine."
+        ],
+        [
+            "tablet",
+            "One tablet in the morning."
+        ],
+        [
+            "capsule",
+            "The capsule should be washed down with water."
+        ],
+        [
+            "powder",
+            "The powder is dissolved in water."
+        ],
+        [
+            "syrup",
+            "The syrup is sweet."
+        ],
+        [
+            "drops",
+            "Nose drops three times a day."
+        ],
+        [
+            "ointment",
+            "The ointment helps against pain."
+        ],
+        [
+            "cream",
+            "This cream is for the hands."
+        ],
+        [
+            "plaster",
+            "Cover the wound with a plaster."
+        ],
+        [
+            "bandage",
+            "The bandage is in the first-aid kit."
+        ],
+        [
+            "cotton wool",
+            "You need cotton wool and iodine."
+        ],
+        [
+            "syringe",
+            "The syringe is disposable."
+        ],
+        [
+            "injection",
+            "The doctor gives an injection."
+        ],
+        [
+            "thermometer",
+            "The thermometer shows thirty-eight."
+        ],
+        [
+            "blood pressure monitor",
+            "The monitor measures blood pressure."
+        ],
+        [
+            "vitamins",
+            "In winter I take vitamins."
+        ],
+        [
+            "antibiotic",
+            "You need to take the antibiotic for five days."
+        ],
+        [
+            "painkiller",
+            "He took a painkiller."
+        ],
+        [
+            "fever reducer",
+            "Give the child a fever reducer."
+        ],
+        [
+            "cough",
+            "I have a bad cough."
+        ],
+        [
+            "runny nose",
+            "She has a runny nose."
+        ],
+        [
+            "temperature",
+            "The child has a high temperature."
+        ],
+        [
+            "pain",
+            "The pain is gone."
+        ],
+        [
+            "allergy",
+            "He is allergic to dust."
+        ],
+        [
+            "prescription",
+            "The doctor wrote a prescription."
+        ],
+        [
+            "dose",
+            "Do not exceed the dose."
+        ],
+        [
+            "term",
+            "The shelf life is two years."
+        ],
+        [
+            "contraindication",
+            "Read the contraindications."
+        ],
+        [
+            "effect",
+            "The effect comes quickly."
+        ],
+        [
+            "health",
+            "Health is more important than anything."
+        ],
+        [
+            "illness",
+            "This illness passes quickly."
+        ],
+        [
+            "treatment",
+            "The treatment lasts a week."
+        ],
+        [
+            "patient",
+            "The patient is lying at home."
+        ],
+        [
+            "mask",
+            "The doctor put on a mask."
+        ],
+        [
+            "peroxide",
+            "Peroxide is needed for a wound."
+        ],
+        [
+            "iodine",
+            "Iodine stings."
+        ],
+        [
+            "aspirin",
+            "Aspirin lowers the temperature."
+        ],
+        [
+            "lozenge",
+            "A lozenge helps a sore throat."
+        ],
+        [
+            "to treat",
+            "The doctor treats patients."
+        ],
+        [
+            "to take",
+            "The medicine must be taken after meals."
+        ],
+        [
+            "to wash down",
+            "The tablet is washed down with water."
+        ],
+        [
+            "to help",
+            "This medicine helps."
+        ],
+        [
+            "to apply",
+            "The wound is dabbed with iodine."
+        ],
+        [
+            "to measure",
+            "I measure my temperature."
+        ],
+        [
+            "to store",
+            "Store medicines in a dark place."
+        ],
+        [
+            "to recover",
+            "The patient is recovering quickly."
+        ],
+        [
+            "first-aid kit",
+            "The house has a first-aid kit."
+        ],
+        [
+            "queue",
+            "There is a long queue at the pharmacy."
+        ]
+    ],
+    "story": {
+        "title": "At the pharmacy",
+        "text": "Estoy{I am} enfermo{ill}. Tengo{I have} tos{a cough}, fiebre{a fever} y{and} dolor{pain} de{in} garganta{throat}. El{the} médico{doctor} me{me} da{gives} una{a} receta{prescription}, y{and} voy{I go} a{to} la{the} farmacia{pharmacy}.\n\nEn{in} la{the} farmacia{pharmacy} hay{there is} una{a} cola{queue} larga{long}. El{the} farmacéutico{pharmacist} lee{reads} mi{my} receta{prescription} y{and} me{me} da{gives} un{a} jarabe{syrup}, unas{some} pastillas{pills} y{and} vitaminas{vitamins}. Me{me} explica{explains} la{the} dosis{dose}.\n\nEn{at} casa{home} me{myself} mido{I measure} la{the} temperatura{temperature} con{with} el{the} termómetro{thermometer}. Tomo{I take} el{the} medicamento{medicine} después{after} de{of} comer{eating} y{and} bebo{I drink} agua{water}. ¡Pronto{soon} me{myself} recupero{I recover}!"
+    }
+}

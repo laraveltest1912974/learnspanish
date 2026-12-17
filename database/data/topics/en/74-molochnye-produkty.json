@@ -1,0 +1,210 @@
+{
+    "name": "Dairy and eggs",
+    "description": "Milk, cheese, eggs and life on the farm",
+    "words": [
+        [
+            "milk",
+            "I drink milk for breakfast."
+        ],
+        [
+            "cream",
+            "Cream is added to coffee."
+        ],
+        [
+            "sour cream",
+            "Borscht is eaten with sour cream."
+        ],
+        [
+            "kefir",
+            "Kefir is healthy."
+        ],
+        [
+            "yoghurt",
+            "Yoghurt with berries is tasty."
+        ],
+        [
+            "cottage cheese",
+            "Cottage cheese with honey is a tasty breakfast."
+        ],
+        [
+            "cheese",
+            "I cut the cheese into pieces."
+        ],
+        [
+            "butter",
+            "The butter is on a saucer."
+        ],
+        [
+            "soured milk",
+            "Grandma makes soured milk."
+        ],
+        [
+            "egg",
+            "I eat an egg for breakfast."
+        ],
+        [
+            "yolk",
+            "The yolk is yellow."
+        ],
+        [
+            "egg white",
+            "The white is separated from the yolk."
+        ],
+        [
+            "shell",
+            "The shell is hard."
+        ],
+        [
+            "fried eggs",
+            "Fried eggs with bread is my breakfast."
+        ],
+        [
+            "omelette",
+            "The omelette turned out fluffy."
+        ],
+        [
+            "cow",
+            "The cow gives milk."
+        ],
+        [
+            "goat",
+            "The goat grazes in the meadow."
+        ],
+        [
+            "sheep",
+            "The sheep walks with the flock."
+        ],
+        [
+            "farm",
+            "Grandpa lives on a farm."
+        ],
+        [
+            "to milk",
+            "He milks the cow in the morning."
+        ],
+        [
+            "pasture",
+            "There is a lot of grass in the pasture."
+        ],
+        [
+            "churn",
+            "The milk was poured into a churn."
+        ],
+        [
+            "bottle",
+            "A bottle of milk is on the table."
+        ],
+        [
+            "pack",
+            "Buy a pack of butter."
+        ],
+        [
+            "jar",
+            "A jar of sour cream is in the fridge."
+        ],
+        [
+            "fridge",
+            "Milk is kept in the fridge."
+        ],
+        [
+            "fresh",
+            "This is fresh milk."
+        ],
+        [
+            "sour",
+            "Kefir is sour."
+        ],
+        [
+            "fatty",
+            "The sour cream is fatty."
+        ],
+        [
+            "sweet",
+            "The yoghurt is sweet."
+        ],
+        [
+            "to whisk",
+            "You need to whip the cream."
+        ],
+        [
+            "warm",
+            "The milk is warm."
+        ],
+        [
+            "cold",
+            "The kefir is cold."
+        ],
+        [
+            "to drink",
+            "Children love to drink milk."
+        ],
+        [
+            "to eat",
+            "I like to eat cottage cheese."
+        ],
+        [
+            "breakfast",
+            "Breakfast is ready."
+        ],
+        [
+            "porridge",
+            "Porridge with milk is tasty."
+        ],
+        [
+            "bread",
+            "Fresh bread with butter."
+        ],
+        [
+            "sugar",
+            "Add sugar to the tea."
+        ],
+        [
+            "honey",
+            "Honey is sweet."
+        ],
+        [
+            "spoon",
+            "Take a spoon."
+        ],
+        [
+            "glass",
+            "A glass of milk, please."
+        ],
+        [
+            "cup",
+            "My cup is big."
+        ],
+        [
+            "jug",
+            "The jug is on the table."
+        ],
+        [
+            "skin",
+            "A skin formed on the milk."
+        ],
+        [
+            "milkman",
+            "The milkman delivers milk."
+        ],
+        [
+            "market",
+            "We buy cheese at the market."
+        ],
+        [
+            "fodder",
+            "The cow is fed grass and fodder."
+        ],
+        [
+            "grass",
+            "The goat eats grass."
+        ],
+        [
+            "meadow",
+            "Cows graze in the meadow."
+        ]
+    ],
+    "story": {
+        "title": "Breakfast on the farm",
+        "text": "En{in} la{the} granja{farm} de{of} mi{my} abuelo{grandfather} el{the} desayuno{breakfast} es{is} muy{very} rico{tasty}. Por{in} la{the} mañana{morning} el{the} abuelo{grandfather} ordeña{milks} la{the} vaca{cow} y{and} nos{us} trae{brings} leche{milk} fresca{fresh} en{in} una{a} lechera{churn}.\n\nMamá{Mum} pone{puts} en{on} la{the} mesa{table} pan{bread}, mantequilla{butter}, queso{cheese}, requesón{cottage cheese} y{and} miel{honey}. Hay{there is} también{also} yogur{yoghurt} y{and} nata{cream}. Fríe{she fries} huevos{eggs} y{and} hace{makes} una{a} tortilla{omelette}.\n\nComemos{we eat} las{the} gachas{porridge} con{with} leche{milk} y{and} bebemos{we drink} un{a} vaso{glass} de{of} kéfir{kefir}. Afuera{outside} las{the} vacas{cows} y{and} las{the} cabras{goats} pastan{graze} en{in} el{the} prado{meadow}. ¡Qué{what a} desayuno{breakfast} tan{so} bueno{good}!"
+    }
+}

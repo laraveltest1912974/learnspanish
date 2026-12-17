@@ -1,0 +1,313 @@
+{
+    "slug": "apteka",
+    "name_es": "La farmacia",
+    "name_sr": "Apoteka",
+    "description": "Lekovi, vitamini, previjanje i savet farmaceuta",
+    "words": [
+        [
+            "la farmacia",
+            "apoteka",
+            "La farmacia está cerca de la casa.",
+            "Apoteka je blizu kuće."
+        ],
+        [
+            "el farmacéutico",
+            "farmaceut",
+            "El farmacéutico da consejos.",
+            "Farmaceut daje savet."
+        ],
+        [
+            "el medicamento",
+            "lek",
+            "Es un medicamento para la tos.",
+            "Ovo je lek protiv kašlja."
+        ],
+        [
+            "la pastilla",
+            "tableta",
+            "Una pastilla por la mañana.",
+            "Jedna tableta ujutru."
+        ],
+        [
+            "la cápsula",
+            "kapsula",
+            "La cápsula se toma con agua.",
+            "Kapsulu treba popiti s vodom."
+        ],
+        [
+            "el polvo",
+            "prašak",
+            "El polvo se disuelve en agua.",
+            "Prašak se rastvara u vodi."
+        ],
+        [
+            "el jarabe",
+            "sirup",
+            "El jarabe es dulce.",
+            "Sirup je sladak."
+        ],
+        [
+            "las gotas",
+            "kapi",
+            "Gotas para la nariz tres veces al día.",
+            "Kapi za nos tri puta dnevno."
+        ],
+        [
+            "la pomada",
+            "mast",
+            "La pomada ayuda contra el dolor.",
+            "Mast pomaže protiv bola."
+        ],
+        [
+            "la crema",
+            "krem",
+            "Esta crema es para las manos.",
+            "Ovaj krem je za ruke."
+        ],
+        [
+            "la tirita",
+            "flaster",
+            "Cubre la herida con una tirita.",
+            "Zalepi ranu flasterom."
+        ],
+        [
+            "la venda",
+            "zavoj",
+            "La venda está en el botiquín.",
+            "Zavoj je u kutiji prve pomoći."
+        ],
+        [
+            "el algodón",
+            "vata",
+            "Hace falta algodón y yodo.",
+            "Trebaju vata i jod."
+        ],
+        [
+            "la jeringuilla",
+            "špric",
+            "La jeringuilla es desechable.",
+            "Špric je za jednokratnu upotrebu."
+        ],
+        [
+            "la inyección",
+            "injekcija",
+            "El médico pone una inyección.",
+            "Lekar daje injekciju."
+        ],
+        [
+            "el termómetro",
+            "termometar",
+            "El termómetro marca treinta y ocho.",
+            "Termometar pokazuje trideset osam."
+        ],
+        [
+            "el tensiómetro",
+            "aparat za pritisak",
+            "El tensiómetro mide la tensión.",
+            "Aparat za pritisak meri pritisak."
+        ],
+        [
+            "las vitaminas",
+            "vitamini",
+            "En invierno tomo vitaminas.",
+            "Zimi pijem vitamine."
+        ],
+        [
+            "el antibiótico",
+            "antibiotik",
+            "El antibiótico hay que tomarlo cinco días.",
+            "Antibiotik treba piti pet dana."
+        ],
+        [
+            "el analgésico",
+            "analgetik",
+            "Tomó un analgésico.",
+            "Popio je analgetik."
+        ],
+        [
+            "el antifebril",
+            "lek za temperaturu",
+            "Dale al niño un antifebril.",
+            "Dajte detetu lek za temperaturu."
+        ],
+        [
+            "la tos",
+            "kašalj",
+            "Tengo mucha tos.",
+            "Imam jak kašalj."
+        ],
+        [
+            "el resfriado",
+            "kijavica",
+            "Ella tiene un resfriado.",
+            "Ona ima kijavicu."
+        ],
+        [
+            "la fiebre",
+            "temperatura",
+            "El niño tiene fiebre alta.",
+            "Dete ima visoku temperaturu."
+        ],
+        [
+            "el dolor",
+            "bol",
+            "El dolor ha pasado.",
+            "Bol je prošao."
+        ],
+        [
+            "la alergia",
+            "alergija",
+            "Es alérgico al polvo.",
+            "On je alergičan na prašinu."
+        ],
+        [
+            "la receta",
+            "recept",
+            "El médico escribió una receta.",
+            "Lekar je napisao recept."
+        ],
+        [
+            "la dosis",
+            "doza",
+            "No superes la dosis.",
+            "Ne prekoračujte dozu."
+        ],
+        [
+            "la caducidad",
+            "rok",
+            "La caducidad es de dos años.",
+            "Rok upotrebe je dve godine."
+        ],
+        [
+            "la contraindicación",
+            "kontraindikacija",
+            "Lee las contraindicaciones.",
+            "Pročitajte kontraindikacije."
+        ],
+        [
+            "el efecto",
+            "efekat",
+            "El efecto llega rápido.",
+            "Efekat nastupa brzo."
+        ],
+        [
+            "la salud",
+            "zdravlje",
+            "La salud es lo más importante.",
+            "Zdravlje je najvažnije."
+        ],
+        [
+            "la enfermedad",
+            "bolest",
+            "Esta enfermedad pasa rápido.",
+            "Ova bolest brzo prolazi."
+        ],
+        [
+            "el tratamiento",
+            "lečenje",
+            "El tratamiento dura una semana.",
+            "Lečenje traje nedelju dana."
+        ],
+        [
+            "el enfermo",
+            "bolesnik",
+            "El enfermo está en casa.",
+            "Bolesnik leži kod kuće."
+        ],
+        [
+            "la mascarilla",
+            "maska",
+            "El médico se puso una mascarilla.",
+            "Lekar je stavio masku."
+        ],
+        [
+            "el agua oxigenada",
+            "vodonik peroksid",
+            "Para la herida hace falta agua oxigenada.",
+            "Vodonik peroksid treba za ranu."
+        ],
+        [
+            "el yodo",
+            "jod",
+            "El yodo pica.",
+            "Jod peče."
+        ],
+        [
+            "la aspirina",
+            "aspirin",
+            "La aspirina baja la fiebre.",
+            "Aspirin snižava temperaturu."
+        ],
+        [
+            "la pastilla para la garganta",
+            "bombona za grlo",
+            "Una pastilla para la garganta ayuda con el dolor.",
+            "Bombona pomaže kod bola u grlu."
+        ],
+        [
+            "curar",
+            "lečiti",
+            "El médico cura a los pacientes.",
+            "Lekar leči bolesnike."
+        ],
+        [
+            "tomar",
+            "uzimati",
+            "El medicamento se toma después de comer.",
+            "Lek treba uzimati posle jela."
+        ],
+        [
+            "tragar",
+            "zapiti",
+            "La pastilla se traga con agua.",
+            "Tableta se pije s vodom."
+        ],
+        [
+            "ayudar",
+            "pomagati",
+            "Este medicamento ayuda.",
+            "Ovaj lek pomaže."
+        ],
+        [
+            "aplicar",
+            "mazati",
+            "La herida se limpia con yodo.",
+            "Rana se maže jodom."
+        ],
+        [
+            "medir",
+            "meriti",
+            "Me mido la temperatura.",
+            "Merim temperaturu."
+        ],
+        [
+            "guardar",
+            "čuvati",
+            "Los medicamentos se guardan en un lugar oscuro.",
+            "Lekove čuvajte na tamnom mestu."
+        ],
+        [
+            "recuperarse",
+            "oporavljati se",
+            "El enfermo se recupera rápido.",
+            "Bolesnik se brzo oporavlja."
+        ],
+        [
+            "el botiquín",
+            "kutija prve pomoći",
+            "En casa hay un botiquín.",
+            "U kući ima kutija prve pomoći."
+        ],
+        [
+            "la cola",
+            "red",
+            "En la farmacia hay una cola larga.",
+            "U apoteci je veliki red."
+        ]
+    ],
+    "story": {
+        "title_es": "En la farmacia",
+        "title_sr": "U apoteci",
+        "text": "Estoy{sam|estar} enfermo{bolestan|enfermo}. Tengo{imam|tener} tos{kašalj|tos}, fiebre{temperaturu|fiebre} y{i|y} dolor{bol|dolor} de{u|de} garganta{grlu|garganta}. El{—|el} médico{lekar|médico} me{mi|me} da{daje|dar} una{jedan|un} receta{recept|receta}, y{i|y} voy{idem|ir} a{u|a} la{—|el} farmacia{apoteku|farmacia}.\n\nEn{u|en} la{—|el} farmacia{apoteci|farmacia} hay{ima|haber} una{jedan|un} cola{red|cola} larga{dugačak|largo}. El{—|el} farmacéutico{farmaceut|farmacéutico} lee{čita|leer} mi{moj|mi} receta{recept|receta} y{i|y} me{mi|me} da{daje|dar} un{jedan|un} jarabe{sirup|jarabe}, unas{nekoliko|uno} pastillas{tableta|pastilla} y{i|y} vitaminas{vitamine|vitamina}. Me{mi|me} explica{objašnjava|explicar} la{—|el} dosis{dozu|dosis}.\n\nEn{kod|en} casa{kuće|casa} me{se|me} mido{merim|medir} la{—|el} temperatura{temperaturu|temperatura} con{sa|con} el{—|el} termómetro{termometrom|termómetro}. Tomo{uzimam|tomar} el{—|el} medicamento{lek|medicamento} después{posle|después} de{—|de} comer{jela|comer} y{i|y} bebo{pijem|beber} agua{vodu|agua}. ¡Pronto{uskoro|pronto} me{se|me} recupero{oporavljam|recuperarse}!"
+    }
+}

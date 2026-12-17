@@ -1,0 +1,210 @@
+{
+    "name": "Bicycle",
+    "description": "Bicycle parts, riding, paths and repairs",
+    "words": [
+        [
+            "bicycle",
+            "I have a new bicycle."
+        ],
+        [
+            "handlebar",
+            "Hold the handlebar with both hands."
+        ],
+        [
+            "pedal",
+            "The pedal broke."
+        ],
+        [
+            "wheel",
+            "The front wheel went flat."
+        ],
+        [
+            "tyre",
+            "The tyre is too soft."
+        ],
+        [
+            "pump",
+            "The pump is in the garage."
+        ],
+        [
+            "chain",
+            "The chain needs oiling."
+        ],
+        [
+            "bell",
+            "The bell rings loudly."
+        ],
+        [
+            "saddle",
+            "The saddle is too high."
+        ],
+        [
+            "brake",
+            "The brake works well."
+        ],
+        [
+            "spoke",
+            "One spoke is broken."
+        ],
+        [
+            "headlight",
+            "The headlight shines brightly."
+        ],
+        [
+            "rack",
+            "A backpack lies on the rack."
+        ],
+        [
+            "helmet",
+            "Put on your helmet."
+        ],
+        [
+            "lock",
+            "The bike lock is new."
+        ],
+        [
+            "cyclist",
+            "The cyclist rides along the path."
+        ],
+        [
+            "path",
+            "The path goes through the park."
+        ],
+        [
+            "road",
+            "The road runs along the river."
+        ],
+        [
+            "climb",
+            "The climb is very steep."
+        ],
+        [
+            "descent",
+            "On the descent I ride fast."
+        ],
+        [
+            "turn",
+            "There is a turn ahead."
+        ],
+        [
+            "speed",
+            "The speed is increasing."
+        ],
+        [
+            "distance",
+            "The distance is ten kilometres."
+        ],
+        [
+            "route",
+            "We chose a beautiful route."
+        ],
+        [
+            "trip",
+            "The trip took two hours."
+        ],
+        [
+            "outing",
+            "This is a pleasant outing."
+        ],
+        [
+            "race",
+            "The race is tomorrow."
+        ],
+        [
+            "repair",
+            "The repair is not expensive."
+        ],
+        [
+            "puncture",
+            "I have a puncture."
+        ],
+        [
+            "to ride",
+            "I love riding a bike."
+        ],
+        [
+            "to go",
+            "We are riding through the forest."
+        ],
+        [
+            "to pedal",
+            "You need to pedal harder."
+        ],
+        [
+            "to brake",
+            "You must brake before a turn."
+        ],
+        [
+            "to turn",
+            "At the crossroads I turn left."
+        ],
+        [
+            "to fall",
+            "Don't be afraid of falling."
+        ],
+        [
+            "to pump up",
+            "I am pumping up the tyres."
+        ],
+        [
+            "to fix",
+            "Dad is fixing the bicycle."
+        ],
+        [
+            "to get tired",
+            "I get tired quickly on a climb."
+        ],
+        [
+            "to rest",
+            "We rest by the river."
+        ],
+        [
+            "wind",
+            "The wind blows in my face."
+        ],
+        [
+            "hill",
+            "We ride uphill."
+        ],
+        [
+            "flat",
+            "The road is flat and smooth."
+        ],
+        [
+            "dangerous",
+            "This is a dangerous turn."
+        ],
+        [
+            "fast",
+            "He is a very fast cyclist."
+        ],
+        [
+            "slow",
+            "A slow climb is tiring."
+        ],
+        [
+            "health",
+            "Cycling is good for health."
+        ],
+        [
+            "trainers",
+            "You need comfortable trainers."
+        ],
+        [
+            "forest",
+            "We ride through the forest."
+        ],
+        [
+            "river",
+            "It is cool by the river."
+        ],
+        [
+            "bridge",
+            "We cross the bridge."
+        ]
+    ],
+    "story": {
+        "title": "A ride out of town",
+        "text": "Los{the} domingos{on Sundays} salimos{we go out} en{for} bicicleta{a bike ride}. Me{me} pongo{I put on} el{the} casco{helmet} y{and} reviso{I check} los{the} frenos{brakes}, la{the} cadena{chain} y{and} los{the} neumáticos{tyres}. Inflo{I pump up} una{a} rueda{wheel} con{with} la{the} bomba{pump}.\n\nSalimos{we leave} por{along} el{the} carril{lane} bici{bike} y{and} seguimos{we follow} la{the} carretera{road} junto{next} al{to the} río{river}. En{on} la{the} subida{climb} pedaleo{I pedal} más{harder} fuerte{—} y{and} me{myself} canso{get tired}. En{on} la{the} bajada{descent} voy{I go} rápido{fast}.\n\nAntes{before} de{of} cada{every} curva{bend} freno{I brake} despacio{slowly}. Descansamos{we rest} en{at} el{the} puente{bridge} y{and} miramos{we look at} el{the} bosque{forest}. ¡Ir{riding} en{on} bici{bike} es{is} bueno{good} para{for} la{the} salud{health}!"
+    }
+}

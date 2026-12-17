@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="40" cy="36" r="20" fill="#fde047"/>
+  <path d="M0 150 q60 -40 120 -8 t120 -4 t80 -10 V200 H0z" fill="#86efac"/>
+  <rect y="164" width="320" height="36" fill="#94a3b8"/>
+  <path d="M0 182 H320" stroke="#fff" stroke-width="3" stroke-dasharray="18 14"/>
+  <!-- bike -->
+  <g fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="96" cy="140" r="38"/>
+    <circle cx="230" cy="140" r="38"/>
+    <path d="M96 140 L140 84 L206 84 L230 140 M140 84 L168 140 L96 140 M168 140 L206 84" stroke="#dc2626"/>
+    <path d="M140 84 L134 70 M126 70 H146" stroke="#1e293b"/>
+    <path d="M206 84 L200 62 M192 62 L214 58" />
+    <path d="M168 140 v14 M158 154 h20"/>
+  </g>
+  <g stroke="#94a3b8" stroke-width="1.5" opacity=".8">
+    <path d="M96 102 V178 M58 140 H134 M69 113 L123 167 M123 113 L69 167"/>
+    <path d="M230 102 V178 M192 140 H268 M203 113 L257 167 M257 113 L203 167"/>
+  </g>
+  <circle cx="168" cy="140" r="8" fill="#475569"/>
+  <!-- cyclist -->
+  <circle cx="176" cy="40" r="14" fill="#fcd9a8"/>
+  <path d="M164 34 a14 14 0 0 1 28 0z" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+  <path d="M170 56 L146 80 M176 56 L204 60" stroke="#0ea5e9" stroke-width="10" stroke-linecap="round"/>
+  <path d="M146 80 L168 120 L172 148" stroke="#1e3a8a" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M170 56 L152 84" stroke="#0ea5e9" stroke-width="12" stroke-linecap="round"/>
+</svg>

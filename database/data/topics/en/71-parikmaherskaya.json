@@ -1,0 +1,210 @@
+{
+    "name": "Hairdresser's",
+    "description": "Haircuts, hairstyles, dyeing and hair care",
+    "words": [
+        [
+            "hairdresser's",
+            "The hairdresser's is open until eight."
+        ],
+        [
+            "hairdresser",
+            "The hairdresser works fast."
+        ],
+        [
+            "haircut",
+            "I need a new haircut."
+        ],
+        [
+            "hairstyle",
+            "She has a beautiful hairstyle."
+        ],
+        [
+            "hair",
+            "He has dark hair."
+        ],
+        [
+            "comb",
+            "The comb is on the table."
+        ],
+        [
+            "brush",
+            "The brush is in the bag."
+        ],
+        [
+            "scissors",
+            "The scissors are very sharp."
+        ],
+        [
+            "hairdryer",
+            "The hairdryer is very noisy."
+        ],
+        [
+            "mirror",
+            "The mirror hangs opposite."
+        ],
+        [
+            "chair",
+            "The client sits in the chair."
+        ],
+        [
+            "client",
+            "The client waits for their turn."
+        ],
+        [
+            "appointment",
+            "The appointment is for five o'clock."
+        ],
+        [
+            "beard",
+            "He trims his beard."
+        ],
+        [
+            "moustache",
+            "Grandpa has a grey moustache."
+        ],
+        [
+            "fringe",
+            "A fringe suits her."
+        ],
+        [
+            "braid",
+            "The girl braided her hair."
+        ],
+        [
+            "ponytail",
+            "She tied a ponytail."
+        ],
+        [
+            "curl",
+            "Curls fall on her shoulders."
+        ],
+        [
+            "strand",
+            "One strand fell on her face."
+        ],
+        [
+            "hair dye",
+            "The hair dye is dark."
+        ],
+        [
+            "grey hair",
+            "He has grey hair."
+        ],
+        [
+            "hairspray",
+            "Hairspray holds the hairstyle."
+        ],
+        [
+            "shampoo",
+            "The shampoo smells of apple."
+        ],
+        [
+            "conditioner",
+            "Conditioner makes hair soft."
+        ],
+        [
+            "towel",
+            "The towel is wet."
+        ],
+        [
+            "cape",
+            "The client is covered with a cape."
+        ],
+        [
+            "clippers",
+            "The clippers hum."
+        ],
+        [
+            "razor",
+            "The razor is sharp."
+        ],
+        [
+            "to wash",
+            "The hairdresser washes the head."
+        ],
+        [
+            "to cut hair",
+            "He cuts my hair short."
+        ],
+        [
+            "to comb",
+            "Mom combs her daughter's hair."
+        ],
+        [
+            "to dry",
+            "The hairdryer dries hair."
+        ],
+        [
+            "to dye",
+            "She dyes her hair ginger."
+        ],
+        [
+            "to curl",
+            "The stylist curls the locks."
+        ],
+        [
+            "to style",
+            "The hairdresser styles the hair."
+        ],
+        [
+            "styling",
+            "Styling takes half an hour."
+        ],
+        [
+            "short",
+            "I want a short haircut."
+        ],
+        [
+            "long",
+            "She has long hair."
+        ],
+        [
+            "straight",
+            "I have straight hair."
+        ],
+        [
+            "curly",
+            "The boy has curly hair."
+        ],
+        [
+            "blonde",
+            "She is a blonde."
+        ],
+        [
+            "dark-haired man",
+            "He is a dark-haired man."
+        ],
+        [
+            "ginger",
+            "She has ginger hair."
+        ],
+        [
+            "stylist",
+            "The stylist knows the trade."
+        ],
+        [
+            "price",
+            "The price of a haircut is small."
+        ],
+        [
+            "massage",
+            "A head massage is very pleasant."
+        ],
+        [
+            "manicure",
+            "She is getting a manicure."
+        ],
+        [
+            "to shave",
+            "He shaves every morning."
+        ],
+        [
+            "to trim",
+            "You need to trim the ends."
+        ]
+    ],
+    "story": {
+        "title": "A new hairstyle",
+        "text": "Hoy{today} voy{I go} a{to} la{the} peluquería{hairdresser's}. Tengo{I have} una{a} cita{appointment} a{at} las{the} cinco{five}. Quiero{I want} un{a} corte{cut} de{of} pelo{hair} nuevo{new} y{and} un{a} peinado{hairstyle} moderno{modern}.\n\nEl{the} peluquero{hairdresser} me{me} pone{puts} una{a} capa{cape} y{and} me{me} lava{washes} el{the} pelo{hair} con{with} champú{shampoo}. Después{then} corta{cuts} con{with} las{the} tijeras{scissors} y{and} peina{combs} con{with} el{the} peine{comb}. Me{me} corta{cuts} el{the} flequillo{fringe} y{and} recorta{trims} las{the} puntas{ends}.\n\nLuego{then} seca{dries} el{the} pelo{hair} con{with} el{the} secador{hairdryer} y{and} me{me} da{gives} forma{shape}. Me{myself} miro{I look} en{in} el{the} espejo{mirror}: ¡el{the} peinado{hairstyle} me{me} queda{suits} muy{very} bien{well}! Pago{I pay} el{the} precio{price} y{and} salgo{I leave} contento{happy}."
+    }
+}

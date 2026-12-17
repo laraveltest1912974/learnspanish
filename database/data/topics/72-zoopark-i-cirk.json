@@ -1,0 +1,313 @@
+{
+    "slug": "zoopark-i-cirk",
+    "name_es": "El zoo y el circo",
+    "name_sr": "Zoološki vrt i cirkus",
+    "description": "Životinje, kavezi, klovnovi i cirkuske predstave",
+    "words": [
+        [
+            "el zoo",
+            "zoološki vrt",
+            "Vamos al zoo.",
+            "Idemo u zoološki vrt."
+        ],
+        [
+            "el circo",
+            "cirkus",
+            "A los niños les encanta el circo.",
+            "Deca vole cirkus."
+        ],
+        [
+            "el elefante",
+            "slon",
+            "El elefante es muy grande.",
+            "Slon je veoma velik."
+        ],
+        [
+            "la jirafa",
+            "žirafa",
+            "La jirafa tiene el cuello largo.",
+            "Žirafa ima dug vrat."
+        ],
+        [
+            "el león",
+            "lav",
+            "El león duerme sobre una roca.",
+            "Lav spava na steni."
+        ],
+        [
+            "el tigre",
+            "tigar",
+            "El tigre camina de un lado a otro en la jaula.",
+            "Tigar hoda po kavezu."
+        ],
+        [
+            "el oso",
+            "medved",
+            "Al oso le encanta la miel.",
+            "Medved voli med."
+        ],
+        [
+            "el mono",
+            "majmun",
+            "El mono come un plátano.",
+            "Majmun jede bananu."
+        ],
+        [
+            "la cebra",
+            "zebra",
+            "La cebra tiene rayas negras y blancas.",
+            "Zebra ima crne i bele pruge."
+        ],
+        [
+            "el hipopótamo",
+            "nilski konj",
+            "El hipopótamo está en el agua.",
+            "Nilski konj sedi u vodi."
+        ],
+        [
+            "el cocodrilo",
+            "krokodil",
+            "El cocodrilo abrió las fauces.",
+            "Krokodil je otvorio čeljusti."
+        ],
+        [
+            "el rinoceronte",
+            "nosorog",
+            "El rinoceronte es muy pesado.",
+            "Nosorog je veoma težak."
+        ],
+        [
+            "el camello",
+            "kamila",
+            "El camello vive en el desierto.",
+            "Kamila živi u pustinji."
+        ],
+        [
+            "el pingüino",
+            "pingvin",
+            "El pingüino nada rápido.",
+            "Pingvin pliva brzo."
+        ],
+        [
+            "la foca",
+            "foka",
+            "La foca pesca peces.",
+            "Foka hvata ribu."
+        ],
+        [
+            "la boa",
+            "udav",
+            "La boa está tumbada en una rama.",
+            "Udav leži na grani."
+        ],
+        [
+            "la serpiente",
+            "zmija",
+            "La serpiente se arrastra por el suelo.",
+            "Zmija puzi po zemlji."
+        ],
+        [
+            "el panda",
+            "panda",
+            "El panda come bambú.",
+            "Panda jede bambus."
+        ],
+        [
+            "el canguro",
+            "kengur",
+            "El canguro salta lejos.",
+            "Kengur skače daleko."
+        ],
+        [
+            "el lobo",
+            "vuk",
+            "El lobo aúlla por la noche.",
+            "Vuk zavija noću."
+        ],
+        [
+            "la zorra",
+            "lisica",
+            "La zorra es roja y astuta.",
+            "Lisica je riđa i lukava."
+        ],
+        [
+            "el ciervo",
+            "jelen",
+            "El ciervo está en el bosque.",
+            "Jelen stoji u šumi."
+        ],
+        [
+            "la jaula",
+            "kavez",
+            "El pájaro está en una jaula.",
+            "Ptica sedi u kavezu."
+        ],
+        [
+            "el recinto",
+            "obor",
+            "El recinto es muy grande.",
+            "Obor je veoma velik."
+        ],
+        [
+            "la entrada",
+            "karta",
+            "La entrada al zoo es barata.",
+            "Karta za zoološki vrt je jeftina."
+        ],
+        [
+            "el guía",
+            "vodič",
+            "El guía cuenta cosas de los elefantes.",
+            "Vodič priča o slonovima."
+        ],
+        [
+            "la comida",
+            "hrana",
+            "La comida para los animales está en la caja.",
+            "Hrana za životinje je u sanduku."
+        ],
+        [
+            "el domador",
+            "trener životinja",
+            "El domador trabaja con un tigre.",
+            "Trener radi sa tigrom."
+        ],
+        [
+            "el payaso",
+            "klovn",
+            "El payaso es gracioso.",
+            "Klovn je smešan."
+        ],
+        [
+            "el mago",
+            "mađioničar",
+            "El mago saca un conejo.",
+            "Mađioničar vadi zeca."
+        ],
+        [
+            "el acróbata",
+            "akrobata",
+            "El acróbata salta alto.",
+            "Akrobata skače visoko."
+        ],
+        [
+            "el malabarista",
+            "žongler",
+            "El malabarista lanza pelotas.",
+            "Žongler baca loptice."
+        ],
+        [
+            "la cuerda",
+            "uže",
+            "La cuerda está tendida sobre la pista.",
+            "Uže je razapeto iznad arene."
+        ],
+        [
+            "la pista",
+            "arena",
+            "Los artistas salen a la pista.",
+            "Na areni nastupaju artisti."
+        ],
+        [
+            "la carpa",
+            "šator",
+            "El circo está en una carpa.",
+            "Cirkus je u velikom šatoru."
+        ],
+        [
+            "el tambor",
+            "bubanj",
+            "Retumba el tambor.",
+            "Bubanj grmi."
+        ],
+        [
+            "el espectáculo",
+            "predstava",
+            "El espectáculo empieza a las seis.",
+            "Predstava počinje u šest."
+        ],
+        [
+            "el truco",
+            "trik",
+            "Es un truco difícil.",
+            "Ovo je težak trik."
+        ],
+        [
+            "el globo",
+            "balon",
+            "El niño tiene un globo rojo.",
+            "Dete ima crven balon."
+        ],
+        [
+            "el helado",
+            "sladoled",
+            "Comemos helado.",
+            "Jedemo sladoled."
+        ],
+        [
+            "mirar",
+            "gledati",
+            "A los niños les encanta mirar a los animales.",
+            "Deca vole da gledaju životinje."
+        ],
+        [
+            "dar de comer",
+            "hraniti",
+            "No se debe dar de comer a los animales.",
+            "Životinje se ne smeju hraniti."
+        ],
+        [
+            "adiestrar",
+            "dresirati",
+            "Adiestra perros.",
+            "On dresira pse."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "Los monos saltan por las ramas.",
+            "Majmuni skaču po granama."
+        ],
+        [
+            "rugir",
+            "režati",
+            "El león empezó a rugir.",
+            "Lav je počeo da riče."
+        ],
+        [
+            "reír",
+            "smejati se",
+            "Los espectadores ríen con el payaso.",
+            "Gledaoci se smeju klovnu."
+        ],
+        [
+            "aplaudir",
+            "tapšati",
+            "Todos aplauden a los artistas.",
+            "Svi tapšu artistima."
+        ],
+        [
+            "tener miedo",
+            "bojati se",
+            "El pequeño tiene miedo del león.",
+            "Mališan se boji lava."
+        ],
+        [
+            "grande",
+            "veliki",
+            "El elefante tiene orejas grandes.",
+            "Slon ima velike uši."
+        ],
+        [
+            "pequeño",
+            "mali",
+            "Cerca hay un mono pequeño.",
+            "Pored je mali majmun."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día en el zoo",
+        "title_sr": "Dan u zoološkom vrtu",
+        "text": "Hoy{danas|hoy} vamos{idemo|ir} al{u|a} zoo{zoološki vrt|zoo} con{sa|con} los{—|el} abuelos{bakom i dekom|abuelo}. Compramos{kupujemo|comprar} las{—|el} entradas{karte|entrada} y{i|y} un{jedan|un} guía{vodič|guía} nos{nam|nos} enseña{pokazuje|enseñar} los{—|el} animales{životinje|animal}. Vemos{vidimo|ver} un{jednog|un} elefante{slona|elefante}, una{jednu|un} jirafa{žirafu|jirafa} y{i|y} un{jednog|un} león{lava|león} que{koji|que} empieza{počinje|empezar} a{da|a} rugir{riče|rugir}.\n\nLos{—|el} monos{majmuni|mono} saltan{skaču|saltar} y{i|y} el{—|el} oso{medved|oso} come{jede|comer} miel{med|miel}. El{—|el} tigre{tigar|tigre} camina{hoda|caminar} en{u|en} su{svom|su} recinto{obor|recinto}. El{—|el} pingüino{pingvin|pingüino} nada{pliva|nadar} muy{veoma|muy} rápido{brzo|rápido}. El{—|el} pequeño{mali|pequeño} tiene{ima|tener} miedo{strah|miedo}.\n\nPor{popodne|por} la{—|el} tarde{popodne|tarde} vamos{idemo|ir} al{u|a} circo{cirkus|circo}. El{—|el} payaso{klovn|payaso} nos{nas|nos} hace{nasmejava|hacer} reír{—|reír} y{i|y} el{—|el} acróbata{akrobata|acróbata} salta{skače|saltar} muy{veoma|muy} alto{visoko|alto}. Todos{svi|todo} aplauden{aplaudiraju|aplaudir}. ¡Qué{kakav|qué} día{dan|día} tan{tako|tan} divertido{zabavan|divertido}!"
+    }
+}

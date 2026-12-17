@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fef9c3"/>
+      <stop offset="1" stop-color="#bbf7d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="160" width="320" height="40" fill="#4ade80"/>
+  <!-- circus tent -->
+  <path d="M10 160 V110 L80 60 L150 110 V160z" fill="#fff" stroke="#dc2626" stroke-width="3"/>
+  <path d="M80 60 L28 160 M80 60 L62 160 M80 60 L98 160 M80 60 L132 160" stroke="#dc2626" stroke-width="10" opacity=".85"/>
+  <path d="M80 60 V40" stroke="#475569" stroke-width="4"/>
+  <path d="M80 40 l22 8 l-22 8z" fill="#dc2626"/>
+  <path d="M66 160 q14 -34 28 0z" fill="#7f1d1d"/>
+  <!-- giraffe -->
+  <g transform="translate(212 160)">
+    <rect x="-22" y="-52" width="44" height="30" rx="14" fill="#fbbf24"/>
+    <path d="M-12 -22 v22 M12 -22 v22" stroke="#d97706" stroke-width="7" stroke-linecap="round"/>
+    <path d="M12 -48 L24 -108" stroke="#fbbf24" stroke-width="14" stroke-linecap="round"/>
+    <ellipse cx="30" cy="-114" rx="16" ry="11" fill="#fbbf24"/>
+    <path d="M26 -124 v-10 M36 -124 v-10" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="36" cy="-116" r="2.5" fill="#1e293b"/>
+    <g fill="#92400e"><circle cx="-6" cy="-40" r="5"/><circle cx="8" cy="-34" r="4"/><circle cx="20" cy="-70" r="4"/><circle cx="24" cy="-90" r="3.5"/></g>
+  </g>
+  <!-- balloons -->
+  <g>
+    <circle cx="280" cy="48" r="14" fill="#ef4444"/><path d="M280 62 q-6 30 4 54" stroke="#64748b" stroke-width="1.5" fill="none"/>
+    <circle cx="298" cy="62" r="12" fill="#3b82f6"/><path d="M298 74 q-10 30 -2 42" stroke="#64748b" stroke-width="1.5" fill="none"/>
+    <circle cx="262" cy="64" r="12" fill="#facc15"/><path d="M262 76 q6 22 20 40" stroke="#64748b" stroke-width="1.5" fill="none"/>
+  </g>
+  <!-- clown -->
+  <g transform="translate(166 160)">
+    <circle cy="-52" r="12" fill="#fde68a"/>
+    <circle cy="-52" r="4" fill="#dc2626" transform="translate(0 4)"/>
+    <path d="M-12 -56 q-10 -8 -4 -16 M12 -56 q10 -8 4 -16" stroke="#f97316" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-12 -40 h24 l6 26 h-36z" fill="#8b5cf6"/>
+    <path d="M-8 -14 v14 M8 -14 v14" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

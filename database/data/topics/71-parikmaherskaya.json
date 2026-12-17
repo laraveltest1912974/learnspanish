@@ -1,0 +1,313 @@
+{
+    "slug": "parikmaherskaya",
+    "name_es": "La peluquería",
+    "name_sr": "Frizerski salon",
+    "description": "Šišanje, frizure, farbanje i nega kose",
+    "words": [
+        [
+            "la peluquería",
+            "frizerski salon",
+            "La peluquería abre hasta las ocho.",
+            "Frizerski salon radi do osam."
+        ],
+        [
+            "el peluquero",
+            "frizer",
+            "El peluquero trabaja rápido.",
+            "Frizer radi brzo."
+        ],
+        [
+            "el corte de pelo",
+            "šišanje",
+            "Necesito un corte de pelo nuevo.",
+            "Treba mi novo šišanje."
+        ],
+        [
+            "el peinado",
+            "frizura",
+            "Ella tiene un peinado precioso.",
+            "Ona ima lepu frizuru."
+        ],
+        [
+            "el pelo",
+            "kosa",
+            "Tiene el pelo oscuro.",
+            "On ima tamnu kosu."
+        ],
+        [
+            "el peine",
+            "češalj",
+            "El peine está sobre la mesa.",
+            "Češalj leži na stolu."
+        ],
+        [
+            "el cepillo",
+            "četka",
+            "El cepillo está en el bolso.",
+            "Četka je u torbi."
+        ],
+        [
+            "las tijeras",
+            "makaze",
+            "Las tijeras están muy afiladas.",
+            "Makaze su veoma oštre."
+        ],
+        [
+            "el secador",
+            "fen",
+            "El secador hace mucho ruido.",
+            "Fen jako pravi buku."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "El espejo cuelga enfrente.",
+            "Ogledalo visi naspram."
+        ],
+        [
+            "el sillón",
+            "stolica",
+            "El cliente se sienta en el sillón.",
+            "Mušterija sedi u stolici."
+        ],
+        [
+            "el cliente",
+            "mušterija",
+            "El cliente espera su turno.",
+            "Mušterija čeka svoj red."
+        ],
+        [
+            "la cita",
+            "zakazivanje",
+            "La cita es a las cinco.",
+            "Zakazivanje je za pet sati."
+        ],
+        [
+            "la barba",
+            "brada",
+            "Se arregla la barba.",
+            "On šiša bradu."
+        ],
+        [
+            "el bigote",
+            "brkovi",
+            "El abuelo tiene un bigote gris.",
+            "Deda ima sede brkove."
+        ],
+        [
+            "el flequillo",
+            "šiške",
+            "Un flequillo le queda bien.",
+            "Šiške joj stoje."
+        ],
+        [
+            "la trenza",
+            "pletenica",
+            "La niña se hizo una trenza.",
+            "Devojčica je isplela pletenicu."
+        ],
+        [
+            "la cola de caballo",
+            "rep",
+            "Se hizo una cola de caballo.",
+            "Ona je svezala rep."
+        ],
+        [
+            "el rizo",
+            "uvojak",
+            "Los rizos le caen sobre los hombros.",
+            "Uvojci padaju na ramena."
+        ],
+        [
+            "el mechón",
+            "pramen",
+            "Un mechón le cayó sobre la cara.",
+            "Jedan pramen je pao na lice."
+        ],
+        [
+            "el tinte",
+            "boja za kosu",
+            "El tinte es oscuro.",
+            "Boja za kosu je tamna."
+        ],
+        [
+            "las canas",
+            "seda kosa",
+            "Tiene canas.",
+            "On ima sedu kosu."
+        ],
+        [
+            "la laca",
+            "lak",
+            "La laca fija el peinado.",
+            "Lak drži frizuru."
+        ],
+        [
+            "el champú",
+            "šampon",
+            "El champú huele a manzana.",
+            "Šampon miriše na jabuku."
+        ],
+        [
+            "el acondicionador",
+            "regenerator",
+            "El acondicionador suaviza el pelo.",
+            "Regenerator čini kosu mekom."
+        ],
+        [
+            "la toalla",
+            "peškir",
+            "La toalla está mojada.",
+            "Peškir je mokar."
+        ],
+        [
+            "la capa",
+            "pelerina",
+            "Al cliente le ponen una capa.",
+            "Mušteriju pokrivaju pelerinom."
+        ],
+        [
+            "la maquinilla",
+            "mašinica",
+            "La maquinilla zumba.",
+            "Mašinica zuji."
+        ],
+        [
+            "la navaja",
+            "brijač",
+            "La navaja está afilada.",
+            "Brijač je oštar."
+        ],
+        [
+            "lavar",
+            "prati",
+            "El peluquero lava la cabeza.",
+            "Frizer pere glavu."
+        ],
+        [
+            "cortar el pelo",
+            "šišati",
+            "Me corta el pelo muy corto.",
+            "On me šiša kratko."
+        ],
+        [
+            "peinar",
+            "češljati",
+            "Mamá peina a su hija.",
+            "Mama češlja ćerku."
+        ],
+        [
+            "secar",
+            "sušiti",
+            "El secador seca el pelo.",
+            "Fen suši kosu."
+        ],
+        [
+            "teñir",
+            "farbati",
+            "Ella se tiñe el pelo de pelirrojo.",
+            "Ona farba kosu u riđu boju."
+        ],
+        [
+            "rizar",
+            "kovrdžati",
+            "El estilista riza los mechones.",
+            "Majstor kovrdža uvojke."
+        ],
+        [
+            "dar forma",
+            "oblikovati",
+            "El peluquero da forma al pelo.",
+            "Frizer oblikuje kosu."
+        ],
+        [
+            "el secado",
+            "feniranje",
+            "El secado dura media hora.",
+            "Feniranje traje pola sata."
+        ],
+        [
+            "corto",
+            "kratak",
+            "Quiero un corte corto.",
+            "Želim kratko šišanje."
+        ],
+        [
+            "largo",
+            "dugačak",
+            "Ella tiene el pelo largo.",
+            "Ona ima dugu kosu."
+        ],
+        [
+            "liso",
+            "ravan",
+            "Tengo el pelo liso.",
+            "Imam ravnu kosu."
+        ],
+        [
+            "rizado",
+            "kovrdžav",
+            "El niño tiene el pelo rizado.",
+            "Dečak ima kovrdžavu kosu."
+        ],
+        [
+            "la rubia",
+            "plavuša",
+            "Ella es una rubia.",
+            "Ona je plavuša."
+        ],
+        [
+            "el moreno",
+            "crnokosi muškarac",
+            "Es un hombre moreno.",
+            "On je crnokos."
+        ],
+        [
+            "pelirrojo",
+            "riđ",
+            "Ella tiene el pelo pelirrojo.",
+            "Ona ima riđu kosu."
+        ],
+        [
+            "el estilista",
+            "majstor",
+            "El estilista conoce su oficio.",
+            "Majstor zna svoj posao."
+        ],
+        [
+            "el precio",
+            "cena",
+            "El precio del corte es bajo.",
+            "Cena šišanja je mala."
+        ],
+        [
+            "el masaje",
+            "masaža",
+            "Un masaje de cabeza es muy agradable.",
+            "Masaža glave je veoma prijatna."
+        ],
+        [
+            "la manicura",
+            "manikir",
+            "Se hace la manicura.",
+            "Ona radi manikir."
+        ],
+        [
+            "afeitarse",
+            "brijati se",
+            "Se afeita todas las mañanas.",
+            "On se brije svako jutro."
+        ],
+        [
+            "recortar",
+            "podšišavati",
+            "Hay que recortar las puntas.",
+            "Treba podšišavati vrhove."
+        ]
+    ],
+    "story": {
+        "title_es": "Un peinado nuevo",
+        "title_sr": "Nova frizura",
+        "text": "Hoy{danas|hoy} voy{idem|ir} a{u|a} la{—|el} peluquería{frizerski salon|peluquería}. Tengo{imam|tener} una{jedan|un} cita{termin|cita} a{u|a} las{—|el} cinco{pet|cinco}. Quiero{želim|querer} un{jedno|un} corte{šišanje|corte} de{—|de} pelo{kose|pelo} nuevo{novo|nuevo} y{i|y} un{jedan|un} peinado{frizuru|peinado} moderno{modernu|moderno}.\n\nEl{—|el} peluquero{frizer|peluquero} me{me|me} pone{stavlja|poner} una{jednu|un} capa{pelerinu|capa} y{i|y} me{mi|me} lava{pere|lavar} el{—|el} pelo{kosu|pelo} con{sa|con} champú{šamponom|champú}. Después{posle|después} corta{seče|cortar} con{sa|con} las{—|el} tijeras{makazama|tijera} y{i|y} peina{češlja|peinar} con{sa|con} el{—|el} peine{češljem|peine}. Me{mi|me} corta{seče|cortar} el{—|el} flequillo{šiške|flequillo} y{i|y} recorta{potkraćuje|recortar} las{—|el} puntas{vrhove|punta}.\n\nLuego{zatim|luego} seca{suši|secar} el{—|el} pelo{kosu|pelo} con{sa|con} el{—|el} secador{fenom|secador} y{i|y} me{mi|me} da{daje|dar} forma{oblik|forma}. Me{se|me} miro{gledam|mirar} en{u|en} el{—|el} espejo{ogledalo|espejo}: ¡el{—|el} peinado{frizura|peinado} me{mi|me} queda{stoji|quedar} muy{veoma|muy} bien{dobro|bien}! Pago{plaćam|pagar} el{—|el} precio{cenu|precio} y{i|y} salgo{izlazim|salir} contento{zadovoljan|contento}."
+    }
+}

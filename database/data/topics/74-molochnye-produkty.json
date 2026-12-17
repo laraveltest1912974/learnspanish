@@ -1,0 +1,313 @@
+{
+    "slug": "molochnye-produkty",
+    "name_es": "Lácteos y huevos",
+    "name_sr": "Mlečni proizvodi i jaja",
+    "description": "Mleko, sir, jaja i život na farmi",
+    "words": [
+        [
+            "la leche",
+            "mleko",
+            "Bebo leche para desayunar.",
+            "Pijem mleko za doručak."
+        ],
+        [
+            "la nata",
+            "slatka pavlaka",
+            "A la café se le añade nata.",
+            "Slatka pavlaka se dodaje u kafu."
+        ],
+        [
+            "la nata agria",
+            "kisela pavlaka",
+            "El borsch se come con nata agria.",
+            "Boršč se jede sa kiselom pavlakom."
+        ],
+        [
+            "el kéfir",
+            "kefir",
+            "El kéfir es sano.",
+            "Kefir je zdrav."
+        ],
+        [
+            "el yogur",
+            "jogurt",
+            "El yogur con frutos rojos está rico.",
+            "Jogurt sa bobicama je ukusan."
+        ],
+        [
+            "el requesón",
+            "svež sir",
+            "El requesón con miel es un desayuno rico.",
+            "Svež sir sa medom je ukusan doručak."
+        ],
+        [
+            "el queso",
+            "sir",
+            "Corto el queso en trozos.",
+            "Sečem sir na komadiće."
+        ],
+        [
+            "la mantequilla",
+            "puter",
+            "La mantequilla está en un platito.",
+            "Puter je na tanjiriću."
+        ],
+        [
+            "la leche agria",
+            "kiselo mleko",
+            "La abuela hace leche agria.",
+            "Baka pravi kiselo mleko."
+        ],
+        [
+            "el huevo",
+            "jaje",
+            "Como un huevo para desayunar.",
+            "Za doručak jedem jaje."
+        ],
+        [
+            "la yema",
+            "žumance",
+            "La yema es amarilla.",
+            "Žumance je žuto."
+        ],
+        [
+            "la clara",
+            "belance",
+            "La clara se separa de la yema.",
+            "Belance se odvaja od žumanceta."
+        ],
+        [
+            "la cáscara",
+            "ljuska",
+            "La cáscara es dura.",
+            "Ljuska je tvrda."
+        ],
+        [
+            "el huevo frito",
+            "jaje na oko",
+            "Huevos fritos con pan es mi desayuno.",
+            "Jaje na oko sa hlebom je moj doručak."
+        ],
+        [
+            "la tortilla francesa",
+            "omlet",
+            "La tortilla francesa salió esponjosa.",
+            "Omlet je ispao penast."
+        ],
+        [
+            "la vaca",
+            "krava",
+            "La vaca da leche.",
+            "Krava daje mleko."
+        ],
+        [
+            "la cabra",
+            "koza",
+            "La cabra pasta en el prado.",
+            "Koza pase na livadi."
+        ],
+        [
+            "la oveja",
+            "ovca",
+            "La oveja va con el rebaño.",
+            "Ovca ide sa stadom."
+        ],
+        [
+            "la granja",
+            "farma",
+            "El abuelo vive en una granja.",
+            "Deda živi na farmi."
+        ],
+        [
+            "ordeñar",
+            "musti",
+            "Ordeña la vaca por la mañana.",
+            "Ujutru muze kravu."
+        ],
+        [
+            "el pasto",
+            "pašnjak",
+            "En el pasto hay mucha hierba.",
+            "Na pašnjaku ima mnogo trave."
+        ],
+        [
+            "la lechera",
+            "kanta",
+            "La leche se echó en una lechera.",
+            "Mleko je sipano u kantu."
+        ],
+        [
+            "la botella",
+            "flaša",
+            "Una botella de leche está sobre la mesa.",
+            "Flaša mleka je na stolu."
+        ],
+        [
+            "el envase",
+            "pakovanje",
+            "Compra un envase de mantequilla.",
+            "Kupi pakovanje putera."
+        ],
+        [
+            "el tarro",
+            "tegla",
+            "Un tarro de nata agria está en la nevera.",
+            "Tegla pavlake je u frižideru."
+        ],
+        [
+            "la nevera",
+            "frižider",
+            "La leche se guarda en la nevera.",
+            "Mleko se čuva u frižideru."
+        ],
+        [
+            "fresco",
+            "svež",
+            "Esta es leche fresca.",
+            "Ovo je sveže mleko."
+        ],
+        [
+            "ácido",
+            "kiseo",
+            "El kéfir es ácido.",
+            "Kefir je kiseo."
+        ],
+        [
+            "graso",
+            "mastan",
+            "La nata agria es grasa.",
+            "Pavlaka je masna."
+        ],
+        [
+            "dulce",
+            "sladak",
+            "El yogur es dulce.",
+            "Jogurt je sladak."
+        ],
+        [
+            "batir",
+            "umutiti",
+            "Hay que batir la nata.",
+            "Treba umutiti pavlaku."
+        ],
+        [
+            "tibio",
+            "topao",
+            "La leche está tibia.",
+            "Mleko je toplo."
+        ],
+        [
+            "frío",
+            "hladan",
+            "El kéfir está frío.",
+            "Kefir je hladan."
+        ],
+        [
+            "beber",
+            "piti",
+            "A los niños les gusta beber leche.",
+            "Deca vole da piju mleko."
+        ],
+        [
+            "comer",
+            "jesti",
+            "Me gusta comer requesón.",
+            "Volim da jedem svež sir."
+        ],
+        [
+            "el desayuno",
+            "doručak",
+            "El desayuno está listo.",
+            "Doručak je gotov."
+        ],
+        [
+            "las gachas",
+            "kaša",
+            "Las gachas con leche están ricas.",
+            "Kaša sa mlekom je ukusna."
+        ],
+        [
+            "el pan",
+            "hleb",
+            "Pan fresco con mantequilla.",
+            "Svež hleb sa puterom."
+        ],
+        [
+            "el azúcar",
+            "šećer",
+            "Añade azúcar al té.",
+            "Dodaj šećer u čaj."
+        ],
+        [
+            "la miel",
+            "med",
+            "La miel es dulce.",
+            "Med je sladak."
+        ],
+        [
+            "la cuchara",
+            "kašika",
+            "Coge una cuchara.",
+            "Uzmi kašiku."
+        ],
+        [
+            "el vaso",
+            "čaša",
+            "Un vaso de leche, por favor.",
+            "Čašu mleka, molim."
+        ],
+        [
+            "la taza",
+            "šolja",
+            "Mi taza es grande.",
+            "Moja šolja je velika."
+        ],
+        [
+            "la jarra",
+            "krčag",
+            "La jarra está sobre la mesa.",
+            "Krčag stoji na stolu."
+        ],
+        [
+            "la telilla",
+            "skorup",
+            "Se ha formado una telilla en la leche.",
+            "Na mleku se stvorio skorup."
+        ],
+        [
+            "el lechero",
+            "prodavac mleka",
+            "El lechero reparte la leche.",
+            "Prodavac mleka dovozi mleko."
+        ],
+        [
+            "el mercado",
+            "pijaca",
+            "Compramos queso en el mercado.",
+            "Sir kupujemo na pijaci."
+        ],
+        [
+            "el forraje",
+            "stočna hrana",
+            "A la vaca se le da hierba y forraje.",
+            "Kravu hrane travom i stočnom hranom."
+        ],
+        [
+            "la hierba",
+            "trava",
+            "La cabra come hierba.",
+            "Koza jede travu."
+        ],
+        [
+            "el prado",
+            "livada",
+            "Las vacas pastan en el prado.",
+            "Krave pasu na livadi."
+        ]
+    ],
+    "story": {
+        "title_es": "El desayuno en la granja",
+        "title_sr": "Doručak na farmi",
+        "text": "En{u|en} la{—|el} granja{farmi|granja} de{kod|de} mi{mog|mi} abuelo{dede|abuelo} el{—|el} desayuno{doručak|desayuno} es{je|ser} muy{veoma|muy} rico{ukusan|rico}. Por{ujutru|por} la{—|el} mañana{jutro|mañana} el{—|el} abuelo{deda|abuelo} ordeña{muze|ordeñar} la{—|el} vaca{kravu|vaca} y{i|y} nos{nam|nos} trae{donosi|traer} leche{mleko|leche} fresca{svežeg|fresco} en{u|en} una{jednoj|un} lechera{kanti|lechera}.\n\nMamá{mama|mamá} pone{stavlja|poner} en{na|en} la{—|el} mesa{sto|mesa} pan{hleb|pan}, mantequilla{puter|mantequilla}, queso{sir|queso}, requesón{svež sir|requesón} y{i|y} miel{med|miel}. Hay{ima|haber} también{takođe|también} yogur{jogurt|yogur} y{i|y} nata{pavlaka|nata}. Fríe{prži|freír} huevos{jaja|huevo} y{i|y} hace{pravi|hacer} una{jedan|un} tortilla{omlet|tortilla}.\n\nComemos{jedemo|comer} las{—|el} gachas{kašu|gacha} con{sa|con} leche{mlekom|leche} y{i|y} bebemos{pijemo|beber} un{jedan|un} vaso{čašu|vaso} de{—|de} kéfir{kefira|kéfir}. Afuera{napolju|afuera} las{—|el} vacas{krave|vaca} y{i|y} las{—|el} cabras{koze|cabra} pastan{pasu|pastar} en{na|en} el{—|el} prado{livadi|prado}. ¡Qué{kakav|qué} desayuno{doručak|desayuno} tan{tako|tan} bueno{dobar|bueno}!"
+    }
+}
