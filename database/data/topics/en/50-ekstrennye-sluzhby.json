@@ -1,0 +1,210 @@
+{
+    "name": "Emergency services and safety",
+    "description": "Help, police, firefighters and what to do in danger",
+    "words": [
+        [
+            "help",
+            "I need help!"
+        ],
+        [
+            "ambulance",
+            "Call an ambulance!"
+        ],
+        [
+            "police",
+            "The police arrived quickly."
+        ],
+        [
+            "firefighters",
+            "Firefighters are putting out the fire."
+        ],
+        [
+            "rescuers",
+            "Rescuers are searching for people."
+        ],
+        [
+            "phone",
+            "The emergency number is one hundred twelve."
+        ],
+        [
+            "number",
+            "Write down the phone number."
+        ],
+        [
+            "to call (for help)",
+            "I am calling a doctor."
+        ],
+        [
+            "danger",
+            "There is danger here."
+        ],
+        [
+            "dangerous",
+            "This is a very dangerous place."
+        ],
+        [
+            "accident",
+            "There was an accident on the road."
+        ],
+        [
+            "fire",
+            "A fire broke out in the house."
+        ],
+        [
+            "fire (flame)",
+            "The fire spreads quickly."
+        ],
+        [
+            "smoke",
+            "There is a lot of smoke in the room."
+        ],
+        [
+            "fire extinguisher",
+            "The fire extinguisher hangs by the door."
+        ],
+        [
+            "flood",
+            "The rain caused a flood."
+        ],
+        [
+            "earthquake",
+            "There was an earthquake at night."
+        ],
+        [
+            "robbery",
+            "A robbery took place at the bank."
+        ],
+        [
+            "thief",
+            "The thief ran out of the shop."
+        ],
+        [
+            "theft",
+            "The bag was stolen in the metro."
+        ],
+        [
+            "report",
+            "Write a report at the police station."
+        ],
+        [
+            "witness",
+            "A witness saw the accident."
+        ],
+        [
+            "injury",
+            "He has a serious injury."
+        ],
+        [
+            "fracture",
+            "The boy has a broken arm."
+        ],
+        [
+            "blood",
+            "Blood is running from the wound."
+        ],
+        [
+            "first aid kit",
+            "The first aid kit is in the car."
+        ],
+        [
+            "bandage",
+            "You need a bandage and water."
+        ],
+        [
+            "plaster",
+            "Stick a plaster on your finger."
+        ],
+        [
+            "faint",
+            "She fainted."
+        ],
+        [
+            "carefully",
+            "Careful, it is slippery!"
+        ],
+        [
+            "stop",
+            "Stop! Stop!"
+        ],
+        [
+            "to run",
+            "Everyone is running out of the building."
+        ],
+        [
+            "to shout",
+            "He shouts: “Help!”"
+        ],
+        [
+            "to call",
+            "Call the neighbours for help."
+        ],
+        [
+            "calmly",
+            "Speak calmly and clearly."
+        ],
+        [
+            "safety",
+            "Safety is the main thing."
+        ],
+        [
+            "evacuation",
+            "An evacuation has been announced."
+        ],
+        [
+            "emergency exit",
+            "The emergency exit is on the left."
+        ],
+        [
+            "siren",
+            "A siren wails in the street."
+        ],
+        [
+            "signal",
+            "Give a signal."
+        ],
+        [
+            "protection",
+            "A helmet is protection."
+        ],
+        [
+            "to rescue",
+            "Firefighters rescue people."
+        ],
+        [
+            "to help",
+            "I am helping an old lady."
+        ],
+        [
+            "to drown",
+            "The boy is drowning in the river!"
+        ],
+        [
+            "to suffocate",
+            "It is hard not to suffocate in smoke."
+        ],
+        [
+            "doctor",
+            "The doctor examines the patient."
+        ],
+        [
+            "hospital",
+            "The injured man was taken to hospital."
+        ],
+        [
+            "fire engine",
+            "The fire engine drives with its siren on."
+        ],
+        [
+            "casualty",
+            "The casualty was given aid."
+        ],
+        [
+            "life jacket",
+            "Wear a life jacket on the boat."
+        ]
+    ],
+    "story": {
+        "title": "A fire in the yard",
+        "text": "Ayer{yesterday} hubo{there was} un{a} incendio{fire} en{in} el{the} patio{yard}. Había{there was} mucho{a lot of} humo{smoke} y{and} el{the} fuego{fire} se{—} propagaba{spread} rápido{quickly}. Un{a} vecino{neighbour} gritó{shouted}: «¡Socorro{help}!»\n\nMi{my} padre{father} llamó{called} a{—} los{the} bomberos{firefighters} y{and} a{—} la{the} policía{police}. Todos{everyone} corrían{ran} fuera{outside} con{with} calma{calm}. Había{there was} peligro{danger}, pero{but} la{the} evacuación{evacuation} fue{was} rápida{fast}.\n\nPronto{soon} llegó{arrived} el{the} camión{truck} de{of} bomberos{firefighters} con{with} la{the} sirena{siren}. Los{the} bomberos{firefighters} apagaron{put out} el{the} fuego{fire} y{and} salvaron{saved} a{—} una{a} anciana{old woman}. ¡Nadie{nobody} resultó{was} herido{injured}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "pogoda",
+    "name_es": "El tiempo y el clima",
+    "name_sr": "Vreme i klima",
+    "description": "Kiša, sunce, vetar i prognoza vremena",
+    "words": [
+        [
+            "el tiempo",
+            "vreme",
+            "Hoy hace buen tiempo.",
+            "Danas je lepo vreme."
+        ],
+        [
+            "el pronóstico",
+            "prognoza",
+            "Estoy viendo el pronóstico del tiempo.",
+            "Gledam prognozu vremena."
+        ],
+        [
+            "el sol",
+            "sunce",
+            "El sol brilla con fuerza.",
+            "Sunce jako sija."
+        ],
+        [
+            "la lluvia",
+            "kiša",
+            "Por la mañana llovió.",
+            "Ujutru je padala kiša."
+        ],
+        [
+            "la nieve",
+            "sneg",
+            "Por la noche cayó nieve.",
+            "Noću je pao sneg."
+        ],
+        [
+            "el viento",
+            "vetar",
+            "Hoy hace mucho viento.",
+            "Danas duva jak vetar."
+        ],
+        [
+            "la nube",
+            "oblak",
+            "Hay una nube en el cielo.",
+            "Na nebu je jedan oblak."
+        ],
+        [
+            "la niebla",
+            "magla",
+            "Por la mañana había mucha niebla.",
+            "Ujutru je bila gusta magla."
+        ],
+        [
+            "la tormenta",
+            "oluja sa grmljavinom",
+            "Por la noche empezó una tormenta.",
+            "Noću je počela oluja."
+        ],
+        [
+            "el rayo",
+            "munja",
+            "Un rayo cayó sobre un árbol.",
+            "Munja je udarila u drvo."
+        ],
+        [
+            "el trueno",
+            "grom",
+            "Oigo un trueno.",
+            "Čujem grmljavinu."
+        ],
+        [
+            "el granizo",
+            "grad (led)",
+            "El granizo rompió la ventana.",
+            "Grad je razbio staklo."
+        ],
+        [
+            "el arcoíris",
+            "duga",
+            "Después de la lluvia apareció un arcoíris.",
+            "Posle kiše se pojavila duga."
+        ],
+        [
+            "la calidez",
+            "toplo",
+            "Hoy hay una agradable calidez.",
+            "Danas je toplo."
+        ],
+        [
+            "el calor",
+            "vrućina",
+            "En verano hace calor.",
+            "Leti je vrućina."
+        ],
+        [
+            "el frío",
+            "hladnoća",
+            "Fuera hace frío.",
+            "Napolju je hladno."
+        ],
+        [
+            "la helada",
+            "mraz",
+            "En invierno hay fuertes heladas.",
+            "Zimi su jaki mrazevi."
+        ],
+        [
+            "la temperatura",
+            "temperatura",
+            "¿Qué temperatura hace hoy?",
+            "Kolika je danas temperatura?"
+        ],
+        [
+            "el grado",
+            "stepen",
+            "Fuera estamos a veinte grados.",
+            "Napolju je dvadeset stepeni."
+        ],
+        [
+            "cálido",
+            "topao",
+            "Hoy es un día cálido.",
+            "Danas je topao dan."
+        ],
+        [
+            "helado",
+            "hladan",
+            "El agua está helada.",
+            "Voda je veoma hladna."
+        ],
+        [
+            "caluroso",
+            "vruć",
+            "El verano fue caluroso.",
+            "Leto je bilo vruće."
+        ],
+        [
+            "fresco",
+            "svež, prohladan",
+            "Por la noche refrescó.",
+            "Uveče je postalo prohladno."
+        ],
+        [
+            "ventoso",
+            "vetrovit",
+            "Hoy es un día ventoso.",
+            "Danas je vetrovit dan."
+        ],
+        [
+            "lluvioso",
+            "kišovit",
+            "El otoño fue lluvioso.",
+            "Jesen je bila kišovita."
+        ],
+        [
+            "soleado",
+            "sunčan",
+            "Mañana será un día soleado.",
+            "Sutra će biti sunčan dan."
+        ],
+        [
+            "nublado",
+            "oblačan, tmuran",
+            "Estuvo nublado todo el día.",
+            "Ceo dan je bilo oblačno."
+        ],
+        [
+            "despejado",
+            "vedar",
+            "Hoy el cielo está despejado.",
+            "Nebo je danas vedro."
+        ],
+        [
+            "el paraguas",
+            "kišobran",
+            "Lleva un paraguas, va a llover.",
+            "Uzmi kišobran, biće kiše."
+        ],
+        [
+            "el impermeable",
+            "kabanica",
+            "Me pongo el impermeable.",
+            "Obukao sam kabanicu."
+        ],
+        [
+            "el charco",
+            "bara",
+            "El niño salta en un charco.",
+            "Dečak skače u bari."
+        ],
+        [
+            "el verano",
+            "leto",
+            "En verano vamos al mar.",
+            "Leti idemo na more."
+        ],
+        [
+            "el otoño",
+            "jesen",
+            "En otoño llueve a menudo.",
+            "Jeseni često pada kiša."
+        ],
+        [
+            "el invierno",
+            "zima",
+            "En invierno cae nieve.",
+            "Zimi pada sneg."
+        ],
+        [
+            "la primavera",
+            "proleće",
+            "En primavera florecen los árboles.",
+            "U proleće drveće cveta."
+        ],
+        [
+            "la estación",
+            "godišnje doba, sezona",
+            "¿Cuál es tu estación favorita?",
+            "Koje je tvoje omiljeno godišnje doba?"
+        ],
+        [
+            "el clima",
+            "klima",
+            "Nuestro país tiene un clima suave.",
+            "U našoj zemlji je blaga klima."
+        ],
+        [
+            "la sequía",
+            "suša",
+            "En verano hubo una fuerte sequía.",
+            "Leti je bila velika suša."
+        ],
+        [
+            "el chaparrón",
+            "pljusak",
+            "Empezó un fuerte chaparrón.",
+            "Počeo je jak pljusak."
+        ],
+        [
+            "la ventisca",
+            "mećava",
+            "Fuera hay una ventisca.",
+            "Napolju je mećava."
+        ],
+        [
+            "el montón de nieve",
+            "smet",
+            "Junto a la casa hay un gran montón de nieve.",
+            "Kraj kuće je veliki smet."
+        ],
+        [
+            "el hielo",
+            "led",
+            "El hielo del río es fino.",
+            "Na reci je tanak led."
+        ],
+        [
+            "el rocío",
+            "rosa",
+            "Por la mañana hay rocío en la hierba.",
+            "Ujutru je na travi rosa."
+        ],
+        [
+            "la humedad",
+            "vlažnost",
+            "En verano la humedad es alta.",
+            "Leti je visoka vlažnost."
+        ],
+        [
+            "la presión",
+            "pritisak",
+            "La presión atmosférica ha bajado.",
+            "Atmosferski pritisak je pao."
+        ],
+        [
+            "mojado",
+            "mokar",
+            "Mi chaqueta está mojada.",
+            "Moja jakna je mokra."
+        ],
+        [
+            "seco",
+            "suv",
+            "Hoy es un día seco y cálido.",
+            "Danas je suv i topao dan."
+        ],
+        [
+            "soplar",
+            "duvati",
+            "El viento sopla del mar.",
+            "Vetar duva sa mora."
+        ],
+        [
+            "llover",
+            "ići, padati (o kiši)",
+            "Está lloviendo.",
+            "Pada kiša."
+        ],
+        [
+            "derretirse",
+            "topiti se",
+            "La nieve se derrite en primavera.",
+            "U proleće se sneg topi."
+        ]
+    ],
+    "story": {
+        "title_es": "El pronóstico del fin de semana",
+        "title_sr": "Prognoza za vikend",
+        "text": "Estoy{sam|estar} viendo{gledam|ver} el{—|el} pronóstico{prognozu|pronóstico} del{—|de} tiempo{vremena|tiempo} para{za|para} el{—|el} fin{kraj|fin} de{—|de} semana{nedelje|semana}. El{—|el} sábado{u subotu|sábado} habrá{biće|haber} sol{sunca|sol} y{i|y} la{—|el} temperatura{temperatura|temperatura} será{biće|ser} de{—|de} veinte{dvadeset|veinte} grados{stepeni|grado}. ¡Un{jedan|un} día{dan|día} cálido{topao|cálido}!\n\nEl{—|el} domingo{u nedelju|domingo} vendrán{doći će|venir} las{—|el} nubes{oblaci|nube} y{i|y} el{—|el} viento{vetar|viento}. Por{uveče|por} la{—|el} tarde{popodne|tarde} habrá{biće|haber} una{jedna|un} tormenta{oluja|tormenta} con{sa|con} truenos{gromovima|trueno} y{i|y} rayos{munjama|rayo}. Va{ide|ir} a{da|a} llover{pada kiša|llover} mucho{mnogo|mucho}.\n\nPor{zato|por} eso{—|eso} llevamos{nosimo|llevar} el{—|el} paraguas{kišobran|paraguas} y{i|y} el{—|el} impermeable{kabanicu|impermeable}. Después{posle|después} de{—|de} la{—|el} lluvia{kiše|lluvia} saldrá{izaći će|salir} el{—|el} arcoíris{duga|arcoíris}. ¡El{—|el} clima{klima|clima} de{u|de} la{—|el} primavera{proleće|primavera} es{je|ser} así{takva|así}!"
+    }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe4e6"/>
+      <stop offset="1" stop-color="#fbcfe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="40" cy="170" r="52" fill="#fff" opacity=".4"/>
+  <circle cx="290" cy="30" r="46" fill="#fff" opacity=".4"/>
+  <!-- big heart -->
+  <path d="M160 168 C60 108 78 36 128 40 C146 42 156 54 160 64 C164 54 174 42 192 40 C242 36 260 108 160 168z" fill="#e11d48"/>
+  <path d="M120 58 C104 60 96 76 102 92" fill="none" stroke="#fda4af" stroke-width="7" stroke-linecap="round"/>
+  <!-- small hearts -->
+  <path d="M48 70 c-18 -12 -12 -28 -2 -28 c6 0 9 5 10 8 c1 -3 4 -8 10 -8 c10 0 16 16 -2 28 l-8 6z" fill="#f43f5e"/>
+  <path d="M262 126 c-14 -10 -10 -22 -2 -22 c5 0 7 4 8 6 c1 -2 3 -6 8 -6 c8 0 12 12 -2 22 l-6 5z" fill="#fb7185"/>
+  <path d="M236 44 c-10 -8 -7 -16 -1 -16 c4 0 5 3 6 4 c1 -1 2 -4 6 -4 c6 0 9 8 -1 16 l-5 4z" fill="#f43f5e"/>
+  <!-- rings -->
+  <circle cx="144" cy="118" r="16" fill="none" stroke="#fde047" stroke-width="6"/>
+  <circle cx="176" cy="118" r="16" fill="none" stroke="#facc15" stroke-width="6"/>
+</svg>

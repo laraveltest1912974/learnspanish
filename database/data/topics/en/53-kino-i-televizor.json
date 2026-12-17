@@ -1,0 +1,210 @@
+{
+    "name": "Cinema and television",
+    "description": "Films, series, actors and an evening in front of the screen",
+    "words": [
+        [
+            "cinema",
+            "We are going to the cinema."
+        ],
+        [
+            "film",
+            "This is a very good film."
+        ],
+        [
+            "TV series",
+            "I am watching a new series."
+        ],
+        [
+            "television",
+            "The television is in the living room."
+        ],
+        [
+            "programme",
+            "I like this programme."
+        ],
+        [
+            "channel",
+            "Change the channel, please."
+        ],
+        [
+            "remote control",
+            "Where is the TV remote?"
+        ],
+        [
+            "screen",
+            "The screen is very big."
+        ],
+        [
+            "ticket",
+            "I bought two tickets."
+        ],
+        [
+            "ticket office",
+            "The ticket office is by the entrance."
+        ],
+        [
+            "hall",
+            "The hall was full."
+        ],
+        [
+            "seat",
+            "We have good seats."
+        ],
+        [
+            "row",
+            "We sit in the fifth row."
+        ],
+        [
+            "screening",
+            "The screening starts at eight."
+        ],
+        [
+            "premiere",
+            "Today is the premiere of the film."
+        ],
+        [
+            "director",
+            "The director made a new film."
+        ],
+        [
+            "actor",
+            "This actor is very famous."
+        ],
+        [
+            "actress",
+            "The actress played the main role."
+        ],
+        [
+            "role",
+            "He has an interesting role."
+        ],
+        [
+            "hero",
+            "The main hero is a brave man."
+        ],
+        [
+            "plot",
+            "The plot of the film is very interesting."
+        ],
+        [
+            "comedy",
+            "I like watching comedies."
+        ],
+        [
+            "drama",
+            "This drama made me cry."
+        ],
+        [
+            "action film",
+            "My brother loves action films."
+        ],
+        [
+            "horror",
+            "The horror film was scary."
+        ],
+        [
+            "cartoon",
+            "The children are watching a cartoon."
+        ],
+        [
+            "documentary",
+            "We watched a documentary about nature."
+        ],
+        [
+            "news",
+            "In the evening I watch the news."
+        ],
+        [
+            "advertisement",
+            "The advertisement lasts ten minutes."
+        ],
+        [
+            "subtitles",
+            "I watch the film with subtitles."
+        ],
+        [
+            "dubbing",
+            "The dubbing here is good."
+        ],
+        [
+            "translation",
+            "A translation into Serbian is needed."
+        ],
+        [
+            "viewer",
+            "The viewers applaud loudly."
+        ],
+        [
+            "critic",
+            "The critic wrote a good review."
+        ],
+        [
+            "review",
+            "I read reviews of the film."
+        ],
+        [
+            "rating",
+            "The film has a high rating."
+        ],
+        [
+            "popcorn",
+            "We bought popcorn."
+        ],
+        [
+            "drink",
+            "Take a drink to the cinema."
+        ],
+        [
+            "silence",
+            "There must be silence in the hall."
+        ],
+        [
+            "to switch off",
+            "Switch off your phone in the hall."
+        ],
+        [
+            "to watch",
+            "I like watching films."
+        ],
+        [
+            "to film",
+            "The director is filming in the mountains."
+        ],
+        [
+            "to act, to play",
+            "He plays his role well."
+        ],
+        [
+            "to cry",
+            "She cries at the end of the film."
+        ],
+        [
+            "to laugh",
+            "We laugh at the jokes."
+        ],
+        [
+            "joke",
+            "This joke is very funny."
+        ],
+        [
+            "scary",
+            "This film is very scary."
+        ],
+        [
+            "funny",
+            "The hero is very funny."
+        ],
+        [
+            "end",
+            "The end of the film was unexpected."
+        ],
+        [
+            "beginning",
+            "The beginning of the film was boring."
+        ]
+    ],
+    "story": {
+        "title": "An evening at the cinema",
+        "text": "Esta{this} noche{evening} vamos{we go} al{to the} cine{cinema}. He{I have} comprado{bought} dos{two} entradas{tickets} en{at} la{the} taquilla{ticket office}. La{the} película{film} es{is} una{a} comedia{comedy} y{and} la{the} proyección{screening} empieza{starts} a{at} las{the} ocho{eight}.\n\nEn{in} la{the} sala{hall} buscamos{we look for} nuestros{our} asientos{seats} en{in} la{the} quinta{fifth} fila{row}. Compramos{we buy} palomitas{popcorn} y{and} una{a} bebida{drink}. Apagamos{we turn off} el{the} teléfono{phone}.\n\nEl{the} actor{actor} principal{main} es{is} muy{very} gracioso{funny} y{and} la{the} trama{plot} es{is} muy{very} interesante{interesting}. Nos{—} reímos{we laugh} mucho{a lot}. Al{at the} final{end} los{the} espectadores{spectators} aplauden{applaud}. ¡Qué{what a} noche{evening} tan{so} buena{good}!"
+    }
+}

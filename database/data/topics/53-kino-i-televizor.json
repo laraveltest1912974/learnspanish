@@ -1,0 +1,313 @@
+{
+    "slug": "kino-i-televizor",
+    "name_es": "El cine y la televisión",
+    "name_sr": "Bioskop i televizija",
+    "description": "Filmovi, serije, glumci i veče ispred ekrana",
+    "words": [
+        [
+            "el cine",
+            "bioskop, film",
+            "Vamos al cine.",
+            "Idemo u bioskop."
+        ],
+        [
+            "la película",
+            "film",
+            "Esta es una película muy buena.",
+            "Ovo je veoma dobar film."
+        ],
+        [
+            "la serie",
+            "serija",
+            "Estoy viendo una serie nueva.",
+            "Gledam novu seriju."
+        ],
+        [
+            "el televisor",
+            "televizor",
+            "El televisor está en el salón.",
+            "Televizor stoji u dnevnoj sobi."
+        ],
+        [
+            "el programa",
+            "emisija",
+            "Me gusta este programa.",
+            "Ova emisija mi se sviđa."
+        ],
+        [
+            "el canal",
+            "kanal",
+            "Cambia de canal, por favor.",
+            "Promeni kanal, molim te."
+        ],
+        [
+            "el mando a distancia",
+            "daljinski upravljač",
+            "¿Dónde está el mando a distancia?",
+            "Gde je daljinski od televizora?"
+        ],
+        [
+            "la pantalla",
+            "ekran",
+            "La pantalla es muy grande.",
+            "Ekran je veoma veliki."
+        ],
+        [
+            "la entrada",
+            "karta",
+            "He comprado dos entradas.",
+            "Kupio sam dve karte."
+        ],
+        [
+            "la taquilla",
+            "blagajna",
+            "La taquilla está junto a la entrada.",
+            "Blagajna je kod ulaza."
+        ],
+        [
+            "la sala",
+            "sala",
+            "La sala estaba llena.",
+            "Sala je bila puna."
+        ],
+        [
+            "el asiento",
+            "mesto, sedište",
+            "Tenemos buenos asientos.",
+            "Imamo dobra mesta."
+        ],
+        [
+            "la fila",
+            "red",
+            "Nos sentamos en la quinta fila.",
+            "Sedimo u petom redu."
+        ],
+        [
+            "la proyección",
+            "projekcija",
+            "La proyección empieza a las ocho.",
+            "Projekcija počinje u osam."
+        ],
+        [
+            "el estreno",
+            "premijera",
+            "Hoy es el estreno de la película.",
+            "Danas je premijera filma."
+        ],
+        [
+            "el director",
+            "reditelj",
+            "El director ha hecho una película nueva.",
+            "Reditelj je snimio novi film."
+        ],
+        [
+            "el actor",
+            "glumac",
+            "Este actor es muy famoso.",
+            "Taj glumac je veoma poznat."
+        ],
+        [
+            "la actriz",
+            "glumica",
+            "La actriz hizo el papel principal.",
+            "Glumica je igrala glavnu ulogu."
+        ],
+        [
+            "el papel",
+            "uloga",
+            "Tiene un papel interesante.",
+            "On ima zanimljivu ulogu."
+        ],
+        [
+            "el protagonista",
+            "junak",
+            "El protagonista es un hombre valiente.",
+            "Glavni junak je hrabar čovek."
+        ],
+        [
+            "la trama",
+            "zaplet, radnja",
+            "La trama de la película es muy interesante.",
+            "Radnja filma je veoma zanimljiva."
+        ],
+        [
+            "la comedia",
+            "komedija",
+            "Me gusta ver comedias.",
+            "Volim da gledam komedije."
+        ],
+        [
+            "el drama",
+            "drama",
+            "Este drama me hizo llorar.",
+            "Ova drama me je rasplakala."
+        ],
+        [
+            "la película de acción",
+            "akcioni film",
+            "A mi hermano le encantan las películas de acción.",
+            "Brat voli akcione filmove."
+        ],
+        [
+            "el terror",
+            "horor",
+            "La película de terror daba miedo.",
+            "Horor film je bio strašan."
+        ],
+        [
+            "los dibujos animados",
+            "crtani film",
+            "Los niños ven dibujos animados.",
+            "Deca gledaju crtani film."
+        ],
+        [
+            "el documental",
+            "dokumentarni",
+            "Vimos un documental sobre la naturaleza.",
+            "Gledali smo dokumentarni film o prirodi."
+        ],
+        [
+            "las noticias",
+            "vesti",
+            "Por la noche veo las noticias.",
+            "Uveče gledam vesti."
+        ],
+        [
+            "el anuncio",
+            "reklama",
+            "Los anuncios duran diez minutos.",
+            "Reklama traje deset minuta."
+        ],
+        [
+            "los subtítulos",
+            "titlovi",
+            "Veo la película con subtítulos.",
+            "Gledam film sa titlovima."
+        ],
+        [
+            "el doblaje",
+            "sinhronizacija",
+            "El doblaje de aquí es bueno.",
+            "Ovde je dobra sinhronizacija."
+        ],
+        [
+            "la traducción",
+            "prevod",
+            "Hace falta una traducción al serbio.",
+            "Potreban je prevod na srpski."
+        ],
+        [
+            "el espectador",
+            "gledalac",
+            "Los espectadores aplauden fuerte.",
+            "Gledaoci glasno aplaudiraju."
+        ],
+        [
+            "el crítico",
+            "kritičar",
+            "El crítico escribió una buena reseña.",
+            "Kritičar je napisao dobru recenziju."
+        ],
+        [
+            "la reseña",
+            "recenzija, utisak",
+            "Leo reseñas de la película.",
+            "Pročitao sam recenzije o filmu."
+        ],
+        [
+            "la puntuación",
+            "ocena",
+            "La película tiene una puntuación alta.",
+            "Film ima visoku ocenu."
+        ],
+        [
+            "las palomitas",
+            "kokice",
+            "Hemos comprado palomitas.",
+            "Kupili smo kokice."
+        ],
+        [
+            "la bebida",
+            "piće",
+            "Lleva una bebida al cine.",
+            "Uzmi piće u bioskop."
+        ],
+        [
+            "el silencio",
+            "tišina",
+            "En la sala tiene que haber silencio.",
+            "U sali mora biti tišina."
+        ],
+        [
+            "apagar",
+            "isključiti",
+            "Apaga el teléfono en la sala.",
+            "Isključite telefon u sali."
+        ],
+        [
+            "ver",
+            "gledati",
+            "Me gusta ver películas.",
+            "Volim da gledam filmove."
+        ],
+        [
+            "rodar",
+            "snimati",
+            "El director rueda en las montañas.",
+            "Reditelj snima film u planinama."
+        ],
+        [
+            "actuar",
+            "igrati (ulogu)",
+            "Él actúa bien su papel.",
+            "On dobro igra svoju ulogu."
+        ],
+        [
+            "llorar",
+            "plakati",
+            "Ella llora al final de la película.",
+            "Ona plače na kraju filma."
+        ],
+        [
+            "reír",
+            "smejati se",
+            "Nos reímos de los chistes.",
+            "Smejemo se šalama."
+        ],
+        [
+            "el chiste",
+            "šala",
+            "Este chiste es muy gracioso.",
+            "Ova šala je veoma smešna."
+        ],
+        [
+            "aterrador",
+            "strašan",
+            "Esta película es muy aterradora.",
+            "Ovaj film je veoma strašan."
+        ],
+        [
+            "gracioso",
+            "smešan",
+            "El protagonista es muy gracioso.",
+            "Junak je veoma smešan."
+        ],
+        [
+            "el final",
+            "kraj",
+            "El final de la película fue inesperado.",
+            "Kraj filma je bio neočekivan."
+        ],
+        [
+            "el comienzo",
+            "početak",
+            "El comienzo de la película fue aburrido.",
+            "Početak filma je bio dosadan."
+        ]
+    ],
+    "story": {
+        "title_es": "Una noche en el cine",
+        "title_sr": "Veče u bioskopu",
+        "text": "Esta{ove|este} noche{večeri|noche} vamos{idemo|ir} al{u|a} cine{bioskop|cine}. He{sam|haber} comprado{kupio|comprar} dos{dve|dos} entradas{karte|entrada} en{na|en} la{—|el} taquilla{blagajni|taquilla}. La{—|el} película{film|película} es{je|ser} una{jedna|un} comedia{komedija|comedia} y{i|y} la{—|el} proyección{projekcija|proyección} empieza{počinje|empezar} a{u|a} las{—|el} ocho{osam|ocho}.\n\nEn{u|en} la{—|el} sala{sali|sala} buscamos{tražimo|buscar} nuestros{naša|nuestro} asientos{mesta|asiento} en{u|en} la{—|el} quinta{petom|quinto} fila{redu|fila}. Compramos{kupujemo|comprar} palomitas{kokice|palomita} y{i|y} una{jedno|un} bebida{piće|bebida}. Apagamos{isključujemo|apagar} el{—|el} teléfono{telefon|teléfono}.\n\nEl{—|el} actor{glumac|actor} principal{glavni|principal} es{je|ser} muy{veoma|muy} gracioso{smešan|gracioso} y{i|y} la{—|el} trama{zaplet|trama} es{je|ser} muy{veoma|muy} interesante{zanimljiv|interesante}. Nos{se|nos} reímos{smejemo|reír} mucho{mnogo|mucho}. Al{na|a} final{kraju|final} los{—|el} espectadores{gledaoci|espectador} aplauden{aplaudiraju|aplaudir}. ¡Qué{kakva|qué} noche{večer|noche} tan{tako|tan} buena{dobra|bueno}!"
+    }
+}

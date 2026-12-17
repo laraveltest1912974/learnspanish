@@ -1,0 +1,313 @@
+{
+    "slug": "lyubov-i-otnosheniya",
+    "name_es": "El amor y las relaciones",
+    "name_sr": "Ljubav i veze",
+    "description": "Upoznavanje, sastanci, ljubav i brak",
+    "words": [
+        [
+            "el amor",
+            "ljubav",
+            "El amor hace felices a las personas.",
+            "Ljubav čini ljude srećnim."
+        ],
+        [
+            "querer",
+            "voleti",
+            "Te quiero.",
+            "Volim te."
+        ],
+        [
+            "caer bien",
+            "sviđati se",
+            "Esta persona me cae bien.",
+            "Sviđa mi se ovaj čovek."
+        ],
+        [
+            "enamorarse",
+            "zaljubiti se",
+            "Se enamoró de ella.",
+            "Zaljubio se u nju."
+        ],
+        [
+            "la presentación",
+            "upoznavanje",
+            "Nuestro encuentro fue por casualidad.",
+            "Naše upoznavanje bilo je slučajno."
+        ],
+        [
+            "conocerse",
+            "upoznati se",
+            "Nos conocimos en una fiesta.",
+            "Upoznali smo se na žurci."
+        ],
+        [
+            "la cita",
+            "ljubavni sastanak",
+            "Hoy tenemos una cita.",
+            "Danas imamo sastanak."
+        ],
+        [
+            "la chica",
+            "devojka",
+            "Él tiene una chica.",
+            "On ima devojku."
+        ],
+        [
+            "el chico",
+            "momak",
+            "Ella tiene un chico.",
+            "Ona ima momka."
+        ],
+        [
+            "el marido",
+            "muž",
+            "Mi marido trabaja de médico.",
+            "Moj muž radi kao lekar."
+        ],
+        [
+            "la mujer",
+            "žena, supruga",
+            "A mi mujer le encantan las flores.",
+            "Moja žena voli cveće."
+        ],
+        [
+            "la boda",
+            "svadba",
+            "La boda será en verano.",
+            "Svadba će biti leti."
+        ],
+        [
+            "la novia",
+            "nevesta",
+            "La novia lleva un vestido blanco.",
+            "Nevesta je u beloj haljini."
+        ],
+        [
+            "el novio",
+            "mladoženja",
+            "El novio espera en la entrada.",
+            "Mladoženja čeka kod ulaza."
+        ],
+        [
+            "el anillo",
+            "prsten",
+            "Le regaló un anillo.",
+            "Poklonio joj je prsten."
+        ],
+        [
+            "la propuesta",
+            "prosidba, predlog",
+            "Ella aceptó la propuesta.",
+            "Prihvatila je prosidbu."
+        ],
+        [
+            "casarse",
+            "venčati se",
+            "Se casaron en mayo.",
+            "Venčali su se u maju."
+        ],
+        [
+            "casada",
+            "udata",
+            "Ella ya está casada.",
+            "Ona je već udata."
+        ],
+        [
+            "casado",
+            "oženjen",
+            "Está casado y feliz.",
+            "On je oženjen i srećan."
+        ],
+        [
+            "solo",
+            "usamljen",
+            "Se siente solo.",
+            "On se oseća usamljeno."
+        ],
+        [
+            "la felicidad",
+            "sreća",
+            "Te deseo felicidad.",
+            "Želim vam sreću."
+        ],
+        [
+            "feliz",
+            "srećan",
+            "Son una pareja muy feliz.",
+            "Oni su veoma srećan par."
+        ],
+        [
+            "la pareja",
+            "par",
+            "Esta pareja vive cerca.",
+            "Taj par živi blizu."
+        ],
+        [
+            "el beso",
+            "poljubac",
+            "Un beso suave de despedida.",
+            "Nežan poljubac za rastanak."
+        ],
+        [
+            "besar",
+            "ljubiti",
+            "Mamá besa al niño.",
+            "Mama ljubi dete."
+        ],
+        [
+            "abrazar",
+            "grliti",
+            "Abraza a su amigo.",
+            "On grli prijatelja."
+        ],
+        [
+            "las flores",
+            "cveće",
+            "Le trajo flores.",
+            "Doneo joj je cveće."
+        ],
+        [
+            "el regalo",
+            "poklon",
+            "Es un regalo de cumpleaños.",
+            "Ovo je poklon za rođendan."
+        ],
+        [
+            "la cena",
+            "večera",
+            "Vamos a una cena romántica.",
+            "Idemo na romantičnu večeru."
+        ],
+        [
+            "romántico",
+            "romantičan",
+            "La noche fue muy romántica.",
+            "Veče je bilo veoma romantično."
+        ],
+        [
+            "guapo",
+            "lep",
+            "Hoy estás muy guapa.",
+            "Danas si veoma lepa."
+        ],
+        [
+            "encantador",
+            "drag, sladak",
+            "Es una persona muy encantadora.",
+            "On je veoma drag čovek."
+        ],
+        [
+            "bueno",
+            "dobar",
+            "Ella tiene ojos buenos.",
+            "Ima dobre oči."
+        ],
+        [
+            "honesto",
+            "pošten",
+            "Necesito una persona honesta.",
+            "Treba mi pošten čovek."
+        ],
+        [
+            "la confianza",
+            "poverenje",
+            "La confianza es importante en la familia.",
+            "Poverenje je važno u porodici."
+        ],
+        [
+            "confiar",
+            "verovati, imati poverenja",
+            "Confío en ti.",
+            "Verujem ti."
+        ],
+        [
+            "tener celos",
+            "biti ljubomoran",
+            "Tiene celos de su amiga.",
+            "On je ljubomoran zbog njenog prijatelja."
+        ],
+        [
+            "la pelea",
+            "svađa",
+            "Hubo una pelea entre ellos.",
+            "Među njima je bila svađa."
+        ],
+        [
+            "pelearse",
+            "svađati se",
+            "A menudo se pelean.",
+            "Često se svađaju."
+        ],
+        [
+            "hacer las paces",
+            "pomiriti se",
+            "Hicimos las paces rápido.",
+            "Brzo smo se pomirili."
+        ],
+        [
+            "perdonar",
+            "opraštati",
+            "Te perdono.",
+            "Opraštam ti."
+        ],
+        [
+            "pedir perdón",
+            "izviniti se",
+            "Pidió perdón por llegar tarde.",
+            "Izvinio se zbog kašnjenja."
+        ],
+        [
+            "echar de menos",
+            "nedostajati, žudeti",
+            "Te echo de menos.",
+            "Nedostaješ mi."
+        ],
+        [
+            "la separación",
+            "razdvojenost",
+            "La separación fue dura.",
+            "Razdvojenost je bila teška."
+        ],
+        [
+            "la despedida",
+            "rastanak",
+            "Una despedida siempre es triste.",
+            "Rastanak je uvek tužan."
+        ],
+        [
+            "el divorcio",
+            "razvod",
+            "Pidieron el divorcio.",
+            "Podneli su zahtev za razvod."
+        ],
+        [
+            "la fidelidad",
+            "vernost",
+            "La fidelidad es lo principal en el matrimonio.",
+            "Vernost je najvažnija u braku."
+        ],
+        [
+            "el matrimonio",
+            "brak",
+            "Su matrimonio dura veinte años.",
+            "Njihov brak traje dvadeset godina."
+        ],
+        [
+            "el respeto",
+            "poštovanje",
+            "Sin respeto el amor es imposible.",
+            "Ljubav je nemoguća bez poštovanja."
+        ],
+        [
+            "el sueño",
+            "san, želja",
+            "Su sueño es una familia grande.",
+            "Njen san je velika porodica."
+        ]
+    ],
+    "story": {
+        "title_es": "La primera cita",
+        "title_sr": "Prvi sastanak",
+        "text": "Hoy{danas|hoy} tengo{imam|tener} mi{svoj|mi} primera{prvi|primero} cita{sastanak|cita}. Nos{se|nos} conocimos{upoznali smo|conocerse} en{na|en} una{jednoj|un} fiesta{žurci|fiesta}. Él{on|él} es{je|ser} un{jedan|un} chico{momak|chico} muy{veoma|muy} guapo{lep|guapo} y{i|y} encantador{šarmantan|encantador}. Me{mi|me} cae{pada|caer} muy{veoma|muy} bien{dobro|bien}.\n\nVamos{idemo|ir} a{na|a} una{jednu|un} cena{večeru|cena} romántica{romantičnu|romántico}. Me{mi|me} trae{donosi|traer} flores{cveće|flor} y{i|y} un{jedan|un} pequeño{mali|pequeño} regalo{poklon|regalo}. Hablamos{razgovaramo|hablar} de{o|de} nuestros{našim|nuestro} sueños{snovima|sueño} y{i|y} reímos{smejemo se|reír} mucho{mnogo|mucho}.\n\nAl{na|a} final{kraju|final} me{me|me} da{daje|dar} un{jedan|un} beso{poljubac|beso} suave{nežan|suave}. ¡Quizás{možda|quizás} es{je|ser} el{—|el} amor{ljubav|amor}! Mi{moja|mi} amiga{drugarica|amiga} dice{kaže|decir} que{da|que} la{—|el} confianza{poverenje|confianza} y{i|y} el{—|el} respeto{poštovanje|respeto} son{su|ser} muy{veoma|muy} importantes{važni|importante}."
+    }
+}

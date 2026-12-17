@@ -1,0 +1,313 @@
+{
+    "slug": "vremya-i-kalendar",
+    "name_es": "La hora y el calendario",
+    "name_sr": "Vreme i kalendar",
+    "description": "Dani u nedelji, meseci, sat i datum",
+    "words": [
+        [
+            "el tiempo",
+            "vreme",
+            "¿Qué hora es ahora?",
+            "Koliko je sada sati?"
+        ],
+        [
+            "la hora",
+            "čas, sat (jedinica)",
+            "Llevo esperando una hora entera.",
+            "Čekam ceo sat."
+        ],
+        [
+            "el minuto",
+            "minut",
+            "Espera un minuto.",
+            "Sačekaj jedan minut."
+        ],
+        [
+            "el segundo",
+            "sekund",
+            "Será cosa de un segundo.",
+            "To traje jedan sekund."
+        ],
+        [
+            "el reloj",
+            "sat (na zidu, na ruci)",
+            "Mi reloj va bien.",
+            "Moj sat tačno ide."
+        ],
+        [
+            "el día",
+            "dan",
+            "¿Qué día es hoy?",
+            "Koji je danas dan?"
+        ],
+        [
+            "la noche",
+            "noć",
+            "Duermo por la noche.",
+            "Noću spavam."
+        ],
+        [
+            "por la mañana",
+            "jutro",
+            "Por la mañana tomo café.",
+            "Ujutru pijem kafu."
+        ],
+        [
+            "por la tarde",
+            "veče",
+            "Por la tarde cenamos.",
+            "Uveče večeramo."
+        ],
+        [
+            "la semana",
+            "nedelja (sedam dana)",
+            "Una semana tiene siete días.",
+            "Nedelja ima sedam dana."
+        ],
+        [
+            "el lunes",
+            "ponedeljak",
+            "El lunes trabajo.",
+            "U ponedeljak radim."
+        ],
+        [
+            "el martes",
+            "utorak",
+            "El martes tengo clase.",
+            "U utorak imam čas."
+        ],
+        [
+            "el miércoles",
+            "sreda",
+            "El miércoles vamos al cine.",
+            "U sredu idemo u bioskop."
+        ],
+        [
+            "el jueves",
+            "četvrtak",
+            "El jueves juego al fútbol.",
+            "U četvrtak igram fudbal."
+        ],
+        [
+            "el viernes",
+            "petak",
+            "El viernes descanso.",
+            "U petak se odmaram."
+        ],
+        [
+            "el sábado",
+            "subota",
+            "El sábado vamos a la casa de campo.",
+            "U subotu idemo na vikendicu."
+        ],
+        [
+            "el domingo",
+            "nedelja (dan)",
+            "El domingo vamos a pasear.",
+            "U nedelju šetamo."
+        ],
+        [
+            "el fin de semana",
+            "vikend, neradni dani",
+            "El fin de semana no trabajo.",
+            "Vikendom ne radim."
+        ],
+        [
+            "el mes",
+            "mesec",
+            "Este mes ha sido largo.",
+            "Ovaj mesec je bio dug."
+        ],
+        [
+            "el año",
+            "godina",
+            "Este año empecé a aprender ruso.",
+            "Ove godine sam počeo da učim ruski."
+        ],
+        [
+            "enero",
+            "januar",
+            "En enero hace frío.",
+            "U januaru je hladno."
+        ],
+        [
+            "febrero",
+            "februar",
+            "Febrero es el mes más corto.",
+            "Februar je najkraći mesec."
+        ],
+        [
+            "marzo",
+            "mart",
+            "En marzo empieza la primavera.",
+            "U martu počinje proleće."
+        ],
+        [
+            "abril",
+            "april",
+            "En abril llueve a menudo.",
+            "U aprilu često pada kiša."
+        ],
+        [
+            "mayo",
+            "maj",
+            "En mayo todo florece.",
+            "U maju sve cveta."
+        ],
+        [
+            "junio",
+            "jun",
+            "En junio empieza el verano.",
+            "U junu počinje leto."
+        ],
+        [
+            "julio",
+            "jul",
+            "Julio es el mes más caluroso.",
+            "Jul je najtopliji mesec."
+        ],
+        [
+            "agosto",
+            "avgust",
+            "En agosto vamos al mar.",
+            "U avgustu idemo na more."
+        ],
+        [
+            "septiembre",
+            "septembar",
+            "En septiembre empieza el colegio.",
+            "U septembru počinje škola."
+        ],
+        [
+            "octubre",
+            "oktobar",
+            "En octubre caen las hojas.",
+            "U oktobru opada lišće."
+        ],
+        [
+            "noviembre",
+            "novembar",
+            "En noviembre ya hace frío.",
+            "U novembru je već hladno."
+        ],
+        [
+            "diciembre",
+            "decembar",
+            "En diciembre recibimos el Año Nuevo.",
+            "U decembru dočekujemo Novu godinu."
+        ],
+        [
+            "la fecha",
+            "datum",
+            "¿Qué fecha es hoy?",
+            "Koji je danas datum?"
+        ],
+        [
+            "el calendario",
+            "kalendar",
+            "El calendario cuelga en la pared.",
+            "Kalendar visi na zidu."
+        ],
+        [
+            "el horario",
+            "raspored, red vožnje",
+            "Mira el horario de las clases.",
+            "Pogledaj raspored časova."
+        ],
+        [
+            "hoy",
+            "danas",
+            "Hoy estoy libre.",
+            "Danas sam slobodan."
+        ],
+        [
+            "mañana",
+            "sutra",
+            "Mañana será un día nuevo.",
+            "Sutra će biti novi dan."
+        ],
+        [
+            "ayer",
+            "juče",
+            "Ayer estuve en casa.",
+            "Juče sam bio kod kuće."
+        ],
+        [
+            "primero",
+            "prvo, najpre",
+            "Primero desayuno.",
+            "Prvo doručkujem."
+        ],
+        [
+            "luego",
+            "posle, zatim",
+            "Luego voy al trabajo.",
+            "Zatim idem na posao."
+        ],
+        [
+            "temprano",
+            "rano",
+            "Me levanto temprano.",
+            "Ustajem rano."
+        ],
+        [
+            "tarde",
+            "kasno",
+            "Es tarde, hora de dormir.",
+            "Već je kasno, vreme je za spavanje."
+        ],
+        [
+            "llegar tarde",
+            "kasniti",
+            "¡No llegues tarde a clase!",
+            "Ne kasni na čas!"
+        ],
+        [
+            "siempre",
+            "uvek",
+            "Siempre llega a tiempo.",
+            "On uvek dolazi na vreme."
+        ],
+        [
+            "a menudo",
+            "često",
+            "A menudo nos vemos.",
+            "Često se viđamo."
+        ],
+        [
+            "a veces",
+            "ponekad",
+            "A veces paseo.",
+            "Ponekad idem pešice."
+        ],
+        [
+            "nunca",
+            "nikada",
+            "Nunca llego tarde.",
+            "Nikada ne kasnim."
+        ],
+        [
+            "y media",
+            "pola",
+            "Son las dos y media.",
+            "Sada je pola tri."
+        ],
+        [
+            "el cuarto",
+            "četvrt",
+            "Ha pasado un cuarto de hora.",
+            "Prošlo je petnaest minuta."
+        ],
+        [
+            "las vacaciones",
+            "godišnji odmor",
+            "En agosto estoy de vacaciones.",
+            "U avgustu imam godišnji odmor."
+        ]
+    ],
+    "story": {
+        "title_es": "La semana de María",
+        "title_sr": "Marijina nedelja",
+        "text": "María{Marija|María} tiene{ima|tener} una{jednu|un} semana{nedelju|semana} muy{veoma|muy} ocupada{zauzetu|ocupado}. El{—|el} lunes{u ponedeljak|lunes} trabaja{radi|trabajar}, el{—|el} martes{u utorak|martes} tiene{ima|tener} clase{čas|clase} y{i|y} el{—|el} miércoles{u sredu|miércoles} va{ide|ir} al{u|a} cine{bioskop|cine}. El{—|el} jueves{u četvrtak|jueves} juega{igra|jugar} al{—|a} fútbol{fudbal|fútbol} y{i|y} el{—|el} viernes{u petak|viernes} descansa{odmara se|descansar}.\n\nEl{—|el} sábado{u subotu|sábado} va{ide|ir} a{na|a} la{—|el} casa{kuću|casa} de{—|de} campo{na selu|campo} y{i|y} el{—|el} domingo{u nedelju|domingo} pasea{šeta|pasear}. Siempre{uvek|siempre} se{se|se} levanta{ustaje|levantarse} temprano{rano|temprano} y{i|y} a{—|a menudo} menudo{često|a menudo} llega{stiže|llegar} puntual{na vreme|puntual}.\n\nMira{gleda|mirar} el{—|el} calendario{kalendar|calendario} y{i|y} piensa{misli|pensar}: ¡en{u|en} agosto{avgustu|agosto} son{su|ser} las{—|el} vacaciones{praznici|vacaciones}! Hoy{danas|hoy} es{je|ser} la{—|el} fecha{datum|fecha} cinco{pet|cinco}. Mañana{sutra|mañana} empieza{počinje|empezar} otra{druga|otro} semana{nedelja|semana}."
+    }
+}

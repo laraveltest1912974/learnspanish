@@ -1,0 +1,210 @@
+{
+    "name": "Time and calendar",
+    "description": "Days of the week, months, clock and date",
+    "words": [
+        [
+            "time",
+            "What time is it now?"
+        ],
+        [
+            "hour",
+            "I have been waiting a whole hour."
+        ],
+        [
+            "minute",
+            "Wait one minute."
+        ],
+        [
+            "second",
+            "It will take one second."
+        ],
+        [
+            "clock, watch",
+            "My watch is right."
+        ],
+        [
+            "day",
+            "What day is it today?"
+        ],
+        [
+            "night",
+            "I sleep at night."
+        ],
+        [
+            "morning",
+            "I drink coffee in the morning."
+        ],
+        [
+            "evening",
+            "We have dinner in the evening."
+        ],
+        [
+            "week",
+            "A week has seven days."
+        ],
+        [
+            "Monday",
+            "I work on Monday."
+        ],
+        [
+            "Tuesday",
+            "I have a lesson on Tuesday."
+        ],
+        [
+            "Wednesday",
+            "We go to the cinema on Wednesday."
+        ],
+        [
+            "Thursday",
+            "I play football on Thursday."
+        ],
+        [
+            "Friday",
+            "I rest on Friday."
+        ],
+        [
+            "Saturday",
+            "On Saturday we go to the dacha."
+        ],
+        [
+            "Sunday",
+            "On Sunday we go for a walk."
+        ],
+        [
+            "days off",
+            "I do not work on days off."
+        ],
+        [
+            "month",
+            "This month was long."
+        ],
+        [
+            "year",
+            "This year I started learning Russian."
+        ],
+        [
+            "January",
+            "It is cold in January."
+        ],
+        [
+            "February",
+            "February is the shortest month."
+        ],
+        [
+            "March",
+            "Spring begins in March."
+        ],
+        [
+            "April",
+            "It often rains in April."
+        ],
+        [
+            "May",
+            "Everything blooms in May."
+        ],
+        [
+            "June",
+            "Summer begins in June."
+        ],
+        [
+            "July",
+            "July is the hottest month."
+        ],
+        [
+            "August",
+            "We go to the sea in August."
+        ],
+        [
+            "September",
+            "School starts in September."
+        ],
+        [
+            "October",
+            "Leaves fall in October."
+        ],
+        [
+            "November",
+            "It is already cold in November."
+        ],
+        [
+            "December",
+            "We welcome the New Year in December."
+        ],
+        [
+            "date",
+            "What is the date today?"
+        ],
+        [
+            "calendar",
+            "The calendar hangs on the wall."
+        ],
+        [
+            "schedule",
+            "Look at the lesson schedule."
+        ],
+        [
+            "today",
+            "Today I am free."
+        ],
+        [
+            "tomorrow",
+            "Tomorrow will be a new day."
+        ],
+        [
+            "yesterday",
+            "Yesterday I was at home."
+        ],
+        [
+            "first",
+            "First I have breakfast."
+        ],
+        [
+            "then",
+            "Then I go to work."
+        ],
+        [
+            "early",
+            "I get up early."
+        ],
+        [
+            "late",
+            "It is late, time to sleep."
+        ],
+        [
+            "to be late",
+            "Do not be late for the lesson!"
+        ],
+        [
+            "always",
+            "He always arrives on time."
+        ],
+        [
+            "often",
+            "We often meet."
+        ],
+        [
+            "sometimes",
+            "Sometimes I walk."
+        ],
+        [
+            "never",
+            "I am never late."
+        ],
+        [
+            "half",
+            "It is half past two."
+        ],
+        [
+            "quarter",
+            "A quarter of an hour has passed."
+        ],
+        [
+            "holiday",
+            "I am on holiday in August."
+        ]
+    ],
+    "story": {
+        "title": "Maria's week",
+        "text": "María{María} tiene{has} una{a} semana{week} muy{very} ocupada{busy}. El{the} lunes{on Monday} trabaja{she works}, el{the} martes{on Tuesday} tiene{she has} clase{class} y{and} el{the} miércoles{on Wednesday} va{she goes} al{to the} cine{cinema}. El{the} jueves{on Thursday} juega{she plays} al{—} fútbol{football} y{and} el{the} viernes{on Friday} descansa{she rests}.\n\nEl{the} sábado{on Saturday} va{she goes} a{to} la{the} casa{house} de{of} campo{country} y{and} el{the} domingo{on Sunday} pasea{she walks}. Siempre{always} se{—} levanta{gets up} temprano{early} y{and} a{—} menudo{often} llega{arrives} puntual{on time}.\n\nMira{she looks at} el{the} calendario{calendar} y{and} piensa{thinks}: ¡en{in} agosto{August} son{are} las{the} vacaciones{holidays}! Hoy{today} es{is} la{the} fecha{date} cinco{five}. Mañana{tomorrow} empieza{starts} otra{another} semana{week}."
+    }
+}

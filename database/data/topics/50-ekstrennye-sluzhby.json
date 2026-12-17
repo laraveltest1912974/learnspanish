@@ -1,0 +1,313 @@
+{
+    "slug": "ekstrennye-sluzhby",
+    "name_es": "Emergencias y seguridad",
+    "name_sr": "Hitne službe i bezbednost",
+    "description": "Pomoć, policija, vatrogasci i šta raditi u opasnosti",
+    "words": [
+        [
+            "la ayuda",
+            "pomoć",
+            "¡Necesito ayuda!",
+            "Treba mi pomoć!"
+        ],
+        [
+            "la ambulancia",
+            "hitna pomoć",
+            "¡Llame a una ambulancia!",
+            "Pozovite hitnu pomoć!"
+        ],
+        [
+            "la policía",
+            "policija",
+            "La policía llegó rápido.",
+            "Policija je stigla brzo."
+        ],
+        [
+            "los bomberos",
+            "vatrogasci",
+            "Los bomberos apagan el fuego.",
+            "Vatrogasci gase vatru."
+        ],
+        [
+            "los socorristas",
+            "spasioci",
+            "Los socorristas buscan a las personas.",
+            "Spasioci traže ljude."
+        ],
+        [
+            "el teléfono",
+            "telefon",
+            "El número de emergencias es el ciento doce.",
+            "Broj hitne službe je sto dvanaest."
+        ],
+        [
+            "el número",
+            "broj",
+            "Apunta el número de teléfono.",
+            "Zapiši broj telefona."
+        ],
+        [
+            "llamar",
+            "pozivati",
+            "Llamo a un médico.",
+            "Zovem lekara."
+        ],
+        [
+            "el peligro",
+            "opasnost",
+            "Aquí hay peligro.",
+            "Ovde postoji opasnost."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "Este es un lugar muy peligroso.",
+            "Ovo je veoma opasno mesto."
+        ],
+        [
+            "el accidente",
+            "nesreća (saobraćajna)",
+            "Hubo un accidente en la carretera.",
+            "Na putu se dogodila nesreća."
+        ],
+        [
+            "el incendio",
+            "požar",
+            "En la casa se declaró un incendio.",
+            "U kući je izbio požar."
+        ],
+        [
+            "el fuego",
+            "vatra",
+            "El fuego se propaga rápido.",
+            "Vatra se brzo širi."
+        ],
+        [
+            "el humo",
+            "dim",
+            "En la habitación hay mucho humo.",
+            "U sobi ima mnogo dima."
+        ],
+        [
+            "el extintor",
+            "aparat za gašenje požara",
+            "El extintor cuelga junto a la puerta.",
+            "Aparat za gašenje visi kraj vrata."
+        ],
+        [
+            "la inundación",
+            "poplava",
+            "La lluvia provocó una inundación.",
+            "Zbog kiše je počela poplava."
+        ],
+        [
+            "el terremoto",
+            "zemljotres",
+            "Por la noche hubo un terremoto.",
+            "Noću je bio zemljotres."
+        ],
+        [
+            "el atraco",
+            "pljačka",
+            "Hubo un atraco en el banco.",
+            "U banci se dogodila pljačka."
+        ],
+        [
+            "el ladrón",
+            "lopov",
+            "El ladrón salió corriendo de la tienda.",
+            "Lopov je pobegao iz prodavnice."
+        ],
+        [
+            "el robo",
+            "krađa",
+            "Robaron el bolso en el metro.",
+            "Krađa torbe desila se u metrou."
+        ],
+        [
+            "la denuncia",
+            "prijava (policiji)",
+            "Ponga una denuncia en la comisaría.",
+            "Napišite prijavu u policiji."
+        ],
+        [
+            "el testigo",
+            "svedok",
+            "Un testigo vio el accidente.",
+            "Svedok je video nesreću."
+        ],
+        [
+            "la herida",
+            "povreda",
+            "Tiene una herida grave.",
+            "On ima ozbiljnu povredu."
+        ],
+        [
+            "la fractura",
+            "prelom",
+            "El niño tiene el brazo roto.",
+            "Dečak ima prelom ruke."
+        ],
+        [
+            "la sangre",
+            "krv",
+            "De la herida sale sangre.",
+            "Iz rane teče krv."
+        ],
+        [
+            "el botiquín",
+            "apoteka (kutija prve pomoći)",
+            "El botiquín está en el coche.",
+            "Kutija prve pomoći je u autu."
+        ],
+        [
+            "la venda",
+            "zavoj",
+            "Hacen falta una venda y agua.",
+            "Potrebni su zavoj i voda."
+        ],
+        [
+            "la tirita",
+            "flaster",
+            "Ponte una tirita en el dedo.",
+            "Zalepi flaster na prst."
+        ],
+        [
+            "el desmayo",
+            "nesvestica",
+            "Ella sufrió un desmayo.",
+            "Onesvestila se je."
+        ],
+        [
+            "con cuidado",
+            "oprezno",
+            "¡Con cuidado, resbala!",
+            "Oprezno, klizavo je!"
+        ],
+        [
+            "alto",
+            "stop",
+            "¡Alto! ¡Alto!",
+            "Zaustavi se! Stop!"
+        ],
+        [
+            "correr",
+            "trčati",
+            "Todos corren fuera del edificio.",
+            "Svi beže iz zgrade."
+        ],
+        [
+            "gritar",
+            "vikati",
+            "Grita: «¡Socorro!»",
+            "Viče: „U pomoć!“"
+        ],
+        [
+            "avisar",
+            "zvati",
+            "Avisa a los vecinos para que ayuden.",
+            "Zovi komšije u pomoć."
+        ],
+        [
+            "con calma",
+            "mirno",
+            "Habla con calma y claridad.",
+            "Govorite mirno i jasno."
+        ],
+        [
+            "la seguridad",
+            "bezbednost",
+            "La seguridad es lo principal.",
+            "Bezbednost je najvažnija."
+        ],
+        [
+            "la evacuación",
+            "evakuacija",
+            "Se ha anunciado una evacuación.",
+            "Proglašena je evakuacija."
+        ],
+        [
+            "la salida de emergencia",
+            "nužni izlaz",
+            "La salida de emergencia está a la izquierda.",
+            "Nužni izlaz je levo."
+        ],
+        [
+            "la sirena",
+            "sirena",
+            "En la calle suena una sirena.",
+            "Sirena zavija na ulici."
+        ],
+        [
+            "la señal",
+            "signal",
+            "Da una señal.",
+            "Pošaljite signal."
+        ],
+        [
+            "la protección",
+            "zaštita",
+            "El casco es una protección.",
+            "Kaciga je zaštita."
+        ],
+        [
+            "salvar",
+            "spasavati",
+            "Los bomberos salvan a las personas.",
+            "Vatrogasci spasavaju ljude."
+        ],
+        [
+            "ayudar",
+            "pomagati",
+            "Ayudo a una anciana.",
+            "Pomažem staroj gospođi."
+        ],
+        [
+            "ahogarse",
+            "davati se, tonuti",
+            "¡El niño se ahoga en el río!",
+            "Dečak se davi u reci!"
+        ],
+        [
+            "asfixiarse",
+            "gušiti se",
+            "Es difícil no asfixiarse con el humo.",
+            "U dimu je teško ne gušiti se."
+        ],
+        [
+            "el médico",
+            "lekar",
+            "El médico examina al paciente.",
+            "Lekar pregleda bolesnika."
+        ],
+        [
+            "el hospital",
+            "bolnica",
+            "Llevaron al herido al hospital.",
+            "Ranjenog su odvezli u bolnicu."
+        ],
+        [
+            "el camión de bomberos",
+            "vatrogasno vozilo",
+            "El camión de bomberos va con la sirena.",
+            "Vatrogasno vozilo ide sa sirenom."
+        ],
+        [
+            "el herido",
+            "povređeni",
+            "Al herido le prestaron ayuda.",
+            "Povređenom je pružena pomoć."
+        ],
+        [
+            "el chaleco salvavidas",
+            "prsluk za spasavanje",
+            "En el barco ponte un chaleco salvavidas.",
+            "Na čamcu obuci prsluk za spasavanje."
+        ]
+    ],
+    "story": {
+        "title_es": "Un incendio en el patio",
+        "title_sr": "Požar u dvorištu",
+        "text": "Ayer{juče|ayer} hubo{izbio je|haber} un{jedan|un} incendio{požar|incendio} en{u|en} el{—|el} patio{dvorištu|patio}. Había{bilo je|haber} mucho{mnogo|mucho} humo{dima|humo} y{i|y} el{—|el} fuego{vatra|fuego} se{se|se} propagaba{širila|propagarse} rápido{brzo|rápido}. Un{jedan|un} vecino{komšija|vecino} gritó{viknuo je|gritar}: «¡Socorro{upomoć|socorro}!»\n\nMi{moj|mi} padre{otac|padre} llamó{pozvao je|llamar} a{—|a} los{—|el} bomberos{vatrogasce|bombero} y{i|y} a{—|a} la{—|el} policía{policiju|policía}. Todos{svi|todo} corrían{trčali su|correr} fuera{napolje|fuera} con{sa|con} calma{mirom|calma}. Había{bilo je|haber} peligro{opasnosti|peligro}, pero{ali|pero} la{—|el} evacuación{evakuacija|evacuación} fue{je bila|ser} rápida{brza|rápido}.\n\nPronto{uskoro|pronto} llegó{stigao je|llegar} el{—|el} camión{kamion|camión} de{—|de} bomberos{vatrogasaca|bombero} con{sa|con} la{—|el} sirena{sirenom|sirena}. Los{—|el} bomberos{vatrogasci|bombero} apagaron{ugasili su|apagar} el{—|el} fuego{vatru|fuego} y{i|y} salvaron{spasili su|salvar} a{—|a} una{jednu|un} anciana{staricu|anciano}. ¡Nadie{niko|nadie} resultó{nije bio|resultar} herido{povređen|herido}!"
+    }
+}

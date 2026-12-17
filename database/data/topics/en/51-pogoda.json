@@ -1,0 +1,210 @@
+{
+    "name": "Weather and climate",
+    "description": "Rain, sun, wind and the weather forecast",
+    "words": [
+        [
+            "weather",
+            "The weather is good today."
+        ],
+        [
+            "forecast",
+            "I am watching the weather forecast."
+        ],
+        [
+            "sun",
+            "The sun is shining brightly."
+        ],
+        [
+            "rain",
+            "It rained in the morning."
+        ],
+        [
+            "snow",
+            "Snow fell at night."
+        ],
+        [
+            "wind",
+            "There is a strong wind today."
+        ],
+        [
+            "cloud",
+            "There is one cloud in the sky."
+        ],
+        [
+            "fog",
+            "There was thick fog in the morning."
+        ],
+        [
+            "thunderstorm",
+            "A thunderstorm began at night."
+        ],
+        [
+            "lightning",
+            "Lightning struck a tree."
+        ],
+        [
+            "thunder",
+            "I hear thunder."
+        ],
+        [
+            "hail",
+            "Hail broke the window."
+        ],
+        [
+            "rainbow",
+            "A rainbow appeared after the rain."
+        ],
+        [
+            "warmth, warm",
+            "It is warm today."
+        ],
+        [
+            "heat",
+            "In summer it is hot."
+        ],
+        [
+            "cold",
+            "It is cold outside."
+        ],
+        [
+            "frost",
+            "There are hard frosts in winter."
+        ],
+        [
+            "temperature",
+            "What is the temperature today?"
+        ],
+        [
+            "degree",
+            "It is twenty degrees outside."
+        ],
+        [
+            "warm",
+            "Today is a warm day."
+        ],
+        [
+            "cold",
+            "The water is very cold."
+        ],
+        [
+            "hot",
+            "The summer was hot."
+        ],
+        [
+            "cool",
+            "It got cool in the evening."
+        ],
+        [
+            "windy",
+            "It is a windy day today."
+        ],
+        [
+            "rainy",
+            "The autumn was rainy."
+        ],
+        [
+            "sunny",
+            "Tomorrow will be a sunny day."
+        ],
+        [
+            "overcast",
+            "It was overcast all day."
+        ],
+        [
+            "clear",
+            "The sky is clear today."
+        ],
+        [
+            "umbrella",
+            "Take an umbrella, it will rain."
+        ],
+        [
+            "raincoat",
+            "I put on a raincoat."
+        ],
+        [
+            "puddle",
+            "The boy jumps in a puddle."
+        ],
+        [
+            "summer",
+            "In summer we go to the sea."
+        ],
+        [
+            "autumn",
+            "It often rains in autumn."
+        ],
+        [
+            "winter",
+            "Snow falls in winter."
+        ],
+        [
+            "spring",
+            "Trees bloom in spring."
+        ],
+        [
+            "season",
+            "What is your favourite season?"
+        ],
+        [
+            "climate",
+            "Our country has a mild climate."
+        ],
+        [
+            "drought",
+            "There was a severe drought in summer."
+        ],
+        [
+            "downpour",
+            "A heavy downpour began."
+        ],
+        [
+            "blizzard",
+            "There is a blizzard outside."
+        ],
+        [
+            "snowdrift",
+            "There is a big snowdrift by the house."
+        ],
+        [
+            "ice",
+            "The ice on the river is thin."
+        ],
+        [
+            "dew",
+            "There is dew on the grass in the morning."
+        ],
+        [
+            "humidity",
+            "The humidity is high in summer."
+        ],
+        [
+            "pressure",
+            "The atmospheric pressure has dropped."
+        ],
+        [
+            "wet",
+            "My jacket is wet."
+        ],
+        [
+            "dry",
+            "Today is a dry and warm day."
+        ],
+        [
+            "to blow",
+            "The wind blows from the sea."
+        ],
+        [
+            "to go, to fall (rain)",
+            "It is raining."
+        ],
+        [
+            "to melt",
+            "Snow melts in spring."
+        ]
+    ],
+    "story": {
+        "title": "The weekend forecast",
+        "text": "Estoy{I am} viendo{watching} el{the} pronóstico{forecast} del{of the} tiempo{weather} para{for} el{the} fin{end} de{of} semana{week}. El{the} sábado{on Saturday} habrá{there will be} sol{sun} y{and} la{the} temperatura{temperature} será{will be} de{of} veinte{twenty} grados{degrees}. ¡Un{a} día{day} cálido{warm}!\n\nEl{the} domingo{on Sunday} vendrán{will come} las{the} nubes{clouds} y{and} el{the} viento{wind}. Por{in} la{the} tarde{afternoon} habrá{there will be} una{a} tormenta{storm} con{with} truenos{thunder} y{and} rayos{lightning}. Va{it goes} a{to} llover{rain} mucho{a lot}.\n\nPor{for} eso{that} llevamos{we bring} el{the} paraguas{umbrella} y{and} el{the} impermeable{raincoat}. Después{after} de{of} la{the} lluvia{rain} saldrá{will come out} el{the} arcoíris{rainbow}. ¡El{the} clima{climate} de{in} la{the} primavera{spring} es{is} así{like this}!"
+    }
+}
