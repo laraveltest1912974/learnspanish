@@ -1,0 +1,210 @@
+{
+    "name": "Flowers",
+    "description": "Flowers, bouquets, the garden and the scent of spring",
+    "words": [
+        [
+            "flower",
+            "The flower bloomed in the morning."
+        ],
+        [
+            "rose",
+            "The rose is red and fragrant."
+        ],
+        [
+            "tulip",
+            "Tulips bloom in spring."
+        ],
+        [
+            "daisy",
+            "The daisy is white with a yellow centre."
+        ],
+        [
+            "lily of the valley",
+            "Lily of the valley smells delicate."
+        ],
+        [
+            "violet",
+            "The violet grows in the shade."
+        ],
+        [
+            "carnation",
+            "The carnation is red."
+        ],
+        [
+            "sunflower",
+            "The sunflower looks at the sun."
+        ],
+        [
+            "dandelion",
+            "The dandelion is yellow, then white."
+        ],
+        [
+            "cornflower",
+            "The cornflower is blue."
+        ],
+        [
+            "daffodil",
+            "The daffodil is a spring flower."
+        ],
+        [
+            "lilac",
+            "Lilac smells strong."
+        ],
+        [
+            "lily",
+            "The lily is very beautiful."
+        ],
+        [
+            "orchid",
+            "The orchid is on the windowsill."
+        ],
+        [
+            "petal",
+            "A petal fell on the table."
+        ],
+        [
+            "stem",
+            "The stem is long."
+        ],
+        [
+            "bud",
+            "The bud has not opened yet."
+        ],
+        [
+            "thorn",
+            "The rose has sharp thorns."
+        ],
+        [
+            "leaf",
+            "The leaf is green."
+        ],
+        [
+            "seed",
+            "The seed lies in the soil."
+        ],
+        [
+            "flower bed",
+            "Tulips grow in the flower bed."
+        ],
+        [
+            "bouquet",
+            "The bouquet is in a vase."
+        ],
+        [
+            "vase",
+            "A vase with water."
+        ],
+        [
+            "gardener",
+            "The gardener looks after the flowers."
+        ],
+        [
+            "flower",
+            "The scent of flowers is everywhere."
+        ],
+        [
+            "meadow",
+            "There are many flowers in the meadow."
+        ],
+        [
+            "field",
+            "Cornflowers grow in the field."
+        ],
+        [
+            "spring",
+            "Daffodils bloom in spring."
+        ],
+        [
+            "summer",
+            "There are many flowers in summer."
+        ],
+        [
+            "bee",
+            "A bee sits on a flower."
+        ],
+        [
+            "butterfly",
+            "A butterfly flies over the flower bed."
+        ],
+        [
+            "smell",
+            "The smell of lilac is pleasant."
+        ],
+        [
+            "fragrance",
+            "The fragrance of roses is very strong."
+        ],
+        [
+            "beauty",
+            "The beauty of flowers delights."
+        ],
+        [
+            "gift",
+            "Flowers are a good gift."
+        ],
+        [
+            "wreath",
+            "The girl weaves a wreath."
+        ],
+        [
+            "to plant",
+            "We plant tulips."
+        ],
+        [
+            "to water",
+            "I water the flowers every day."
+        ],
+        [
+            "to bloom",
+            "Flowers bloom in spring."
+        ],
+        [
+            "to wilt",
+            "Without water flowers wilt."
+        ],
+        [
+            "to smell",
+            "Lilac smells sweet."
+        ],
+        [
+            "to cut",
+            "The stem must be cut with a knife."
+        ],
+        [
+            "to give",
+            "We give Mom flowers."
+        ],
+        [
+            "fragrant",
+            "Sweet peas grow by the fence."
+        ],
+        [
+            "delicate",
+            "A delicate petal is easily torn."
+        ],
+        [
+            "bright",
+            "A bright tulip can be seen from afar."
+        ],
+        [
+            "fresh",
+            "Fresh flowers smell better."
+        ],
+        [
+            "wilted",
+            "It is time to throw away the wilted bouquet."
+        ],
+        [
+            "water",
+            "Flowers need water."
+        ],
+        [
+            "sun",
+            "The sun warms the flowers."
+        ]
+    ],
+    "story": {
+        "title": "A spring bouquet",
+        "text": "Es{is} primavera{spring} y{and} en{in} el{the} jardín{garden} florecen{bloom} las{the} flores{flowers}. Hay{there are} tulipanes{tulips}, narcisos{daffodils} y{and} margaritas{daisies}. En{by} la{the} valla{fence} crece{grows} una{a} lila{lilac}, y{and} su{its} olor{smell} es{is} muy{very} agradable{pleasant}.\n\nLas{the} abejas{bees} y{and} las{the} mariposas{butterflies} vuelan{fly} sobre{over} el{the} parterre{flower bed}. Riego{I water} las{the} flores{flowers} con{with} agua{water} fresca{fresh}. Sin{without} agua{water} se{—} marchitan{wilt}.\n\nHoy{today} corto{I cut} unos{some} tallos{stems} y{and} hago{I make} un{a} ramo{bouquet}. Lo{it} pongo{I put} en{in} un{a} jarrón{vase}. Quiero{I want} regalar{to give} el{the} ramo{bouquet} a{to} mamá{Mum}. ¡La{the} belleza{beauty} de{of} las{the} flores{flowers} encanta{delights}!"
+    }
+}

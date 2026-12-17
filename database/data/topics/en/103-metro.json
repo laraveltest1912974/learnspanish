@@ -1,0 +1,210 @@
+{
+    "name": "The underground",
+    "description": "Stations, trains, escalators and travelling by metro",
+    "words": [
+        [
+            "metro",
+            "The metro runs underground."
+        ],
+        [
+            "station",
+            "The next station is the centre."
+        ],
+        [
+            "train",
+            "A train arrives every two minutes."
+        ],
+        [
+            "carriage",
+            "There are many people in the carriage."
+        ],
+        [
+            "escalator",
+            "The escalator goes down."
+        ],
+        [
+            "platform",
+            "We wait on the platform."
+        ],
+        [
+            "tunnel",
+            "The train enters the tunnel."
+        ],
+        [
+            "rails",
+            "The rails shine."
+        ],
+        [
+            "driver",
+            "The driver drives the train."
+        ],
+        [
+            "passenger",
+            "Passengers get out of the carriage."
+        ],
+        [
+            "ticket office",
+            "The ticket office is by the entrance."
+        ],
+        [
+            "token",
+            "There used to be tokens in the metro."
+        ],
+        [
+            "card",
+            "The travel card is in the wallet."
+        ],
+        [
+            "turnstile",
+            "Touch your card to the turnstile."
+        ],
+        [
+            "entrance",
+            "The metro entrance is nearby."
+        ],
+        [
+            "exit",
+            "The exit to the city is on the left."
+        ],
+        [
+            "transfer",
+            "You need to transfer to another line."
+        ],
+        [
+            "line",
+            "The red line goes to the centre."
+        ],
+        [
+            "map",
+            "The metro map hangs on the wall."
+        ],
+        [
+            "direction",
+            "The train goes towards the centre."
+        ],
+        [
+            "terminus",
+            "This is the terminus, please get out."
+        ],
+        [
+            "crowd",
+            "There is a big crowd at rush hour."
+        ],
+        [
+            "seat",
+            "The seat is free."
+        ],
+        [
+            "handrail",
+            "Hold on to the handrail."
+        ],
+        [
+            "doors",
+            "The doors are closing."
+        ],
+        [
+            "announcement",
+            "The announcement comes from the speaker."
+        ],
+        [
+            "voice",
+            "A voice announces the stations."
+        ],
+        [
+            "sign",
+            "The sign shows the exit."
+        ],
+        [
+            "board",
+            "The board shows the time until the train."
+        ],
+        [
+            "underground",
+            "This is an underground passage."
+        ],
+        [
+            "deep",
+            "The station is very deep."
+        ],
+        [
+            "noisy",
+            "It is noisy in the metro."
+        ],
+        [
+            "cramped",
+            "The carriage is cramped."
+        ],
+        [
+            "overcrowded",
+            "The train is overcrowded."
+        ],
+        [
+            "free",
+            "There is a free seat."
+        ],
+        [
+            "to wait",
+            "We are waiting for the train."
+        ],
+        [
+            "to enter",
+            "Passengers enter the carriage."
+        ],
+        [
+            "to exit",
+            "I get off at the next station."
+        ],
+        [
+            "to sit down",
+            "You can sit down."
+        ],
+        [
+            "to stand",
+            "You often have to stand in the metro."
+        ],
+        [
+            "to hold on",
+            "Hold on to the handrail."
+        ],
+        [
+            "to let through",
+            "You must let those getting off through."
+        ],
+        [
+            "to be late",
+            "I don't want to be late."
+        ],
+        [
+            "to hurry",
+            "Everyone hurries to work."
+        ],
+        [
+            "to push",
+            "You must not push in the metro."
+        ],
+        [
+            "to travel",
+            "I travel by metro."
+        ],
+        [
+            "to give up",
+            "You should give up your seat to the elderly."
+        ],
+        [
+            "time",
+            "The journey time is twenty minutes."
+        ],
+        [
+            "minute",
+            "The next train is in a minute."
+        ],
+        [
+            "interval",
+            "The interval between trains is short."
+        ]
+    ],
+    "story": {
+        "title": "In the Moscow metro",
+        "text": "Todas{every} las{the} mañanas{morning} voy{I go} al{to} trabajo{work} en{by} metro{metro}. Entro{I go in} en{through} la{the} entrada{entrance}, acerco{I touch} la{the} tarjeta{card} al{to the} torniquete{turnstile} y{and} bajo{I go down} por{by} la{the} escalera{escalator} mecánica{—}.\n\nEn{on} el{the} andén{platform} espero{I wait} el{the} tren{train}. Llega{arrives} un{a} tren{train} cada{every} dos{two} minutos{minutes}. Las{the} puertas{doors} se{—} abren{open} y{and} los{the} pasajeros{passengers} salen{get out}. Después{then} entro{I get in}.\n\nEl{the} vagón{carriage} está{is} abarrotado{overcrowded}, pero{but} encuentro{I find} un{a} asiento{seat} libre{free}. Una{a} voz{voice} anuncia{announces} las{the} estaciones{stations}. En{at} la{the} próxima{next} estación{station} salgo{I get off}. ¡El{the} metro{metro} es{is} rápido{fast}!"
+    }
+}

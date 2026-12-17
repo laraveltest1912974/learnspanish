@@ -1,0 +1,313 @@
+{
+    "slug": "metro",
+    "name_es": "El metro",
+    "name_sr": "Metro",
+    "description": "Stanice, vozovi, pokretne stepenice i vožnja metroom",
+    "words": [
+        [
+            "el metro",
+            "metro",
+            "El metro va bajo tierra.",
+            "Metro ide pod zemljom."
+        ],
+        [
+            "la estación",
+            "stanica",
+            "La próxima estación es el centro.",
+            "Sledeća stanica je centar."
+        ],
+        [
+            "el tren",
+            "voz",
+            "Llega un tren cada dos minutos.",
+            "Voz stiže svaka dva minuta."
+        ],
+        [
+            "el vagón",
+            "vagon",
+            "En el vagón hay mucha gente.",
+            "U vagonu ima mnogo ljudi."
+        ],
+        [
+            "la escalera mecánica",
+            "pokretne stepenice",
+            "La escalera mecánica baja.",
+            "Pokretne stepenice idu naniže."
+        ],
+        [
+            "el andén",
+            "peron",
+            "Esperamos en el andén.",
+            "Čekamo na peronu."
+        ],
+        [
+            "el túnel",
+            "tunel",
+            "El tren entra en el túnel.",
+            "Voz ulazi u tunel."
+        ],
+        [
+            "las vías",
+            "šine",
+            "Las vías brillan.",
+            "Šine sijaju."
+        ],
+        [
+            "el maquinista",
+            "mašinovođa",
+            "El maquinista conduce el tren.",
+            "Mašinovođa vozi voz."
+        ],
+        [
+            "el pasajero",
+            "putnik",
+            "Los pasajeros salen del vagón.",
+            "Putnici izlaze iz vagona."
+        ],
+        [
+            "la taquilla",
+            "blagajna",
+            "La taquilla está en la entrada.",
+            "Blagajna je kod ulaza."
+        ],
+        [
+            "la ficha",
+            "žeton",
+            "Antes en el metro había fichas.",
+            "Ranije su u metrou bili žetoni."
+        ],
+        [
+            "la tarjeta",
+            "kartica",
+            "La tarjeta de transporte está en la cartera.",
+            "Mesečna karta je u novčaniku."
+        ],
+        [
+            "el torniquete",
+            "rampa",
+            "Acerca la tarjeta al torniquete.",
+            "Prisloni karticu na rampu."
+        ],
+        [
+            "la entrada",
+            "ulaz",
+            "La entrada del metro está cerca.",
+            "Ulaz u metro je blizu."
+        ],
+        [
+            "la salida",
+            "izlaz",
+            "La salida a la ciudad está a la izquierda.",
+            "Izlaz u grad je levo."
+        ],
+        [
+            "el transbordo",
+            "presedanje",
+            "Hay que hacer transbordo a otra línea.",
+            "Potrebno je presedanje na drugu liniju."
+        ],
+        [
+            "la línea",
+            "linija",
+            "La línea roja va al centro.",
+            "Crvena linija ide u centar."
+        ],
+        [
+            "el plano",
+            "šema",
+            "El plano del metro cuelga en la pared.",
+            "Šema metroa visi na zidu."
+        ],
+        [
+            "la dirección",
+            "pravac",
+            "El tren va en dirección al centro.",
+            "Voz ide ka centru."
+        ],
+        [
+            "el final de línea",
+            "krajnja stanica",
+            "Es el final de línea, bajen del tren.",
+            "Ovo je krajnja stanica, izlazite."
+        ],
+        [
+            "la aglomeración",
+            "gužva",
+            "En hora punta hay una gran aglomeración.",
+            "U špicu je velika gužva."
+        ],
+        [
+            "el asiento",
+            "sedište",
+            "El asiento está libre.",
+            "Sedište je slobodno."
+        ],
+        [
+            "el pasamanos",
+            "rukohvat",
+            "Agárrate al pasamanos.",
+            "Drži se za rukohvat."
+        ],
+        [
+            "las puertas",
+            "vrata",
+            "Las puertas se cierran.",
+            "Vrata se zatvaraju."
+        ],
+        [
+            "el aviso",
+            "obaveštenje",
+            "El aviso sale por el altavoz.",
+            "Obaveštenje se čuje iz zvučnika."
+        ],
+        [
+            "la voz",
+            "glas",
+            "Una voz anuncia las estaciones.",
+            "Glas najavljuje stanice."
+        ],
+        [
+            "el letrero",
+            "putokaz",
+            "El letrero indica la salida.",
+            "Putokaz pokazuje izlaz."
+        ],
+        [
+            "el panel",
+            "tabla",
+            "El panel muestra el tiempo hasta el tren.",
+            "Na tabli je vreme do voza."
+        ],
+        [
+            "subterráneo",
+            "podzemni",
+            "Es un paso subterráneo.",
+            "Ovo je podzemni prolaz."
+        ],
+        [
+            "profundo",
+            "dubok",
+            "La estación es muy profunda.",
+            "Stanica je veoma duboka."
+        ],
+        [
+            "ruidoso",
+            "bučan",
+            "En el metro hay ruido.",
+            "U metrou je bučno."
+        ],
+        [
+            "estrecho",
+            "tesan",
+            "El vagón es estrecho.",
+            "Vagon je tesan."
+        ],
+        [
+            "abarrotado",
+            "prepun",
+            "El tren está abarrotado.",
+            "Voz je prepun."
+        ],
+        [
+            "libre",
+            "slobodan",
+            "Hay un asiento libre.",
+            "Ima slobodno mesto."
+        ],
+        [
+            "esperar",
+            "čekati",
+            "Esperamos el tren.",
+            "Čekamo voz."
+        ],
+        [
+            "entrar",
+            "ulaziti",
+            "Los pasajeros entran en el vagón.",
+            "Putnici ulaze u vagon."
+        ],
+        [
+            "salir",
+            "izlaziti",
+            "Salgo en la próxima estación.",
+            "Na sledećoj stanici izlazim."
+        ],
+        [
+            "sentarse",
+            "seđati",
+            "Puedes sentarte.",
+            "Može se sesti."
+        ],
+        [
+            "estar de pie",
+            "stajati",
+            "En el metro a menudo hay que ir de pie.",
+            "U metrou se često mora stajati."
+        ],
+        [
+            "agarrarse",
+            "držati se",
+            "Agárrate al pasamanos.",
+            "Držite se za rukohvat."
+        ],
+        [
+            "dejar paso",
+            "propuštati",
+            "Hay que dejar paso a los que bajan.",
+            "Treba propuštati one koji izlaze."
+        ],
+        [
+            "llegar tarde",
+            "kasniti",
+            "No quiero llegar tarde.",
+            "Ne želim da kasnim."
+        ],
+        [
+            "darse prisa",
+            "žuriti",
+            "Todos se dan prisa para ir al trabajo.",
+            "Svi žure na posao."
+        ],
+        [
+            "empujar",
+            "gurati se",
+            "En el metro no se debe empujar.",
+            "U metrou se ne sme gurati."
+        ],
+        [
+            "viajar",
+            "ići",
+            "Viajo en metro.",
+            "Idem metroom."
+        ],
+        [
+            "ceder",
+            "ustupati",
+            "Hay que ceder el asiento a los mayores.",
+            "Treba ustupiti mesto starijima."
+        ],
+        [
+            "el tiempo",
+            "vreme",
+            "El tiempo de viaje es de veinte minutos.",
+            "Vreme putovanja je dvadeset minuta."
+        ],
+        [
+            "el minuto",
+            "minut",
+            "El próximo tren llega en un minuto.",
+            "Sledeći voz je za minut."
+        ],
+        [
+            "el intervalo",
+            "razmak",
+            "El intervalo entre trenes es corto.",
+            "Razmak između vozova je mali."
+        ]
+    ],
+    "story": {
+        "title_es": "En el metro de Moscú",
+        "title_sr": "U moskovskom metrou",
+        "text": "Todas{svako|todo} las{—|el} mañanas{jutro|mañana} voy{idem|ir} al{na|a} trabajo{posao|trabajo} en{—|en} metro{metrou|metro}. Entro{ulazim|entrar} en{na|en} la{—|el} entrada{ulaz|entrada}, acerco{prislanjam|acercar} la{—|el} tarjeta{karticu|tarjeta} al{na|a} torniquete{rampu|torniquete} y{i|y} bajo{silazim|bajar} por{niz|por} la{—|el} escalera{pokretne stepenice|escalera} mecánica{—|mecánico}.\n\nEn{na|en} el{—|el} andén{peronu|andén} espero{čekam|esperar} el{—|el} tren{voz|tren}. Llega{stiže|llegar} un{jedan|un} tren{voz|tren} cada{na|cada} dos{dva|dos} minutos{minuta|minuto}. Las{—|el} puertas{vrata|puerta} se{se|se} abren{otvaraju|abrir} y{i|y} los{—|el} pasajeros{putnici|pasajero} salen{izlaze|salir}. Después{posle|después} entro{ulazim|entrar}.\n\nEl{—|el} vagón{vagon|vagón} está{je|estar} abarrotado{prepun|abarrotado}, pero{ali|pero} encuentro{nalazim|encontrar} un{jedno|un} asiento{sedište|asiento} libre{slobodno|libre}. Una{jedan|un} voz{glas|voz} anuncia{najavljuje|anunciar} las{—|el} estaciones{stanice|estación}. En{na|en} la{—|el} próxima{sledećoj|próximo} estación{stanici|estación} salgo{izlazim|salir}. ¡El{—|el} metro{metro|metro} es{je|ser} rápido{brz|rápido}!"
+    }
+}

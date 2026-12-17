@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#155e75"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- grid -->
+  <g stroke="#22d3ee" stroke-width="1" opacity=".25">
+    <path d="M0 160 H320 M0 176 H320 M0 192 H320 M40 150 L10 200 M120 150 L100 200 M200 150 L210 200 M280 150 L310 200"/>
+  </g>
+  <!-- stars -->
+  <g fill="#67e8f9" opacity=".8"><circle cx="30" cy="30" r="2"/><circle cx="270" cy="24" r="2"/><circle cx="296" cy="90" r="2"/><circle cx="60" cy="90" r="2"/></g>
+  <!-- robot -->
+  <g transform="translate(160 176)">
+    <rect x="-38" y="-86" width="76" height="62" rx="12" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/>
+    <rect x="-44" y="-128" width="88" height="48" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"/>
+    <circle cx="-16" cy="-106" r="9" fill="#22d3ee"/><circle cx="16" cy="-106" r="9" fill="#22d3ee"/>
+    <circle cx="-16" cy="-106" r="3.5" fill="#0f172a"/><circle cx="16" cy="-106" r="3.5" fill="#0f172a"/>
+    <path d="M-14 -90 h28" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 -128 v-14" stroke="#94a3b8" stroke-width="4"/><circle cy="-146" r="6" fill="#f43f5e"/>
+    <rect x="-20" y="-72" width="40" height="28" rx="6" fill="#0e7490"/>
+    <g fill="#67e8f9"><circle cx="-8" cy="-58" r="4"/><circle cx="8" cy="-58" r="4"/></g>
+    <rect x="-66" y="-80" width="20" height="14" rx="6" fill="#94a3b8"/><rect x="-80" y="-86" width="16" height="42" rx="8" fill="#cbd5e1"/>
+    <rect x="46" y="-80" width="20" height="14" rx="6" fill="#94a3b8"/><rect x="64" y="-86" width="16" height="42" rx="8" fill="#cbd5e1"/>
+    <rect x="-28" y="-24" width="22" height="26" rx="6" fill="#94a3b8"/><rect x="6" y="-24" width="22" height="26" rx="6" fill="#94a3b8"/>
+  </g>
+  <!-- drone -->
+  <g transform="translate(258 52)">
+    <rect x="-16" y="-6" width="32" height="14" rx="6" fill="#e2e8f0"/>
+    <path d="M-16 0 l-18 -8 M16 0 l18 -8" stroke="#94a3b8" stroke-width="3"/>
+    <ellipse cx="-34" cy="-10" rx="14" ry="3" fill="#67e8f9"/><ellipse cx="34" cy="-10" rx="14" ry="3" fill="#67e8f9"/>
+    <circle cy="10" r="3.5" fill="#f43f5e"/>
+  </g>
+  <!-- gear -->
+  <g transform="translate(52 56)" fill="#22d3ee">
+    <circle r="18"/><circle r="8" fill="#0f172a"/>
+    <rect x="-4" y="-26" width="8" height="10"/><rect x="-4" y="16" width="8" height="10"/><rect x="-26" y="-4" width="10" height="8"/><rect x="16" y="-4" width="10" height="8"/>
+  </g>
+</svg>

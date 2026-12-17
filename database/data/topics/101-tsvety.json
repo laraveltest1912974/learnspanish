@@ -1,0 +1,313 @@
+{
+    "slug": "tsvety",
+    "name_es": "Las flores",
+    "name_sr": "Cveće",
+    "description": "Cveće, bukete, baštu i miris proleća",
+    "words": [
+        [
+            "la flor",
+            "cvet",
+            "La flor se abrió por la mañana.",
+            "Cvet je procvetao ujutru."
+        ],
+        [
+            "la rosa",
+            "ruža",
+            "La rosa es roja y fragante.",
+            "Ruža je crvena i mirisna."
+        ],
+        [
+            "el tulipán",
+            "lala",
+            "Los tulipanes florecen en primavera.",
+            "Lale cvetaju u proleće."
+        ],
+        [
+            "la margarita",
+            "rada",
+            "La margarita es blanca con el centro amarillo.",
+            "Rada je bela sa žutom sredinom."
+        ],
+        [
+            "el lirio de los valles",
+            "đurđevak",
+            "El lirio de los valles huele delicado.",
+            "Đurđevak nežno miriše."
+        ],
+        [
+            "la violeta",
+            "ljubičica",
+            "La violeta crece a la sombra.",
+            "Ljubičica raste u senci."
+        ],
+        [
+            "el clavel",
+            "karanfil",
+            "El clavel es rojo.",
+            "Karanfil je crven."
+        ],
+        [
+            "el girasol",
+            "suncokret",
+            "El girasol mira al sol.",
+            "Suncokret gleda u sunce."
+        ],
+        [
+            "el diente de león",
+            "maslačak",
+            "El diente de león es amarillo y luego blanco.",
+            "Maslačak je žut, a posle beo."
+        ],
+        [
+            "el aciano",
+            "različak",
+            "El aciano es azul.",
+            "Različak je plav."
+        ],
+        [
+            "el narciso",
+            "narcis",
+            "El narciso es una flor de primavera.",
+            "Narcis je prolećni cvet."
+        ],
+        [
+            "la lila",
+            "jorgovan",
+            "La lila huele fuerte.",
+            "Jorgovan jako miriše."
+        ],
+        [
+            "el lirio",
+            "ljiljan",
+            "El lirio es muy hermoso.",
+            "Ljiljan je veoma lep."
+        ],
+        [
+            "la orquídea",
+            "orhideja",
+            "La orquídea está en el alféizar.",
+            "Orhideja stoji na prozoru."
+        ],
+        [
+            "el pétalo",
+            "latica",
+            "Un pétalo cayó sobre la mesa.",
+            "Latica je pala na sto."
+        ],
+        [
+            "el tallo",
+            "stabljika",
+            "El tallo es largo.",
+            "Stabljika je dugačka."
+        ],
+        [
+            "el capullo",
+            "pupoljak",
+            "El capullo aún no se ha abierto.",
+            "Pupoljak se još nije otvorio."
+        ],
+        [
+            "la espina",
+            "trn",
+            "La rosa tiene espinas afiladas.",
+            "Ruža ima oštre trnove."
+        ],
+        [
+            "la hojita",
+            "listić",
+            "La hojita es verde.",
+            "Listić je zelen."
+        ],
+        [
+            "la semilla",
+            "seme",
+            "La semilla está en la tierra.",
+            "Seme leži u zemlji."
+        ],
+        [
+            "el parterre",
+            "cvetnjak",
+            "En el parterre crecen tulipanes.",
+            "Na cvetnjaku rastu lale."
+        ],
+        [
+            "el ramo",
+            "buket",
+            "El ramo está en un jarrón.",
+            "Buket stoji u vazi."
+        ],
+        [
+            "el jarrón",
+            "vaza",
+            "Un jarrón con agua.",
+            "Vaza sa vodom."
+        ],
+        [
+            "el jardinero",
+            "baštovan",
+            "El jardinero cuida las flores.",
+            "Baštovan neguje cveće."
+        ],
+        [
+            "floral",
+            "cvetni",
+            "El aroma floral está por todas partes.",
+            "Cvetni miris je svuda."
+        ],
+        [
+            "el prado",
+            "livada",
+            "En el prado hay muchas flores.",
+            "Na livadi ima mnogo cveća."
+        ],
+        [
+            "el campo",
+            "polje",
+            "En el campo crecen acianos.",
+            "U polju rastu različci."
+        ],
+        [
+            "la primavera",
+            "proleće",
+            "En primavera florecen los narcisos.",
+            "U proleće cvetaju narcisi."
+        ],
+        [
+            "el verano",
+            "leto",
+            "En verano hay muchas flores.",
+            "Leti ima mnogo cveća."
+        ],
+        [
+            "la abeja",
+            "pčela",
+            "Una abeja está en una flor.",
+            "Pčela sedi na cvetu."
+        ],
+        [
+            "la mariposa",
+            "leptir",
+            "Una mariposa vuela sobre el parterre.",
+            "Leptir leti nad cvetnjakom."
+        ],
+        [
+            "el olor",
+            "miris",
+            "El olor de la lila es agradable.",
+            "Miris jorgovana je prijatan."
+        ],
+        [
+            "la fragancia",
+            "aroma",
+            "La fragancia de las rosas es muy fuerte.",
+            "Aroma ruža je veoma jaka."
+        ],
+        [
+            "la belleza",
+            "lepota",
+            "La belleza de las flores encanta.",
+            "Lepota cveća raduje."
+        ],
+        [
+            "el regalo",
+            "poklon",
+            "Las flores son un buen regalo.",
+            "Cveće je dobar poklon."
+        ],
+        [
+            "la corona",
+            "venac",
+            "La niña teje una corona.",
+            "Devojčica plete venac."
+        ],
+        [
+            "plantar",
+            "saditi",
+            "Plantamos tulipanes.",
+            "Sadimo lale."
+        ],
+        [
+            "regar",
+            "zalivati",
+            "Riego las flores todos los días.",
+            "Zalivam cveće svaki dan."
+        ],
+        [
+            "florecer",
+            "cvetati",
+            "Las flores florecen en primavera.",
+            "U proleće cveće cveta."
+        ],
+        [
+            "marchitarse",
+            "venuti",
+            "Sin agua las flores se marchitan.",
+            "Bez vode cveće vene."
+        ],
+        [
+            "oler",
+            "mirisati",
+            "La lila huele dulce.",
+            "Jorgovan slatko miriše."
+        ],
+        [
+            "cortar",
+            "odsecati",
+            "El tallo hay que cortarlo con un cuchillo.",
+            "Stabljiku treba odseći nožem."
+        ],
+        [
+            "regalar",
+            "poklanjati",
+            "Regalamos flores a mamá.",
+            "Poklanjamo mami cveće."
+        ],
+        [
+            "fragante",
+            "mirisan",
+            "Junto a la valla crecen guisantes de olor fragantes.",
+            "Mirisni grašak raste kraj ograde."
+        ],
+        [
+            "delicado",
+            "nežan",
+            "Un pétalo delicado se rompe fácil.",
+            "Nežnu laticu je lako pocepati."
+        ],
+        [
+            "vivo",
+            "jarak",
+            "Un tulipán vivo se ve desde lejos.",
+            "Jarka lala se vidi izdaleka."
+        ],
+        [
+            "fresco",
+            "svež",
+            "Las flores frescas huelen mejor.",
+            "Sveže cveće bolje miriše."
+        ],
+        [
+            "marchito",
+            "uvenuo",
+            "Es hora de tirar el ramo marchito.",
+            "Uvenuli buket je vreme baciti."
+        ],
+        [
+            "el agua",
+            "voda",
+            "Las flores necesitan agua.",
+            "Cveću je potrebna voda."
+        ],
+        [
+            "el sol",
+            "sunce",
+            "El sol calienta las flores.",
+            "Sunce greje cveće."
+        ]
+    ],
+    "story": {
+        "title_es": "Un ramo de primavera",
+        "title_sr": "Prolećni buket",
+        "text": "Es{je|ser} primavera{proleće|primavera} y{i|y} en{u|en} el{—|el} jardín{bašti|jardín} florecen{cvetaju|florecer} las{—|el} flores{cveće|flor}. Hay{ima|haber} tulipanes{lala|tulipán}, narcisos{narcisa|narciso} y{i|y} margaritas{rada|margarita}. En{kod|en} la{—|el} valla{ograde|valla} crece{raste|crecer} una{jedna|un} lila{jorgovan|lila}, y{i|y} su{njen|su} olor{miris|olor} es{je|ser} muy{veoma|muy} agradable{prijatan|agradable}.\n\nLas{—|el} abejas{pčele|abeja} y{i|y} las{—|el} mariposas{leptiri|mariposa} vuelan{lete|volar} sobre{iznad|sobre} el{—|el} parterre{cvetnjaka|parterre}. Riego{zalivam|regar} las{—|el} flores{cveće|flor} con{sa|con} agua{vodom|agua} fresca{svežom|fresco}. Sin{bez|sin} agua{vode|agua} se{se|se} marchitan{venu|marchitarse}.\n\nHoy{danas|hoy} corto{sečem|cortar} unos{nekoliko|uno} tallos{stabljika|tallo} y{i|y} hago{pravim|hacer} un{jedan|un} ramo{buket|ramo}. Lo{ga|lo} pongo{stavljam|poner} en{u|en} un{jednu|un} jarrón{vazu|jarrón}. Quiero{želim|querer} regalar{da poklonim|regalar} el{—|el} ramo{buket|ramo} a{—|a} mamá{mami|mamá}. ¡La{—|el} belleza{lepota|belleza} de{—|de} las{—|el} flores{cveća|flor} encanta{oduševljava|encantar}!"
+    }
+}

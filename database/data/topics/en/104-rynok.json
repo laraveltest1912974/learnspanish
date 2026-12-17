@@ -1,0 +1,210 @@
+{
+    "name": "The market",
+    "description": "Stalls, sellers, prices and shopping at the market",
+    "words": [
+        [
+            "market",
+            "On Saturdays we go to the market."
+        ],
+        [
+            "stall",
+            "Vegetables lie on the stall."
+        ],
+        [
+            "seller",
+            "The seller smiles."
+        ],
+        [
+            "buyer",
+            "The buyer chooses apples."
+        ],
+        [
+            "goods",
+            "The goods are very fresh."
+        ],
+        [
+            "price",
+            "The price is not high."
+        ],
+        [
+            "kilo",
+            "Give me a kilo of tomatoes."
+        ],
+        [
+            "gram",
+            "Two hundred grams of cheese, please."
+        ],
+        [
+            "scales",
+            "The scales show the weight."
+        ],
+        [
+            "change",
+            "Here is your change."
+        ],
+        [
+            "money",
+            "I have little money."
+        ],
+        [
+            "bag",
+            "Put it in a bag."
+        ],
+        [
+            "basket",
+            "I carry a basket to the market."
+        ],
+        [
+            "crate",
+            "Apples are in the crate."
+        ],
+        [
+            "vegetables",
+            "The vegetables are fresh."
+        ],
+        [
+            "fruit",
+            "The fruit is sweet."
+        ],
+        [
+            "herbs",
+            "The herbs smell nice."
+        ],
+        [
+            "meat",
+            "The meat lies on ice."
+        ],
+        [
+            "cheese",
+            "The cheese is homemade."
+        ],
+        [
+            "honey",
+            "Honey from an apiary."
+        ],
+        [
+            "nuts",
+            "Nuts are sold by weight."
+        ],
+        [
+            "pickles",
+            "Pickles are cucumbers and cabbage."
+        ],
+        [
+            "spices",
+            "Spices smell strong."
+        ],
+        [
+            "flowers",
+            "Flowers stand in a bucket."
+        ],
+        [
+            "berries",
+            "The berries are sweet."
+        ],
+        [
+            "mushrooms",
+            "Grandmas sell mushrooms."
+        ],
+        [
+            "discount",
+            "Today there is a discount on fruit."
+        ],
+        [
+            "haggling",
+            "Haggling is part of the market."
+        ],
+        [
+            "quality",
+            "The quality is good."
+        ],
+        [
+            "freshness",
+            "Freshness matters."
+        ],
+        [
+            "weight",
+            "The weight is correct."
+        ],
+        [
+            "choice",
+            "There is a wide choice."
+        ],
+        [
+            "queue",
+            "There is a queue at the stall."
+        ],
+        [
+            "crowd",
+            "There is a crowd at the market."
+        ],
+        [
+            "noise",
+            "It is noisy at the market."
+        ],
+        [
+            "smell",
+            "The smell of fresh bread is everywhere."
+        ],
+        [
+            "shout",
+            "The sellers' shouts can be heard."
+        ],
+        [
+            "to trade",
+            "He sells honey."
+        ],
+        [
+            "to buy",
+            "We buy vegetables."
+        ],
+        [
+            "to sell",
+            "Grandma sells berries."
+        ],
+        [
+            "to weigh",
+            "The seller weighs the cheese."
+        ],
+        [
+            "to haggle",
+            "Don't be afraid to haggle."
+        ],
+        [
+            "to choose",
+            "I choose tomatoes."
+        ],
+        [
+            "to taste",
+            "May I try the cheese?"
+        ],
+        [
+            "to pay",
+            "I pay in cash."
+        ],
+        [
+            "to count",
+            "The seller counts the money."
+        ],
+        [
+            "to pack",
+            "He packs the honey."
+        ],
+        [
+            "expensive",
+            "The meat is expensive."
+        ],
+        [
+            "cheap",
+            "The vegetables are cheap."
+        ],
+        [
+            "fresh",
+            "The bread is fresh."
+        ]
+    ],
+    "story": {
+        "title": "At the market on Saturday",
+        "text": "Los{the} sábados{on Saturdays} vamos{we go} al{to the} mercado{market}. Llevo{I carry} una{a} cesta{basket} y{and} una{a} bolsa{bag}. Hay{there is} mucha{a lot of} gente{people}: es{is} un{a} gentío{crowd} enorme{huge}, y{and} se{—} oye{can be heard} el{the} griterío{shouting} de{of} los{the} vendedores{sellers}.\n\nEn{at} un{a} puesto{stall} compro{I buy} verduras{vegetables} frescas{fresh}, y{and} en{at} otro{another} compro{I buy} fruta{fruit} dulce{sweet}. El{the} vendedor{seller} pesa{weighs} los{the} tomates{tomatoes} en{on} la{the} báscula{scales}: «Un{a} kilo{kilo}». Pago{I pay} y{and} me{me} da{gives} el{the} cambio{change}.\n\nPruebo{I taste} el{the} queso{cheese} y{and} compro{I buy} también{also} miel{honey} y{and} setas{mushrooms}. Regateo{I haggle} un{a} poco{—} y{and} consigo{I get} un{a} buen{good} precio{price}. ¡El{the} mercado{market} es{is} muy{very} animado{lively}!"
+    }
+}

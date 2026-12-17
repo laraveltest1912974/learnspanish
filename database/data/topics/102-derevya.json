@@ -1,0 +1,313 @@
+{
+    "slug": "derevya",
+    "name_es": "Los árboles",
+    "name_sr": "Drveće",
+    "description": "Vrste drveća, delovi drveta i šuma",
+    "words": [
+        [
+            "el árbol",
+            "drvo",
+            "Un árbol crece despacio.",
+            "Drvo raste sporo."
+        ],
+        [
+            "el roble",
+            "hrast",
+            "Un roble vive cientos de años.",
+            "Hrast živi stotinama godina."
+        ],
+        [
+            "el abeto",
+            "smrča",
+            "El abeto siempre es verde.",
+            "Smrča je uvek zelena."
+        ],
+        [
+            "el pino",
+            "bor",
+            "El pino huele a resina.",
+            "Bor miriše na smolu."
+        ],
+        [
+            "el abedul",
+            "breza",
+            "El abedul es un símbolo de Rusia.",
+            "Breza je simbol Rusije."
+        ],
+        [
+            "el arce",
+            "javor",
+            "El arce es rojo en otoño.",
+            "Javor je u jesen crven."
+        ],
+        [
+            "el tilo",
+            "lipa",
+            "El tilo florece en verano.",
+            "Lipa cveta leti."
+        ],
+        [
+            "el sauce",
+            "vrba",
+            "El sauce crece junto al agua.",
+            "Vrba raste kraj vode."
+        ],
+        [
+            "el álamo",
+            "topola",
+            "El álamo es muy alto.",
+            "Topola je veoma visoka."
+        ],
+        [
+            "el serbal",
+            "jarebika",
+            "El serbal es rojo.",
+            "Jarebika je crvena."
+        ],
+        [
+            "el castaño",
+            "kesten",
+            "El castaño florece en primavera.",
+            "Kesten cveta u proleće."
+        ],
+        [
+            "el avellano",
+            "leska",
+            "El avellano crece en el bosque.",
+            "Leska raste u šumi."
+        ],
+        [
+            "el manzano",
+            "jabuka",
+            "El manzano florece en mayo.",
+            "Jabuka cveta u maju."
+        ],
+        [
+            "el cerezo",
+            "trešnja",
+            "El cerezo está blanco en primavera.",
+            "Trešnja je bela u proleće."
+        ],
+        [
+            "el ciruelo",
+            "šljiva",
+            "El ciruelo da mucha fruta.",
+            "Šljiva daje mnogo plodova."
+        ],
+        [
+            "el cerezo de racimos",
+            "sremza",
+            "El cerezo de racimos huele a primavera.",
+            "Sremza miriše na proleće."
+        ],
+        [
+            "el aliso",
+            "jova",
+            "El aliso crece junto al río.",
+            "Jova raste kraj reke."
+        ],
+        [
+            "el cedro",
+            "kedar",
+            "El cedro es muy alto.",
+            "Kedar je veoma visok."
+        ],
+        [
+            "el alerce",
+            "ariš",
+            "El alerce pierde las agujas.",
+            "Ariš odbacuje iglice."
+        ],
+        [
+            "la palmera",
+            "palma",
+            "La palmera crece en el sur.",
+            "Palma raste na jugu."
+        ],
+        [
+            "el tronco",
+            "stablo",
+            "El tronco es muy grueso.",
+            "Stablo je veoma debelo."
+        ],
+        [
+            "la rama",
+            "grana",
+            "Un pájaro está en la rama.",
+            "Na grani sedi ptica."
+        ],
+        [
+            "la raíz",
+            "koren",
+            "La raíz se hunde en la tierra.",
+            "Koren ide duboko u zemlju."
+        ],
+        [
+            "la corteza",
+            "kora",
+            "La corteza del abedul es blanca.",
+            "Kora breze je bela."
+        ],
+        [
+            "las agujas",
+            "iglice",
+            "Las agujas pinchan.",
+            "Iglice bodu."
+        ],
+        [
+            "la piña",
+            "šišarka",
+            "Una piña cayó del abeto.",
+            "Šišarka je pala sa smrče."
+        ],
+        [
+            "la bellota",
+            "žir",
+            "Una bellota está bajo el roble.",
+            "Žir leži ispod hrasta."
+        ],
+        [
+            "la copa",
+            "krošnja",
+            "La copa del árbol es densa.",
+            "Krošnja drveta je gusta."
+        ],
+        [
+            "el tocón",
+            "panj",
+            "En el tocón crecen setas.",
+            "Na panju rastu pečurke."
+        ],
+        [
+            "el hueco",
+            "duplja",
+            "En el hueco vive una ardilla.",
+            "U duplji živi veverica."
+        ],
+        [
+            "la sombra",
+            "senka",
+            "Bajo el árbol hay sombra.",
+            "Ispod drveta je senka."
+        ],
+        [
+            "la arboleda",
+            "šumarak",
+            "Al otro lado del río hay una arboleda de abedules.",
+            "Iza reke je brezov šumarak."
+        ],
+        [
+            "el bosque",
+            "šuma",
+            "En el bosque crecen pinos.",
+            "U šumi rastu borovi."
+        ],
+        [
+            "el parque",
+            "park",
+            "En el parque hay muchos tilos.",
+            "U parku ima mnogo lipa."
+        ],
+        [
+            "el paseo",
+            "aleja",
+            "El paseo lleva al río.",
+            "Aleja vodi do reke."
+        ],
+        [
+            "el huerto",
+            "bašta",
+            "En el huerto crecen manzanos.",
+            "U bašti rastu jabuke."
+        ],
+        [
+            "crecer",
+            "rasti",
+            "Un roble crece mucho tiempo.",
+            "Hrast raste dugo."
+        ],
+        [
+            "plantar",
+            "saditi",
+            "Plantamos árboles en primavera.",
+            "Sadimo drveće u proleće."
+        ],
+        [
+            "talar",
+            "seći",
+            "La leña se corta con un hacha.",
+            "Drva se seku sekirom."
+        ],
+        [
+            "serrar",
+            "testerisati",
+            "El abuelo sierra un tronco.",
+            "Deda testeriše balvan."
+        ],
+        [
+            "susurrar",
+            "šumeti",
+            "Las hojas susurran con el viento.",
+            "Lišće šumi na vetru."
+        ],
+        [
+            "reverdecer",
+            "zeleneti",
+            "Los árboles reverdecen en primavera.",
+            "U proleće drveće ozeleni."
+        ],
+        [
+            "alto",
+            "visok",
+            "El álamo alto se ve desde lejos.",
+            "Visoka topola se vidi izdaleka."
+        ],
+        [
+            "grueso",
+            "debeo",
+            "El roble tiene el tronco grueso.",
+            "Hrast ima debelo stablo."
+        ],
+        [
+            "viejo",
+            "star",
+            "Es un árbol viejo.",
+            "Ovo je staro drvo."
+        ],
+        [
+            "conífero",
+            "četinarski",
+            "El bosque conífero huele a resina.",
+            "Četinarska šuma miriše na smolu."
+        ],
+        [
+            "caducifolio",
+            "listopadan",
+            "El bosque caducifolio es dorado en otoño.",
+            "Listopadna šuma je u jesen zlatna."
+        ],
+        [
+            "el follaje",
+            "lišće",
+            "En otoño el follaje es amarillo.",
+            "U jesen je lišće žuto."
+        ],
+        [
+            "la ardilla",
+            "veverica",
+            "La ardilla salta de rama en rama.",
+            "Veverica skače sa grane na granu."
+        ],
+        [
+            "el pájaro carpintero",
+            "detlić",
+            "El pájaro carpintero golpea el tronco.",
+            "Detlić kuca po stablu."
+        ]
+    ],
+    "story": {
+        "title_es": "El viejo roble",
+        "title_sr": "Stari hrast",
+        "text": "En{u|en} nuestro{našem|nuestro} patio{dvorištu|patio} crece{raste|crecer} un{jedan|un} roble{hrast|roble} muy{veoma|muy} viejo{star|viejo}. Su{njegov|su} tronco{stablo|tronco} es{je|ser} grueso{debelo|grueso} y{i|y} sus{njegove|su} ramas{grane|rama} dan{daju|dar} mucha{mnogo|mucho} sombra{senke|sombra}. Las{—|el} raíces{korenje|raíz} se{se|se} hunden{spuštaju|hundirse} en{u|en} la{—|el} tierra{zemlju|tierra}.\n\nEn{u|en} otoño{jesen|otoño} caen{padaju|caer} las{—|el} bellotas{žirevi|bellota}. Una{jedna|un} ardilla{veverica|ardilla} salta{skače|saltar} de{sa|de} rama{grane|rama} en{na|en} rama{granu|rama}, y{i|y} un{jedan|un} pájaro{detlić|pájaro} carpintero{—|carpintero} golpea{kuca|golpear} el{—|el} tronco{stablo|tronco}. En{u|en} el{—|el} hueco{duplji|hueco} vive{živi|vivir} otro{drugi|otro} animal{životinja|animal}.\n\nCerca{blizu|cerca} hay{ima|haber} un{jedan|un} abedul{breza|abedul}, un{jedan|un} arce{javor|arce} y{i|y} unos{nekoliko|uno} pinos{borova|pino}. Los{—|el} árboles{drveće|árbol} susurran{šušti|susurrar} con{na|con} el{—|el} viento{vetru|viento}. Mi{moj|mi} abuelo{deda|abuelo} plantó{posadio je|plantar} este{ovaj|este} roble{hrast|roble}. ¡Es{je|ser} nuestro{naš|nuestro} árbol{drvo|árbol} favorito{omiljeno|favorito}!"
+    }
+}

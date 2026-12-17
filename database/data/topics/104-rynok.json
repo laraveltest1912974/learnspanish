@@ -1,0 +1,313 @@
+{
+    "slug": "rynok",
+    "name_es": "El mercado",
+    "name_sr": "Pijaca",
+    "description": "Tezge, prodavci, cene i kupovina na pijaci",
+    "words": [
+        [
+            "el mercado",
+            "pijaca",
+            "Los sábados vamos al mercado.",
+            "Subotom idemo na pijacu."
+        ],
+        [
+            "el puesto",
+            "tezga",
+            "Las verduras están en el puesto.",
+            "Na tezgi je povrće."
+        ],
+        [
+            "el vendedor",
+            "prodavac",
+            "El vendedor sonríe.",
+            "Prodavac se osmehuje."
+        ],
+        [
+            "el comprador",
+            "kupac",
+            "El comprador elige manzanas.",
+            "Kupac bira jabuke."
+        ],
+        [
+            "la mercancía",
+            "roba",
+            "La mercancía es muy fresca.",
+            "Roba je veoma sveža."
+        ],
+        [
+            "el precio",
+            "cena",
+            "El precio no es alto.",
+            "Cena nije visoka."
+        ],
+        [
+            "el kilo",
+            "kilogram",
+            "Dame un kilo de tomates.",
+            "Dajte mi kilogram paradajza."
+        ],
+        [
+            "el gramo",
+            "gram",
+            "Doscientos gramos de queso, por favor.",
+            "Dvesta grama sira, molim."
+        ],
+        [
+            "la báscula",
+            "vaga",
+            "La báscula marca el peso.",
+            "Vaga pokazuje težinu."
+        ],
+        [
+            "el cambio",
+            "kusur",
+            "Aquí tienes el cambio.",
+            "Evo vašeg kusura."
+        ],
+        [
+            "el dinero",
+            "novac",
+            "Tengo poco dinero.",
+            "Imam malo novca."
+        ],
+        [
+            "la bolsa",
+            "kesa",
+            "Ponlo en una bolsa.",
+            "Stavite u kesu."
+        ],
+        [
+            "la cesta",
+            "korpa",
+            "Llevo una cesta al mercado.",
+            "Nosim korpu na pijacu."
+        ],
+        [
+            "la caja",
+            "gajba",
+            "Las manzanas están en la caja.",
+            "U gajbi su jabuke."
+        ],
+        [
+            "las verduras",
+            "povrće",
+            "Las verduras son frescas.",
+            "Povrće je sveže."
+        ],
+        [
+            "la fruta",
+            "voće",
+            "La fruta es dulce.",
+            "Voće je slatko."
+        ],
+        [
+            "las hierbas",
+            "zelenilo",
+            "Las hierbas huelen bien.",
+            "Zelenilo prijatno miriše."
+        ],
+        [
+            "la carne",
+            "meso",
+            "La carne está sobre hielo.",
+            "Meso leži na ledu."
+        ],
+        [
+            "el queso",
+            "sir",
+            "El queso es casero.",
+            "Sir je domaći."
+        ],
+        [
+            "la miel",
+            "med",
+            "Miel de colmenar.",
+            "Med sa pčelinjaka."
+        ],
+        [
+            "las nueces",
+            "orasi",
+            "Las nueces se venden al peso.",
+            "Orasi se prodaju na težinu."
+        ],
+        [
+            "los encurtidos",
+            "kiseli proizvodi",
+            "Los encurtidos son pepinos y repollo.",
+            "Kiseli proizvodi su krastavci i kupus."
+        ],
+        [
+            "las especias",
+            "začini",
+            "Las especias huelen fuerte.",
+            "Začini jako mirišu."
+        ],
+        [
+            "las flores",
+            "cveće",
+            "Las flores están en un cubo.",
+            "Cveće stoji u kanti."
+        ],
+        [
+            "los frutos rojos",
+            "bobice",
+            "Los frutos rojos son dulces.",
+            "Bobice su slatke."
+        ],
+        [
+            "las setas",
+            "pečurke",
+            "Las abuelas venden setas.",
+            "Pečurke prodaju bake."
+        ],
+        [
+            "el descuento",
+            "popust",
+            "Hoy hay descuento en la fruta.",
+            "Danas je popust na voće."
+        ],
+        [
+            "el regateo",
+            "cenkanje",
+            "El regateo forma parte del mercado.",
+            "Cenkanje je deo pijace."
+        ],
+        [
+            "la calidad",
+            "kvalitet",
+            "La calidad es buena.",
+            "Kvalitet je dobar."
+        ],
+        [
+            "la frescura",
+            "svežina",
+            "La frescura importa.",
+            "Svežina je važna."
+        ],
+        [
+            "el peso",
+            "težina",
+            "El peso es correcto.",
+            "Težina je tačna."
+        ],
+        [
+            "la selección",
+            "izbor",
+            "Hay una amplia selección.",
+            "Izbor je veliki."
+        ],
+        [
+            "la cola",
+            "red",
+            "En el puesto hay cola.",
+            "Kod tezge je red."
+        ],
+        [
+            "el gentío",
+            "gužva",
+            "En el mercado hay gentío.",
+            "Na pijaci je gužva."
+        ],
+        [
+            "el ruido",
+            "buka",
+            "En el mercado hay ruido.",
+            "Na pijaci je bučno."
+        ],
+        [
+            "el olor",
+            "miris",
+            "En todas partes huele a pan fresco.",
+            "Miris svežeg hleba je svuda."
+        ],
+        [
+            "el griterío",
+            "vika",
+            "Se oye el griterío de los vendedores.",
+            "Čuju se povici prodavaca."
+        ],
+        [
+            "comerciar",
+            "trgovati",
+            "Él vende miel.",
+            "On trguje medom."
+        ],
+        [
+            "comprar",
+            "kupovati",
+            "Compramos verduras.",
+            "Kupujemo povrće."
+        ],
+        [
+            "vender",
+            "prodavati",
+            "La abuela vende frutos rojos.",
+            "Baka prodaje bobice."
+        ],
+        [
+            "pesar",
+            "meriti",
+            "El vendedor pesa el queso.",
+            "Prodavac meri sir."
+        ],
+        [
+            "regatear",
+            "cenkati se",
+            "No tengas miedo de regatear.",
+            "Ne boj se cenkanja."
+        ],
+        [
+            "elegir",
+            "birati",
+            "Elijo tomates.",
+            "Biram paradajz."
+        ],
+        [
+            "probar",
+            "probati",
+            "¿Puedo probar el queso?",
+            "Mogu li da probam sir?"
+        ],
+        [
+            "pagar",
+            "plaćati",
+            "Pago en efectivo.",
+            "Plaćam gotovinom."
+        ],
+        [
+            "contar",
+            "računati",
+            "El vendedor cuenta el dinero.",
+            "Prodavac broji novac."
+        ],
+        [
+            "envolver",
+            "pakovati",
+            "Envuelve la miel.",
+            "On pakuje med."
+        ],
+        [
+            "caro",
+            "skup",
+            "La carne es cara.",
+            "Meso je skupo."
+        ],
+        [
+            "barato",
+            "jeftin",
+            "Las verduras son baratas.",
+            "Povrće je jeftino."
+        ],
+        [
+            "fresco",
+            "svež",
+            "El pan está fresco.",
+            "Hleb je svež."
+        ]
+    ],
+    "story": {
+        "title_es": "En el mercado del sábado",
+        "title_sr": "Subotom na pijaci",
+        "text": "Los{—|el} sábados{subotom|sábado} vamos{idemo|ir} al{na|a} mercado{pijacu|mercado}. Llevo{nosim|llevar} una{jednu|un} cesta{korpu|cesta} y{i|y} una{jednu|un} bolsa{kesu|bolsa}. Hay{ima|haber} mucha{mnogo|mucho} gente{ljudi|gente}: es{je|ser} un{jedan|un} gentío{gužva|gentío} enorme{ogroman|enorme}, y{i|y} se{se|se} oye{čuje|oír} el{—|el} griterío{vika|griterío} de{—|de} los{—|el} vendedores{prodavaca|vendedor}.\n\nEn{na|en} un{jednoj|un} puesto{tezgi|puesto} compro{kupujem|comprar} verduras{povrće|verdura} frescas{sveže|fresco}, y{i|y} en{na|en} otro{drugoj|otro} compro{kupujem|comprar} fruta{voće|fruta} dulce{slatko|dulce}. El{—|el} vendedor{prodavac|vendedor} pesa{meri|pesar} los{—|el} tomates{paradajz|tomate} en{na|en} la{—|el} báscula{vagi|báscula}: «Un{jedan|un} kilo{kilogram|kilo}». Pago{plaćam|pagar} y{i|y} me{mi|me} da{daje|dar} el{—|el} cambio{kusur|cambio}.\n\nPruebo{probam|probar} el{—|el} queso{sir|queso} y{i|y} compro{kupujem|comprar} también{takođe|también} miel{med|miel} y{i|y} setas{pečurke|seta}. Regateo{cenkam se|regatear} un{malo|un} poco{—|poco} y{i|y} consigo{dobijam|conseguir} un{jedan|un} buen{dobar|bueno} precio{cenu|precio}. ¡El{—|el} mercado{pijaca|mercado} es{je|ser} muy{veoma|muy} animado{živa|animado}!"
+    }
+}

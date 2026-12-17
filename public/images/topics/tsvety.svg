@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="276" cy="34" r="20" fill="#fde047"/>
+  <rect y="166" width="320" height="34" fill="#4ade80"/>
+  <!-- stems -->
+  <g stroke="#16a34a" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M70 170 V96 M130 170 V76 M190 170 V100 M250 170 V84"/>
+    <path d="M130 140 q-20 -6 -26 -22 M190 144 q20 -6 26 -22"/>
+  </g>
+  <g fill="#22c55e"><ellipse cx="108" cy="122" rx="14" ry="6" transform="rotate(-30 108 122)"/><ellipse cx="212" cy="126" rx="14" ry="6" transform="rotate(30 212 126)"/></g>
+  <!-- tulip -->
+  <g transform="translate(70 96)">
+    <path d="M-16 0 q-4 -28 16 -34 q20 6 16 34 q-16 8 -32 0z" fill="#ef4444"/>
+    <path d="M-6 -2 q0 -24 6 -30 q6 6 6 30z" fill="#dc2626"/>
+  </g>
+  <!-- daisy -->
+  <g transform="translate(130 76)">
+    <g fill="#fff" stroke="#e2e8f0" stroke-width="1.5">
+      <ellipse cy="-18" rx="7" ry="14"/><ellipse cy="18" rx="7" ry="14"/><ellipse cx="-18" rx="14" ry="7"/><ellipse cx="18" rx="14" ry="7"/>
+      <ellipse cx="13" cy="-13" rx="7" ry="14" transform="rotate(45 13 -13)"/><ellipse cx="-13" cy="13" rx="7" ry="14" transform="rotate(45 -13 13)"/>
+      <ellipse cx="13" cy="13" rx="7" ry="14" transform="rotate(-45 13 13)"/><ellipse cx="-13" cy="-13" rx="7" ry="14" transform="rotate(-45 -13 -13)"/>
+    </g>
+    <circle r="9" fill="#facc15"/>
+  </g>
+  <!-- rose -->
+  <g transform="translate(190 100)">
+    <circle r="22" fill="#e11d48"/><circle r="15" fill="#be123c"/>
+    <path d="M-8 0 q8 -12 16 0 q-8 10 -16 0z" fill="#fb7185"/><circle r="5" fill="#9f1239"/>
+  </g>
+  <!-- sunflower -->
+  <g transform="translate(250 84)">
+    <g fill="#fde047"><circle cy="-24" r="9"/><circle cy="24" r="9"/><circle cx="-24" r="9"/><circle cx="24" r="9"/><circle cx="17" cy="-17" r="9"/><circle cx="-17" cy="17" r="9"/><circle cx="17" cy="17" r="9"/><circle cx="-17" cy="-17" r="9"/></g>
+    <circle r="15" fill="#78350f"/>
+  </g>
+</svg>

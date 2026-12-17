@@ -1,0 +1,313 @@
+{
+    "slug": "roboty",
+    "name_es": "Los robots y el futuro",
+    "name_sr": "Roboti i budućnost",
+    "description": "Roboti, tehnologija, pronalasci i život sutrašnjice",
+    "words": [
+        [
+            "el robot",
+            "robot",
+            "El robot sabe caminar.",
+            "Robot ume da hoda."
+        ],
+        [
+            "la inteligencia",
+            "inteligencija",
+            "La inteligencia artificial está aprendiendo.",
+            "Veštačka inteligencija uči."
+        ],
+        [
+            "el programa",
+            "program",
+            "El programa funciona sin errores.",
+            "Program radi bez grešaka."
+        ],
+        [
+            "el programador",
+            "programer",
+            "El programador escribe código.",
+            "Programer piše kod."
+        ],
+        [
+            "el código",
+            "kod",
+            "El código es muy complejo.",
+            "Kod je veoma složen."
+        ],
+        [
+            "el algoritmo",
+            "algoritam",
+            "El algoritmo resuelve el problema.",
+            "Algoritam rešava zadatak."
+        ],
+        [
+            "los datos",
+            "podaci",
+            "Los datos se guardan en un servidor.",
+            "Podaci se čuvaju na serveru."
+        ],
+        [
+            "el sensor",
+            "senzor",
+            "El sensor ve un obstáculo.",
+            "Senzor vidi prepreku."
+        ],
+        [
+            "el mando a distancia",
+            "daljinski upravljač",
+            "El mando a distancia está en el sofá.",
+            "Daljinski je na kauču."
+        ],
+        [
+            "el motor",
+            "motor",
+            "El motor funciona en silencio.",
+            "Motor radi tiho."
+        ],
+        [
+            "el mecanismo",
+            "mehanizam",
+            "El mecanismo es muy sencillo.",
+            "Mehanizam je veoma jednostavan."
+        ],
+        [
+            "la batería",
+            "baterija",
+            "La batería está casi agotada.",
+            "Baterija je skoro prazna."
+        ],
+        [
+            "el dron",
+            "dron",
+            "El dron vuela sobre el campo.",
+            "Dron leti iznad polja."
+        ],
+        [
+            "el satélite",
+            "satelit",
+            "El satélite gira alrededor de la Tierra.",
+            "Satelit leti oko Zemlje."
+        ],
+        [
+            "el cohete",
+            "raketa",
+            "El cohete vuela al espacio.",
+            "Raketa leti u svemir."
+        ],
+        [
+            "el invento",
+            "pronalazak",
+            "Es un gran invento.",
+            "Ovo je veliki pronalazak."
+        ],
+        [
+            "el inventor",
+            "pronalazač",
+            "El inventor trabaja en un garaje.",
+            "Pronalazač radi u garaži."
+        ],
+        [
+            "el científico",
+            "naučnik",
+            "El científico hace un experimento.",
+            "Naučnik izvodi eksperiment."
+        ],
+        [
+            "el laboratorio",
+            "laboratorija",
+            "En el laboratorio hay silencio.",
+            "U laboratoriji je tiho."
+        ],
+        [
+            "el experimento",
+            "eksperiment",
+            "El experimento salió bien.",
+            "Eksperiment je uspeo."
+        ],
+        [
+            "la investigación",
+            "istraživanje",
+            "La investigación dura tres años.",
+            "Istraživanje traje tri godine."
+        ],
+        [
+            "la tecnología",
+            "tehnologija",
+            "Las nuevas tecnologías cambian la vida.",
+            "Nove tehnologije menjaju život."
+        ],
+        [
+            "el progreso",
+            "napredak",
+            "El progreso no se detiene.",
+            "Napredak se ne zaustavlja."
+        ],
+        [
+            "el futuro",
+            "budućnost",
+            "El futuro ya está llegando.",
+            "Budućnost već nastupa."
+        ],
+        [
+            "el pasado",
+            "prošlost",
+            "En el pasado no había robots.",
+            "U prošlosti nije bilo robota."
+        ],
+        [
+            "el presente",
+            "sadašnjost",
+            "Vivimos en el presente.",
+            "Živimo u sadašnjosti."
+        ],
+        [
+            "el sueño",
+            "san (želja)",
+            "Tengo un sueño.",
+            "Imam san."
+        ],
+        [
+            "la idea",
+            "ideja",
+            "¡Es una gran idea!",
+            "Ovo je odlična ideja!"
+        ],
+        [
+            "el problema",
+            "problem",
+            "El problema está resuelto.",
+            "Problem je rešen."
+        ],
+        [
+            "el ayudante",
+            "pomoćnik",
+            "Un robot es un buen ayudante.",
+            "Robot je dobar pomoćnik."
+        ],
+        [
+            "inteligente",
+            "pametan",
+            "Es una casa inteligente.",
+            "Ovo je pametna kuća."
+        ],
+        [
+            "rápido",
+            "brz",
+            "El ordenador es rápido.",
+            "Računar je brz."
+        ],
+        [
+            "preciso",
+            "tačan",
+            "El robot es muy preciso.",
+            "Robot je veoma tačan."
+        ],
+        [
+            "fuerte",
+            "jak",
+            "Este robot es muy fuerte.",
+            "Ovaj robot je veoma jak."
+        ],
+        [
+            "automático",
+            "automatski",
+            "Es una puerta automática.",
+            "Ovo su automatska vrata."
+        ],
+        [
+            "controlar",
+            "upravljati",
+            "El dron se puede controlar desde el móvil.",
+            "Dronom se može upravljati sa telefona."
+        ],
+        [
+            "crear",
+            "stvarati",
+            "Los científicos crean máquinas nuevas.",
+            "Naučnici stvaraju nove mašine."
+        ],
+        [
+            "inventar",
+            "izumevati",
+            "La gente inventa cosas nuevas.",
+            "Ljudi izumevaju novo."
+        ],
+        [
+            "programar",
+            "programirati",
+            "Estoy aprendiendo a programar.",
+            "Učim da programiram."
+        ],
+        [
+            "ayudar",
+            "pomagati",
+            "El robot ayuda a las personas.",
+            "Robot pomaže ljudima."
+        ],
+        [
+            "sustituir",
+            "zameniti",
+            "La máquina sustituye a una persona.",
+            "Mašina zamenjuje čoveka."
+        ],
+        [
+            "desarrollarse",
+            "razvijati se",
+            "La tecnología se desarrolla rápido.",
+            "Tehnika se brzo razvija."
+        ],
+        [
+            "funcionar",
+            "raditi",
+            "El robot funciona sin descanso.",
+            "Robot radi bez odmora."
+        ],
+        [
+            "la fábrica",
+            "fabrika",
+            "En la fábrica trabajan robots.",
+            "U fabrici rade roboti."
+        ],
+        [
+            "la máquina herramienta",
+            "mašina alatka",
+            "La máquina herramienta corta metal.",
+            "Mašina alatka seče metal."
+        ],
+        [
+            "la industria",
+            "industrija",
+            "La industria crece.",
+            "Industrija raste."
+        ],
+        [
+            "la seguridad",
+            "bezbednost",
+            "La seguridad es más importante que la velocidad.",
+            "Bezbednost je važnija od brzine."
+        ],
+        [
+            "la persona",
+            "čovek",
+            "Una persona creó el robot.",
+            "Čovek je stvorio robota."
+        ],
+        [
+            "el peligro",
+            "opasnost",
+            "Hay que conocer el peligro.",
+            "Opasnost treba poznavati."
+        ],
+        [
+            "el beneficio",
+            "korist",
+            "Un robot es muy útil.",
+            "Od robota ima mnogo koristi."
+        ]
+    ],
+    "story": {
+        "title_es": "Un nuevo ayudante",
+        "title_sr": "Novi pomoćnik",
+        "text": "En{u|en} nuestra{našoj|nuestro} casa{kući|casa} hay{ima|haber} un{jedan|un} nuevo{novi|nuevo} ayudante{pomoćnik|ayudante}: un{jedan|un} robot{robot|robot}. Un{jedan|un} inventor{pronalazač|inventor} lo{ga|lo} creó{napravio je|crear} en{u|en} su{svojoj|su} laboratorio{laboratoriji|laboratorio}. Tiene{ima|tener} un{jedan|un} motor{motor|motor} y{i|y} varios{nekoliko|varios} sensores{senzora|sensor}.\n\nEl{—|el} robot{robot|robot} es{je|ser} rápido{brz|rápido}, preciso{tačan|preciso} y{i|y} fuerte{jak|fuerte}. Lo{ga|lo} controlo{upravljam|controlar} con{sa|con} un{jednim|un} mando{daljinskim|mando} a{—|a} distancia{upravljačem|distancia}. Un{jedan|un} programador{programer|programador} escribe{piše|escribir} el{—|el} código{kod|código}, y{i|y} el{—|el} robot{robot|robot} aprende{uči|aprender}.\n\nAyuda{pomaže|ayudar} a{—|a} mamá{mami|mamá} en{u|en} casa{kući|casa} y{i|y} funciona{radi|funcionar} sin{bez|sin} descanso{odmora|descanso}. Mi{moj|mi} sueño{san|sueño} es{je|ser} inventar{da izumim|inventar} algo{nešto|algo} nuevo{novo|nuevo}. ¡El{—|el} futuro{budućnost|futuro} ya{već|ya} está{je|estar} aquí{ovde|aquí}!"
+    }
+}

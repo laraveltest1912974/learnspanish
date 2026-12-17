@@ -1,0 +1,210 @@
+{
+    "name": "Trees",
+    "description": "Kinds of trees, parts of a tree and the forest",
+    "words": [
+        [
+            "tree",
+            "A tree grows slowly."
+        ],
+        [
+            "oak",
+            "An oak lives for hundreds of years."
+        ],
+        [
+            "spruce",
+            "The spruce is always green."
+        ],
+        [
+            "pine",
+            "The pine smells of resin."
+        ],
+        [
+            "birch",
+            "The birch is a symbol of Russia."
+        ],
+        [
+            "maple",
+            "The maple is red in autumn."
+        ],
+        [
+            "linden",
+            "The linden blooms in summer."
+        ],
+        [
+            "willow",
+            "The willow grows by the water."
+        ],
+        [
+            "poplar",
+            "The poplar is very tall."
+        ],
+        [
+            "rowan",
+            "The rowan is red."
+        ],
+        [
+            "chestnut",
+            "The chestnut blooms in spring."
+        ],
+        [
+            "hazel",
+            "Hazel grows in the forest."
+        ],
+        [
+            "apple tree",
+            "The apple tree blooms in May."
+        ],
+        [
+            "cherry tree",
+            "The cherry tree is white in spring."
+        ],
+        [
+            "plum tree",
+            "The plum tree gives a lot of fruit."
+        ],
+        [
+            "bird cherry",
+            "Bird cherry smells of spring."
+        ],
+        [
+            "alder",
+            "The alder grows by the river."
+        ],
+        [
+            "cedar",
+            "The cedar is very tall."
+        ],
+        [
+            "larch",
+            "The larch sheds its needles."
+        ],
+        [
+            "palm",
+            "The palm grows in the south."
+        ],
+        [
+            "trunk",
+            "The trunk is very thick."
+        ],
+        [
+            "branch",
+            "A bird sits on the branch."
+        ],
+        [
+            "root",
+            "The root goes deep into the ground."
+        ],
+        [
+            "bark",
+            "Birch bark is white."
+        ],
+        [
+            "needles",
+            "The needles prick."
+        ],
+        [
+            "cone",
+            "A cone fell from the spruce."
+        ],
+        [
+            "acorn",
+            "An acorn lies under the oak."
+        ],
+        [
+            "crown",
+            "The crown of the tree is dense."
+        ],
+        [
+            "stump",
+            "Mushrooms grow on the stump."
+        ],
+        [
+            "hollow",
+            "A squirrel lives in the hollow."
+        ],
+        [
+            "shade",
+            "There is shade under the tree."
+        ],
+        [
+            "grove",
+            "Beyond the river is a birch grove."
+        ],
+        [
+            "forest",
+            "Pines grow in the forest."
+        ],
+        [
+            "park",
+            "There are many lindens in the park."
+        ],
+        [
+            "avenue",
+            "The avenue leads to the river."
+        ],
+        [
+            "orchard",
+            "Apple trees grow in the orchard."
+        ],
+        [
+            "to grow",
+            "An oak grows for a long time."
+        ],
+        [
+            "to plant",
+            "We plant trees in spring."
+        ],
+        [
+            "to chop",
+            "Firewood is chopped with an axe."
+        ],
+        [
+            "to saw",
+            "Grandpa saws a log."
+        ],
+        [
+            "to rustle",
+            "The leaves rustle in the wind."
+        ],
+        [
+            "to turn green",
+            "Trees turn green in spring."
+        ],
+        [
+            "tall",
+            "The tall poplar can be seen from afar."
+        ],
+        [
+            "thick",
+            "The oak has a thick trunk."
+        ],
+        [
+            "old",
+            "This is an old tree."
+        ],
+        [
+            "coniferous",
+            "The coniferous forest smells of resin."
+        ],
+        [
+            "deciduous",
+            "A deciduous forest is golden in autumn."
+        ],
+        [
+            "foliage",
+            "In autumn the foliage is yellow."
+        ],
+        [
+            "squirrel",
+            "The squirrel jumps from branch to branch."
+        ],
+        [
+            "woodpecker",
+            "The woodpecker taps the trunk."
+        ]
+    ],
+    "story": {
+        "title": "The old oak",
+        "text": "En{in} nuestro{our} patio{yard} crece{grows} un{a} roble{oak} muy{very} viejo{old}. Su{its} tronco{trunk} es{is} grueso{thick} y{and} sus{its} ramas{branches} dan{give} mucha{a lot of} sombra{shade}. Las{the} raíces{roots} se{—} hunden{sink} en{into} la{the} tierra{ground}.\n\nEn{in} otoño{autumn} caen{fall} las{the} bellotas{acorns}. Una{a} ardilla{squirrel} salta{jumps} de{from} rama{branch} en{to} rama{branch}, y{and} un{a} pájaro{woodpecker} carpintero{—} golpea{taps} el{the} tronco{trunk}. En{in} el{the} hueco{hollow} vive{lives} otro{another} animal{animal}.\n\nCerca{nearby} hay{there are} un{a} abedul{birch}, un{a} arce{maple} y{and} unos{some} pinos{pines}. Los{the} árboles{trees} susurran{rustle} con{in} el{the} viento{wind}. Mi{my} abuelo{grandfather} plantó{planted} este{this} roble{oak}. ¡Es{is} nuestro{our} árbol{tree} favorito{favourite}!"
+    }
+}

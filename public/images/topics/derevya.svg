@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="164" width="320" height="36" fill="#65a30d"/>
+  <!-- big oak -->
+  <path d="M136 172 q8 -46 -2 -76 h28 q-10 30 -2 76z" fill="#78350f"/>
+  <path d="M148 120 q-20 -10 -32 -34 M150 110 q18 -10 28 -30" stroke="#78350f" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="148" cy="64" r="42" fill="#16a34a"/><circle cx="104" cy="82" r="30" fill="#22c55e"/><circle cx="190" cy="80" r="32" fill="#15803d"/><circle cx="148" cy="40" r="26" fill="#22c55e"/>
+  <ellipse cx="148" cy="100" rx="9" ry="12" fill="#451a03" opacity=".6"/>
+  <!-- birch -->
+  <g transform="translate(54 170)">
+    <rect x="-6" y="-100" width="12" height="100" fill="#f8fafc"/>
+    <g fill="#1e293b"><rect x="-6" y="-80" width="6" height="4"/><rect x="0" y="-56" width="6" height="4"/><rect x="-6" y="-34" width="6" height="4"/></g>
+    <circle cy="-112" r="26" fill="#86efac"/><circle cx="-18" cy="-96" r="16" fill="#4ade80"/><circle cx="18" cy="-98" r="16" fill="#4ade80"/>
+  </g>
+  <!-- pines -->
+  <g fill="#166534">
+    <path d="M236 170 l24 -70 l24 70z"/><path d="M240 130 l20 -56 l20 56z" fill="#15803d"/><path d="M246 94 l14 -40 l14 40z" fill="#16a34a"/>
+    <path d="M286 170 l16 -50 l16 50z"/>
+  </g>
+  <rect x="256" y="170" width="8" height="10" fill="#78350f"/>
+  <!-- squirrel on branch -->
+  <g transform="translate(112 90)">
+    <ellipse rx="8" ry="6" fill="#c2410c"/><circle cx="8" cy="-5" r="4.5" fill="#c2410c"/>
+    <path d="M-8 0 q-14 -4 -10 -16 q10 4 8 12z" fill="#ea580c"/>
+  </g>
+  <!-- acorns -->
+  <g fill="#92400e"><ellipse cx="120" cy="184" rx="5" ry="6"/><ellipse cx="176" cy="188" rx="5" ry="6"/></g>
+  <g fill="#78350f"><path d="M114 181 h12 q-2 -6 -6 -6 q-4 0 -6 6z"/><path d="M170 185 h12 q-2 -6 -6 -6 q-4 0 -6 6z"/></g>
+</svg>
