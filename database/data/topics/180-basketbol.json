@@ -1,0 +1,313 @@
+{
+    "slug": "basketbol",
+    "name_es": "Baloncesto y voleibol",
+    "name_sr": "Košarka i odbojka",
+    "description": "Košarka, odbojka, lopta, koš, mreža, timski duh i sportska dvorana",
+    "words": [
+        [
+            "el baloncesto",
+            "košarka",
+            "Jugamos al baloncesto.",
+            "Igramo košarku."
+        ],
+        [
+            "el voleibol",
+            "odbojka",
+            "El voleibol es un juego de equipo.",
+            "Odbojka je timska igra."
+        ],
+        [
+            "el pabellón",
+            "sportska sala",
+            "Vamos al pabellón.",
+            "Idemo u sportsku salu."
+        ],
+        [
+            "la pista",
+            "teren",
+            "La pista es muy grande.",
+            "Teren je veoma veliki."
+        ],
+        [
+            "la línea",
+            "linija",
+            "El balón cayó detrás de la línea.",
+            "Lopta je pala iza linije."
+        ],
+        [
+            "el balón",
+            "lopta",
+            "El balón es naranja.",
+            "Lopta je narandžasta."
+        ],
+        [
+            "la canasta",
+            "koš",
+            "El balón entró en la canasta.",
+            "Lopta je pogodila koš."
+        ],
+        [
+            "el aro",
+            "obruč",
+            "El aro cuelga alto.",
+            "Obruč visi visoko."
+        ],
+        [
+            "el tablero",
+            "tabla",
+            "El balón dio en el tablero.",
+            "Lopta je udarila o tablu."
+        ],
+        [
+            "la red",
+            "mreža",
+            "La red está tensada entre los postes.",
+            "Mreža je zategnuta između stubova."
+        ],
+        [
+            "el equipo",
+            "tim",
+            "En el equipo hay cinco jugadores.",
+            "U timu je pet igrača."
+        ],
+        [
+            "el jugador",
+            "igrač",
+            "El jugador lanza el balón.",
+            "Igrač baca loptu."
+        ],
+        [
+            "el capitán",
+            "kapitan",
+            "El capitán dirige al equipo.",
+            "Kapitan vodi tim."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador da indicaciones.",
+            "Trener daje uputstva."
+        ],
+        [
+            "el árbitro",
+            "sudija",
+            "El árbitro toca el silbato.",
+            "Sudija svira."
+        ],
+        [
+            "el silbato",
+            "pištaljka",
+            "El silbato se oye desde lejos.",
+            "Pištaljka se čuje izdaleka."
+        ],
+        [
+            "la camiseta",
+            "dres",
+            "La camiseta es roja.",
+            "Dres je crven."
+        ],
+        [
+            "el número",
+            "broj",
+            "El jugador lleva el número diez.",
+            "Igrač ima broj deset."
+        ],
+        [
+            "las zapatillas",
+            "patike",
+            "Zapatillas de caña alta.",
+            "Patike sa visokim vrhom."
+        ],
+        [
+            "el marcador",
+            "rezultat",
+            "El marcador es setenta a sesenta y cinco.",
+            "Rezultat je sedamdeset prema šezdeset pet."
+        ],
+        [
+            "el punto",
+            "poen",
+            "Anotó veinte puntos.",
+            "On je dao dvadeset poena."
+        ],
+        [
+            "el tiro",
+            "šut",
+            "El tiro fue certero.",
+            "Šut je bio precizan."
+        ],
+        [
+            "el saque",
+            "servis",
+            "Ella tiene un saque fuerte.",
+            "Ona ima jak servis."
+        ],
+        [
+            "el bloqueo",
+            "blok",
+            "El bloqueo detuvo el balón.",
+            "Blok je zaustavio loptu."
+        ],
+        [
+            "el pase",
+            "dodavanje",
+            "El pase fue rápido.",
+            "Dodavanje je bilo brzo."
+        ],
+        [
+            "el drible",
+            "vođenje lopte",
+            "El drible requiere práctica.",
+            "Vođenje lopte zahteva vežbu."
+        ],
+        [
+            "la defensa",
+            "odbrana",
+            "La defensa es fuerte.",
+            "Odbrana je jaka."
+        ],
+        [
+            "el ataque",
+            "napad",
+            "El ataque es rápido.",
+            "Napad je brz."
+        ],
+        [
+            "el descanso",
+            "pauza",
+            "El descanso es de diez minutos.",
+            "Pauza traje deset minuta."
+        ],
+        [
+            "la victoria",
+            "pobeda",
+            "La victoria costó trabajo.",
+            "Pobeda je teško stečena."
+        ],
+        [
+            "la derrota",
+            "poraz",
+            "La derrota es frustrante.",
+            "Poraz je uvredljiv."
+        ],
+        [
+            "el aficionado",
+            "navijač",
+            "Los aficionados gritan.",
+            "Navijači viču."
+        ],
+        [
+            "la grada",
+            "tribina",
+            "La grada está llena de gente.",
+            "Tribine su pune ljudi."
+        ],
+        [
+            "el aplauso",
+            "aplauz",
+            "La sala responde con un aplauso.",
+            "Sala odgovara aplauzom."
+        ],
+        [
+            "lanzar",
+            "bacati",
+            "Lanza el balón a la canasta.",
+            "Bacaj loptu u koš."
+        ],
+        [
+            "atrapar",
+            "hvatati",
+            "Atrapa el balón.",
+            "On hvata loptu."
+        ],
+        [
+            "pasar",
+            "dodavati",
+            "¡Pásame el balón!",
+            "Dodaj mi loptu!"
+        ],
+        [
+            "botar",
+            "voditi",
+            "El jugador bota el balón.",
+            "Igrač vodi loptu."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "Salta alto.",
+            "On skače visoko."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Los jugadores corren a la canasta.",
+            "Igrači trče ka obruču."
+        ],
+        [
+            "defender",
+            "braniti",
+            "Defendemos nuestra zona.",
+            "Branimo svoju zonu."
+        ],
+        [
+            "atacar",
+            "napadati",
+            "El equipo ataca.",
+            "Tim napada."
+        ],
+        [
+            "sacar",
+            "servirati",
+            "Ella saca el balón.",
+            "Ona servira loptu."
+        ],
+        [
+            "bloquear",
+            "blokirati",
+            "Bloquea el tiro.",
+            "On blokira šut."
+        ],
+        [
+            "anotar",
+            "postizati",
+            "El jugador anota un punto.",
+            "Igrač postiže poen."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "Estamos ganando.",
+            "Mi pobeđujemo."
+        ],
+        [
+            "perder",
+            "gubiti",
+            "Están perdiendo.",
+            "Oni gube."
+        ],
+        [
+            "alto",
+            "visok",
+            "Los jugadores de baloncesto son altos.",
+            "Košarkaši su visoki."
+        ],
+        [
+            "ágil",
+            "vešt",
+            "El jugador es muy ágil.",
+            "Igrač je veoma vešt."
+        ],
+        [
+            "de equipo",
+            "timski",
+            "Es un juego de equipo.",
+            "Ovo je timska igra."
+        ]
+    ],
+    "story": {
+        "title_es": "Un partido en el pabellón",
+        "title_sr": "Utakmica u sportskoj sali",
+        "text": "Hoy{danas|hoy} hay{ima|haber} un{jedna|un} partido{utakmica|partido} en{u|en} el{—|el} pabellón{sportskoj sali|pabellón}. Jugamos{igramo|jugar} al{—|a} baloncesto{košarku|baloncesto}. En{u|en} cada{svakom|cada} equipo{timu|equipo} hay{ima|haber} cinco{pet|cinco} jugadores{igrača|jugador}. El{—|el} capitán{kapiten|capitán} dirige{vodi|dirigir} al{—|a} equipo{tim|equipo} y{i|y} el{—|el} entrenador{trener|entrenador} da{daje|dar} indicaciones{uputstva|indicación}.\n\nEl{—|el} árbitro{sudija|árbitro} toca{zviždi|tocar} el{—|el} silbato{pištaljku|silbato}. Boto{vodim|botar} el{—|el} balón{loptu|balón}, hago{pravim|hacer} un{jedan|un} pase{dodavanje|pase} y{i|y} lanzo{bacam|lanzar} a{u|a} la{—|el} canasta{koš|canasta}. ¡Anoto{postižem|anotar} un{jedan|un} punto{poen|punto}! El{—|el} marcador{rezultat|marcador} es{je|ser} sesenta{šezdeset|sesenta} a{prema|a} cincuenta{pedeset|cincuenta}.\n\nDespués{posle|después} jugamos{igramo|jugar} al{—|a} voleibol{odbojku|voleibol}. Hay{ima|haber} una{jedna|un} red{mreža|red} entre{između|entre} los{—|el} postes{stubova|poste}. Saco{servirem|sacar} y{i|y} el{—|el} bloqueo{blok|bloqueo} detiene{zaustavlja|detener} el{—|el} balón{loptu|balón}. Los{—|el} aficionados{navijači|aficionado} aplauden{aplaudiraju|aplaudir}. ¡Ganamos{pobeđujemo|ganar} la{—|el} partida{partiju|partida}!"
+    }
+}

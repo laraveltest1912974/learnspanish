@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="44" cy="36" r="20" fill="#fde047"/>
+  <rect y="130" width="320" height="70" fill="#0284c7"/>
+  <path d="M0 140 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 V200 H0z" fill="#0369a1"/>
+  <!-- boat -->
+  <path d="M90 132 H240 L216 160 H114z" fill="#fff" stroke="#475569" stroke-width="3"/>
+  <path d="M96 140 H236" stroke="#dc2626" stroke-width="4"/>
+  <path d="M165 132 V24" stroke="#475569" stroke-width="5"/>
+  <path d="M169 30 q46 40 -2 94 h-30z" fill="#fff" stroke="#94a3b8" stroke-width="3"/>
+  <path d="M161 44 q-40 34 -4 80 h-52z" fill="#fecaca" stroke="#94a3b8" stroke-width="3"/>
+  <path d="M165 24 h20 l-5 5 l5 5 h-20" fill="#2563eb"/>
+  <!-- gulls -->
+  <path d="M250 50 q8 -8 16 0 q8 -8 16 0" stroke="#475569" stroke-width="3" fill="none"/>
+  <path d="M40 76 q6 -6 12 0 q6 -6 12 0" stroke="#475569" stroke-width="3" fill="none"/>
+</svg>

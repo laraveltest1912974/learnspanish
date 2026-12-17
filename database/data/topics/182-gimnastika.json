@@ -1,0 +1,313 @@
+{
+    "slug": "gimnastika",
+    "name_es": "Gimnasia y acrobacia",
+    "name_sr": "Gimnastika i akrobatika",
+    "description": "Sprave, vežbe na strunjači, akrobacije, gipkost i takmičenja",
+    "words": [
+        [
+            "la gimnasia",
+            "gimnastika",
+            "La gimnasia desarrolla la flexibilidad.",
+            "Gimnastika razvija gipkost."
+        ],
+        [
+            "el gimnasta",
+            "gimnastičar",
+            "El gimnasta sale a la colchoneta.",
+            "Gimnastičar izlazi na strunjaču."
+        ],
+        [
+            "la gimnasta rítmica",
+            "gimnastičarka",
+            "La gimnasta rítmica es muy flexible.",
+            "Gimnastičarka je veoma gipka."
+        ],
+        [
+            "el acróbata",
+            "akrobata",
+            "El acróbata salta alto.",
+            "Akrobata skače visoko."
+        ],
+        [
+            "la acrobacia",
+            "akrobatika",
+            "La acrobacia requiere valor.",
+            "Akrobatika zahteva hrabrost."
+        ],
+        [
+            "el gimnasio",
+            "sportska sala",
+            "En el gimnasio hay muchos aparatos.",
+            "U sportskoj sali ima mnogo sprava."
+        ],
+        [
+            "el aparato",
+            "sprava",
+            "Cada aparato tiene su nombre.",
+            "Svaka sprava ima ime."
+        ],
+        [
+            "la colchoneta",
+            "strunjača",
+            "Los ejercicios se hacen en la colchoneta.",
+            "Vežbe se izvode na strunjači."
+        ],
+        [
+            "la barra de equilibrio",
+            "greda",
+            "La barra de equilibrio es muy estrecha.",
+            "Greda je veoma uska."
+        ],
+        [
+            "las barras paralelas",
+            "razboj",
+            "Las barras paralelas están en un rincón de la sala.",
+            "Razboj stoji u uglu sale."
+        ],
+        [
+            "la barra fija",
+            "vratilo",
+            "El gimnasta cuelga de la barra fija.",
+            "Gimnastičar visi na vratilu."
+        ],
+        [
+            "las anillas",
+            "karike",
+            "Las anillas cuelgan altas.",
+            "Karike vise visoko."
+        ],
+        [
+            "el caballo con arcos",
+            "konj s hvataljkama",
+            "El caballo con arcos está sobre patas.",
+            "Konj stoji na nogama."
+        ],
+        [
+            "el potro",
+            "konj za preskok",
+            "Se salta sobre el potro.",
+            "Preko konja se skače."
+        ],
+        [
+            "la comba",
+            "vijača",
+            "Hace falta una comba para el calentamiento.",
+            "Vijača je potrebna za zagrevanje."
+        ],
+        [
+            "el aro",
+            "obruč",
+            "El aro gira alrededor de la cintura.",
+            "Obruč se vrti oko struka."
+        ],
+        [
+            "la pelota",
+            "lopta",
+            "La gimnasta lanza la pelota.",
+            "Gimnastičarka baca loptu."
+        ],
+        [
+            "la cinta",
+            "traka",
+            "La cinta ondea en el aire.",
+            "Traka se vijori u vazduhu."
+        ],
+        [
+            "el maillot",
+            "gimnastički dres",
+            "El maillot brilla.",
+            "Dres sija."
+        ],
+        [
+            "el split",
+            "špagat",
+            "Ella hizo el split.",
+            "Ona je sela u špagat."
+        ],
+        [
+            "el puente",
+            "most",
+            "En la colchoneta se hace un puente.",
+            "Most se pravi na strunjači."
+        ],
+        [
+            "la vertical",
+            "stoj",
+            "La vertical es muy difícil.",
+            "Stoj na rukama je veoma težak."
+        ],
+        [
+            "la rueda lateral",
+            "premet",
+            "La rueda lateral salió pareja.",
+            "Premet je ispao ravan."
+        ],
+        [
+            "la voltereta",
+            "kolut",
+            "La voltereta se hace en la colchoneta.",
+            "Kolut napred se radi na strunjači."
+        ],
+        [
+            "el mortal",
+            "salto",
+            "El mortal hacia atrás es muy peligroso.",
+            "Salto unazad je veoma opasan."
+        ],
+        [
+            "el salto",
+            "skok",
+            "Un salto sobre el potro.",
+            "Skok preko konja."
+        ],
+        [
+            "el aterrizaje",
+            "doskok",
+            "El aterrizaje fue suave.",
+            "Doskok je bio mekan."
+        ],
+        [
+            "el equilibrio",
+            "ravnoteža",
+            "El equilibrio en la barra es muy importante.",
+            "Ravnoteža na gredi je veoma važna."
+        ],
+        [
+            "la flexibilidad",
+            "gipkost",
+            "La flexibilidad llega con los años.",
+            "Gipkost dolazi s godinama."
+        ],
+        [
+            "la fuerza",
+            "snaga",
+            "Hace falta fuerza en los brazos.",
+            "Potrebna je snaga ruku."
+        ],
+        [
+            "la resistencia",
+            "izdržljivost",
+            "La resistencia crece con el entrenamiento.",
+            "Izdržljivost raste sa treningom."
+        ],
+        [
+            "el calentamiento",
+            "zagrevanje",
+            "El calentamiento dura veinte minutos.",
+            "Zagrevanje traje dvadeset minuta."
+        ],
+        [
+            "el estiramiento",
+            "istezanje",
+            "Hace falta estirar cada día.",
+            "Istezanje je potrebno svakog dana."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador asiste al gimnasta.",
+            "Trener osigurava gimnastičarku."
+        ],
+        [
+            "la asistencia",
+            "osiguranje",
+            "La asistencia protege de lesiones.",
+            "Osiguranje štiti od povreda."
+        ],
+        [
+            "la lesión",
+            "povreda",
+            "La lesión se curó pronto.",
+            "Povreda je brzo zacelila."
+        ],
+        [
+            "la competición",
+            "takmičenje",
+            "La competición es en abril.",
+            "Takmičenje se održava u aprilu."
+        ],
+        [
+            "la nota",
+            "ocena",
+            "La nota es muy alta.",
+            "Ocena je veoma visoka."
+        ],
+        [
+            "el juez",
+            "sudija",
+            "El juez observa con atención.",
+            "Sudija gleda pažljivo."
+        ],
+        [
+            "el campeón",
+            "šampion",
+            "Es el campeón nacional.",
+            "On je šampion zemlje."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "Los niños saltan en la colchoneta.",
+            "Deca skaču na strunjači."
+        ],
+        [
+            "girar",
+            "vrteti se",
+            "El gimnasta gira en la barra fija.",
+            "Gimnastičar se vrti na vratilu."
+        ],
+        [
+            "colgarse",
+            "visiti",
+            "Se cuelga de las anillas.",
+            "On visi na karikama."
+        ],
+        [
+            "mantener",
+            "držati",
+            "Mantén la espalda recta.",
+            "Drži leđa uspravno."
+        ],
+        [
+            "estirarse",
+            "istezati se",
+            "Es bueno estirarse por la mañana.",
+            "Ujutru je korisno istezati se."
+        ],
+        [
+            "aterrizar",
+            "doskočiti",
+            "Hay que aterrizar de pie.",
+            "Treba doskočiti na noge."
+        ],
+        [
+            "actuar",
+            "nastupati",
+            "Ella actúa ante los jueces.",
+            "Ona nastupa pred sudijama."
+        ],
+        [
+            "flexible",
+            "gipak",
+            "El gimnasta es flexible.",
+            "Gimnastičarka je gipka."
+        ],
+        [
+            "fuerte",
+            "jak",
+            "El gimnasta es fuerte.",
+            "Gimnastičar je jak."
+        ],
+        [
+            "ágil",
+            "vešt",
+            "El acróbata es muy ágil.",
+            "Akrobata je veoma vešt."
+        ]
+    ],
+    "story": {
+        "title_es": "Una clase de gimnasia",
+        "title_sr": "Čas gimnastike",
+        "text": "Voy{idem|ir} a{na|a} gimnasia{gimnastiku|gimnasia} dos{dva|dos} veces{puta|vez} por{nedeljno|por} semana{—|semana}. En{u|en} el{—|el} gimnasio{sali|gimnasio} hay{ima|haber} muchos{mnogo|mucho} aparatos{sprava|aparato}: la{—|el} barra{gredu|barra} de{—|de} equilibrio{—|equilibrio}, las{—|el} anillas{karike|anilla}, la{—|el} barra{vratilo|barra} fija{—|fijo} y{i|y} el{—|el} potro{konja za preskok|potro}. Primero{prvo|primero} hacemos{radimo|hacer} el{—|el} calentamiento{zagrevanje|calentamiento} y{i|y} el{—|el} estiramiento{istezanje|estiramiento}.\n\nEl{—|el} entrenador{trener|entrenador} nos{nam|nos} enseña{pokazuje|enseñar} una{jedan|un} voltereta{kolut|voltereta} en{na|en} la{—|el} colchoneta{strunjači|colchoneta}. Después{posle|después} hacemos{radimo|hacer} un{jedan|un} puente{most|puente}, una{jednu|un} vertical{stoj|vertical} y{i|y} una{jedan|un} rueda{premet|rueda} lateral{—|lateral}. Hace{treba|hacer} falta{—|falta} mucha{mnogo|mucho} fuerza{snage|fuerza} y{i|y} flexibilidad{gipkosti|flexibilidad}. Mi{moja|mi} amiga{drugarica|amiga} hace{pravi|hacer} el{—|el} split{špagat|split}.\n\nAl{na|a} final{kraju|final} del{—|de} salto{skoka|salto} es{je|ser} importante{važno|importante} aterrizar{da doskočim|aterrizar} de{—|de} pie{na noge|pie}. El{—|el} entrenador{trener|entrenador} nos{nas|nos} asiste{osigurava|asistir} para{da|para}  no{ne|no} tener{imamo|tener} lesiones{povrede|lesión}. En{u|en} abril{aprilu|abril} hay{ima|haber} una{jedno|un} competición{takmičenje|competición}. ¡Quiero{želim|querer} ser{da budem|ser} campeón{šampion|campeón}!"
+    }
+}

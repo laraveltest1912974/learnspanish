@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#fdba74"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="168" width="320" height="32" fill="#b45309"/>
+  <path d="M0 168 H320" stroke="#fff" stroke-width="3"/>
+  <!-- backboard and hoop -->
+  <rect x="190" y="30" width="100" height="66" fill="#fff" stroke="#475569" stroke-width="4"/>
+  <rect x="222" y="58" width="36" height="26" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <path d="M222 100 h36" stroke="#ea580c" stroke-width="5"/>
+  <path d="M224 100 l8 24 M240 100 v26 M256 100 l-8 24 M232 124 h16" stroke="#fff" stroke-width="2.5"/>
+  <path d="M240 96 V168" stroke="#475569" stroke-width="6" opacity="0"/>
+  <path d="M290 96 v72" stroke="#475569" stroke-width="7"/>
+  <!-- ball -->
+  <g transform="translate(120 70)">
+    <circle r="32" fill="#f97316" stroke="#7c2d12" stroke-width="3.5"/>
+    <path d="M-32 0 H32 M0 -32 V32 M-22 -22 q22 22 0 44 M22 -22 q-22 22 0 44" stroke="#7c2d12" stroke-width="2.5" fill="none"/>
+  </g>
+  <path d="M150 54 q40 -26 76 14" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 6" fill="none"/>
+  <!-- volleyball -->
+  <g transform="translate(60 148)"><circle r="18" fill="#fef9c3" stroke="#a16207" stroke-width="3"/><path d="M-18 0 q18 -12 36 0 M-12 -14 q10 18 -4 30 M12 -14 q-10 18 4 30" stroke="#2563eb" stroke-width="2.5" fill="none"/></g>
+</svg>

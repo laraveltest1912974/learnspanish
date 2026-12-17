@@ -1,0 +1,313 @@
+{
+    "slug": "legkaya-atletika",
+    "name_es": "El atletismo",
+    "name_sr": "Atletika",
+    "description": "Trka, skokovi, bacanja, stadion, rekordi i atletska takmičenja",
+    "words": [
+        [
+            "el atletismo",
+            "atletika",
+            "El atletismo es el rey de los deportes.",
+            "Atletika je kraljica sporta."
+        ],
+        [
+            "el atleta",
+            "atletičar",
+            "El atleta entrena cada día.",
+            "Atletičar trenira svaki dan."
+        ],
+        [
+            "el estadio",
+            "stadion",
+            "El estadio es muy grande.",
+            "Stadion je veoma veliki."
+        ],
+        [
+            "la pista",
+            "staza",
+            "La pista se divide en calles.",
+            "Staza je podeljena na trake."
+        ],
+        [
+            "la calle",
+            "traka",
+            "Corre por la tercera calle.",
+            "On trči trećom trakom."
+        ],
+        [
+            "la salida",
+            "start",
+            "Los corredores están en la salida.",
+            "Trkači stoje na startu."
+        ],
+        [
+            "la meta",
+            "cilj",
+            "La meta ya se ve.",
+            "Cilj se već vidi."
+        ],
+        [
+            "el esprint",
+            "sprint",
+            "Un esprint dura diez segundos.",
+            "Sprint traje deset sekundi."
+        ],
+        [
+            "los cien metros",
+            "trka na sto metara",
+            "Ganó los cien metros.",
+            "On je dobio trku na sto metara."
+        ],
+        [
+            "el relevo",
+            "štafeta",
+            "El equipo corre el relevo.",
+            "Tim trči štafetu."
+        ],
+        [
+            "el testigo",
+            "štafetna palica",
+            "Pasa el testigo.",
+            "On predaje štafetnu palicu."
+        ],
+        [
+            "la valla",
+            "prepona",
+            "La valla es muy alta.",
+            "Prepona je veoma visoka."
+        ],
+        [
+            "el obstáculo",
+            "prepreka",
+            "El corredor supera el obstáculo.",
+            "Trkač savladava prepreku."
+        ],
+        [
+            "el maratón",
+            "maraton",
+            "El maratón se corre por la ciudad.",
+            "Maraton se trči kroz grad."
+        ],
+        [
+            "el salto de longitud",
+            "skok udalj",
+            "El salto de longitud es un ejercicio difícil.",
+            "Skok udalj je teška vežba."
+        ],
+        [
+            "el salto de altura",
+            "skok uvis",
+            "El salto de altura requiere fuerza.",
+            "Skok uvis zahteva snagu."
+        ],
+        [
+            "la pértiga",
+            "motka",
+            "El saltador coge la pértiga.",
+            "Skakač uzima motku."
+        ],
+        [
+            "el listón",
+            "letvica",
+            "El listón está a dos metros.",
+            "Letvica je na dva metra."
+        ],
+        [
+            "el foso",
+            "jama",
+            "Aterrizó en el foso de arena.",
+            "On je doskočio u jamu sa peskom."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "La arena es blanda.",
+            "Pesak je mek."
+        ],
+        [
+            "el lanzamiento",
+            "bacanje",
+            "El lanzamiento requiere precisión.",
+            "Bacanje zahteva preciznost."
+        ],
+        [
+            "el peso",
+            "kugla",
+            "El peso es pesado.",
+            "Kugla je teška."
+        ],
+        [
+            "el disco",
+            "disk",
+            "El disco vuela lejos.",
+            "Disk leti daleko."
+        ],
+        [
+            "la jabalina",
+            "koplje",
+            "La jabalina es afilada.",
+            "Koplje je oštro."
+        ],
+        [
+            "el martillo",
+            "kladivo",
+            "El martillo va en una cadena.",
+            "Kladivo je na lancu."
+        ],
+        [
+            "el círculo",
+            "krug",
+            "El atleta está en el círculo.",
+            "Sportista stoji u krugu."
+        ],
+        [
+            "el récord",
+            "rekord",
+            "Estableció un récord.",
+            "On je postavio rekord."
+        ],
+        [
+            "el cronómetro",
+            "štoperica",
+            "El cronómetro marca el tiempo.",
+            "Štoperica pokazuje vreme."
+        ],
+        [
+            "el segundo",
+            "sekunda",
+            "Corrió en diez segundos.",
+            "On je pretrčao za deset sekundi."
+        ],
+        [
+            "el metro",
+            "metar",
+            "Saltó ocho metros.",
+            "On je skočio osam metara."
+        ],
+        [
+            "el centímetro",
+            "santimetar",
+            "Faltaron cinco centímetros.",
+            "Nedostajalo je pet santimetara."
+        ],
+        [
+            "el resultado",
+            "rezultat",
+            "El resultado es muy bueno.",
+            "Rezultat je veoma dobar."
+        ],
+        [
+            "el puesto",
+            "mesto",
+            "Ocupó el primer puesto.",
+            "On je zauzeo prvo mesto."
+        ],
+        [
+            "la medalla",
+            "medalja",
+            "La medalla de oro brilla.",
+            "Zlatna medalja sija."
+        ],
+        [
+            "el campeón",
+            "šampion",
+            "Aquí actúa el campeón del mundo.",
+            "Svetski šampion nastupa ovde."
+        ],
+        [
+            "las zapatillas de clavos",
+            "špikovane patike",
+            "Las zapatillas de clavos son ligeras.",
+            "Špikovane patike su lagane."
+        ],
+        [
+            "el dorsal",
+            "broj",
+            "El atleta lleva el dorsal veinte.",
+            "Sportista ima broj dvadeset."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador da consejos.",
+            "Trener daje savet."
+        ],
+        [
+            "el juez",
+            "sudija",
+            "El juez mide el salto.",
+            "Sudija meri skok."
+        ],
+        [
+            "el disparo",
+            "pucanj",
+            "El disparo es la señal de salida.",
+            "Pucanj je signal za start."
+        ],
+        [
+            "correr",
+            "trčati",
+            "¡Corre más rápido!",
+            "Trčite brže!"
+        ],
+        [
+            "saltar",
+            "skakati",
+            "Salta muy lejos.",
+            "On skače veoma daleko."
+        ],
+        [
+            "lanzar",
+            "bacati",
+            "El atleta lanza la jabalina.",
+            "Atletičar baca koplje."
+        ],
+        [
+            "empujar",
+            "gurati",
+            "El peso se empuja con una mano.",
+            "Kugla se gura jednom rukom."
+        ],
+        [
+            "acelerar",
+            "ubrzavati",
+            "Acelera antes del salto.",
+            "On ubrzava pre skoka."
+        ],
+        [
+            "aterrizar",
+            "doskakati",
+            "Aterriza en la arena.",
+            "On doskače na pesak."
+        ],
+        [
+            "pasar",
+            "dodavati",
+            "Pasa el testigo a un compañero.",
+            "On dodaje palicu drugu."
+        ],
+        [
+            "establecer",
+            "postavljati",
+            "Establece un récord.",
+            "On postavlja rekord."
+        ],
+        [
+            "rápido",
+            "brz",
+            "El esprinter es muy rápido.",
+            "Sprinter je veoma brz."
+        ],
+        [
+            "resistente",
+            "izdržljiv",
+            "El maratoniano es resistente.",
+            "Maratonac je izdržljiv."
+        ]
+    ],
+    "story": {
+        "title_es": "Competición en el estadio",
+        "title_sr": "Takmičenje na stadionu",
+        "text": "Hoy{danas|hoy} hay{ima|haber} una{jedno|un} competición{takmičenje|competición} de{u|de} atletismo{atletici|atletismo} en{na|en} el{—|el} estadio{stadionu|estadio}. Los{—|el} atletas{atletičari|atleta} están{su|estar} en{na|en} la{—|el} salida{startu|salida}, cada{svaki|cada} uno{—|uno} en{u|en} su{svojoj|su} calle{traci|calle}. Suena{odjekuje|sonar} el{—|el} disparo{pucanj|disparo} y{i|y} empiezan{počinju|empezar} a{da|a} correr{trče|correr}.\n\nEl{—|el} esprinter{sprinter|esprinter} es{je|ser} muy{veoma|muy} rápido{brz|rápido}. Llega{stiže|llegar} a{do|a} la{—|el} meta{cilja|meta} en{za|en} diez{deset|diez} segundos{sekundi|segundo}. Después{posle|después} corre{trči|correr} el{—|el} relevo{štafeta|relevo}: un{jedan|un} corredor{trkač|corredor} pasa{predaje|pasar} el{—|el} testigo{palicu|testigo} a{—|a} otro{drugom|otro}. Otros{drugi|otro} saltan{skaču|saltar} las{—|el} vallas{prepone|valla}.\n\nEn{u|en} el{—|el} foso{jamu|foso} de{od|de} arena{peska|arena} aterriza{doskače|aterrizar} el{—|el} saltador{skakač|saltador} de{—|de} longitud{udalj|longitud}. El{—|el} juez{sudija|juez} mide{meri|medir} el{—|el} salto{skok|salto}. Otros{drugi|otro} lanzan{bacaju|lanzar} el{—|el} disco{disk|disco} y{i|y} la{—|el} jabalina{koplje|jabalina}. ¡El{—|el} campeón{šampion|campeón} gana{dobija|ganar} una{jednu|un} medalla{medalju|medalla} y{i|y} establece{postavlja|establecer} un{jedan|un} récord{rekord|récord}!"
+    }
+}

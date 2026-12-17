@@ -1,0 +1,210 @@
+{
+    "name": "Athletics",
+    "description": "Running, jumping, throwing, the stadium, records and athletics competitions",
+    "words": [
+        [
+            "athletics",
+            "Athletics is the queen of sports."
+        ],
+        [
+            "athlete",
+            "The athlete trains every day."
+        ],
+        [
+            "stadium",
+            "The stadium is very big."
+        ],
+        [
+            "track",
+            "The track is divided into lanes."
+        ],
+        [
+            "lane",
+            "He runs in the third lane."
+        ],
+        [
+            "start",
+            "The runners stand at the start."
+        ],
+        [
+            "finish",
+            "The finish is already visible."
+        ],
+        [
+            "sprint",
+            "A sprint lasts ten seconds."
+        ],
+        [
+            "hundred meters",
+            "He won the hundred meters."
+        ],
+        [
+            "relay",
+            "The team runs the relay."
+        ],
+        [
+            "baton",
+            "He hands over the baton."
+        ],
+        [
+            "hurdle",
+            "The hurdle is very high."
+        ],
+        [
+            "obstacle",
+            "The runner overcomes the obstacle."
+        ],
+        [
+            "marathon",
+            "The marathon is run through the city."
+        ],
+        [
+            "long jump",
+            "The long jump is a difficult exercise."
+        ],
+        [
+            "high jump",
+            "The high jump requires strength."
+        ],
+        [
+            "pole",
+            "The jumper takes the pole."
+        ],
+        [
+            "bar",
+            "The bar is at two meters."
+        ],
+        [
+            "pit",
+            "He landed in the sand pit."
+        ],
+        [
+            "sand",
+            "The sand is soft."
+        ],
+        [
+            "throwing",
+            "Throwing requires accuracy."
+        ],
+        [
+            "shot put",
+            "The shot is heavy."
+        ],
+        [
+            "discus",
+            "The discus flies far."
+        ],
+        [
+            "javelin",
+            "The javelin is sharp."
+        ],
+        [
+            "hammer",
+            "The hammer is on a chain."
+        ],
+        [
+            "circle",
+            "The athlete stands in the circle."
+        ],
+        [
+            "record",
+            "He set a record."
+        ],
+        [
+            "stopwatch",
+            "The stopwatch shows the time."
+        ],
+        [
+            "second",
+            "He ran in ten seconds."
+        ],
+        [
+            "meter",
+            "He jumped eight meters."
+        ],
+        [
+            "centimeter",
+            "Five centimeters were missing."
+        ],
+        [
+            "result",
+            "The result is very good."
+        ],
+        [
+            "place",
+            "He took first place."
+        ],
+        [
+            "medal",
+            "The gold medal shines."
+        ],
+        [
+            "champion",
+            "The world champion performs here."
+        ],
+        [
+            "spikes",
+            "The spikes are light."
+        ],
+        [
+            "number",
+            "The athlete has number twenty."
+        ],
+        [
+            "coach",
+            "The coach gives advice."
+        ],
+        [
+            "judge",
+            "The judge measures the jump."
+        ],
+        [
+            "gunshot",
+            "The gunshot is the signal to start."
+        ],
+        [
+            "to run",
+            "Run faster!"
+        ],
+        [
+            "to jump",
+            "He jumps very far."
+        ],
+        [
+            "to throw",
+            "The athlete throws the javelin."
+        ],
+        [
+            "to push",
+            "The shot is pushed with one hand."
+        ],
+        [
+            "to accelerate",
+            "He accelerates before the jump."
+        ],
+        [
+            "to land",
+            "He lands on the sand."
+        ],
+        [
+            "to pass",
+            "He passes the baton to a friend."
+        ],
+        [
+            "to set",
+            "He sets a record."
+        ],
+        [
+            "fast",
+            "The sprinter is very fast."
+        ],
+        [
+            "enduring",
+            "The marathon runner is enduring."
+        ]
+    ],
+    "story": {
+        "title": "Competition at the stadium",
+        "text": "Hoy{today} hay{there is} una{a} competición{competition} de{of} atletismo{athletics} en{at} el{the} estadio{stadium}. Los{the} atletas{athletes} están{are} en{at} la{the} salida{start}, cada{each} uno{—} en{in} su{his} calle{lane}. Suena{sounds} el{the} disparo{gunshot} y{and} empiezan{begin} a{to} correr{run}.\n\nEl{the} esprinter{sprinter} es{is} muy{very} rápido{fast}. Llega{arrives} a{at} la{the} meta{finish} en{in} diez{ten} segundos{seconds}. Después{then} corre{runs} el{the} relevo{relay}: un{a} corredor{runner} pasa{passes} el{the} testigo{baton} a{to} otro{another}. Otros{others} saltan{jump} las{the} vallas{hurdles}.\n\nEn{in} el{the} foso{pit} de{of} arena{sand} aterriza{lands} el{the} saltador{jumper} de{of} longitud{long jump}. El{the} juez{judge} mide{measures} el{the} salto{jump}. Otros{others} lanzan{throw} el{the} disco{discus} y{and} la{the} jabalina{javelin}. ¡El{the} campeón{champion} gana{wins} una{a} medalla{medal} y{and} establece{sets} un{a} récord{record}!"
+    }
+}

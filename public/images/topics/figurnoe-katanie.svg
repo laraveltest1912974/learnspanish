@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <ellipse cx="160" cy="160" rx="150" ry="30" fill="#fff" stroke="#7dd3fc" stroke-width="3"/>
+  <path d="M40 160 q60 14 120 0 t120 0" stroke="#bae6fd" stroke-width="2" fill="none"/>
+  <!-- skater -->
+  <g transform="translate(160 0) rotate(-12 0 120)">
+    <circle cx="0" cy="40" r="11" fill="#fcd9b6" stroke="#92400e" stroke-width="2"/>
+    <path d="M-8 52 h16 l22 44 h-60z" fill="#ec4899" stroke="#9d174d" stroke-width="2.5"/>
+    <path d="M-6 58 L-34 42 M6 58 L36 40" stroke="#fcd9b6" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-10 96 L-12 134 M10 96 L34 120" stroke="#fcd9b6" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-26 140 H4" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+    <path d="M24 124 H52" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M70 150 q40 -10 80 6" stroke="#fff" stroke-width="3" fill="none" opacity=".9"/>
+  <!-- sparkles -->
+  <g fill="#fff"><circle cx="60" cy="50" r="3"/><circle cx="260" cy="70" r="3"/><circle cx="240" cy="30" r="2"/></g>
+</svg>

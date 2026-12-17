@@ -1,0 +1,210 @@
+{
+    "name": "Sailing",
+    "description": "The sailboat, sails, wind, the sea, the regatta and life on a boat",
+    "words": [
+        [
+            "sailing",
+            "Sailing requires experience."
+        ],
+        [
+            "yacht",
+            "The yacht leaves the port."
+        ],
+        [
+            "sailboat",
+            "The sailboat glides over the water."
+        ],
+        [
+            "sail",
+            "The white sail filled with wind."
+        ],
+        [
+            "mainsail",
+            "The mainsail is raised first."
+        ],
+        [
+            "jib",
+            "The jib stands at the front."
+        ],
+        [
+            "mast",
+            "The mast is very tall."
+        ],
+        [
+            "hull",
+            "The yacht's hull is white."
+        ],
+        [
+            "deck",
+            "There are many ropes on the deck."
+        ],
+        [
+            "rudder",
+            "The skipper controls the rudder."
+        ],
+        [
+            "wheel",
+            "The wheel is heavy."
+        ],
+        [
+            "keel",
+            "The keel keeps the yacht upright."
+        ],
+        [
+            "anchor",
+            "The anchor was dropped to the bottom."
+        ],
+        [
+            "rope",
+            "The rope is tied to the pier."
+        ],
+        [
+            "knot",
+            "A sea knot is very strong."
+        ],
+        [
+            "skipper",
+            "The skipper gives commands."
+        ],
+        [
+            "crew",
+            "The crew consists of five people."
+        ],
+        [
+            "sailor",
+            "The sailor tightens the rope."
+        ],
+        [
+            "passenger",
+            "The passengers sit on the deck."
+        ],
+        [
+            "life jacket",
+            "A life jacket is mandatory."
+        ],
+        [
+            "pier",
+            "The yacht stands at the pier."
+        ],
+        [
+            "port",
+            "There are many yachts in the port."
+        ],
+        [
+            "marina",
+            "The marina is by the bay."
+        ],
+        [
+            "bay",
+            "The bay is calm."
+        ],
+        [
+            "sea",
+            "The sea is calm today."
+        ],
+        [
+            "wave",
+            "A wave hit the side."
+        ],
+        [
+            "wind",
+            "The wind blows from the west."
+        ],
+        [
+            "calm",
+            "There is a complete calm today."
+        ],
+        [
+            "storm",
+            "A storm is approaching."
+        ],
+        [
+            "current",
+            "The current is strong."
+        ],
+        [
+            "course",
+            "The yacht sails on a northern course."
+        ],
+        [
+            "compass",
+            "The compass shows north."
+        ],
+        [
+            "chart",
+            "The sea chart lies on the table."
+        ],
+        [
+            "lighthouse",
+            "The lighthouse shines at night."
+        ],
+        [
+            "island",
+            "We sail to the island."
+        ],
+        [
+            "shore",
+            "The shore is already near."
+        ],
+        [
+            "regatta",
+            "The regatta starts in the morning."
+        ],
+        [
+            "race",
+            "The race is very tense."
+        ],
+        [
+            "finish",
+            "The yacht crossed the finish line first."
+        ],
+        [
+            "to sail",
+            "We sail under sail."
+        ],
+        [
+            "to raise",
+            "The sailors raise the sail."
+        ],
+        [
+            "to tighten",
+            "The rope needs to be tightened."
+        ],
+        [
+            "to turn",
+            "The yacht turns right."
+        ],
+        [
+            "to moor",
+            "The yacht moors to the pier."
+        ],
+        [
+            "to drop anchor",
+            "We drop anchor in the cove."
+        ],
+        [
+            "to rock",
+            "The yacht rocks on the waves."
+        ],
+        [
+            "to blow",
+            "The wind blows hard."
+        ],
+        [
+            "fresh",
+            "A fresh wind fills the sails."
+        ],
+        [
+            "salty",
+            "The air is salty."
+        ],
+        [
+            "dangerous",
+            "A storm is dangerous."
+        ]
+    ],
+    "story": {
+        "title": "A regatta in the bay",
+        "text": "Hoy{today} hay{there is} una{a} regata{regatta} en{in} la{the} bahía{bay}. Mi{my} tío{uncle} es{is} el{the} patrón{skipper} de{of} un{a} velero{sailboat}. La{the} tripulación{crew} son{are} cinco{five} personas{people}. Todos{everyone} llevan{wear} un{a} chaleco{life} salvavidas{jacket}.\n\nLos{the} marineros{sailors} izan{raise} la{the} vela{sail} mayor{—} y{and} el{the} foque{jib}. El{the} viento{wind} sopla{blows} del{from the} oeste{west} y{and} el{the} velero{sailboat} se{—} desliza{glides} sobre{over} las{the} olas{waves}. El{the} patrón{skipper} maneja{controls} el{the} timón{rudder}, y{and} los{the} marineros{sailors} tensan{tighten} las{the} cuerdas{ropes}.\n\nEl{the} velero{sailboat} vira{turns} y{and} cruza{crosses} la{the} meta{finish} el{the} primero{first}. ¡Ganamos{we win} la{the} carrera{race}! Después{then} echamos{we drop} el{the} ancla{anchor} en{in} la{the} bahía{bay}. El{the} aire{air} es{is} salado{salty} y{and} fresco{fresh}. ¡Qué{what a} día{day} en{at} el{the} mar{sea}!"
+    }
+}

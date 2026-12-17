@@ -1,0 +1,210 @@
+{
+    "name": "Basketball and volleyball",
+    "description": "Basketball, volleyball, the ball, the hoop, the net, team spirit and the sports hall",
+    "words": [
+        [
+            "basketball",
+            "We play basketball."
+        ],
+        [
+            "volleyball",
+            "Volleyball is a team game."
+        ],
+        [
+            "gym",
+            "We are going to the gym."
+        ],
+        [
+            "court",
+            "The court is very big."
+        ],
+        [
+            "line",
+            "The ball landed behind the line."
+        ],
+        [
+            "ball",
+            "The ball is orange."
+        ],
+        [
+            "hoop",
+            "The ball went into the hoop."
+        ],
+        [
+            "rim",
+            "The rim hangs high."
+        ],
+        [
+            "backboard",
+            "The ball hit the backboard."
+        ],
+        [
+            "net",
+            "The net is stretched between the posts."
+        ],
+        [
+            "team",
+            "There are five players on the team."
+        ],
+        [
+            "player",
+            "The player throws the ball."
+        ],
+        [
+            "captain",
+            "The captain leads the team."
+        ],
+        [
+            "coach",
+            "The coach gives instructions."
+        ],
+        [
+            "referee",
+            "The referee blows the whistle."
+        ],
+        [
+            "whistle",
+            "The whistle can be heard from afar."
+        ],
+        [
+            "uniform",
+            "The uniform is red."
+        ],
+        [
+            "number",
+            "The player has number ten."
+        ],
+        [
+            "sneakers",
+            "High-top sneakers."
+        ],
+        [
+            "score",
+            "The score is seventy to sixty-five."
+        ],
+        [
+            "point",
+            "He scored twenty points."
+        ],
+        [
+            "shot",
+            "The shot was accurate."
+        ],
+        [
+            "serve",
+            "She has a strong serve."
+        ],
+        [
+            "block",
+            "The block stopped the ball."
+        ],
+        [
+            "pass",
+            "The pass was fast."
+        ],
+        [
+            "dribbling",
+            "Dribbling takes practice."
+        ],
+        [
+            "defense",
+            "The defense is strong."
+        ],
+        [
+            "offense",
+            "The offense is fast."
+        ],
+        [
+            "break",
+            "The break is ten minutes."
+        ],
+        [
+            "win",
+            "The win was hard-earned."
+        ],
+        [
+            "defeat",
+            "The defeat is frustrating."
+        ],
+        [
+            "fan",
+            "The fans shout."
+        ],
+        [
+            "stand",
+            "The stands are full of people."
+        ],
+        [
+            "applause",
+            "The hall responds with applause."
+        ],
+        [
+            "to throw",
+            "Throw the ball into the hoop."
+        ],
+        [
+            "to catch",
+            "He catches the ball."
+        ],
+        [
+            "to pass",
+            "Pass the ball to me!"
+        ],
+        [
+            "to dribble",
+            "The player dribbles the ball."
+        ],
+        [
+            "to jump",
+            "He jumps high."
+        ],
+        [
+            "to run",
+            "The players run to the hoop."
+        ],
+        [
+            "to defend",
+            "We defend our zone."
+        ],
+        [
+            "to attack",
+            "The team attacks."
+        ],
+        [
+            "to serve",
+            "She serves the ball."
+        ],
+        [
+            "to block",
+            "He blocks the shot."
+        ],
+        [
+            "to score",
+            "The player scores a point."
+        ],
+        [
+            "to win",
+            "We are winning."
+        ],
+        [
+            "to lose",
+            "They are losing."
+        ],
+        [
+            "tall",
+            "Basketball players are tall."
+        ],
+        [
+            "agile",
+            "The player is very agile."
+        ],
+        [
+            "team",
+            "This is a team game."
+        ]
+    ],
+    "story": {
+        "title": "A match in the gym",
+        "text": "Hoy{today} hay{there is} un{a} partido{match} en{in} el{the} pabellón{gym}. Jugamos{we play} al{—} baloncesto{basketball}. En{in} cada{each} equipo{team} hay{there are} cinco{five} jugadores{players}. El{the} capitán{captain} dirige{leads} al{—} equipo{team} y{and} el{the} entrenador{coach} da{gives} indicaciones{instructions}.\n\nEl{the} árbitro{referee} toca{blows} el{the} silbato{whistle}. Boto{I dribble} el{the} balón{ball}, hago{I make} un{a} pase{pass} y{and} lanzo{I throw} a{at} la{the} canasta{hoop}. ¡Anoto{I score} un{a} punto{point}! El{the} marcador{score} es{is} sesenta{sixty} a{to} cincuenta{fifty}.\n\nDespués{then} jugamos{we play} al{—} voleibol{volleyball}. Hay{there is} una{a} red{net} entre{between} los{the} postes{posts}. Saco{I serve} y{and} el{the} bloqueo{block} detiene{stops} el{the} balón{ball}. Los{the} aficionados{fans} aplauden{applaud}. ¡Ganamos{we win} la{the} partida{game}!"
+    }
+}

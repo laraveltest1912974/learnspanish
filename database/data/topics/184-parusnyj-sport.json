@@ -1,0 +1,313 @@
+{
+    "slug": "parusnyj-sport",
+    "name_es": "La vela",
+    "name_sr": "Jedrenje",
+    "description": "Jedrilica, jedra, vetar, more, regata i život na brodu",
+    "words": [
+        [
+            "la navegación a vela",
+            "jedrenje",
+            "La navegación a vela requiere experiencia.",
+            "Jedrenje zahteva iskustvo."
+        ],
+        [
+            "el yate",
+            "jahta",
+            "El yate sale del puerto.",
+            "Jahta isplovljava iz luke."
+        ],
+        [
+            "el velero",
+            "jedrenjak",
+            "El velero se desliza sobre el agua.",
+            "Jedrenjak klizi po vodi."
+        ],
+        [
+            "la vela",
+            "jedro",
+            "La vela blanca se llenó de viento.",
+            "Belo jedro se naduvalo od vetra."
+        ],
+        [
+            "la vela mayor",
+            "glavno jedro",
+            "La vela mayor se icha primero.",
+            "Glavno jedro se diže prvo."
+        ],
+        [
+            "el foque",
+            "prednje jedro",
+            "El foque está en la proa.",
+            "Prednje jedro je napred."
+        ],
+        [
+            "el mástil",
+            "katarka",
+            "El mástil es muy alto.",
+            "Katarka je veoma visoka."
+        ],
+        [
+            "el casco",
+            "trup",
+            "El casco del yate es blanco.",
+            "Trup jahte je beo."
+        ],
+        [
+            "la cubierta",
+            "paluba",
+            "En la cubierta hay muchas cuerdas.",
+            "Na palubi ima mnogo užadi."
+        ],
+        [
+            "el timón",
+            "kormilo",
+            "El patrón maneja el timón.",
+            "Kormilom upravlja kormilar."
+        ],
+        [
+            "la rueda del timón",
+            "volan",
+            "La rueda del timón es pesada.",
+            "Volan je težak."
+        ],
+        [
+            "la quilla",
+            "kobilica",
+            "La quilla mantiene el yate derecho.",
+            "Kobilica drži jahtu na vodi."
+        ],
+        [
+            "el ancla",
+            "sidro",
+            "El ancla cayó al fondo.",
+            "Sidro je spušteno na dno."
+        ],
+        [
+            "la cuerda",
+            "konopac",
+            "La cuerda está atada al muelle.",
+            "Konopac je vezan za mol."
+        ],
+        [
+            "el nudo",
+            "čvor",
+            "Un nudo marinero es muy fuerte.",
+            "Pomorski čvor je veoma čvrst."
+        ],
+        [
+            "el patrón",
+            "kormilar",
+            "El patrón da las órdenes.",
+            "Kormilar izdaje komande."
+        ],
+        [
+            "la tripulación",
+            "posada",
+            "La tripulación son cinco personas.",
+            "Posada se sastoji od pet ljudi."
+        ],
+        [
+            "el marinero",
+            "mornar",
+            "El marinero tensa la cuerda.",
+            "Mornar zateže konopac."
+        ],
+        [
+            "el pasajero",
+            "putnik",
+            "Los pasajeros se sientan en la cubierta.",
+            "Putnici sede na palubi."
+        ],
+        [
+            "el chaleco salvavidas",
+            "prsluk za spasavanje",
+            "El chaleco salvavidas es obligatorio.",
+            "Prsluk za spasavanje je obavezan."
+        ],
+        [
+            "el muelle",
+            "mol",
+            "El yate está en el muelle.",
+            "Jahta stoji uz mol."
+        ],
+        [
+            "el puerto",
+            "luka",
+            "En el puerto hay muchos yates.",
+            "U luci ima mnogo jahti."
+        ],
+        [
+            "el puerto deportivo",
+            "marina",
+            "El puerto deportivo está en la bahía.",
+            "Marina je kraj zaliva."
+        ],
+        [
+            "la bahía",
+            "zaliv",
+            "La bahía está tranquila.",
+            "Zaliv je miran."
+        ],
+        [
+            "el mar",
+            "more",
+            "Hoy el mar está en calma.",
+            "More je danas mirno."
+        ],
+        [
+            "la ola",
+            "talas",
+            "Una ola golpeó el costado.",
+            "Talas je udario u bok."
+        ],
+        [
+            "el viento",
+            "vetar",
+            "El viento sopla del oeste.",
+            "Vetar duva sa zapada."
+        ],
+        [
+            "la calma chicha",
+            "bonaca",
+            "Hoy hay calma chicha total.",
+            "Danas je potpuna bonaca."
+        ],
+        [
+            "la tormenta",
+            "oluja",
+            "Se acerca una tormenta.",
+            "Oluja se približava."
+        ],
+        [
+            "la corriente",
+            "struja",
+            "La corriente es fuerte.",
+            "Struja je jaka."
+        ],
+        [
+            "el rumbo",
+            "kurs",
+            "El yate navega con rumbo norte.",
+            "Jahta ide kursom ka severu."
+        ],
+        [
+            "la brújula",
+            "kompas",
+            "La brújula señala el norte.",
+            "Kompas pokazuje sever."
+        ],
+        [
+            "la carta náutica",
+            "karta",
+            "La carta náutica está sobre la mesa.",
+            "Pomorska karta leži na stolu."
+        ],
+        [
+            "el faro",
+            "svetionik",
+            "El faro brilla por la noche.",
+            "Svetionik svetli noću."
+        ],
+        [
+            "la isla",
+            "ostrvo",
+            "Navegamos hacia la isla.",
+            "Plovimo ka ostrvu."
+        ],
+        [
+            "la orilla",
+            "obala",
+            "La orilla ya está cerca.",
+            "Obala je već blizu."
+        ],
+        [
+            "la regata",
+            "regata",
+            "La regata empieza por la mañana.",
+            "Regata počinje ujutru."
+        ],
+        [
+            "la carrera",
+            "trka",
+            "La carrera es muy reñida.",
+            "Trka je veoma napeta."
+        ],
+        [
+            "la meta",
+            "cilj",
+            "El yate cruzó la meta el primero.",
+            "Jahta je prva prešla cilj."
+        ],
+        [
+            "navegar",
+            "ploviti",
+            "Navegamos a vela.",
+            "Plovimo pod jedrima."
+        ],
+        [
+            "izar",
+            "dizati",
+            "Los marineros izan la vela.",
+            "Mornari dižu jedro."
+        ],
+        [
+            "tensar",
+            "zatezati",
+            "Hay que tensar la cuerda.",
+            "Konopac treba zategnuti."
+        ],
+        [
+            "virar",
+            "okretati",
+            "El yate vira a la derecha.",
+            "Jahta skreće udesno."
+        ],
+        [
+            "amarrar",
+            "vezati se",
+            "El yate amarra al muelle.",
+            "Jahta se vezuje uz mol."
+        ],
+        [
+            "echar el ancla",
+            "baciti sidro",
+            "Echamos el ancla en la cala.",
+            "Bacamo sidro u zalivu."
+        ],
+        [
+            "balancearse",
+            "ljuljati se",
+            "El yate se balancea con las olas.",
+            "Jahta se ljulja na talasima."
+        ],
+        [
+            "soplar",
+            "duvati",
+            "El viento sopla fuerte.",
+            "Vetar jako duva."
+        ],
+        [
+            "fresco",
+            "svež",
+            "Un viento fresco llena las velas.",
+            "Svež vetar nadima jedra."
+        ],
+        [
+            "salado",
+            "slan",
+            "El aire es salado.",
+            "Vazduh je slan."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "Una tormenta es peligrosa.",
+            "Oluja je opasna."
+        ]
+    ],
+    "story": {
+        "title_es": "Una regata en la bahía",
+        "title_sr": "Regata u zalivu",
+        "text": "Hoy{danas|hoy} hay{ima|haber} una{jedna|un} regata{regata|regata} en{u|en} la{—|el} bahía{zalivu|bahía}. Mi{moj|mi} tío{ujak|tío} es{je|ser} el{—|el} patrón{kormilar|patrón} de{—|de} un{jedne|un} velero{jedrilice|velero}. La{—|el} tripulación{posada|tripulación} son{su|ser} cinco{pet|cinco} personas{ljudi|persona}. Todos{svi|todo} llevan{nose|llevar} un{jedan|un} chaleco{prsluk|chaleco} salvavidas{—|salvavidas}.\n\nLos{—|el} marineros{mornari|marinero} izan{dižu|izar} la{—|el} vela{jedro|vela} mayor{—|mayor} y{i|y} el{—|el} foque{prednje jedro|foque}. El{—|el} viento{vetar|viento} sopla{duva|soplar} del{sa|de} oeste{zapada|oeste} y{i|y} el{—|el} velero{jedrilica|velero} se{se|se} desliza{klizi|deslizarse} sobre{po|sobre} las{—|el} olas{talasima|ola}. El{—|el} patrón{kormilar|patrón} maneja{upravlja|manejar} el{—|el} timón{kormilom|timón}, y{i|y} los{—|el} marineros{mornari|marinero} tensan{zatežu|tensar} las{—|el} cuerdas{konopce|cuerda}.\n\nEl{—|el} velero{jedrilica|velero} vira{skreće|virar} y{i|y} cruza{prelazi|cruzar} la{—|el} meta{cilj|meta} el{—|el} primero{prva|primero}. ¡Ganamos{pobeđujemo|ganar} la{—|el} carrera{trku|carrera}! Después{posle|después} echamos{bacamo|echar} el{—|el} ancla{sidro|ancla} en{u|en} la{—|el} bahía{zalivu|bahía}. El{—|el} aire{vazduh|aire} es{je|ser} salado{slan|salado} y{i|y} fresco{svež|fresco}. ¡Qué{kakav|qué} día{dan|día} en{na|en} el{—|el} mar{moru|mar}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "figurnoe-katanie",
+    "name_es": "El patinaje artístico",
+    "name_sr": "Umetničko klizanje",
+    "description": "Led, klizaljke, piruete, skokovi, treneri i nastupi na ledu",
+    "words": [
+        [
+            "el patinaje artístico",
+            "umetničko klizanje",
+            "El patinaje artístico es muy bonito.",
+            "Umetničko klizanje je veoma lepo."
+        ],
+        [
+            "la pista de hielo",
+            "klizalište",
+            "La pista de hielo abre hasta las diez.",
+            "Klizalište je otvoreno do deset."
+        ],
+        [
+            "el hielo",
+            "led",
+            "El hielo es liso y frío.",
+            "Led je gladak i hladan."
+        ],
+        [
+            "los patines",
+            "klizaljke",
+            "Los patines están muy afilados.",
+            "Klizaljke su veoma oštre."
+        ],
+        [
+            "la cuchilla",
+            "oštrica",
+            "La cuchilla del patín brilla.",
+            "Oštrica klizaljke sija."
+        ],
+        [
+            "la bota",
+            "cipela",
+            "La bota se ajusta bien al pie.",
+            "Cipela čvrsto leži na nozi."
+        ],
+        [
+            "el cordón",
+            "pertla",
+            "Se desató el cordón.",
+            "Pertla se odvezala."
+        ],
+        [
+            "el patinador",
+            "klizač",
+            "El patinador sale al hielo.",
+            "Klizač izlazi na led."
+        ],
+        [
+            "la patinadora",
+            "klizačica",
+            "La patinadora lleva un vestido azul.",
+            "Klizačica je u plavoj haljini."
+        ],
+        [
+            "la pareja",
+            "par",
+            "La pareja patina junta.",
+            "Par kliza zajedno."
+        ],
+        [
+            "el compañero",
+            "partner",
+            "El compañero levanta a la chica.",
+            "Partner podiže devojku."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador está junto a la barandilla.",
+            "Trener stoji kraj ograde."
+        ],
+        [
+            "la barandilla",
+            "ograda",
+            "La barandilla rodea la pista.",
+            "Ograda okružuje klizalište."
+        ],
+        [
+            "la música",
+            "muzika",
+            "Empieza la música.",
+            "Muzika počinje."
+        ],
+        [
+            "el programa",
+            "program",
+            "El programa corto dura dos minutos.",
+            "Kratak program traje dva minuta."
+        ],
+        [
+            "el traje",
+            "kostim",
+            "El traje brilla.",
+            "Kostim sija."
+        ],
+        [
+            "la pirueta",
+            "piruet",
+            "La pirueta es muy rápida.",
+            "Piruet je veoma brz."
+        ],
+        [
+            "el salto",
+            "skok",
+            "El salto salió precioso.",
+            "Skok je ispao lep."
+        ],
+        [
+            "el triple",
+            "trostruki",
+            "Hizo un triple salto.",
+            "Napravio je trostruki skok."
+        ],
+        [
+            "la secuencia de pasos",
+            "niz koraka",
+            "La secuencia de pasos es muy difícil.",
+            "Niz koraka je veoma težak."
+        ],
+        [
+            "la elevación",
+            "podizanje",
+            "La elevación se ve impresionante.",
+            "Podizanje izgleda efektno."
+        ],
+        [
+            "la caída",
+            "pad",
+            "La caída fue dolorosa.",
+            "Pad je bio bolan."
+        ],
+        [
+            "el equilibrio",
+            "ravnoteža",
+            "El equilibrio es muy importante.",
+            "Ravnoteža je veoma važna."
+        ],
+        [
+            "la gracia",
+            "gracioznost",
+            "Ella tiene una gracia asombrosa.",
+            "Ona ima neverovatnu gracioznost."
+        ],
+        [
+            "el juez",
+            "sudija",
+            "El juez puntúa el programa.",
+            "Sudija ocenjuje program."
+        ],
+        [
+            "la nota",
+            "ocena",
+            "La nota es muy alta.",
+            "Ocena je veoma visoka."
+        ],
+        [
+            "el punto",
+            "bod",
+            "La patinadora consiguió doscientos puntos.",
+            "Klizač je osvojio dvesta bodova."
+        ],
+        [
+            "la competición",
+            "takmičenje",
+            "La competición es en Moscú.",
+            "Takmičenje se održava u Moskvi."
+        ],
+        [
+            "el campeonato",
+            "prvenstvo",
+            "El campeonato empieza mañana.",
+            "Prvenstvo počinje sutra."
+        ],
+        [
+            "los Juegos Olímpicos",
+            "olimpijada",
+            "Los Juegos Olímpicos se celebran cada cuatro años.",
+            "Olimpijada se održava na četiri godine."
+        ],
+        [
+            "la medalla",
+            "medalja",
+            "La medalla de oro cuelga del cuello.",
+            "Zlatna medalja visi oko vrata."
+        ],
+        [
+            "el podio",
+            "postolje",
+            "La patinadora está en el podio.",
+            "Klizač stoji na postolju."
+        ],
+        [
+            "el espectador",
+            "gledalac",
+            "Los espectadores aplauden.",
+            "Gledaoci aplaudiraju."
+        ],
+        [
+            "las flores",
+            "cveće",
+            "Al patinador le tiran flores.",
+            "Klizačici bacaju cveće."
+        ],
+        [
+            "el peluche",
+            "igračka",
+            "Los espectadores lanzan peluches.",
+            "Gledaoci bacaju plišane igračke."
+        ],
+        [
+            "deslizarse",
+            "kliziti",
+            "La patinadora se desliza con suavidad.",
+            "Klizač glatko klizi."
+        ],
+        [
+            "girar",
+            "vrteti se",
+            "Ella gira rápido.",
+            "Ona se brzo vrti."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "Él salta alto.",
+            "On skače visoko."
+        ],
+        [
+            "caer",
+            "padati",
+            "Un principiante cae a menudo.",
+            "Početnik često pada."
+        ],
+        [
+            "levantarse",
+            "ustajati",
+            "Tras la caída se levanta.",
+            "Posle pada on ustaje."
+        ],
+        [
+            "entrenar",
+            "trenirati",
+            "Entrenamos cada mañana.",
+            "Treniramo svako jutro."
+        ],
+        [
+            "actuar",
+            "nastupati",
+            "Ella actúa mañana.",
+            "Ona nastupa sutra."
+        ],
+        [
+            "preocuparse",
+            "brinuti se",
+            "Antes de la actuación se pone nervioso.",
+            "Pred nastup se brine."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "Gana en el campeonato.",
+            "Ona pobeđuje na prvenstvu."
+        ],
+        [
+            "grácil",
+            "graciozan",
+            "Ella es muy grácil.",
+            "Ona je veoma graciozna."
+        ],
+        [
+            "flexible",
+            "gibak",
+            "La patinadora es flexible.",
+            "Klizačica je gipka."
+        ],
+        [
+            "valiente",
+            "hrabar",
+            "El salto valiente salió bien.",
+            "Hrabar skok je uspeo."
+        ],
+        [
+            "resbaladizo",
+            "klizav",
+            "El hielo es resbaladizo.",
+            "Led je klizav."
+        ],
+        [
+            "el alquiler",
+            "iznajmljivanje",
+            "Se pueden alquilar patines.",
+            "Klizaljke se mogu iznajmiti."
+        ],
+        [
+            "el vestuario",
+            "svlačionica",
+            "Las cosas se dejan en el vestuario.",
+            "U svlačionici se ostavljaju stvari."
+        ]
+    ],
+    "story": {
+        "title_es": "Una actuación sobre el hielo",
+        "title_sr": "Nastup na ledu",
+        "text": "Mi{moja|mi} hermana{sestra|hermana} hace{trenira|hacer} patinaje{umetničko klizanje|patinaje} artístico{—|artístico}. Entrena{trenira|entrenar} cada{svako|cada} mañana{jutro|mañana} en{na|en} la{—|el} pista{klizalištu|pista} de{—|de} hielo{—|hielo}. Se{se|se} pone{obuva|poner} los{—|el} patines{klizaljke|patín} y{i|y} sale{izlazi|salir} al{na|a} hielo{led|hielo}. El{—|el} entrenador{trener|entrenador} está{stoji|estar} junto{pored|junto} a{—|a} la{—|el} barandilla{ograde|barandilla}.\n\nHoy{danas|hoy} tiene{ima|tener} una{jedno|un} competición{takmičenje|competición}. Lleva{nosi|llevar} un{jedan|un} traje{kostim|traje} brillante{sjajan|brillante}. Empieza{počinje|empezar} la{—|el} música{muzika|música}. Ella{ona|ella} se{se|se} desliza{klizi|deslizarse}, gira{vrti se|girar} en{u|en} una{jednoj|un} pirueta{piruet|pirueta} rápida{brzom|rápido} y{i|y} hace{pravi|hacer} un{jedan|un} salto{skok|salto} triple{trostruki|triple}. ¡Es{je|ser} muy{veoma|muy} grácil{graciozna|grácil}!\n\nLos{—|el} espectadores{gledaoci|espectador} aplauden{aplaudiraju|aplaudir} y{i|y} le{joj|le} tiran{bacaju|tirar} flores{cveće|flor}. El{—|el} juez{sudija|juez} da{daje|dar} una{jednu|un} nota{ocenu|nota} muy{veoma|muy} alta{visoku|alto}. ¡Mi{moja|mi} hermana{sestra|hermana} gana{pobeđuje|ganar} la{—|el} medalla{medalju|medalla} de{—|de} oro{zlata|oro} en{na|en} el{—|el} podio{postolju|podio}!"
+    }
+}
