@@ -1,0 +1,210 @@
+{
+    "name": "The forest",
+    "description": "Trees, forest animals, paths, silence and a walk through a thick forest",
+    "words": [
+        [
+            "forest",
+            "We are going to the forest."
+        ],
+        [
+            "pine",
+            "The pine grows on sand."
+        ],
+        [
+            "spruce",
+            "The spruce is always green."
+        ],
+        [
+            "birch",
+            "The birch is a symbol of Russia."
+        ],
+        [
+            "oak",
+            "An oak lives for hundreds of years."
+        ],
+        [
+            "aspen",
+            "The leaves of the aspen tremble."
+        ],
+        [
+            "leaf",
+            "In autumn the leaf is yellow."
+        ],
+        [
+            "branch",
+            "A branch fell onto the path."
+        ],
+        [
+            "trunk",
+            "The trunk is very thick."
+        ],
+        [
+            "root",
+            "The root came out of the ground."
+        ],
+        [
+            "moss",
+            "Moss lies on the stone."
+        ],
+        [
+            "fern",
+            "Ferns grow in the shade."
+        ],
+        [
+            "clearing",
+            "There are many flowers in the clearing."
+        ],
+        [
+            "trail",
+            "The trail leads into the thicket."
+        ],
+        [
+            "stream",
+            "A stream flows between the stones."
+        ],
+        [
+            "ravine",
+            "There is water at the bottom of the ravine."
+        ],
+        [
+            "stump",
+            "A baby squirrel sits on the stump."
+        ],
+        [
+            "cone",
+            "A cone fell from the spruce."
+        ],
+        [
+            "acorn",
+            "The boar eats acorns."
+        ],
+        [
+            "needles",
+            "The ground is covered with needles."
+        ],
+        [
+            "hollow",
+            "An owl lives in the hollow."
+        ],
+        [
+            "nest",
+            "There is a bird's nest on the branch."
+        ],
+        [
+            "wolf",
+            "The wolf lives in the deep forest."
+        ],
+        [
+            "bear",
+            "The bear sleeps in winter."
+        ],
+        [
+            "fox",
+            "The fox runs fast."
+        ],
+        [
+            "hare",
+            "The hare hides in the grass."
+        ],
+        [
+            "elk",
+            "The elk comes out to the river."
+        ],
+        [
+            "hedgehog",
+            "The hedgehog curled up into a ball."
+        ],
+        [
+            "wild boar",
+            "The wild boar looks for acorns."
+        ],
+        [
+            "owl",
+            "The owl flies at night."
+        ],
+        [
+            "woodpecker",
+            "The woodpecker taps on the tree."
+        ],
+        [
+            "cuckoo",
+            "The cuckoo calls in the forest."
+        ],
+        [
+            "echo",
+            "You can hear an echo in the forest."
+        ],
+        [
+            "fog",
+            "In the morning the forest is in fog."
+        ],
+        [
+            "shadow",
+            "There is always shade in the forest."
+        ],
+        [
+            "forester",
+            "The forester protects the forest."
+        ],
+        [
+            "compass",
+            "The compass shows north."
+        ],
+        [
+            "to get lost",
+            "We are afraid of getting lost."
+        ],
+        [
+            "to shout",
+            "You can shout in the forest."
+        ],
+        [
+            "to rustle",
+            "The leaves rustle in the wind."
+        ],
+        [
+            "to rustle",
+            "The trees rustle in the wind."
+        ],
+        [
+            "to protect",
+            "We must protect nature."
+        ],
+        [
+            "to cut down",
+            "You must not cut down the forest."
+        ],
+        [
+            "thick",
+            "The forest here is thick."
+        ],
+        [
+            "dark",
+            "It is very dark in the thicket."
+        ],
+        [
+            "wild",
+            "Wild animals live in the forest."
+        ],
+        [
+            "damp",
+            "The ground is damp after rain."
+        ],
+        [
+            "coniferous",
+            "A coniferous forest smells of resin."
+        ],
+        [
+            "deciduous",
+            "A deciduous forest is yellow in autumn."
+        ],
+        [
+            "nature reserve",
+            "Rare animals live in the nature reserve."
+        ]
+    ],
+    "story": {
+        "title": "A walk in the forest",
+        "text": "Hoy{today} vamos{we go} al{to the} bosque{forest}. Seguimos{we follow} un{a} sendero{trail} entre{among} pinos{pines}, abetos{spruces} y{and} abedules{birches}. En{in} el{the} suelo{ground} hay{there are} agujas{needles}, piñas{cones} y{and} musgo{moss}.\n\nEl{the} bosque{forest} es{is} espeso{thick} y{and} oscuro{dark}. Oímos{we hear} al{a} cuco{cuckoo} y{and} un{a} pájaro{woodpecker} carpintero{—} que{who} golpea{taps} un{a} tronco{trunk}. Una{a} ardilla{squirrel} salta{jumps} y{and} una{a} liebre{hare} se{—} esconde{hides}. En{in} el{the} claro{clearing} vemos{we see} flores{flowers}.\n\nLlevamos{we carry} una{a} brújula{compass} para{so as not to} no{not} perdernos{get lost}. Papá{Dad} dice{says}: «Hay{one must} que{—} proteger{protect} la{the} naturaleza{nature}». ¡Qué{what} paz{peace} en{in} el{the} bosque{forest}!"
+    }
+}

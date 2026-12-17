@@ -1,0 +1,313 @@
+{
+    "slug": "les",
+    "name_es": "El bosque",
+    "name_sr": "Šuma",
+    "description": "Drveće, šumske životinje, staze, tišina i šetnja kroz gustu šumu",
+    "words": [
+        [
+            "el bosque",
+            "šuma",
+            "Vamos al bosque.",
+            "Idemo u šumu."
+        ],
+        [
+            "el pino",
+            "bor",
+            "El pino crece en la arena.",
+            "Bor raste na pesku."
+        ],
+        [
+            "el abeto",
+            "smrča",
+            "El abeto siempre es verde.",
+            "Smrča je uvek zelena."
+        ],
+        [
+            "el abedul",
+            "breza",
+            "El abedul es un símbolo de Rusia.",
+            "Breza je simbol Rusije."
+        ],
+        [
+            "el roble",
+            "hrast",
+            "Un roble vive cientos de años.",
+            "Hrast živi stotinama godina."
+        ],
+        [
+            "el álamo temblón",
+            "jasika",
+            "Las hojas del álamo temblón tiemblan.",
+            "Lišće jasike podrhtava."
+        ],
+        [
+            "la hoja",
+            "list",
+            "En otoño la hoja es amarilla.",
+            "Na jesen je list žut."
+        ],
+        [
+            "la rama",
+            "grana",
+            "Una rama cayó al sendero.",
+            "Grana je pala na stazu."
+        ],
+        [
+            "el tronco",
+            "stablo",
+            "El tronco es muy grueso.",
+            "Stablo je veoma debelo."
+        ],
+        [
+            "la raíz",
+            "koren",
+            "La raíz salió de la tierra.",
+            "Koren je izašao iz zemlje."
+        ],
+        [
+            "el musgo",
+            "mahovina",
+            "El musgo cubre la piedra.",
+            "Na kamenu leži mahovina."
+        ],
+        [
+            "el helecho",
+            "paprat",
+            "Los helechos crecen a la sombra.",
+            "U senci raste paprat."
+        ],
+        [
+            "el claro",
+            "proplanak",
+            "En el claro hay muchas flores.",
+            "Na proplanku ima mnogo cveća."
+        ],
+        [
+            "el sendero",
+            "staza",
+            "El sendero lleva a la espesura.",
+            "Staza vodi u gustiš."
+        ],
+        [
+            "el arroyo",
+            "potok",
+            "Un arroyo corre entre las piedras.",
+            "Potok teče između kamenja."
+        ],
+        [
+            "el barranco",
+            "jaruga",
+            "En el fondo del barranco hay agua.",
+            "Na dnu jaruge je voda."
+        ],
+        [
+            "el tocón",
+            "panj",
+            "Una ardillita está sentada en el tocón.",
+            "Na panju sedi mala veverica."
+        ],
+        [
+            "la piña",
+            "šišarka",
+            "Una piña cayó del abeto.",
+            "Šišarka je pala sa smrče."
+        ],
+        [
+            "la bellota",
+            "žir",
+            "El jabalí come bellotas.",
+            "Divlja svinja jede žirove."
+        ],
+        [
+            "las agujas",
+            "iglice",
+            "El suelo está cubierto de agujas.",
+            "Zemlja je prekrivena iglicama."
+        ],
+        [
+            "el hueco",
+            "duplja",
+            "En el hueco vive un búho.",
+            "U duplji živi sova."
+        ],
+        [
+            "el nido",
+            "gnezdo",
+            "En la rama hay un nido de pájaro.",
+            "Na grani je ptičje gnezdo."
+        ],
+        [
+            "el lobo",
+            "vuk",
+            "El lobo vive en el bosque profundo.",
+            "Vuk živi u dubokoj šumi."
+        ],
+        [
+            "el oso",
+            "medved",
+            "El oso duerme en invierno.",
+            "Medved spava zimi."
+        ],
+        [
+            "el zorro",
+            "lisica",
+            "El zorro corre rápido.",
+            "Lisica brzo trči."
+        ],
+        [
+            "la liebre",
+            "zec",
+            "La liebre se esconde en la hierba.",
+            "Zec se krije u travi."
+        ],
+        [
+            "el alce",
+            "los",
+            "El alce sale al río.",
+            "Los izlazi do reke."
+        ],
+        [
+            "el erizo",
+            "jež",
+            "El erizo se hizo una bola.",
+            "Jež se sklupčao."
+        ],
+        [
+            "el jabalí",
+            "divlja svinja",
+            "El jabalí busca bellotas.",
+            "Divlja svinja traži žirove."
+        ],
+        [
+            "el búho",
+            "sova",
+            "El búho vuela de noche.",
+            "Sova leti noću."
+        ],
+        [
+            "el pájaro carpintero",
+            "detlić",
+            "El pájaro carpintero golpea el árbol.",
+            "Detlić kuca po drvetu."
+        ],
+        [
+            "el cuco",
+            "kukavica",
+            "El cuco canta en el bosque.",
+            "Kukavica kuka u šumi."
+        ],
+        [
+            "el eco",
+            "jeka",
+            "En el bosque se oye el eco.",
+            "U šumi se čuje jeka."
+        ],
+        [
+            "la niebla",
+            "magla",
+            "Por la mañana el bosque está en niebla.",
+            "Ujutru je šuma u magli."
+        ],
+        [
+            "la sombra",
+            "senka",
+            "En el bosque siempre hay sombra.",
+            "U šumi je uvek senka."
+        ],
+        [
+            "el guardabosques",
+            "šumar",
+            "El guardabosques protege el bosque.",
+            "Šumar čuva šumu."
+        ],
+        [
+            "la brújula",
+            "kompas",
+            "La brújula señala el norte.",
+            "Kompas pokazuje sever."
+        ],
+        [
+            "perderse",
+            "izgubiti se",
+            "Tenemos miedo de perdernos.",
+            "Bojimo se da se ne izgubimo."
+        ],
+        [
+            "gritar",
+            "vikati",
+            "En el bosque se puede gritar.",
+            "U šumi se može vikati."
+        ],
+        [
+            "susurrar",
+            "šuštati",
+            "Las hojas susurran con el viento.",
+            "Lišće šušti na vetru."
+        ],
+        [
+            "murmurar",
+            "šumeti",
+            "Los árboles murmuran con el viento.",
+            "Drveće šumi od vetra."
+        ],
+        [
+            "proteger",
+            "čuvati",
+            "Hay que proteger la naturaleza.",
+            "Moramo čuvati prirodu."
+        ],
+        [
+            "talar",
+            "seći",
+            "No se debe talar el bosque.",
+            "Ne sme se seći šuma."
+        ],
+        [
+            "espeso",
+            "gust",
+            "Aquí el bosque es espeso.",
+            "Ovde je gusta šuma."
+        ],
+        [
+            "oscuro",
+            "taman",
+            "En la espesura está muy oscuro.",
+            "U gustišu je veoma tamno."
+        ],
+        [
+            "salvaje",
+            "divlji",
+            "En el bosque viven animales salvajes.",
+            "U šumi žive divlje zveri."
+        ],
+        [
+            "húmedo",
+            "vlažan",
+            "Tras la lluvia el suelo está húmedo.",
+            "Zemlja posle kiše je vlažna."
+        ],
+        [
+            "conífero",
+            "četinarski",
+            "El bosque conífero huele a resina.",
+            "Četinarska šuma miriše na smolu."
+        ],
+        [
+            "caducifolio",
+            "listopadni",
+            "El bosque caducifolio está amarillo en otoño.",
+            "Listopadna šuma je na jesen žuta."
+        ],
+        [
+            "la reserva natural",
+            "rezervat",
+            "En la reserva natural viven animales raros.",
+            "U rezervatu žive retke životinje."
+        ]
+    ],
+    "story": {
+        "title_es": "Un paseo por el bosque",
+        "title_sr": "Šetnja kroz šumu",
+        "text": "Hoy{danas|hoy} vamos{idemo|ir} al{u|a} bosque{šumu|bosque}. Seguimos{idemo|seguir} un{jednom|un} sendero{stazom|sendero} entre{među|entre} pinos{borovima|pino}, abetos{smrčama|abeto} y{i|y} abedules{brezama|abedul}. En{u|en} el{—|el} suelo{tlu|suelo} hay{ima|haber} agujas{iglica|aguja}, piñas{šišarki|piña} y{i|y} musgo{mahovine|musgo}.\n\nEl{—|el} bosque{šuma|bosque} es{je|ser} espeso{gusta|espeso} y{i|y} oscuro{taman|oscuro}. Oímos{čujemo|oír} al{—|a} cuco{kukavicu|cuco} y{i|y} un{jednog|un} pájaro{detlića|pájaro} carpintero{—|carpintero} que{koji|que} golpea{kuca|golpear} un{jedno|un} tronco{stablo|tronco}. Una{jedna|un} ardilla{veverica|ardilla} salta{skače|saltar} y{i|y} una{jedna|un} liebre{zec|liebre} se{se|se} esconde{krije|esconderse}. En{u|en} el{—|el} claro{proplanku|claro} vemos{vidimo|ver} flores{cveće|flor}.\n\nLlevamos{nosimo|llevar} una{jednu|un} brújula{kompas|brújula} para{da|para} no{ne|no} perdernos{se izgubimo|perderse}. Papá{tata|papá} dice{kaže|decir}: «Hay{treba|haber} que{—|que} proteger{štititi|proteger} la{—|el} naturaleza{prirodu|naturaleza}». ¡Qué{kakva|qué} paz{tišina|paz} en{u|en} el{—|el} bosque{šumi|bosque}!"
+    }
+}

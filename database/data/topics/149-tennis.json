@@ -1,0 +1,313 @@
+{
+    "slug": "tennis",
+    "name_es": "El tenis y los deportes de raqueta",
+    "name_sr": "Tenis i sportovi sa reketom",
+    "description": "Tenis, stoni tenis, badminton, teren, reket i meč",
+    "words": [
+        [
+            "el tenis",
+            "tenis",
+            "Juego al tenis.",
+            "Igram tenis."
+        ],
+        [
+            "la raqueta",
+            "reket",
+            "La raqueta está en la bolsa.",
+            "Reket leži u torbi."
+        ],
+        [
+            "la pelota",
+            "loptica",
+            "La pelota voló detrás de la red.",
+            "Loptica je odletela iza mreže."
+        ],
+        [
+            "la red",
+            "mreža",
+            "La pelota dio en la red.",
+            "Loptica je pogodila mrežu."
+        ],
+        [
+            "la pista",
+            "teren",
+            "La pista es de tierra batida.",
+            "Teren je prekriven šljakom."
+        ],
+        [
+            "la línea",
+            "linija",
+            "La pelota cayó en la línea.",
+            "Loptica je pala na liniju."
+        ],
+        [
+            "el saque",
+            "servis",
+            "Ella tiene un saque fuerte.",
+            "Ona ima jak servis."
+        ],
+        [
+            "el golpe",
+            "udarac",
+            "Fue un golpe excelente.",
+            "To je bio odličan udarac."
+        ],
+        [
+            "el marcador",
+            "rezultat",
+            "El marcador es ahora dos a uno.",
+            "Rezultat je sada dva prema jedan."
+        ],
+        [
+            "el set",
+            "set",
+            "El primer set ha terminado.",
+            "Prvi set je završen."
+        ],
+        [
+            "el juego",
+            "gem",
+            "Ganó el juego.",
+            "On je dobio gem."
+        ],
+        [
+            "el partido",
+            "meč",
+            "El partido duró tres horas.",
+            "Meč je trajao tri sata."
+        ],
+        [
+            "el torneo",
+            "turnir",
+            "El torneo empieza en junio.",
+            "U junu počinje turnir."
+        ],
+        [
+            "el campeón",
+            "šampion",
+            "Se convirtió en campeón.",
+            "On je postao šampion."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador da consejos.",
+            "Trener daje savete."
+        ],
+        [
+            "el rival",
+            "protivnik",
+            "El rival es muy fuerte.",
+            "Protivnik je veoma jak."
+        ],
+        [
+            "el juez de silla",
+            "sudija",
+            "El juez de silla está en una silla alta.",
+            "Sudija sedi na stolici."
+        ],
+        [
+            "el espectador",
+            "gledalac",
+            "Los espectadores aplauden.",
+            "Gledaoci aplaudiraju."
+        ],
+        [
+            "la grada",
+            "tribina",
+            "La grada está llena de gente.",
+            "Tribine su pune ljudi."
+        ],
+        [
+            "las zapatillas",
+            "patike",
+            "Hacen falta zapatillas cómodas.",
+            "Potrebne su udobne patike."
+        ],
+        [
+            "la cinta",
+            "traka za glavu",
+            "En la cabeza lleva una cinta.",
+            "Na glavi je traka za glavu."
+        ],
+        [
+            "la gorra",
+            "kačket",
+            "Lleva una gorra blanca.",
+            "On nosi beli kačket."
+        ],
+        [
+            "la botella",
+            "flaša",
+            "En el banco hay una botella de agua.",
+            "Na klupi je flaša vode."
+        ],
+        [
+            "el descanso",
+            "pauza",
+            "Entre los sets hay un descanso.",
+            "Između setova je pauza."
+        ],
+        [
+            "el tenis de mesa",
+            "stoni tenis",
+            "El tenis de mesa es un juego rápido.",
+            "Stoni tenis je brza igra."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "La mesa de ping-pong es verde.",
+            "Sto za ping-pong je zelen."
+        ],
+        [
+            "la pelota de ping-pong",
+            "lopta za stoni tenis",
+            "La pelota de ping-pong es muy ligera.",
+            "Lopta je veoma laka."
+        ],
+        [
+            "el bádminton",
+            "badminton",
+            "Jugamos al bádminton en la playa.",
+            "Igramo badminton na plaži."
+        ],
+        [
+            "el volante",
+            "loptica za badminton",
+            "El volante vuela despacio.",
+            "Loptica leti sporo."
+        ],
+        [
+            "el squash",
+            "skvoš",
+            "El squash se juega en un pabellón cubierto.",
+            "Skvoš se igra u zatvorenoj sali."
+        ],
+        [
+            "el jugador",
+            "igrač",
+            "El jugador salió a la pista.",
+            "Igrač je izašao na teren."
+        ],
+        [
+            "los dobles",
+            "dubl",
+            "Juegan los dobles.",
+            "Oni igraju dubl."
+        ],
+        [
+            "el punto",
+            "poen",
+            "Ganó un punto importante.",
+            "On je dobio važan poen."
+        ],
+        [
+            "la victoria",
+            "pobeda",
+            "Es su quinta victoria.",
+            "Ovo je njegova peta pobeda."
+        ],
+        [
+            "jugar",
+            "igrati",
+            "Jugamos todas las mañanas.",
+            "Igramo svako jutro."
+        ],
+        [
+            "sacar",
+            "servirati",
+            "Ahora saca él.",
+            "Sada on servira."
+        ],
+        [
+            "golpear",
+            "udarati",
+            "Hay que golpear la pelota fuerte.",
+            "Treba jako udarati po lopti."
+        ],
+        [
+            "atrapar",
+            "hvatati",
+            "Atrapa la pelota.",
+            "On hvata loptu."
+        ],
+        [
+            "correr",
+            "trčati",
+            "El jugador corre a la red.",
+            "Igrač trči ka mreži."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "Ella salta para coger la pelota.",
+            "Ona skače za loptom."
+        ],
+        [
+            "ganar",
+            "dobijati",
+            "Gana el partido.",
+            "On dobija meč."
+        ],
+        [
+            "perder",
+            "gubiti",
+            "El rival está perdiendo.",
+            "Protivnik gubi."
+        ],
+        [
+            "entrenar",
+            "trenirati",
+            "Entreno tres veces por semana.",
+            "Treniram tri puta nedeljno."
+        ],
+        [
+            "calentar",
+            "zagrevati se",
+            "Hay que calentar antes del juego.",
+            "Pre igre treba da se zagrejemo."
+        ],
+        [
+            "aplaudir",
+            "aplaudirati",
+            "Los espectadores aplauden al jugador.",
+            "Gledaoci aplaudiraju igraču."
+        ],
+        [
+            "rápido",
+            "brz",
+            "La pelota es muy rápida.",
+            "Loptica je veoma brza."
+        ],
+        [
+            "fuerte",
+            "jak",
+            "Tiene un brazo fuerte.",
+            "On ima jaku ruku."
+        ],
+        [
+            "preciso",
+            "precizan",
+            "El golpe fue preciso.",
+            "Udarac je bio precizan."
+        ],
+        [
+            "ágil",
+            "vešt",
+            "El jugador es muy ágil.",
+            "Igrač je veoma vešt."
+        ],
+        [
+            "cansado",
+            "umoran",
+            "Después del partido está cansado.",
+            "Posle meča je umoran."
+        ]
+    ],
+    "story": {
+        "title_es": "Un partido en la pista",
+        "title_sr": "Meč na terenu",
+        "text": "Hoy{danas|hoy} jugamos{igramo|jugar} al{—|a} tenis{tenis|tenis}. Salimos{izlazimo|salir} a{na|a} la{—|el} pista{teren|pista}. Mi{moj|mi} rival{protivnik|rival} es{je|ser} fuerte{jak|fuerte}, pero{ali|pero} yo{ja|yo} tengo{imam|tener} una{jedan|un} buena{dobru|bueno} raqueta{reket|raqueta} y{i|y} entreno{treniram|entrenar} tres{tri|tres} veces{puta|vez} por{nedeljno|por} semana{—|semana}.\n\nÉl{on|él} saca{servira|sacar} primero{prvi|primero}. La{—|el} pelota{loptica|pelota} vuela{leti|volar} sobre{preko|sobre} la{—|el} red{mreže|red}. Corro{trčim|correr} y{i|y} golpeo{udaram|golpear} la{—|el} pelota{lopticu|pelota} con{sa|con} fuerza{snagom|fuerza}. Ganamos{osvajamos|ganar} un{jedan|un} punto{poen|punto} y{i|y} luego{zatim|luego} otro{drugi|otro}. El{—|el} marcador{rezultat|marcador} es{je|ser} dos{dva|dos} a{prema|a} uno{jedan|uno}.\n\nEntre{između|entre} los{—|el} sets{setova|set} hay{ima|haber} un{jedan|un} descanso{pauza|descanso}. Bebo{pijem|beber} agua{vodu|agua} de{iz|de} la{—|el} botella{flaše|botella}. Los{—|el} espectadores{gledaoci|espectador} aplauden{aplaudiraju|aplaudir}. Al{na|a} final{kraju|final} estoy{sam|estar} cansado{umoran|cansado}, pero{ali|pero} feliz{srećan|feliz}. ¡Gané{pobedio sam|ganar} el{—|el} partido{meč|partido}!"
+    }
+}

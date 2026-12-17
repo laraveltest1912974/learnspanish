@@ -1,0 +1,210 @@
+{
+    "name": "Taxes and salary",
+    "description": "Salary, taxes, contributions, pension and the family budget",
+    "words": [
+        [
+            "salary",
+            "The salary arrives on the fifth."
+        ],
+        [
+            "tax",
+            "Tax is paid every year."
+        ],
+        [
+            "income",
+            "The family's income has grown."
+        ],
+        [
+            "expense",
+            "Food expenses are large."
+        ],
+        [
+            "budget",
+            "We have a family budget."
+        ],
+        [
+            "employer",
+            "The employer pays the salary."
+        ],
+        [
+            "employee",
+            "Every employee receives money."
+        ],
+        [
+            "contract",
+            "The salary is stated in the contract."
+        ],
+        [
+            "bonus",
+            "A bonus is given in December."
+        ],
+        [
+            "advance",
+            "An advance is paid in the middle of the month."
+        ],
+        [
+            "vacation",
+            "Vacation is paid."
+        ],
+        [
+            "sick leave",
+            "He took sick leave."
+        ],
+        [
+            "pension",
+            "Grandma receives a pension."
+        ],
+        [
+            "pensioner",
+            "Grandpa is a pensioner."
+        ],
+        [
+            "insurance",
+            "Insurance protects against risks."
+        ],
+        [
+            "contribution",
+            "Contributions are paid from the salary."
+        ],
+        [
+            "deduction",
+            "A tax deduction can be obtained."
+        ],
+        [
+            "tax return",
+            "The tax return is filed before April."
+        ],
+        [
+            "accountant",
+            "The accountant calculates the taxes."
+        ],
+        [
+            "receipt",
+            "Keep the receipt from the store."
+        ],
+        [
+            "amount",
+            "What is this amount?"
+        ],
+        [
+            "ruble",
+            "The ticket costs a hundred rubles."
+        ],
+        [
+            "kopeck",
+            "One kopeck is very little."
+        ],
+        [
+            "cash",
+            "I pay in cash."
+        ],
+        [
+            "card",
+            "The salary arrives on the card."
+        ],
+        [
+            "account",
+            "I have an account at the bank."
+        ],
+        [
+            "savings",
+            "The savings are in the bank."
+        ],
+        [
+            "debt",
+            "He has a big debt."
+        ],
+        [
+            "loan",
+            "They took a loan for an apartment."
+        ],
+        [
+            "interest",
+            "The bank charges interest."
+        ],
+        [
+            "price",
+            "Prices rise every year."
+        ],
+        [
+            "inflation",
+            "Inflation eats up the salary."
+        ],
+        [
+            "saving",
+            "Saving helps the family."
+        ],
+        [
+            "payment",
+            "The payment must be made by Friday."
+        ],
+        [
+            "payment slip",
+            "The payment slip came by mail."
+        ],
+        [
+            "to pay",
+            "We pay taxes on time."
+        ],
+        [
+            "to receive",
+            "He receives a good salary."
+        ],
+        [
+            "to earn",
+            "She earns by herself."
+        ],
+        [
+            "to spend",
+            "Don't spend all the money at once."
+        ],
+        [
+            "to save",
+            "We save on vacation."
+        ],
+        [
+            "to put aside",
+            "Every month I put money aside."
+        ],
+        [
+            "to plan",
+            "You need to plan the budget."
+        ],
+        [
+            "to calculate",
+            "The accountant calculates taxes."
+        ],
+        [
+            "to return",
+            "The tax is partly returned."
+        ],
+        [
+            "to raise",
+            "The company is raising salaries."
+        ],
+        [
+            "to reduce",
+            "The state reduces taxes."
+        ],
+        [
+            "high",
+            "He has a high salary."
+        ],
+        [
+            "low",
+            "The tax is low here."
+        ],
+        [
+            "monthly",
+            "This is a monthly payment."
+        ],
+        [
+            "annual",
+            "The annual income has grown."
+        ]
+    ],
+    "story": {
+        "title": "Salary and taxes",
+        "text": "Mi{my} padre{father} recibe{receives} el{the} sueldo{salary} el{the} día{day} cinco{fifth}. El{the} empleador{employer} lo{it} paga{pays} a{onto the} la{the} tarjeta{card}. Del{from the} sueldo{salary} se{—} pagan{are paid} los{the} impuestos{taxes} y{and} las{the} cotizaciones{contributions}.\n\nMamá{Mum} planifica{plans} el{the} presupuesto{budget} de{of} la{the} familia{family}. Calcula{she calculates} los{the} ingresos{income} y{and} los{the} gastos{expenses}. No{doesn't} gasta{spend} todo{all} el{the} dinero{money}: aparta{puts aside} una{a} parte{part} cada{every} mes{month} para{for} los{the} ahorros{savings}.\n\nEl{the} abuelo{grandfather} es{is} pensionista{pensioner} y{and} cobra{receives} una{a} pensión{pension}. Los{the} precios{prices} suben{rise} por{because of} la{the} inflación{inflation}. ¡Hay{one must} que{—} ahorrar{save}!"
+    }
+}

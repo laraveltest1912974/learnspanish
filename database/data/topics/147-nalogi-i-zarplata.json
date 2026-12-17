@@ -1,0 +1,313 @@
+{
+    "slug": "nalogi-i-zarplata",
+    "name_es": "Impuestos y sueldo",
+    "name_sr": "Porezi i plata",
+    "description": "Plata, porezi, doprinosi, penzija i porodični budžet",
+    "words": [
+        [
+            "el sueldo",
+            "plata",
+            "El sueldo llega el día cinco.",
+            "Plata stiže petog u mesecu."
+        ],
+        [
+            "el impuesto",
+            "porez",
+            "El impuesto se paga cada año.",
+            "Porez se plaća svake godine."
+        ],
+        [
+            "los ingresos",
+            "prihod",
+            "Los ingresos de la familia han aumentado.",
+            "Prihod porodice je porastao."
+        ],
+        [
+            "el gasto",
+            "rashod",
+            "Los gastos de comida son grandes.",
+            "Rashodi za hranu su veliki."
+        ],
+        [
+            "el presupuesto",
+            "budžet",
+            "Tenemos un presupuesto familiar.",
+            "Imamo porodični budžet."
+        ],
+        [
+            "el empleador",
+            "poslodavac",
+            "El empleador paga el sueldo.",
+            "Poslodavac isplaćuje platu."
+        ],
+        [
+            "el empleado",
+            "zaposleni",
+            "Cada empleado recibe dinero.",
+            "Svaki zaposleni dobija novac."
+        ],
+        [
+            "el contrato",
+            "ugovor",
+            "El sueldo figura en el contrato.",
+            "U ugovoru je navedena plata."
+        ],
+        [
+            "la prima",
+            "bonus",
+            "En diciembre se da una prima.",
+            "U decembru se daje bonus."
+        ],
+        [
+            "el anticipo",
+            "avans",
+            "El anticipo se paga a mediados de mes.",
+            "Avans se isplaćuje sredinom meseca."
+        ],
+        [
+            "las vacaciones",
+            "odmor",
+            "Las vacaciones son pagadas.",
+            "Odmor se plaća."
+        ],
+        [
+            "la baja por enfermedad",
+            "bolovanje",
+            "Se cogió una baja por enfermedad.",
+            "On je uzeo bolovanje."
+        ],
+        [
+            "la pensión",
+            "penzija",
+            "La abuela cobra una pensión.",
+            "Baka prima penziju."
+        ],
+        [
+            "el pensionista",
+            "penzioner",
+            "El abuelo es pensionista.",
+            "Deda je penzioner."
+        ],
+        [
+            "el seguro",
+            "osiguranje",
+            "El seguro protege de los riesgos.",
+            "Osiguranje štiti od rizika."
+        ],
+        [
+            "la cotización",
+            "doprinos",
+            "Las cotizaciones se pagan del sueldo.",
+            "Doprinosi se plaćaju od plate."
+        ],
+        [
+            "la deducción",
+            "odbitak",
+            "Se puede obtener una deducción fiscal.",
+            "Poreski odbitak se može dobiti."
+        ],
+        [
+            "la declaración de la renta",
+            "poreska prijava",
+            "La declaración de la renta se presenta antes de abril.",
+            "Poreska prijava se podnosi do aprila."
+        ],
+        [
+            "el contable",
+            "računovođa",
+            "El contable calcula los impuestos.",
+            "Računovođa obračunava poreze."
+        ],
+        [
+            "el recibo",
+            "račun",
+            "Guarda el recibo de la tienda.",
+            "Sačuvaj račun iz prodavnice."
+        ],
+        [
+            "el importe",
+            "iznos",
+            "¿Cuál es este importe?",
+            "Koliki je to iznos?"
+        ],
+        [
+            "el rublo",
+            "rublja",
+            "La entrada cuesta cien rublos.",
+            "Karta košta sto rubalja."
+        ],
+        [
+            "el kopek",
+            "kopejka",
+            "Un kopek es muy poco.",
+            "Jedna kopejka je veoma malo."
+        ],
+        [
+            "el efectivo",
+            "gotovina",
+            "Pago en efectivo.",
+            "Plaćam gotovinom."
+        ],
+        [
+            "la tarjeta",
+            "kartica",
+            "El sueldo llega a la tarjeta.",
+            "Plata stiže na karticu."
+        ],
+        [
+            "la cuenta",
+            "račun",
+            "Tengo una cuenta en el banco.",
+            "Imam račun u banci."
+        ],
+        [
+            "los ahorros",
+            "ušteđevina",
+            "Los ahorros están en el banco.",
+            "Ušteđevina je u banci."
+        ],
+        [
+            "la deuda",
+            "dug",
+            "Tiene una deuda grande.",
+            "On ima veliki dug."
+        ],
+        [
+            "el préstamo",
+            "kredit",
+            "Pidieron un préstamo para un piso.",
+            "Oni su uzeli kredit za stan."
+        ],
+        [
+            "el interés",
+            "kamata",
+            "El banco cobra interés.",
+            "Banka naplaćuje kamatu."
+        ],
+        [
+            "el precio",
+            "cena",
+            "Los precios suben cada año.",
+            "Cene rastu svake godine."
+        ],
+        [
+            "la inflación",
+            "inflacija",
+            "La inflación se come el sueldo.",
+            "Inflacija jede platu."
+        ],
+        [
+            "el ahorro",
+            "ušteda",
+            "El ahorro ayuda a la familia.",
+            "Ušteda pomaže porodici."
+        ],
+        [
+            "el pago",
+            "uplata",
+            "El pago debe hacerse antes del viernes.",
+            "Uplatu treba izvršiti do petka."
+        ],
+        [
+            "el justificante de pago",
+            "uplatnica",
+            "El justificante de pago llegó por correo.",
+            "Uplatnica je stigla poštom."
+        ],
+        [
+            "pagar",
+            "plaćati",
+            "Pagamos los impuestos a tiempo.",
+            "Plaćamo poreze na vreme."
+        ],
+        [
+            "recibir",
+            "primati",
+            "Recibe un buen sueldo.",
+            "On prima dobru platu."
+        ],
+        [
+            "ganar",
+            "zarađivati",
+            "Ella gana dinero por sí misma.",
+            "Ona sama zarađuje."
+        ],
+        [
+            "gastar",
+            "trošiti",
+            "No gastes todo el dinero de golpe.",
+            "Ne troši sav novac odjednom."
+        ],
+        [
+            "ahorrar",
+            "štedeti",
+            "Ahorramos para las vacaciones.",
+            "Štedimo na odmoru."
+        ],
+        [
+            "apartar",
+            "odlagati novac",
+            "Cada mes aparto dinero.",
+            "Svakog meseca odlažem novac."
+        ],
+        [
+            "planificar",
+            "planirati",
+            "Hay que planificar el presupuesto.",
+            "Treba planirati budžet."
+        ],
+        [
+            "calcular",
+            "računati",
+            "El contable calcula los impuestos.",
+            "Računovođa računa poreze."
+        ],
+        [
+            "devolver",
+            "vraćati",
+            "El impuesto se devuelve en parte.",
+            "Porez se delimično vraća."
+        ],
+        [
+            "subir",
+            "povećavati",
+            "La empresa sube los sueldos.",
+            "Firma povećava platu."
+        ],
+        [
+            "reducir",
+            "smanjivati",
+            "El Estado reduce los impuestos.",
+            "Država smanjuje poreze."
+        ],
+        [
+            "alto",
+            "visok",
+            "Tiene un sueldo alto.",
+            "On ima visoku platu."
+        ],
+        [
+            "bajo",
+            "nizak",
+            "Aquí el impuesto es bajo.",
+            "Porez je ovde nizak."
+        ],
+        [
+            "mensual",
+            "mesečni",
+            "Es un pago mensual.",
+            "Ovo je mesečna uplata."
+        ],
+        [
+            "anual",
+            "godišnji",
+            "Los ingresos anuales han aumentado.",
+            "Godišnji prihod je porastao."
+        ]
+    ],
+    "story": {
+        "title_es": "El sueldo y los impuestos",
+        "title_sr": "Plata i porezi",
+        "text": "Mi{moj|mi} padre{otac|padre} recibe{prima|recibir} el{—|el} sueldo{platu|sueldo} el{—|el} día{dana|día} cinco{petog|cinco}. El{—|el} empleador{poslodavac|empleador} lo{ga|lo} paga{plaća|pagar} a{na|a} la{—|el} tarjeta{karticu|tarjeta}. Del{iz|de} sueldo{plate|sueldo} se{se|se} pagan{plaćaju|pagar} los{—|el} impuestos{porezi|impuesto} y{i|y} las{—|el} cotizaciones{doprinosi|cotización}.\n\nMamá{mama|mamá} planifica{planira|planificar} el{—|el} presupuesto{budžet|presupuesto} de{—|de} la{—|el} familia{porodice|familia}. Calcula{računa|calcular} los{—|el} ingresos{prihode|ingreso} y{i|y} los{—|el} gastos{rashode|gasto}. No{ne|no} gasta{troši|gastar} todo{sav|todo} el{—|el} dinero{novac|dinero}: aparta{odlaže|apartar} una{jedan|un} parte{deo|parte} cada{svakog|cada} mes{meseca|mes} para{za|para} los{—|el} ahorros{ušteđevinu|ahorro}.\n\nEl{—|el} abuelo{deda|abuelo} es{je|ser} pensionista{penzioner|pensionista} y{i|y} cobra{prima|cobrar} una{jednu|un} pensión{penziju|pensión}. Los{—|el} precios{cene|precio} suben{rastu|subir} por{zbog|por} la{—|el} inflación{inflacije|inflación}. ¡Hay{treba|haber} que{—|que} ahorrar{štedeti|ahorrar}!"
+    }
+}

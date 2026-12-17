@@ -1,0 +1,210 @@
+{
+    "name": "Bees and honey",
+    "description": "The apiary, the hive, honey, wax and the work of a beekeeper",
+    "words": [
+        [
+            "bee",
+            "The bee flies to the flower."
+        ],
+        [
+            "bee",
+            "The swarm of bees buzzes."
+        ],
+        [
+            "swarm",
+            "The swarm settled on the tree."
+        ],
+        [
+            "queen bee",
+            "One queen lives in the hive."
+        ],
+        [
+            "drone",
+            "The drone does not collect honey."
+        ],
+        [
+            "apiary",
+            "The apiary stands in a clearing."
+        ],
+        [
+            "beekeeper",
+            "The beekeeper works from the morning."
+        ],
+        [
+            "hive",
+            "There are thousands of bees in the hive."
+        ],
+        [
+            "honeycomb",
+            "The honeycomb is full of honey."
+        ],
+        [
+            "wax",
+            "Candles are made of wax."
+        ],
+        [
+            "honey",
+            "Honey is sweet and healthy."
+        ],
+        [
+            "nectar",
+            "Bees collect nectar."
+        ],
+        [
+            "pollen",
+            "There is yellow pollen on the legs."
+        ],
+        [
+            "propolis",
+            "Propolis treats the throat."
+        ],
+        [
+            "sting",
+            "The bee has a sharp sting."
+        ],
+        [
+            "wing",
+            "The bee's wings move fast."
+        ],
+        [
+            "little leg",
+            "The bee settled on its little legs."
+        ],
+        [
+            "flower",
+            "The bee sits on the flower."
+        ],
+        [
+            "meadow",
+            "There are many flowers in the meadow."
+        ],
+        [
+            "linden",
+            "Linden honey is very tasty."
+        ],
+        [
+            "buckwheat",
+            "Buckwheat honey is dark."
+        ],
+        [
+            "sunflower",
+            "The sunflower is yellow like the sun."
+        ],
+        [
+            "orchard",
+            "Apple trees bloom in the orchard."
+        ],
+        [
+            "summer",
+            "In summer the bees work a lot."
+        ],
+        [
+            "spring",
+            "In spring the bees wake up."
+        ],
+        [
+            "winter",
+            "In winter the bees sleep in the hive."
+        ],
+        [
+            "smoke",
+            "The beekeeper blows smoke."
+        ],
+        [
+            "mask",
+            "He wears a mask on his face."
+        ],
+        [
+            "gloves",
+            "The beekeeper puts on gloves."
+        ],
+        [
+            "suit",
+            "A white suit protects from bees."
+        ],
+        [
+            "frame",
+            "The frame is taken out of the hive."
+        ],
+        [
+            "honey extractor",
+            "Honey flows out of the extractor."
+        ],
+        [
+            "jar",
+            "Honey is poured into jars."
+        ],
+        [
+            "spoon",
+            "A spoon of honey in tea."
+        ],
+        [
+            "tea",
+            "Tea with honey is healthy."
+        ],
+        [
+            "pancake",
+            "Pancakes with honey are very tasty."
+        ],
+        [
+            "medicine",
+            "Honey is a folk medicine."
+        ],
+        [
+            "allergy",
+            "He is allergic to honey."
+        ],
+        [
+            "fair",
+            "Honey is sold at the fair."
+        ],
+        [
+            "to collect",
+            "Bees collect nectar."
+        ],
+        [
+            "to buzz",
+            "Bees buzz over the meadow."
+        ],
+        [
+            "to sting",
+            "A bee can sting."
+        ],
+        [
+            "to pollinate",
+            "Bees pollinate flowers."
+        ],
+        [
+            "to extract",
+            "Honey is extracted in autumn."
+        ],
+        [
+            "to guard",
+            "Bees guard the hive."
+        ],
+        [
+            "to dance",
+            "The bee dances and shows the way."
+        ],
+        [
+            "sweet",
+            "Honey is very sweet."
+        ],
+        [
+            "golden",
+            "Honey has a golden color."
+        ],
+        [
+            "sticky",
+            "The hands became sticky."
+        ],
+        [
+            "hardworking",
+            "Bees are very hardworking."
+        ]
+    ],
+    "story": {
+        "title": "At the apiary",
+        "text": "Mi{my} abuelo{grandfather} es{is} apicultor{beekeeper}. Tiene{he has} un{a} colmenar{apiary} en{in} un{a} claro{clearing} del{of the} bosque{forest}. En{in} cada{each} colmena{hive} viven{live} miles{thousands} de{of} abejas{bees} y{and} una{a} reina{queen}.\n\nLas{the} abejas{bees} vuelan{fly} al{to the} prado{meadow}, recogen{collect} néctar{nectar} y{and} polen{pollen} de{from} las{the} flores{flowers}. En{in} la{the} colmena{hive} hacen{make} miel{honey} y{and} cera{wax}. El{the} abuelo{grandfather} se{—} pone{puts on} una{a} máscara{mask}, guantes{gloves} y{and} un{a} traje{suit} blanco{white}, y{and} sopla{blows} humo{smoke}.\n\nEn{in} otoño{autumn} saca{takes out} los{the} cuadros{frames} y{and} extrae{extracts} la{the} miel{honey} en{in} un{a} extractor{extractor}. Echa{pours} la{the} miel{honey} en{into} tarros{jars}. ¡La{the} miel{honey} es{is} dulce{sweet}, dorada{golden} y{and} muy{very} sana{healthy}!"
+    }
+}

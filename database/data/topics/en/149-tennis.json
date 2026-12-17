@@ -1,0 +1,210 @@
+{
+    "name": "Tennis and racket sports",
+    "description": "Tennis, table tennis, badminton, the court, the racket and the match",
+    "words": [
+        [
+            "tennis",
+            "I play tennis."
+        ],
+        [
+            "racket",
+            "The racket is in the bag."
+        ],
+        [
+            "ball",
+            "The ball flew behind the net."
+        ],
+        [
+            "net",
+            "The ball hit the net."
+        ],
+        [
+            "court",
+            "The court is covered with clay."
+        ],
+        [
+            "line",
+            "The ball landed on the line."
+        ],
+        [
+            "serve",
+            "She has a strong serve."
+        ],
+        [
+            "stroke",
+            "That was an excellent stroke."
+        ],
+        [
+            "score",
+            "The score is now two to one."
+        ],
+        [
+            "set",
+            "The first set is over."
+        ],
+        [
+            "game",
+            "He won the game."
+        ],
+        [
+            "match",
+            "The match lasted three hours."
+        ],
+        [
+            "tournament",
+            "The tournament begins in June."
+        ],
+        [
+            "champion",
+            "He became the champion."
+        ],
+        [
+            "coach",
+            "The coach gives advice."
+        ],
+        [
+            "opponent",
+            "The opponent is very strong."
+        ],
+        [
+            "referee",
+            "The referee sits on a high chair."
+        ],
+        [
+            "spectator",
+            "The spectators applaud."
+        ],
+        [
+            "stand",
+            "The stands are full of people."
+        ],
+        [
+            "sneakers",
+            "You need comfortable sneakers."
+        ],
+        [
+            "headband",
+            "There is a headband on his head."
+        ],
+        [
+            "cap",
+            "He wears a white cap."
+        ],
+        [
+            "bottle",
+            "There is a bottle of water on the bench."
+        ],
+        [
+            "break",
+            "There is a break between sets."
+        ],
+        [
+            "table tennis",
+            "Table tennis is a fast game."
+        ],
+        [
+            "table",
+            "The ping-pong table is green."
+        ],
+        [
+            "small ball",
+            "The ball is very light."
+        ],
+        [
+            "badminton",
+            "We play badminton on the beach."
+        ],
+        [
+            "shuttlecock",
+            "The shuttlecock flies slowly."
+        ],
+        [
+            "squash",
+            "Squash is played in an indoor hall."
+        ],
+        [
+            "player",
+            "The player came onto the court."
+        ],
+        [
+            "doubles",
+            "They play doubles."
+        ],
+        [
+            "point",
+            "He won an important point."
+        ],
+        [
+            "win",
+            "It is his fifth win."
+        ],
+        [
+            "to play",
+            "We play every morning."
+        ],
+        [
+            "to serve",
+            "Now he is serving."
+        ],
+        [
+            "to hit",
+            "You must hit the ball hard."
+        ],
+        [
+            "to catch",
+            "He catches the ball."
+        ],
+        [
+            "to run",
+            "The player runs to the net."
+        ],
+        [
+            "to jump",
+            "She jumps for the ball."
+        ],
+        [
+            "to win",
+            "He wins the match."
+        ],
+        [
+            "to lose",
+            "The opponent is losing."
+        ],
+        [
+            "to train",
+            "I train three times a week."
+        ],
+        [
+            "to warm up",
+            "You must warm up before the game."
+        ],
+        [
+            "to applaud",
+            "The spectators applaud the player."
+        ],
+        [
+            "fast",
+            "The ball is very fast."
+        ],
+        [
+            "strong",
+            "He has a strong arm."
+        ],
+        [
+            "accurate",
+            "The stroke was accurate."
+        ],
+        [
+            "agile",
+            "The player is very agile."
+        ],
+        [
+            "tired",
+            "After the match he is tired."
+        ]
+    ],
+    "story": {
+        "title": "A match on the court",
+        "text": "Hoy{today} jugamos{we play} al{—} tenis{tennis}. Salimos{we come out} a{onto} la{the} pista{court}. Mi{my} rival{opponent} es{is} fuerte{strong}, pero{but} yo{I} tengo{have} una{a} buena{good} raqueta{racket} y{and} entreno{I train} tres{three} veces{times} por{a} semana{—}.\n\nÉl{he} saca{serves} primero{first}. La{the} pelota{ball} vuela{flies} sobre{over} la{the} red{net}. Corro{I run} y{and} golpeo{I hit} la{the} pelota{ball} con{with} fuerza{force}. Ganamos{we win} un{a} punto{point} y{and} luego{then} otro{another}. El{the} marcador{score} es{is} dos{two} a{to} uno{one}.\n\nEntre{between} los{the} sets{sets} hay{there is} un{a} descanso{break}. Bebo{I drink} agua{water} de{from} la{the} botella{bottle}. Los{the} espectadores{spectators} aplauden{applaud}. Al{at the} final{end} estoy{I am} cansado{tired}, pero{but} feliz{happy}. ¡Gané{I won} el{the} partido{match}!"
+    }
+}

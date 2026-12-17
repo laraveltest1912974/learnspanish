@@ -1,0 +1,210 @@
+{
+    "name": "Elections and politics",
+    "description": "Voting, candidates, parties, the government and parliament",
+    "words": [
+        [
+            "elections",
+            "There will be elections on Sunday."
+        ],
+        [
+            "voting",
+            "Voting starts at eight in the morning."
+        ],
+        [
+            "vote",
+            "Every vote matters."
+        ],
+        [
+            "voter",
+            "The voter comes to the polling station."
+        ],
+        [
+            "polling station",
+            "The polling station is in a school."
+        ],
+        [
+            "ballot",
+            "The ballot lies on the table."
+        ],
+        [
+            "ballot box",
+            "The ballot is dropped into the box."
+        ],
+        [
+            "candidate",
+            "The candidate speaks on television."
+        ],
+        [
+            "program",
+            "The candidate has a good program."
+        ],
+        [
+            "party",
+            "This party is very large."
+        ],
+        [
+            "president",
+            "The president lives in the capital."
+        ],
+        [
+            "prime minister",
+            "The prime minister leads the government."
+        ],
+        [
+            "minister",
+            "The minister is responsible for education."
+        ],
+        [
+            "government",
+            "The government makes decisions."
+        ],
+        [
+            "parliament",
+            "Parliament passes laws."
+        ],
+        [
+            "deputy",
+            "The deputy works in parliament."
+        ],
+        [
+            "law",
+            "The new law has been passed."
+        ],
+        [
+            "constitution",
+            "The constitution is the main law."
+        ],
+        [
+            "democracy",
+            "In a democracy citizens choose the government."
+        ],
+        [
+            "power",
+            "The government must serve the people."
+        ],
+        [
+            "citizen",
+            "Every citizen has the right to vote."
+        ],
+        [
+            "right",
+            "We have the right of choice."
+        ],
+        [
+            "freedom",
+            "Freedom of speech is very important."
+        ],
+        [
+            "mayor",
+            "The mayor opened a new park."
+        ],
+        [
+            "city",
+            "Our city is choosing a new mayor."
+        ],
+        [
+            "decision",
+            "This is an important decision."
+        ],
+        [
+            "referendum",
+            "A referendum is held tomorrow."
+        ],
+        [
+            "rally",
+            "A rally is taking place on the square."
+        ],
+        [
+            "debate",
+            "There will be a debate in the evening."
+        ],
+        [
+            "press",
+            "The press writes about the elections."
+        ],
+        [
+            "journalist",
+            "The journalist asks questions."
+        ],
+        [
+            "result",
+            "The result will be out in the evening."
+        ],
+        [
+            "majority",
+            "The majority chose him."
+        ],
+        [
+            "percent",
+            "He received fifty percent of the votes."
+        ],
+        [
+            "victory",
+            "The victory was unexpected."
+        ],
+        [
+            "to choose",
+            "We choose the president."
+        ],
+        [
+            "to vote",
+            "I am going to vote."
+        ],
+        [
+            "to win",
+            "The candidate wins the elections."
+        ],
+        [
+            "to lose",
+            "He lost the elections."
+        ],
+        [
+            "to promise",
+            "The candidate promises new schools."
+        ],
+        [
+            "to govern",
+            "The government runs the country."
+        ],
+        [
+            "to adopt",
+            "Parliament adopts the law."
+        ],
+        [
+            "to discuss",
+            "People discuss the program."
+        ],
+        [
+            "to argue",
+            "They argue about politics."
+        ],
+        [
+            "to count",
+            "The votes are counted all night."
+        ],
+        [
+            "free",
+            "The elections were free."
+        ],
+        [
+            "honest",
+            "We need an honest candidate."
+        ],
+        [
+            "political",
+            "This is a political question."
+        ],
+        [
+            "state",
+            "This is a state service."
+        ],
+        [
+            "public",
+            "This is public opinion."
+        ]
+    ],
+    "story": {
+        "title": "Election day",
+        "text": "Hoy{today} son{are} las{the} elecciones{elections}. Mi{my} padre{father} va{goes} al{to the} colegio{polling} electoral{station}. Allí{there} recibe{receives} una{a} papeleta{ballot} y{and} la{it} mete{puts} en{into} la{the} urna{ballot box}. Cada{every} voto{vote} cuenta{counts}.\n\nHay{there are} varios{several} candidatos{candidates}. Cada{each} partido{party} tiene{has} un{a} programa{program} y{and} promete{promises} escuelas{schools} nuevas{new}. Los{the} periodistas{journalists} hacen{ask} preguntas{questions} y{and} la{the} gente{people} discute{argues} sobre{about} política{politics}.\n\nPor{in} la{the} noche{evening} se{—} cuentan{are counted} los{the} votos{votes}. La{the} mayoría{majority} elige{chooses} a{—} un{a} candidato{candidate} y{and} él{he} gana{wins}. ¡En{in} una{a} democracia{democracy} los{the} ciudadanos{citizens} eligen{choose}!"
+    }
+}

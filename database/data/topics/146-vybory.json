@@ -1,0 +1,313 @@
+{
+    "slug": "vybory",
+    "name_es": "Elecciones y política",
+    "name_sr": "Izbori i politika",
+    "description": "Glasanje, kandidati, stranke, vlada i parlament",
+    "words": [
+        [
+            "las elecciones",
+            "izbori",
+            "El domingo habrá elecciones.",
+            "U nedelju će biti izbori."
+        ],
+        [
+            "la votación",
+            "glasanje",
+            "La votación empieza a las ocho de la mañana.",
+            "Glasanje počinje u osam ujutru."
+        ],
+        [
+            "el voto",
+            "glas",
+            "Cada voto cuenta.",
+            "Svaki glas je važan."
+        ],
+        [
+            "el votante",
+            "birač",
+            "El votante llega al colegio electoral.",
+            "Birač dolazi na glasačko mesto."
+        ],
+        [
+            "el colegio electoral",
+            "glasačko mesto",
+            "El colegio electoral está en una escuela.",
+            "Glasačko mesto je u školi."
+        ],
+        [
+            "la papeleta",
+            "glasački listić",
+            "La papeleta está sobre la mesa.",
+            "Glasački listić leži na stolu."
+        ],
+        [
+            "la urna",
+            "glasačka kutija",
+            "La papeleta se mete en la urna.",
+            "Listić se ubacuje u kutiju."
+        ],
+        [
+            "el candidato",
+            "kandidat",
+            "El candidato habla por televisión.",
+            "Kandidat nastupa na televiziji."
+        ],
+        [
+            "el programa",
+            "program",
+            "El candidato tiene un buen programa.",
+            "Kandidat ima dobar program."
+        ],
+        [
+            "el partido",
+            "stranka",
+            "Este partido es muy grande.",
+            "Ova stranka je veoma velika."
+        ],
+        [
+            "el presidente",
+            "predsednik",
+            "El presidente vive en la capital.",
+            "Predsednik živi u prestonici."
+        ],
+        [
+            "el primer ministro",
+            "premijer",
+            "El primer ministro dirige el gobierno.",
+            "Premijer predvodi vladu."
+        ],
+        [
+            "el ministro",
+            "ministar",
+            "El ministro es responsable de educación.",
+            "Ministar je odgovoran za obrazovanje."
+        ],
+        [
+            "el gobierno",
+            "vlada",
+            "El gobierno toma decisiones.",
+            "Vlada donosi odluke."
+        ],
+        [
+            "el parlamento",
+            "parlament",
+            "El parlamento aprueba leyes.",
+            "Parlament donosi zakone."
+        ],
+        [
+            "el diputado",
+            "poslanik",
+            "El diputado trabaja en el parlamento.",
+            "Poslanik radi u parlamentu."
+        ],
+        [
+            "la ley",
+            "zakon",
+            "Se aprobó la nueva ley.",
+            "Novi zakon je usvojen."
+        ],
+        [
+            "la constitución",
+            "ustav",
+            "La constitución es la ley principal.",
+            "Ustav je glavni zakon."
+        ],
+        [
+            "la democracia",
+            "demokratija",
+            "En una democracia los ciudadanos eligen al gobierno.",
+            "U demokratiji građani biraju vlast."
+        ],
+        [
+            "el poder",
+            "vlast",
+            "El poder debe servir al pueblo.",
+            "Vlast treba da služi narodu."
+        ],
+        [
+            "el ciudadano",
+            "građanin",
+            "Todo ciudadano tiene derecho a votar.",
+            "Svaki građanin ima pravo glasa."
+        ],
+        [
+            "el derecho",
+            "pravo",
+            "Tenemos derecho a elegir.",
+            "Imamo pravo izbora."
+        ],
+        [
+            "la libertad",
+            "sloboda",
+            "La libertad de expresión es muy importante.",
+            "Sloboda govora je veoma važna."
+        ],
+        [
+            "el alcalde",
+            "gradonačelnik",
+            "El alcalde inauguró un parque nuevo.",
+            "Gradonačelnik je otvorio novi park."
+        ],
+        [
+            "la ciudad",
+            "grad",
+            "Nuestra ciudad elige un nuevo alcalde.",
+            "Naš grad bira novog gradonačelnika."
+        ],
+        [
+            "la decisión",
+            "odluka",
+            "Es una decisión importante.",
+            "Ovo je važna odluka."
+        ],
+        [
+            "el referéndum",
+            "referendum",
+            "Mañana hay un referéndum.",
+            "Sutra se održava referendum."
+        ],
+        [
+            "el mitin",
+            "miting",
+            "En la plaza hay un mitin.",
+            "Na trgu se održava miting."
+        ],
+        [
+            "el debate",
+            "debata",
+            "Por la noche habrá un debate.",
+            "Uveče će biti debata."
+        ],
+        [
+            "la prensa",
+            "štampa",
+            "La prensa escribe sobre las elecciones.",
+            "Štampa piše o izborima."
+        ],
+        [
+            "el periodista",
+            "novinar",
+            "El periodista hace preguntas.",
+            "Novinar postavlja pitanja."
+        ],
+        [
+            "el resultado",
+            "rezultat",
+            "El resultado se sabrá por la noche.",
+            "Rezultat će biti uveče."
+        ],
+        [
+            "la mayoría",
+            "većina",
+            "La mayoría lo eligió.",
+            "Većina je izabrala njega."
+        ],
+        [
+            "el porcentaje",
+            "procenat",
+            "Obtuvo el cincuenta por ciento de los votos.",
+            "Za njega je dato pedeset procenata glasova."
+        ],
+        [
+            "la victoria",
+            "pobeda",
+            "La victoria fue inesperada.",
+            "Pobeda je bila neočekivana."
+        ],
+        [
+            "elegir",
+            "birati",
+            "Elegimos al presidente.",
+            "Biramo predsednika."
+        ],
+        [
+            "votar",
+            "glasati",
+            "Voy a votar.",
+            "Idem da glasam."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "El candidato gana las elecciones.",
+            "Kandidat pobeđuje na izborima."
+        ],
+        [
+            "perder",
+            "izgubiti",
+            "Perdió las elecciones.",
+            "On je izgubio izbore."
+        ],
+        [
+            "prometer",
+            "obećavati",
+            "El candidato promete escuelas nuevas.",
+            "Kandidat obećava nove škole."
+        ],
+        [
+            "gobernar",
+            "upravljati",
+            "El gobierno gobierna el país.",
+            "Vlada upravlja zemljom."
+        ],
+        [
+            "aprobar",
+            "donositi",
+            "El parlamento aprueba la ley.",
+            "Parlament donosi zakon."
+        ],
+        [
+            "comentar",
+            "razgovarati o",
+            "La gente comenta el programa.",
+            "Ljudi razgovaraju o programu."
+        ],
+        [
+            "discutir",
+            "raspravljati",
+            "Discuten sobre política.",
+            "Oni raspravljaju o politici."
+        ],
+        [
+            "contar",
+            "brojati",
+            "Los votos se cuentan toda la noche.",
+            "Glasovi se broje celu noć."
+        ],
+        [
+            "libre",
+            "slobodan",
+            "Las elecciones fueron libres.",
+            "Izbori su bili slobodni."
+        ],
+        [
+            "honrado",
+            "pošten",
+            "Necesitamos un candidato honrado.",
+            "Treba nam pošten kandidat."
+        ],
+        [
+            "político",
+            "politički",
+            "Es una cuestión política.",
+            "Ovo je političko pitanje."
+        ],
+        [
+            "estatal",
+            "državni",
+            "Es un servicio estatal.",
+            "Ovo je državna služba."
+        ],
+        [
+            "público",
+            "javni",
+            "Es la opinión pública.",
+            "Ovo je javno mnjenje."
+        ]
+    ],
+    "story": {
+        "title_es": "El día de las elecciones",
+        "title_sr": "Dan izbora",
+        "text": "Hoy{danas|hoy} son{su|ser} las{—|el} elecciones{izbori|elección}. Mi{moj|mi} padre{otac|padre} va{ide|ir} al{u|a} colegio{glasačko mesto|colegio} electoral{—|electoral}. Allí{tamo|allí} recibe{dobija|recibir} una{jedan|un} papeleta{glasački listić|papeleta} y{i|y} la{je|la} mete{stavlja|meter} en{u|en} la{—|el} urna{glasačku kutiju|urna}. Cada{svaki|cada} voto{glas|voto} cuenta{važi|contar}.\n\nHay{ima|haber} varios{nekoliko|varios} candidatos{kandidata|candidato}. Cada{svaki|cada} partido{stranka|partido} tiene{ima|tener} un{jedan|un} programa{program|programa} y{i|y} promete{obećava|prometer} escuelas{škole|escuela} nuevas{nove|nuevo}. Los{—|el} periodistas{novinari|periodista} hacen{postavljaju|hacer} preguntas{pitanja|pregunta} y{i|y} la{—|el} gente{ljudi|gente} discute{raspravlja|discutir} sobre{o|sobre} política{politici|política}.\n\nPor{uveče|por} la{—|el} noche{—|noche} se{se|se} cuentan{broje|contar} los{—|el} votos{glasovi|voto}. La{—|el} mayoría{većina|mayoría} elige{bira|elegir} a{—|a} un{jednog|un} candidato{kandidata|candidato} y{i|y} él{on|él} gana{pobeđuje|ganar}. ¡En{u|en} una{jednoj|un} democracia{demokratiji|democracia} los{—|el} ciudadanos{građani|ciudadano} eligen{biraju|elegir}!"
+    }
+}

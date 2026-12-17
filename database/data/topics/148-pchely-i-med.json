@@ -1,0 +1,313 @@
+{
+    "slug": "pchely-i-med",
+    "name_es": "Abejas y miel",
+    "name_sr": "Pčele i med",
+    "description": "Pčelinjak, košnica, med, vosak i rad pčelara",
+    "words": [
+        [
+            "la abeja",
+            "pčela",
+            "La abeja vuela a la flor.",
+            "Pčela leti ka cvetu."
+        ],
+        [
+            "apícola",
+            "pčelinji",
+            "El enjambre apícola zumba.",
+            "Pčelinji roj bruji."
+        ],
+        [
+            "el enjambre",
+            "roj",
+            "El enjambre se posó en el árbol.",
+            "Roj je seo na drvo."
+        ],
+        [
+            "la reina",
+            "matica",
+            "En la colmena vive una reina.",
+            "U košnici živi jedna matica."
+        ],
+        [
+            "el zángano",
+            "trut",
+            "El zángano no recoge miel.",
+            "Trut ne skuplja med."
+        ],
+        [
+            "el colmenar",
+            "pčelinjak",
+            "El colmenar está en un claro.",
+            "Pčelinjak stoji na proplanku."
+        ],
+        [
+            "el apicultor",
+            "pčelar",
+            "El apicultor trabaja desde la mañana.",
+            "Pčelar radi od jutra."
+        ],
+        [
+            "la colmena",
+            "košnica",
+            "En la colmena hay miles de abejas.",
+            "U košnici ima hiljade pčela."
+        ],
+        [
+            "el panal",
+            "saće",
+            "El panal está lleno de miel.",
+            "Saće je puno meda."
+        ],
+        [
+            "la cera",
+            "vosak",
+            "Las velas se hacen de cera.",
+            "Od voska se prave sveće."
+        ],
+        [
+            "la miel",
+            "med",
+            "La miel es dulce y sana.",
+            "Med je sladak i koristan."
+        ],
+        [
+            "el néctar",
+            "nektar",
+            "Las abejas recogen néctar.",
+            "Pčele skupljaju nektar."
+        ],
+        [
+            "el polen",
+            "polen",
+            "En las patas hay polen amarillo.",
+            "Na šapicama je žut polen."
+        ],
+        [
+            "el propóleo",
+            "propolis",
+            "El propóleo cura la garganta.",
+            "Propolis leči grlo."
+        ],
+        [
+            "el aguijón",
+            "žalac",
+            "La abeja tiene un aguijón afilado.",
+            "Pčela ima oštar žalac."
+        ],
+        [
+            "el ala",
+            "krilo",
+            "Las alas de la abeja se mueven rápido.",
+            "Krila pčele se brzo kreću."
+        ],
+        [
+            "la patita",
+            "šapica",
+            "La abeja se posó sobre sus patitas.",
+            "Pčela je sela na šapice."
+        ],
+        [
+            "la flor",
+            "cvet",
+            "La abeja está sobre la flor.",
+            "Pčela sedi na cvetu."
+        ],
+        [
+            "el prado",
+            "livada",
+            "En el prado hay muchas flores.",
+            "Na livadi ima mnogo cveća."
+        ],
+        [
+            "el tilo",
+            "lipa",
+            "La miel de tilo es muy rica.",
+            "Lipov med je veoma ukusan."
+        ],
+        [
+            "el trigo sarraceno",
+            "heljda",
+            "La miel de trigo sarraceno es oscura.",
+            "Heljdin med je taman."
+        ],
+        [
+            "el girasol",
+            "suncokret",
+            "El girasol es amarillo como el sol.",
+            "Suncokret je žut kao sunce."
+        ],
+        [
+            "el huerto",
+            "voćnjak",
+            "En el huerto florecen los manzanos.",
+            "U voćnjaku cvetaju jabuke."
+        ],
+        [
+            "el verano",
+            "leto",
+            "En verano las abejas trabajan mucho.",
+            "Leti pčele mnogo rade."
+        ],
+        [
+            "la primavera",
+            "proleće",
+            "En primavera las abejas despiertan.",
+            "U proleće se pčele bude."
+        ],
+        [
+            "el invierno",
+            "zima",
+            "En invierno las abejas duermen en la colmena.",
+            "Zimi pčele spavaju u košnici."
+        ],
+        [
+            "el humo",
+            "dim",
+            "El apicultor sopla humo.",
+            "Pčelar pušta dim."
+        ],
+        [
+            "la máscara",
+            "maska",
+            "Lleva una máscara en la cara.",
+            "Na licu je maska."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "El apicultor se pone guantes.",
+            "Pčelar oblači rukavice."
+        ],
+        [
+            "el traje",
+            "odelo",
+            "Un traje blanco protege de las abejas.",
+            "Belo odelo štiti od pčela."
+        ],
+        [
+            "el cuadro",
+            "ram",
+            "El cuadro se saca de la colmena.",
+            "Ram se vadi iz košnice."
+        ],
+        [
+            "el extractor",
+            "medomet",
+            "La miel sale del extractor.",
+            "Med teče iz medometa."
+        ],
+        [
+            "el tarro",
+            "tegla",
+            "La miel se echa en tarros.",
+            "Med se sipa u tegle."
+        ],
+        [
+            "la cuchara",
+            "kašika",
+            "Una cucharada de miel en el té.",
+            "Kašika meda u čaj."
+        ],
+        [
+            "el té",
+            "čaj",
+            "El té con miel es sano.",
+            "Čaj sa medom je koristan."
+        ],
+        [
+            "la crepe",
+            "palačinka",
+            "Las crepes con miel están muy ricas.",
+            "Palačinke sa medom su veoma ukusne."
+        ],
+        [
+            "el remedio",
+            "lek",
+            "La miel es un remedio popular.",
+            "Med je narodni lek."
+        ],
+        [
+            "la alergia",
+            "alergija",
+            "Es alérgico a la miel.",
+            "On ima alergiju na med."
+        ],
+        [
+            "la feria",
+            "vašar",
+            "La miel se vende en la feria.",
+            "Med se prodaje na vašaru."
+        ],
+        [
+            "recoger",
+            "skupljati",
+            "Las abejas recogen néctar.",
+            "Pčele skupljaju nektar."
+        ],
+        [
+            "zumbar",
+            "zujati",
+            "Las abejas zumban sobre el prado.",
+            "Pčele zuje nad livadom."
+        ],
+        [
+            "picar",
+            "ubosti",
+            "Una abeja puede picar.",
+            "Pčela može da ubode."
+        ],
+        [
+            "polinizar",
+            "oprašivati",
+            "Las abejas polinizan las flores.",
+            "Pčele oprašuju cveće."
+        ],
+        [
+            "extraer",
+            "cediti",
+            "La miel se extrae en otoño.",
+            "Med se cedi na jesen."
+        ],
+        [
+            "vigilar",
+            "čuvati",
+            "Las abejas vigilan la colmena.",
+            "Pčele čuvaju košnicu."
+        ],
+        [
+            "bailar",
+            "plesati",
+            "La abeja baila y muestra el camino.",
+            "Pčela pleše i pokazuje put."
+        ],
+        [
+            "dulce",
+            "sladak",
+            "La miel es muy dulce.",
+            "Med je veoma sladak."
+        ],
+        [
+            "dorado",
+            "zlatan",
+            "La miel tiene un color dorado.",
+            "Med ima zlatnu boju."
+        ],
+        [
+            "pegajoso",
+            "lepljiv",
+            "Las manos quedaron pegajosas.",
+            "Ruke su postale lepljive."
+        ],
+        [
+            "trabajador",
+            "vredan",
+            "Las abejas son muy trabajadoras.",
+            "Pčele su veoma vredne."
+        ]
+    ],
+    "story": {
+        "title_es": "En el colmenar",
+        "title_sr": "U pčelinjaku",
+        "text": "Mi{moj|mi} abuelo{deda|abuelo} es{je|ser} apicultor{pčelar|apicultor}. Tiene{ima|tener} un{jedan|un} colmenar{pčelinjak|colmenar} en{na|en} un{jednom|un} claro{proplanku|claro} del{—|de} bosque{šume|bosque}. En{u|en} cada{svakoj|cada} colmena{košnici|colmena} viven{žive|vivir} miles{hiljade|mil} de{—|de} abejas{pčela|abeja} y{i|y} una{jedna|un} reina{matica|reina}.\n\nLas{—|el} abejas{pčele|abeja} vuelan{lete|volar} al{na|a} prado{livadu|prado}, recogen{skupljaju|recoger} néctar{nektar|néctar} y{i|y} polen{polen|polen} de{sa|de} las{—|el} flores{cvetova|flor}. En{u|en} la{—|el} colmena{košnici|colmena} hacen{prave|hacer} miel{med|miel} y{i|y} cera{vosak|cera}. El{—|el} abuelo{deda|abuelo} se{se|se} pone{stavlja|poner} una{jednu|un} máscara{masku|máscara}, guantes{rukavice|guante} y{i|y} un{jedno|un} traje{odelo|traje} blanco{belo|blanco}, y{i|y} sopla{duva|soplar} humo{dim|humo}.\n\nEn{u|en} otoño{jesen|otoño} saca{vadi|sacar} los{—|el} cuadros{ramove|cuadro} y{i|y} extrae{cedi|extraer} la{—|el} miel{med|miel} en{u|en} un{jednom|un} extractor{medometu|extractor}. Echa{sipa|echar} la{—|el} miel{med|miel} en{u|en} tarros{tegle|tarro}. ¡La{—|el} miel{med|miel} es{je|ser} dulce{sladak|dulce}, dorada{zlatan|dorado} y{i|y} muy{veoma|muy} sana{zdrav|sano}!"
+    }
+}

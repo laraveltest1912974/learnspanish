@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d1fae5"/>
+      <stop offset="1" stop-color="#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="164" width="320" height="36" fill="#166534" opacity=".6"/>
+  <!-- spruces -->
+  <g fill="#15803d" stroke="#14532d" stroke-width="3">
+    <path d="M60 164 L26 164 L50 124 L34 124 L60 80 L86 124 L70 124 L94 164z"/>
+    <path d="M160 170 L116 170 L146 120 L126 120 L160 62 L194 120 L174 120 L204 170z"/>
+    <path d="M262 164 L232 164 L252 128 L240 128 L262 90 L284 128 L272 128 L292 164z"/>
+  </g>
+  <rect x="156" y="170" width="8" height="12" fill="#78350f"/>
+  <!-- fox -->
+  <ellipse cx="220" cy="172" rx="16" ry="9" fill="#ea580c"/>
+  <path d="M232 168 l14 -8 l-4 12z" fill="#ea580c"/>
+  <circle cx="206" cy="164" r="7" fill="#ea580c"/>
+  <path d="M202 158 l-2 -8 l6 4z M210 158 l2 -8 l-6 4z" fill="#ea580c"/>
+  <!-- mushroom -->
+  <path d="M96 182 h14 v-6 a7 6 0 0 0 -14 0z" fill="#dc2626"/>
+  <rect x="100" y="182" width="4" height="8" fill="#fef3c7"/>
+</svg>
