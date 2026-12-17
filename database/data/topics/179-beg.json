@@ -1,0 +1,313 @@
+{
+    "slug": "beg",
+    "name_es": "Correr y el maratón",
+    "name_sr": "Trčanje i maraton",
+    "description": "Jutarnje trčanje, staza, maraton, oprema, disanje i izdržljivost",
+    "words": [
+        [
+            "la carrera",
+            "trčanje",
+            "Correr es bueno para la salud.",
+            "Trčanje je korisno za zdravlje."
+        ],
+        [
+            "el corredor",
+            "trkač",
+            "El corredor va el primero.",
+            "Trkač trči prvi."
+        ],
+        [
+            "el footing",
+            "džoging",
+            "Un footing por la mañana despeja.",
+            "Jutarnji džoging osvežava."
+        ],
+        [
+            "el maratón",
+            "maraton",
+            "El maratón son cuarenta y dos kilómetros.",
+            "Maraton je četrdeset dva kilometra."
+        ],
+        [
+            "el medio maratón",
+            "polumaraton",
+            "El medio maratón es en primavera.",
+            "Polumaraton se održava u proleće."
+        ],
+        [
+            "la distancia",
+            "distanca",
+            "La distancia es muy larga.",
+            "Distanca je veoma duga."
+        ],
+        [
+            "el kilómetro",
+            "kilometar",
+            "Corro cinco kilómetros.",
+            "Pretrčim pet kilometara."
+        ],
+        [
+            "el estadio",
+            "stadion",
+            "Corremos en el estadio.",
+            "Trčimo na stadionu."
+        ],
+        [
+            "la pista",
+            "staza",
+            "La pista de atletismo es roja.",
+            "Staza za trčanje je crvena."
+        ],
+        [
+            "el parque",
+            "park",
+            "Por la mañana hay muchos corredores en el parque.",
+            "Ujutru u parku ima mnogo trkača."
+        ],
+        [
+            "la salida",
+            "start",
+            "La salida es a las nueve.",
+            "Start je u devet sati."
+        ],
+        [
+            "la meta",
+            "cilj",
+            "La meta ya está cerca.",
+            "Cilj je već blizu."
+        ],
+        [
+            "el cronómetro",
+            "štoperica",
+            "El cronómetro marca el tiempo.",
+            "Štoperica pokazuje vreme."
+        ],
+        [
+            "el tiempo",
+            "vreme",
+            "Mi tiempo es de tres horas.",
+            "Moje vreme je tri sata."
+        ],
+        [
+            "el récord",
+            "rekord",
+            "Estableció un nuevo récord.",
+            "On je postavio novi rekord."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad de carrera aumenta.",
+            "Brzina trčanja raste."
+        ],
+        [
+            "el ritmo",
+            "tempo",
+            "Mantén un ritmo uniforme.",
+            "Drži ravnomeran tempo."
+        ],
+        [
+            "la zancada",
+            "korak",
+            "La zancada debe ser ligera.",
+            "Korak treba da bude lagan."
+        ],
+        [
+            "la respiración",
+            "disanje",
+            "La respiración perdió el ritmo.",
+            "Disanje se poremetilo."
+        ],
+        [
+            "el pulso",
+            "puls",
+            "El pulso se aceleró.",
+            "Puls je postao brz."
+        ],
+        [
+            "el corazón",
+            "srce",
+            "El corazón late con fuerza.",
+            "Srce jako kuca."
+        ],
+        [
+            "la pierna",
+            "noga",
+            "El corredor tiene las piernas fuertes.",
+            "Trkač ima jake noge."
+        ],
+        [
+            "la rodilla",
+            "koleno",
+            "Me duele la rodilla.",
+            "Koleno boli."
+        ],
+        [
+            "el músculo",
+            "mišić",
+            "El músculo está cansado.",
+            "Mišić se umorio."
+        ],
+        [
+            "el calambre",
+            "grč",
+            "Tengo un calambre en la pierna.",
+            "U nozi je grč."
+        ],
+        [
+            "las zapatillas",
+            "patike",
+            "Las zapatillas son ligeras y cómodas.",
+            "Patike su lagane i udobne."
+        ],
+        [
+            "la camiseta",
+            "majica",
+            "La camiseta está mojada de sudor.",
+            "Majica je mokra od znoja."
+        ],
+        [
+            "la gorra",
+            "kačket",
+            "La gorra protege del sol.",
+            "Kačket štiti od sunca."
+        ],
+        [
+            "los auriculares",
+            "slušalice",
+            "Corro con auriculares.",
+            "Trčim sa slušalicama."
+        ],
+        [
+            "la botella",
+            "flaša",
+            "Llevo una botella de agua en la mano.",
+            "Flaša vode u ruci."
+        ],
+        [
+            "el agua",
+            "voda",
+            "Después de correr hay que beber agua.",
+            "Posle trčanja treba piti vodu."
+        ],
+        [
+            "el sudor",
+            "znoj",
+            "El sudor corre por la cara.",
+            "Znoj teče niz lice."
+        ],
+        [
+            "el cansancio",
+            "umor",
+            "Al final llega el cansancio.",
+            "Umor dolazi pred kraj."
+        ],
+        [
+            "la resistencia",
+            "izdržljivost",
+            "La resistencia hay que entrenarla.",
+            "Izdržljivost treba trenirati."
+        ],
+        [
+            "el calentamiento",
+            "zagrevanje",
+            "Un calentamiento antes de correr es obligatorio.",
+            "Zagrevanje pre trčanja je obavezno."
+        ],
+        [
+            "el entrenamiento",
+            "trening",
+            "El entrenamiento dura una hora.",
+            "Trening traje sat vremena."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador da consejos.",
+            "Trener daje savet."
+        ],
+        [
+            "la competición",
+            "takmičenje",
+            "La competición empieza por la mañana.",
+            "Takmičenje počinje ujutru."
+        ],
+        [
+            "el participante",
+            "učesnik",
+            "Hay muchísimos participantes.",
+            "Učesnika ima veoma mnogo."
+        ],
+        [
+            "la medalla",
+            "medalja",
+            "Todos reciben una medalla.",
+            "Svi dobijaju medalju."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Corro por el parque.",
+            "Trčim kroz park."
+        ],
+        [
+            "alcanzar",
+            "stizati",
+            "Alcanza al líder.",
+            "On stiže vođu."
+        ],
+        [
+            "adelantar",
+            "prestizati",
+            "Ella adelanta a su rival.",
+            "Ona prestiže protivnika."
+        ],
+        [
+            "respirar",
+            "disati",
+            "Respira con regularidad.",
+            "Diši ravnomerno."
+        ],
+        [
+            "sudar",
+            "znojiti se",
+            "En verano se suda mucho.",
+            "Leti se jako znojiš."
+        ],
+        [
+            "cansarse",
+            "umarati se",
+            "Me canso rápido.",
+            "Brzo se umaram."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Hay que descansar después de la meta.",
+            "Posle cilja treba odmoriti."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "A menudo gana.",
+            "On često pobeđuje."
+        ],
+        [
+            "rápido",
+            "brz",
+            "Es un corredor muy rápido.",
+            "On je veoma brz trkač."
+        ],
+        [
+            "resistente",
+            "izdržljiv",
+            "El maratoniano es resistente.",
+            "Maratonac je izdržljiv."
+        ]
+    ],
+    "story": {
+        "title_es": "Una carrera de mañana",
+        "title_sr": "Jutarnje trčanje",
+        "text": "Todas{svake|todo} las{—|el} mañanas{jutro|mañana} salgo{izlazim|salir} a{da|a} correr{trčim|correr}. Me{se|me} pongo{obuvam|poner} las{—|el} zapatillas{patike|zapatilla}, una{jednu|un} camiseta{majicu|camiseta} y{i|y} una{jedan|un} gorra{kačket|gorra}. Antes{pre|antes} de{—|de} correr{trčanja|correr} hago{radim|hacer} un{jedno|un} calentamiento{zagrevanje|calentamiento}. Corro{trčim|correr} cinco{pet|cinco} kilómetros{kilometara|kilómetro} por{po|por} el{—|el} parque{parku|parque}.\n\nMantengo{održavam|mantener} un{ravnomeran|un} ritmo{tempo|ritmo} uniforme{—|uniforme} y{i|y} respiro{dišem|respirar} con{ravnomerno|con} regularidad{—|regularidad}. El{—|el} corazón{srce|corazón} late{kuca|latir} fuerte{jako|fuerte}. Sudo{znojim se|sudar} mucho{mnogo|mucho} y{i|y} al{na|a} final{kraju|final} siento{osećam|sentir} el{—|el} cansancio{umor|cansancio}. Miro{gledam|mirar} el{—|el} cronómetro{štopericu|cronómetro}: ¡he{postigao sam|haber} mejorado{poboljšao|mejorar} mi{svoje|mi} tiempo{vreme|tiempo}!\n\nMi{moj|mi} sueño{san|sueño} es{je|ser} correr{da istrčim|correr} un{jedan|un} maratón{maraton|maratón}. El{—|el} entrenador{trener|entrenador} dice{kaže|decir} que{da|que} necesito{trebaju mi|necesitar} más{više|más} resistencia{izdržljivosti|resistencia}. Después{posle|después} de{—|de} correr{trčanja|correr} bebo{pijem|beber} agua{vodu|agua} y{i|y} descanso{odmaram|descansar}. ¡Correr{trčanje|correr} es{je|ser} bueno{dobro|bueno} para{za|para} la{—|el} salud{zdravlje|salud}!"
+    }
+}

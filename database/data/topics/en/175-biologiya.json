@@ -1,0 +1,210 @@
+{
+    "name": "Biology and the cell",
+    "description": "Living things, cells, plants, animals, evolution and the secrets of life",
+    "words": [
+        [
+            "biology",
+            "Biology studies life."
+        ],
+        [
+            "life",
+            "Life on Earth is very diverse."
+        ],
+        [
+            "organism",
+            "Every organism lives in its own way."
+        ],
+        [
+            "cell",
+            "The cell is very small."
+        ],
+        [
+            "nucleus",
+            "There is a nucleus in the cell."
+        ],
+        [
+            "tissue",
+            "Muscle tissue contracts."
+        ],
+        [
+            "organ",
+            "The heart is an important organ."
+        ],
+        [
+            "blood",
+            "Blood flows through vessels."
+        ],
+        [
+            "heart",
+            "The heart beats fast."
+        ],
+        [
+            "brain",
+            "The brain controls the body."
+        ],
+        [
+            "lungs",
+            "The lungs supply oxygen."
+        ],
+        [
+            "bone",
+            "The bone is hard."
+        ],
+        [
+            "muscle",
+            "A muscle works during movement."
+        ],
+        [
+            "skin",
+            "The skin protects the body."
+        ],
+        [
+            "plant",
+            "The plant loves light."
+        ],
+        [
+            "root",
+            "The root takes water from the soil."
+        ],
+        [
+            "stem",
+            "The stem is thin."
+        ],
+        [
+            "leaf",
+            "The leaf is green."
+        ],
+        [
+            "flower",
+            "The flower attracts bees."
+        ],
+        [
+            "seed",
+            "A tree grows from a seed."
+        ],
+        [
+            "fruit",
+            "The fruit has ripened."
+        ],
+        [
+            "photosynthesis",
+            "Photosynthesis takes place in leaves."
+        ],
+        [
+            "animal",
+            "The animal feeds on grass."
+        ],
+        [
+            "bird",
+            "The bird builds a nest."
+        ],
+        [
+            "fish",
+            "A fish breathes with gills."
+        ],
+        [
+            "insect",
+            "An insect has six legs."
+        ],
+        [
+            "mammal",
+            "A cat is a mammal."
+        ],
+        [
+            "amphibian",
+            "A frog is an amphibian."
+        ],
+        [
+            "reptile",
+            "A snake is a reptile."
+        ],
+        [
+            "predator",
+            "A predator hunts at night."
+        ],
+        [
+            "herbivore",
+            "A hare is a herbivore."
+        ],
+        [
+            "species",
+            "This is a rare species."
+        ],
+        [
+            "evolution",
+            "Evolution goes on for millions of years."
+        ],
+        [
+            "Darwin",
+            "Darwin created the theory of evolution."
+        ],
+        [
+            "gene",
+            "A gene is passed on from parents."
+        ],
+        [
+            "DNA",
+            "DNA stores information."
+        ],
+        [
+            "heredity",
+            "Heredity affects eye color."
+        ],
+        [
+            "environment",
+            "The habitat of fish is water."
+        ],
+        [
+            "ecosystem",
+            "A forest is an ecosystem."
+        ],
+        [
+            "food chain",
+            "Everything is connected in the food chain."
+        ],
+        [
+            "microbe",
+            "A microbe is visible only under a microscope."
+        ],
+        [
+            "bacterium",
+            "A bacterium can be useful."
+        ],
+        [
+            "microscope",
+            "Cells can be seen through a microscope."
+        ],
+        [
+            "to breathe",
+            "All living beings breathe."
+        ],
+        [
+            "to grow",
+            "The plant grows toward the light."
+        ],
+        [
+            "to reproduce",
+            "Birds reproduce in spring."
+        ],
+        [
+            "to feed",
+            "A cow feeds on grass."
+        ],
+        [
+            "to develop",
+            "The organism develops gradually."
+        ],
+        [
+            "to study",
+            "Scientists study nature."
+        ],
+        [
+            "alive",
+            "This is a living being."
+        ]
+    ],
+    "story": {
+        "title": "A biology lesson",
+        "text": "Hoy{today} tenemos{we have} una{a} clase{lesson} de{of} biología{biology}. El{the} profesor{teacher} nos{us} explica{explains} qué{what} es{is} la{the} vida{life}. Todos{all} los{the} organismos{organisms} están{are} hechos{made} de{of} células{cells}, y{and} cada{every} célula{cell} tiene{has} un{a} núcleo{nucleus}.\n\nCon{with} el{the} microscopio{microscope} vemos{we see} una{a} célula{cell} de{of} una{a} planta{plant}. La{the} planta{plant} tiene{has} raíz{root}, tallo{stem}, hojas{leaves} y{and} flores{flowers}. Gracias{thanks} a{to} la{the} fotosíntesis{photosynthesis} crece{grows} hacia{towards} la{the} luz{light}.\n\nTambién{also} hablamos{we talk} de{about} los{the} animales{animals}: el{the} gato{cat} es{is} un{a} mamífero{mammal}, la{the} rana{frog} es{is} un{a} anfibio{amphibian} y{and} la{the} serpiente{snake} es{is} un{a} reptil{reptile}. Darwin{Darwin} creó{created} la{the} teoría{theory} de{of} la{the} evolución{evolution}. ¡La{the} vida{life} es{is} un{a} secreto{secret} fascinante{fascinating}!"
+    }
+}

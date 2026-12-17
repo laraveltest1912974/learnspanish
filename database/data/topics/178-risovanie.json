@@ -1,0 +1,313 @@
+{
+    "slug": "risovanie",
+    "name_es": "El dibujo y la pintura",
+    "name_sr": "Crtanje i boje",
+    "description": "Olovka, boje, četkice, papir, crtanje i slikanje kod kuće i u školi",
+    "words": [
+        [
+            "el dibujo",
+            "crtanje",
+            "El dibujo es mi clase favorita.",
+            "Crtanje je moj omiljeni čas."
+        ],
+        [
+            "la ilustración",
+            "crtež",
+            "Mi ilustración cuelga en la pared.",
+            "Moj crtež visi na zidu."
+        ],
+        [
+            "el cuadro",
+            "slika",
+            "Este cuadro es muy hermoso.",
+            "Ova slika je veoma lepa."
+        ],
+        [
+            "el pintor",
+            "slikar",
+            "El pintor pinta un paisaje.",
+            "Slikar slika pejzaž."
+        ],
+        [
+            "el papel",
+            "papir",
+            "El papel es blanco.",
+            "Papir je beo."
+        ],
+        [
+            "el cuaderno de dibujo",
+            "album",
+            "En el cuaderno de dibujo hay muchos dibujos.",
+            "U albumu ima mnogo crteža."
+        ],
+        [
+            "el lápiz",
+            "olovka",
+            "En la mesa hay un lápiz sencillo.",
+            "Obična olovka leži na stolu."
+        ],
+        [
+            "el lápiz de color",
+            "olovka u boji",
+            "Los lápices de color están en una caja.",
+            "Olovke u boji leže u kutiji."
+        ],
+        [
+            "el rotulador",
+            "flomaster",
+            "El rotulador es rojo.",
+            "Flomaster je crven."
+        ],
+        [
+            "la tiza",
+            "kreda",
+            "Se dibuja en el asfalto con tiza.",
+            "Kredom se crta na asfaltu."
+        ],
+        [
+            "la pintura",
+            "boja",
+            "La pintura se seca rápido.",
+            "Boja brzo se suši."
+        ],
+        [
+            "la acuarela",
+            "akvarel",
+            "La acuarela es ligera y transparente.",
+            "Akvarel je lagan i proziran."
+        ],
+        [
+            "el óleo",
+            "ulje",
+            "El cuadro está pintado al óleo.",
+            "Slika je naslikana uljem."
+        ],
+        [
+            "el pincel",
+            "četkica",
+            "El pincel está mojado.",
+            "Četkica je mokra."
+        ],
+        [
+            "la paleta",
+            "paleta",
+            "En la paleta hay muchas pinturas.",
+            "Na paleti ima mnogo boja."
+        ],
+        [
+            "el caballete",
+            "štafelaj",
+            "El caballete está junto a la ventana.",
+            "Štafelaj stoji kraj prozora."
+        ],
+        [
+            "el lienzo",
+            "platno",
+            "El lienzo está estirado sobre un bastidor.",
+            "Platno je zategnuto na ram."
+        ],
+        [
+            "el vaso",
+            "čaša",
+            "El pincel se lava en un vaso de agua.",
+            "Četkica se pere u čaši sa vodom."
+        ],
+        [
+            "el delantal",
+            "kecelja",
+            "El delantal protege la ropa.",
+            "Kecelja štiti odeću."
+        ],
+        [
+            "la goma",
+            "gumica",
+            "La goma borra las líneas.",
+            "Gumica briše linije."
+        ],
+        [
+            "la línea",
+            "linija",
+            "La línea es fina.",
+            "Linija je tanka."
+        ],
+        [
+            "el contorno",
+            "kontura",
+            "Primero se dibuja el contorno.",
+            "Prvo se crta kontura."
+        ],
+        [
+            "la forma",
+            "oblik",
+            "La forma es sencilla.",
+            "Oblik je jednostavan."
+        ],
+        [
+            "el color",
+            "boja",
+            "El color es muy vivo.",
+            "Boja je veoma jarka."
+        ],
+        [
+            "el rojo",
+            "crven",
+            "El rojo es el color del fuego.",
+            "Crvena boja je boja vatre."
+        ],
+        [
+            "el azul",
+            "plav",
+            "El cielo es azul.",
+            "Nebo je plavo."
+        ],
+        [
+            "el amarillo",
+            "žut",
+            "El sol es amarillo.",
+            "Sunce je žuto."
+        ],
+        [
+            "el verde",
+            "zelen",
+            "La hierba es verde.",
+            "Trava je zelena."
+        ],
+        [
+            "el matiz",
+            "nijansa",
+            "El matiz es muy delicado.",
+            "Nijansa je veoma nežna."
+        ],
+        [
+            "el retrato",
+            "portret",
+            "Dibujo un retrato de mamá.",
+            "Crtam portret mame."
+        ],
+        [
+            "el paisaje",
+            "pejzaž",
+            "Un paisaje con un río.",
+            "Pejzaž sa rekom."
+        ],
+        [
+            "el bodegón",
+            "mrtva priroda",
+            "Un bodegón con manzanas.",
+            "Mrtva priroda sa jabukama."
+        ],
+        [
+            "el boceto",
+            "skica",
+            "El boceto está listo.",
+            "Skica je gotova."
+        ],
+        [
+            "la sombra",
+            "senka",
+            "La sombra se hace con pintura oscura.",
+            "Senka se pravi tamnom bojom."
+        ],
+        [
+            "la luz",
+            "svetlo",
+            "La luz cae desde la izquierda.",
+            "Svetlo pada sleva."
+        ],
+        [
+            "el estilo",
+            "stil",
+            "El artista tiene su propio estilo.",
+            "Slikar ima svoj stil."
+        ],
+        [
+            "la exposición",
+            "izložba",
+            "En el colegio hay una exposición de dibujos.",
+            "U školi je izložba crteža."
+        ],
+        [
+            "el profesor",
+            "nastavnik",
+            "El profesor elogia el dibujo.",
+            "Nastavnik hvali crtež."
+        ],
+        [
+            "dibujar",
+            "crtati",
+            "Me encanta dibujar.",
+            "Volim da crtam."
+        ],
+        [
+            "pintar",
+            "slikati",
+            "Pinta al óleo.",
+            "On slika uljem."
+        ],
+        [
+            "colorear",
+            "bojiti",
+            "Los niños colorean el dibujo.",
+            "Deca boje crtež."
+        ],
+        [
+            "tapar",
+            "zafarbati",
+            "El error se tapa con blanco.",
+            "Greška se zafarbava belim."
+        ],
+        [
+            "mezclar",
+            "mešati",
+            "Se mezclan el azul y el amarillo.",
+            "Plava i žuta se mešaju."
+        ],
+        [
+            "sombrear",
+            "senčiti",
+            "La sombra se sombrea con lápiz.",
+            "Senka se senči olovkom."
+        ],
+        [
+            "borrar",
+            "brisati",
+            "Una línea se borra con la goma.",
+            "Gumicom se briše linija."
+        ],
+        [
+            "secar",
+            "sušiti",
+            "El dibujo se seca sobre la mesa.",
+            "Crtež se suši na stolu."
+        ],
+        [
+            "colgar",
+            "kačiti",
+            "El dibujo se cuelga en la pared.",
+            "Crtež se kači na zid."
+        ],
+        [
+            "vivo",
+            "jarak",
+            "Las pinturas vivas alegran la vista.",
+            "Jarke boje raduju oko."
+        ],
+        [
+            "delicado",
+            "nežan",
+            "Un color rosa delicado.",
+            "Nežna roze boja."
+        ],
+        [
+            "oscuro",
+            "taman",
+            "Un fondo oscuro.",
+            "Taman fon."
+        ]
+    ],
+    "story": {
+        "title_es": "Una clase de dibujo",
+        "title_sr": "Čas crtanja",
+        "text": "Hoy{danas|hoy} tenemos{imamo|tener} una{jedan|un} clase{čas|clase} de{—|de} dibujo{crtanja|dibujo}. Me{mi|me} pongo{stavljam|poner} un{kecelju|un} delantal{—|delantal} y{i|y} saco{vadim|sacar} el{—|el} cuaderno{album|cuaderno} de{—|de} dibujo{—|dibujo}, los{—|el} lápices{olovke|lápiz} de{—|de} color{u boji|color} y{i|y} la{—|el} goma{gumicu|goma}. El{—|el} profesor{nastavnik|profesor} nos{nam|nos} pone{postavlja|poner} un{jedan|un} bodegón{mrtvu prirodu|bodegón} con{sa|con} manzanas{jabukama|manzana}.\n\nPrimero{prvo|primero} dibujo{crtam|dibujar} el{—|el} contorno{konturu|contorno} con{sa|con} un{jednom|un} lápiz{olovkom|lápiz}. Después{posle|después} mezclo{mešam|mezclar} las{—|el} pinturas{boje|pintura} en{na|en} la{—|el} paleta{paleti|paleta}: el{—|el} rojo{crvenu|rojo} y{i|y} el{—|el} amarillo{žutu|amarillo}. Pinto{slikam|pintar} con{sa|con} un{jednom|un} pincel{četkicom|pincel} mojado{mokrom|mojado} en{na|en} papel{papiru|papel} blanco{belom|blanco}.\n\nHago{pravim|hacer} la{—|el} sombra{senku|sombra} con{sa|con} un{jednim|un} color{bojom|color} oscuro{tamnom|oscuro}. La{—|el} luz{svetlo|luz} cae{pada|caer} desde{sa|desde} la{—|el} izquierda{leve|izquierda}. Cuando{kad|cuando} el{—|el} dibujo{crtež|dibujo} se{se|se} seca{osuši|secar}, lo{ga|lo} cuelgo{kačim|colgar} en{na|en} la{—|el} pared{zid|pared}. ¡Me{mi|me} encanta{sviđa se|encantar} dibujar{da crtam|dibujar}!"
+    }
+}

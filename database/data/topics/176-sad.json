@@ -1,0 +1,313 @@
+{
+    "slug": "sad",
+    "name_es": "El huerto frutal",
+    "name_sr": "Voćnjak",
+    "description": "Voćke, cvetanje, berba, kalemljenje i briga o voćnjaku",
+    "words": [
+        [
+            "el huerto frutal",
+            "voćnjak",
+            "El abuelo tiene un huerto frutal grande.",
+            "Deda ima veliki voćnjak."
+        ],
+        [
+            "el árbol",
+            "drvo",
+            "Cada árbol da fruta.",
+            "Svako drvo daje plodove."
+        ],
+        [
+            "el manzano",
+            "jabuka (drvo)",
+            "El manzano florece en mayo.",
+            "Jabuka cveta u maju."
+        ],
+        [
+            "el peral",
+            "kruška",
+            "El peral crece junto a la valla.",
+            "Kruška raste kraj ograde."
+        ],
+        [
+            "el ciruelo",
+            "šljiva",
+            "El ciruelo da fruta dulce.",
+            "Šljiva daje slatke plodove."
+        ],
+        [
+            "el guindo",
+            "višnja",
+            "El guindo florece con flores blancas.",
+            "Višnja cveta belim cvetovima."
+        ],
+        [
+            "el cerezo",
+            "trešnja",
+            "El cerezo madura en junio.",
+            "Trešnja sazreva u junu."
+        ],
+        [
+            "el albaricoquero",
+            "kajsija",
+            "El albaricoquero crece en el sur.",
+            "Kajsija raste na jugu."
+        ],
+        [
+            "el melocotonero",
+            "breskva",
+            "El melocotonero da melocotones jugosos y dulces.",
+            "Breskva je sočna i slatka."
+        ],
+        [
+            "el nogal",
+            "orah",
+            "El nogal crece alto.",
+            "Orah raste visoko."
+        ],
+        [
+            "el grosellero",
+            "ribizla",
+            "El grosellero crece en arbustos.",
+            "Ribizla raste u žbunovima."
+        ],
+        [
+            "el frambueso",
+            "malina",
+            "El frambueso madura en verano.",
+            "Malina sazreva leti."
+        ],
+        [
+            "la manzana",
+            "jabuka",
+            "La manzana es roja y jugosa.",
+            "Jabuka je crvena i sočna."
+        ],
+        [
+            "el fruto",
+            "plod",
+            "El fruto aún está verde.",
+            "Plod je još zelen."
+        ],
+        [
+            "la flor",
+            "cvet",
+            "La flor blanca huele dulce.",
+            "Beli cvet slatko miriše."
+        ],
+        [
+            "el pétalo",
+            "latica",
+            "Los pétalos caen al suelo.",
+            "Latice padaju na zemlju."
+        ],
+        [
+            "la abeja",
+            "pčela",
+            "La abeja poliniza las flores.",
+            "Pčela oprašuje cveće."
+        ],
+        [
+            "la rama",
+            "grana",
+            "La rama se dobla bajo las manzanas.",
+            "Grana se savija pod jabukama."
+        ],
+        [
+            "el tronco",
+            "stablo",
+            "El tronco se encaló con cal.",
+            "Stablo je okrečeno krečom."
+        ],
+        [
+            "la corteza",
+            "kora",
+            "La corteza protege el árbol.",
+            "Kora štiti drvo."
+        ],
+        [
+            "la hoja",
+            "list",
+            "En otoño la hoja es amarilla.",
+            "List je žut na jesen."
+        ],
+        [
+            "la raíz",
+            "koren",
+            "La raíz se hunde en la tierra.",
+            "Koren ide duboko."
+        ],
+        [
+            "el plantón",
+            "sadnica",
+            "El plantón se plantó en primavera.",
+            "Sadnica je posađena u proleće."
+        ],
+        [
+            "el injerto",
+            "kalemljenje",
+            "El injerto mejora la variedad.",
+            "Kalemljenje poboljšava sortu."
+        ],
+        [
+            "la variedad",
+            "sorta",
+            "Es una variedad de manzana de invierno.",
+            "Ovo je zimska sorta jabuka."
+        ],
+        [
+            "la cosecha",
+            "berba",
+            "Este año la cosecha es rica.",
+            "Ove godine je bogata berba."
+        ],
+        [
+            "la cesta",
+            "korpa",
+            "La cesta está llena de manzanas.",
+            "Korpa je puna jabuka."
+        ],
+        [
+            "la escalera",
+            "merdevine",
+            "La escalera está junto al árbol.",
+            "Merdevine stoje kraj drveta."
+        ],
+        [
+            "las tijeras de podar",
+            "makaze",
+            "Las tijeras de podar están afiladas.",
+            "Baštenske makaze su oštre."
+        ],
+        [
+            "la pala",
+            "lopata",
+            "La tierra se cava con una pala.",
+            "Zemlja se kopa lopatom."
+        ],
+        [
+            "la regadera",
+            "kanta za zalivanje",
+            "La regadera está llena de agua.",
+            "Kanta je puna vode."
+        ],
+        [
+            "la valla",
+            "ograda",
+            "Una valla rodea el huerto.",
+            "Ograda okružuje voćnjak."
+        ],
+        [
+            "el banco",
+            "klupa",
+            "Bajo el manzano hay un banco.",
+            "Ispod jabuke stoji klupa."
+        ],
+        [
+            "la sombra",
+            "senka",
+            "Bajo el árbol hay una sombra agradable.",
+            "Pod drvetom je prijatna senka."
+        ],
+        [
+            "la mermelada",
+            "džem",
+            "La mermelada se hace de ciruelas.",
+            "Od šljiva se kuva džem."
+        ],
+        [
+            "la compota",
+            "kompot",
+            "La abuela hace compota.",
+            "Baka kuva kompot."
+        ],
+        [
+            "el zumo",
+            "sok",
+            "El zumo de manzana es muy rico.",
+            "Sok od jabuke je veoma ukusan."
+        ],
+        [
+            "el pastel",
+            "pita",
+            "El pastel de manzana está caliente.",
+            "Pita sa jabukama je vruća."
+        ],
+        [
+            "secar",
+            "sušiti",
+            "Las manzanas se secan al sol.",
+            "Jabuke se suše na suncu."
+        ],
+        [
+            "florecer",
+            "cvetati",
+            "En primavera florece el huerto.",
+            "U proleće voćnjak cveta."
+        ],
+        [
+            "madurar",
+            "zreti",
+            "Las peras maduran en agosto.",
+            "Kruške sazrevaju u avgustu."
+        ],
+        [
+            "coger",
+            "brati",
+            "Cojo una manzana de la rama.",
+            "Berem jabuku sa grane."
+        ],
+        [
+            "recolectar",
+            "skupljati",
+            "Recolectamos la cosecha en otoño.",
+            "Berbu skupljamo na jesen."
+        ],
+        [
+            "podar",
+            "orezivati",
+            "Las ramas se podan en primavera.",
+            "Grane se u proleće orezuju."
+        ],
+        [
+            "plantar",
+            "saditi",
+            "Los plantones se plantan en otoño.",
+            "Sadnice se sade na jesen."
+        ],
+        [
+            "regar",
+            "zalivati",
+            "Los árboles se riegan con el calor.",
+            "Drveće se zaliva po vrućini."
+        ],
+        [
+            "maduro",
+            "zreo",
+            "Una manzana madura cae sola.",
+            "Zrela jabuka sama pada."
+        ],
+        [
+            "jugoso",
+            "sočan",
+            "Una pera jugosa se deshace en la boca.",
+            "Sočna kruška se topi u ustima."
+        ],
+        [
+            "ácido",
+            "kiseo",
+            "La guinda es ácida.",
+            "Višnja je kisela."
+        ],
+        [
+            "dulce",
+            "sladak",
+            "El albaricoque es muy dulce.",
+            "Kajsija je veoma slatka."
+        ]
+    ],
+    "story": {
+        "title_es": "El huerto de manzanos",
+        "title_sr": "Voćnjak jabuka",
+        "text": "El{—|el} abuelo{deda|abuelo} tiene{ima|tener} un{jedan|un} huerto{voćnjak|huerto} frutal{—|frutal} grande{veliki|grande}. Allí{tamo|allí} crecen{rastu|crecer} manzanos{jabuke|manzano}, perales{kruške|peral}, ciruelos{šljive|ciruelo} y{i|y} cerezos{trešnje|cerezo}. En{u|en} primavera{proleće|primavera} los{—|el} árboles{drveće|árbol} florecen{cveta|florecer}. Las{—|el} abejas{pčele|abeja} vuelan{lete|volar} entre{među|entre} las{—|el} flores{cvetovima|flor} blancas{belim|blanco}.\n\nEn{u|en} verano{leto|verano} el{—|el} abuelo{deda|abuelo} riega{zaliva|regar} los{—|el} árboles{drveće|árbol} con{sa|con} la{—|el} regadera{kantom|regadera}. En{u|en} otoño{jesen|otoño} llega{stiže|llegar} la{—|el} cosecha{žetva|cosecha}. Subo{penjem se|subir} por{uz|por} la{—|el} escalera{merdevine|escalera} y{i|y} cojo{berem|coger} las{—|el} manzanas{jabuke|manzana} maduras{zrele|maduro} de{sa|de} las{—|el} ramas{grana|rama}. Las{ih|las} pongo{stavljam|poner} en{u|en} una{jednu|un} cesta{korpu|cesta}.\n\nLa{—|el} abuela{baka|abuela} hace{pravi|hacer} mermelada{džem|mermelada}, compota{kompot|compota}, zumo{sok|zumo} y{i|y} un{jednu|un} pastel{pitu|pastel} de{od|de} manzana{jabuka|manzana}. Bajo{pod|bajo} el{—|el} manzano{jabukom|manzano} hay{ima|haber} un{jedna|un} banco{klupa|banco} y{i|y} una{prijatna|un} sombra{senka|sombra} agradable{—|agradable}. ¡Es{je|ser} un{jedan|un} huerto{voćnjak|huerto} muy{veoma|muy} bonito{lep|bonito}!"
+    }
+}

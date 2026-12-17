@@ -1,0 +1,210 @@
+{
+    "name": "The orchard",
+    "description": "Fruit trees, blossoming, harvest, grafting and caring for an orchard",
+    "words": [
+        [
+            "orchard",
+            "Grandpa has a big orchard."
+        ],
+        [
+            "tree",
+            "Every tree bears fruit."
+        ],
+        [
+            "apple tree",
+            "The apple tree blooms in May."
+        ],
+        [
+            "pear tree",
+            "The pear tree grows by the fence."
+        ],
+        [
+            "plum tree",
+            "The plum tree bears sweet fruit."
+        ],
+        [
+            "cherry tree",
+            "The cherry tree blooms with white flowers."
+        ],
+        [
+            "sweet cherry",
+            "The sweet cherry ripens in June."
+        ],
+        [
+            "apricot",
+            "The apricot grows in the south."
+        ],
+        [
+            "peach",
+            "The peach is juicy and sweet."
+        ],
+        [
+            "walnut",
+            "The walnut tree grows high."
+        ],
+        [
+            "currant",
+            "The currant grows in bushes."
+        ],
+        [
+            "raspberry",
+            "The raspberry ripens in summer."
+        ],
+        [
+            "apple",
+            "The apple is red and juicy."
+        ],
+        [
+            "fruit",
+            "The fruit is still green."
+        ],
+        [
+            "blossom",
+            "The white blossom smells sweet."
+        ],
+        [
+            "petal",
+            "Petals fall to the ground."
+        ],
+        [
+            "bee",
+            "The bee pollinates flowers."
+        ],
+        [
+            "branch",
+            "The branch bends under the apples."
+        ],
+        [
+            "trunk",
+            "The trunk was whitewashed with lime."
+        ],
+        [
+            "bark",
+            "The bark protects the tree."
+        ],
+        [
+            "leaf",
+            "The leaf is yellow in autumn."
+        ],
+        [
+            "root",
+            "The root goes deep."
+        ],
+        [
+            "sapling",
+            "The sapling was planted in spring."
+        ],
+        [
+            "grafting",
+            "Grafting improves the variety."
+        ],
+        [
+            "variety",
+            "This is a winter apple variety."
+        ],
+        [
+            "harvest",
+            "This year the harvest is rich."
+        ],
+        [
+            "basket",
+            "The basket is full of apples."
+        ],
+        [
+            "ladder",
+            "The ladder stands by the tree."
+        ],
+        [
+            "shears",
+            "The garden shears are sharp."
+        ],
+        [
+            "shovel",
+            "The soil is dug with a shovel."
+        ],
+        [
+            "watering can",
+            "The watering can is full of water."
+        ],
+        [
+            "fence",
+            "A fence surrounds the orchard."
+        ],
+        [
+            "bench",
+            "A bench stands under the apple tree."
+        ],
+        [
+            "shade",
+            "There is a pleasant shade under the tree."
+        ],
+        [
+            "jam",
+            "Jam is made from plums."
+        ],
+        [
+            "compote",
+            "Grandma makes compote."
+        ],
+        [
+            "juice",
+            "Apple juice is very tasty."
+        ],
+        [
+            "pie",
+            "The apple pie is hot."
+        ],
+        [
+            "to dry",
+            "Apples are dried in the sun."
+        ],
+        [
+            "to bloom",
+            "In spring the orchard blooms."
+        ],
+        [
+            "to ripen",
+            "Pears ripen in August."
+        ],
+        [
+            "to pick",
+            "I pick an apple from the branch."
+        ],
+        [
+            "to collect",
+            "We collect the harvest in autumn."
+        ],
+        [
+            "to prune",
+            "Branches are pruned in spring."
+        ],
+        [
+            "to plant",
+            "Saplings are planted in autumn."
+        ],
+        [
+            "to water",
+            "Trees are watered in the heat."
+        ],
+        [
+            "ripe",
+            "A ripe apple falls by itself."
+        ],
+        [
+            "juicy",
+            "A juicy pear melts in the mouth."
+        ],
+        [
+            "sour",
+            "The cherry is sour."
+        ],
+        [
+            "sweet",
+            "The apricot is very sweet."
+        ]
+    ],
+    "story": {
+        "title": "The apple orchard",
+        "text": "El{the} abuelo{grandfather} tiene{has} un{a} huerto{orchard} frutal{—} grande{big}. Allí{there} crecen{grow} manzanos{apple trees}, perales{pear trees}, ciruelos{plum trees} y{and} cerezos{cherry trees}. En{in} primavera{spring} los{the} árboles{trees} florecen{bloom}. Las{the} abejas{bees} vuelan{fly} entre{among} las{the} flores{flowers} blancas{white}.\n\nEn{in} verano{summer} el{the} abuelo{grandfather} riega{waters} los{the} árboles{trees} con{with} la{the} regadera{watering can}. En{in} otoño{autumn} llega{comes} la{the} cosecha{harvest}. Subo{I climb} por{up} la{the} escalera{ladder} y{and} cojo{pick} las{the} manzanas{apples} maduras{ripe} de{from} las{the} ramas{branches}. Las{them} pongo{put} en{into} una{a} cesta{basket}.\n\nLa{the} abuela{grandmother} hace{makes} mermelada{jam}, compota{compote}, zumo{juice} y{and} un{a} pastel{pie} de{of} manzana{apples}. Bajo{under} el{the} manzano{apple tree} hay{there is} un{a} banco{bench} y{and} una{a} sombra{shade} agradable{—}. ¡Es{is} un{a} huerto{orchard} muy{very} bonito{beautiful}!"
+    }
+}

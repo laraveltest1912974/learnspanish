@@ -1,0 +1,313 @@
+{
+    "slug": "stolyarnaya",
+    "name_es": "La carpintería",
+    "name_sr": "Stolarska radionica",
+    "description": "Drvo, alat, stolar, izrada nameštaja i rad sa daskama",
+    "words": [
+        [
+            "el carpintero",
+            "stolar",
+            "El carpintero hace muebles.",
+            "Stolar pravi nameštaj."
+        ],
+        [
+            "el taller",
+            "radionica",
+            "El taller está en el garaje.",
+            "Radionica je u garaži."
+        ],
+        [
+            "la madera",
+            "drvo",
+            "La madera huele a resina.",
+            "Drvo miriše na smolu."
+        ],
+        [
+            "la tabla",
+            "daska",
+            "La tabla es lisa.",
+            "Daska je glatka."
+        ],
+        [
+            "la viga",
+            "greda",
+            "La viga está en el suelo.",
+            "Greda leži na podu."
+        ],
+        [
+            "el tronco",
+            "balvan",
+            "El tronco es muy pesado.",
+            "Balvan je veoma težak."
+        ],
+        [
+            "el contrachapado",
+            "šperploča",
+            "El contrachapado es fino.",
+            "Šperploča je tanka."
+        ],
+        [
+            "el pino",
+            "bor",
+            "El pino es blando.",
+            "Bor je mekan."
+        ],
+        [
+            "el roble",
+            "hrast",
+            "El roble es duro y fuerte.",
+            "Hrast je tvrd i čvrst."
+        ],
+        [
+            "el abedul",
+            "breza",
+            "El abedul es ligero.",
+            "Breza je svetla."
+        ],
+        [
+            "el nudo",
+            "čvor",
+            "En la tabla hay un nudo.",
+            "U dasci je čvor."
+        ],
+        [
+            "el serrín",
+            "strugotina",
+            "En el suelo hay serrín.",
+            "Na podu je strugotina."
+        ],
+        [
+            "la viruta",
+            "ivera",
+            "Las virutas se enroscan en espirales.",
+            "Ivera se uvija u prstenove."
+        ],
+        [
+            "la sierra",
+            "testera",
+            "La sierra está afilada.",
+            "Testera je oštra."
+        ],
+        [
+            "el martillo",
+            "čekić",
+            "El martillo está sobre el banco.",
+            "Čekić leži na radnom stolu."
+        ],
+        [
+            "el clavo",
+            "ekser",
+            "Se clava un clavo.",
+            "Ekser se zabija čekićem."
+        ],
+        [
+            "el tornillo",
+            "šraf",
+            "El tornillo se atornilla con un destornillador.",
+            "Šraf se uvrće odvijačem."
+        ],
+        [
+            "el destornillador",
+            "odvijač",
+            "El destornillador es de estrella.",
+            "Odvijač je krstasti."
+        ],
+        [
+            "el cepillo",
+            "rende",
+            "Las tablas se cepillan con un cepillo.",
+            "Rendetom se rende daske."
+        ],
+        [
+            "el formón",
+            "dleto",
+            "La ranura se hace con un formón.",
+            "Dletom se urezuje žleb."
+        ],
+        [
+            "el hacha",
+            "sekira",
+            "El hacha es pesada.",
+            "Sekira je teška."
+        ],
+        [
+            "el taladro",
+            "bušilica",
+            "El taladro hace un agujero.",
+            "Bušilica pravi rupu."
+        ],
+        [
+            "el lijado",
+            "brušenje",
+            "El lijado lleva mucho tiempo.",
+            "Brušenje oduzima mnogo vremena."
+        ],
+        [
+            "el papel de lija",
+            "šmirgl papir",
+            "La tabla se lija con papel de lija.",
+            "Šmirglom se brusi daska."
+        ],
+        [
+            "el pegamento",
+            "lepak",
+            "El pegamento se seca en una hora.",
+            "Lepak se suši sat vremena."
+        ],
+        [
+            "el barniz",
+            "lak",
+            "La mesa se cubre con barniz.",
+            "Sto je premazan lakom."
+        ],
+        [
+            "la pintura",
+            "boja",
+            "La pintura se extiende uniforme.",
+            "Boja se nanosi ravnomerno."
+        ],
+        [
+            "el banco de trabajo",
+            "radni sto",
+            "El banco de trabajo está junto a la pared.",
+            "Radni sto stoji uz zid."
+        ],
+        [
+            "el tornillo de banco",
+            "stega",
+            "La tabla se sujeta en el tornillo de banco.",
+            "Daska je stegnuta u stezi."
+        ],
+        [
+            "la cinta métrica",
+            "metar",
+            "La longitud se mide con la cinta métrica.",
+            "Metrom se meri dužina."
+        ],
+        [
+            "la regla",
+            "lenjir",
+            "La regla está sobre la tabla.",
+            "Lenjir leži na dasci."
+        ],
+        [
+            "el lápiz",
+            "olovka",
+            "Las medidas se marcan con lápiz.",
+            "Mere se obeležavaju olovkom."
+        ],
+        [
+            "el plano",
+            "crtež",
+            "El armario se hace según un plano.",
+            "Orman se pravi po crtežu."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "El carpintero hace una mesa.",
+            "Stolar pravi sto."
+        ],
+        [
+            "la silla",
+            "stolica",
+            "La silla es resistente.",
+            "Stolica je čvrsta."
+        ],
+        [
+            "el armario",
+            "orman",
+            "El armario está en el rincón.",
+            "Orman stoji u uglu."
+        ],
+        [
+            "el estante",
+            "polica",
+            "El estante cuelga de la pared.",
+            "Polica visi na zidu."
+        ],
+        [
+            "la puerta",
+            "vrata",
+            "La puerta chirría.",
+            "Vrata škripe."
+        ],
+        [
+            "la ventana",
+            "prozor",
+            "El marco de la ventana es de madera.",
+            "Okvir prozora je drveni."
+        ],
+        [
+            "el banco",
+            "klupa",
+            "El banco está en el jardín.",
+            "Klupa stoji u bašti."
+        ],
+        [
+            "aserrar",
+            "seći testerom",
+            "Hay que aserrar la tabla.",
+            "Dasku treba prepiliti."
+        ],
+        [
+            "cepillar",
+            "rendisati",
+            "Hay que cepillar la tabla.",
+            "Dasku treba rendisati."
+        ],
+        [
+            "clavar",
+            "zabijati",
+            "Clava clavos.",
+            "On zabija ekser."
+        ],
+        [
+            "taladrar",
+            "bušiti",
+            "Con el taladro se taladra un agujero.",
+            "Rupa se buši bušilicom."
+        ],
+        [
+            "pegar",
+            "lepiti",
+            "Las piezas se pegan.",
+            "Delovi se lepe."
+        ],
+        [
+            "pintar",
+            "farbati",
+            "La puerta se pinta de azul.",
+            "Vrata se farbaju u plavo."
+        ],
+        [
+            "medir",
+            "meriti",
+            "Primero se mide la tabla.",
+            "Prvo se meri daska."
+        ],
+        [
+            "montar",
+            "sklapati",
+            "Los muebles se montan con piezas.",
+            "Nameštaj se sklapa od delova."
+        ],
+        [
+            "resistente",
+            "čvrst",
+            "La mesa es muy resistente.",
+            "Sto je veoma čvrst."
+        ],
+        [
+            "liso",
+            "gladak",
+            "La tabla es lisa.",
+            "Daska je glatka."
+        ]
+    ],
+    "story": {
+        "title_es": "El taller del abuelo",
+        "title_sr": "Dedina radionica",
+        "text": "Mi{moj|mi} abuelo{deda|abuelo} es{je|ser} carpintero{stolar|carpintero}. Tiene{ima|tener} un{jednu|un} taller{radionicu|taller} en{u|en} el{—|el} garaje{garaži|garaje}. Allí{tamo|allí} hay{ima|haber} madera{drveta|madera}, tablas{dasaka|tabla} y{i|y} vigas{greda|viga}. El{—|el} taller{radionica|taller} huele{miriše|oler} a{na|a} resina{smolu|resina}. En{na|en} el{—|el} suelo{podu|suelo} hay{ima|haber} serrín{strugotine|serrín} y{i|y} virutas{ivera|viruta}.\n\nEl{—|el} abuelo{deda|abuelo} mide{meri|medir} la{—|el} tabla{dasku|tabla} con{sa|con} la{—|el} cinta{metrom|cinta} métrica{—|métrico}, la{je|la} marca{beleži|marcar} con{olovkom|con} un{—|un} lápiz{—|lápiz} y{i|y} la{je|la} sierra{seče|aserrar}. Luego{zatim|luego} la{je|la} cepilla{rendiše|cepillar} y{i|y} la{je|la} lija{brusi|lijar} con{šmirgl|con} papel{papirom|papel} de{—|de} lija{—|lija}. Usa{koristi|usar} un{čekić|un} martillo{—|martillo}, clavos{ekser|clavo} y{i|y} un{odvijač|un} destornillador{—|destornillador}.\n\nCon{sa|con} el{—|el} pegamento{lepkom|pegamento} monta{sklapa|montar} las{—|el} piezas{delove|pieza}. Hace{pravi|hacer} una{jedan|un} mesa{sto|mesa}, una{jednu|un} silla{stolicu|silla} y{i|y} un{jedan|un} armario{orman|armario}. Al{na|a} final{kraju|final} cubre{prekriva|cubrir} la{—|el} mesa{sto|mesa} con{sa|con} barniz{lakom|barniz}. ¡La{—|el} mesa{sto|mesa} es{je|ser} muy{veoma|muy} resistente{čvrst|resistente}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "biologiya",
+    "name_es": "La biología y la célula",
+    "name_sr": "Biologija i ćelija",
+    "description": "Živa bića, ćelije, biljke, životinje, evolucija i tajne života",
+    "words": [
+        [
+            "la biología",
+            "biologija",
+            "La biología estudia la vida.",
+            "Biologija proučava život."
+        ],
+        [
+            "la vida",
+            "život",
+            "La vida en la Tierra es muy diversa.",
+            "Život na Zemlji je veoma raznolik."
+        ],
+        [
+            "el organismo",
+            "organizam",
+            "Cada organismo vive a su manera.",
+            "Svaki organizam živi na svoj način."
+        ],
+        [
+            "la célula",
+            "ćelija",
+            "La célula es muy pequeña.",
+            "Ćelija je veoma mala."
+        ],
+        [
+            "el núcleo",
+            "jezgro",
+            "En la célula hay un núcleo.",
+            "U ćeliji postoji jezgro."
+        ],
+        [
+            "el tejido",
+            "tkivo",
+            "El tejido muscular se contrae.",
+            "Mišićno tkivo se steže."
+        ],
+        [
+            "el órgano",
+            "organ",
+            "El corazón es un órgano importante.",
+            "Srce je važan organ."
+        ],
+        [
+            "la sangre",
+            "krv",
+            "La sangre fluye por los vasos.",
+            "Krv teče kroz sudove."
+        ],
+        [
+            "el corazón",
+            "srce",
+            "El corazón late rápido.",
+            "Srce brzo kuca."
+        ],
+        [
+            "el cerebro",
+            "mozak",
+            "El cerebro controla el cuerpo.",
+            "Mozak upravlja telom."
+        ],
+        [
+            "los pulmones",
+            "pluća",
+            "Los pulmones aportan oxígeno.",
+            "Pluća daju kiseonik."
+        ],
+        [
+            "el hueso",
+            "kost",
+            "El hueso es duro.",
+            "Kost je tvrda."
+        ],
+        [
+            "el músculo",
+            "mišić",
+            "El músculo trabaja al moverse.",
+            "Mišić radi pri kretanju."
+        ],
+        [
+            "la piel",
+            "koža",
+            "La piel protege el cuerpo.",
+            "Koža štiti telo."
+        ],
+        [
+            "la planta",
+            "biljka",
+            "A la planta le gusta la luz.",
+            "Biljka voli svetlost."
+        ],
+        [
+            "la raíz",
+            "koren",
+            "La raíz toma agua de la tierra.",
+            "Koren uzima vodu iz zemlje."
+        ],
+        [
+            "el tallo",
+            "stabljika",
+            "El tallo es fino.",
+            "Stabljika je tanka."
+        ],
+        [
+            "la hoja",
+            "list",
+            "La hoja es verde.",
+            "List je zelen."
+        ],
+        [
+            "la flor",
+            "cvet",
+            "La flor atrae a las abejas.",
+            "Cvet privlači pčele."
+        ],
+        [
+            "la semilla",
+            "seme",
+            "De una semilla crece un árbol.",
+            "Iz semena izraste drvo."
+        ],
+        [
+            "el fruto",
+            "plod",
+            "El fruto ha madurado.",
+            "Plod je sazreo."
+        ],
+        [
+            "la fotosíntesis",
+            "fotosinteza",
+            "La fotosíntesis ocurre en las hojas.",
+            "Fotosinteza se odvija u listovima."
+        ],
+        [
+            "el animal",
+            "životinja",
+            "El animal se alimenta de hierba.",
+            "Životinja se hrani travom."
+        ],
+        [
+            "el ave",
+            "ptica",
+            "El ave construye un nido.",
+            "Ptica gradi gnezdo."
+        ],
+        [
+            "el pez",
+            "riba",
+            "El pez respira con branquias.",
+            "Riba diše škrgama."
+        ],
+        [
+            "el insecto",
+            "insekt",
+            "Un insecto tiene seis patas.",
+            "Insekt ima šest nogu."
+        ],
+        [
+            "el mamífero",
+            "sisar",
+            "El gato es un mamífero.",
+            "Mačka je sisar."
+        ],
+        [
+            "el anfibio",
+            "vodozemac",
+            "La rana es un anfibio.",
+            "Žaba je vodozemac."
+        ],
+        [
+            "el reptil",
+            "gmizavac",
+            "La serpiente es un reptil.",
+            "Zmija je gmizavac."
+        ],
+        [
+            "el depredador",
+            "grabljivica",
+            "El depredador caza de noche.",
+            "Grabljivica lovi noću."
+        ],
+        [
+            "el herbívoro",
+            "biljojed",
+            "La liebre es un herbívoro.",
+            "Zec je biljojed."
+        ],
+        [
+            "la especie",
+            "vrsta",
+            "Es una especie rara.",
+            "Ovo je retka vrsta."
+        ],
+        [
+            "la evolución",
+            "evolucija",
+            "La evolución dura millones de años.",
+            "Evolucija traje milionima godina."
+        ],
+        [
+            "Darwin",
+            "Darvin",
+            "Darwin creó la teoría de la evolución.",
+            "Darvin je stvorio teoriju evolucije."
+        ],
+        [
+            "el gen",
+            "gen",
+            "El gen se transmite de los padres.",
+            "Gen se prenosi od roditelja."
+        ],
+        [
+            "el ADN",
+            "DNK",
+            "El ADN guarda información.",
+            "DNK čuva informacije."
+        ],
+        [
+            "la herencia",
+            "nasleđe",
+            "La herencia influye en el color de los ojos.",
+            "Nasleđe utiče na boju očiju."
+        ],
+        [
+            "el hábitat",
+            "sredina",
+            "El hábitat del pez es el agua.",
+            "Sredina u kojoj žive ribe je voda."
+        ],
+        [
+            "el ecosistema",
+            "ekosistem",
+            "Un bosque es un ecosistema.",
+            "Šuma je ekosistem."
+        ],
+        [
+            "la cadena alimentaria",
+            "lanac ishrane",
+            "En la cadena alimentaria todo está unido.",
+            "U lancu ishrane su svi povezani."
+        ],
+        [
+            "el microbio",
+            "mikrob",
+            "El microbio solo se ve con microscopio.",
+            "Mikrob se vidi samo mikroskopom."
+        ],
+        [
+            "la bacteria",
+            "bakterija",
+            "Una bacteria puede ser útil.",
+            "Bakterija može biti korisna."
+        ],
+        [
+            "el microscopio",
+            "mikroskop",
+            "Con el microscopio se ven las células.",
+            "Kroz mikroskop se vide ćelije."
+        ],
+        [
+            "respirar",
+            "disati",
+            "Todos los seres vivos respiran.",
+            "Sva živa bića dišu."
+        ],
+        [
+            "crecer",
+            "rasti",
+            "La planta crece hacia la luz.",
+            "Biljka raste ka svetlosti."
+        ],
+        [
+            "reproducirse",
+            "razmnožavati se",
+            "Las aves se reproducen en primavera.",
+            "Ptice se razmnožavaju u proleće."
+        ],
+        [
+            "alimentarse",
+            "hraniti se",
+            "La vaca se alimenta de hierba.",
+            "Krava se hrani travom."
+        ],
+        [
+            "desarrollarse",
+            "razvijati se",
+            "El organismo se desarrolla poco a poco.",
+            "Organizam se razvija postepeno."
+        ],
+        [
+            "estudiar",
+            "proučavati",
+            "Los científicos estudian la naturaleza.",
+            "Naučnici proučavaju prirodu."
+        ],
+        [
+            "vivo",
+            "živ",
+            "Es un ser vivo.",
+            "Ovo je živo biće."
+        ]
+    ],
+    "story": {
+        "title_es": "Una clase de biología",
+        "title_sr": "Čas biologije",
+        "text": "Hoy{danas|hoy} tenemos{imamo|tener} una{jedan|un} clase{čas|clase} de{—|de} biología{biologije|biología}. El{—|el} profesor{nastavnik|profesor} nos{nam|nos} explica{objašnjava|explicar} qué{šta|qué} es{je|ser} la{—|el} vida{život|vida}. Todos{svi|todo} los{—|el} organismos{organizmi|organismo} están{su|estar} hechos{sastavljeni|hecho} de{od|de} células{ćelija|célula}, y{i|y} cada{svaka|cada} célula{ćelija|célula} tiene{ima|tener} un{jezgro|un} núcleo{—|núcleo}.\n\nCon{sa|con} el{—|el} microscopio{mikroskopom|microscopio} vemos{vidimo|ver} una{jednu|un} célula{ćeliju|célula} de{—|de} una{jedne|un} planta{biljke|planta}. La{—|el} planta{biljka|planta} tiene{ima|tener} raíz{koren|raíz}, tallo{stabljiku|tallo}, hojas{listove|hoja} y{i|y} flores{cvetove|flor}. Gracias{zahvaljujući|gracias} a{—|a} la{—|el} fotosíntesis{fotosintezi|fotosíntesis} crece{raste|crecer} hacia{ka|hacia} la{—|el} luz{svetlosti|luz}.\n\nTambién{takođe|también} hablamos{govorimo|hablar} de{o|de} los{—|el} animales{životinjama|animal}: el{—|el} gato{mačka|gato} es{je|ser} un{jedan|un} mamífero{sisar|mamífero}, la{—|el} rana{žaba|rana} es{je|ser} un{jedan|un} anfibio{vodozemac|anfibio} y{i|y} la{—|el} serpiente{zmija|serpiente} es{je|ser} un{jedan|un} reptil{gmizavac|reptil}. Darwin{Darvin|Darwin} creó{stvorio je|crear} la{—|el} teoría{teoriju|teoría} de{—|de} la{—|el} evolución{evolucije|evolución}. ¡La{—|el} vida{život|vida} es{je|ser} un{jedna|un} secreto{tajna|secreto} fascinante{fascinantna|fascinante}!"
+    }
+}

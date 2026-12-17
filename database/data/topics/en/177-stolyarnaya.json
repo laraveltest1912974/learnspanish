@@ -1,0 +1,210 @@
+{
+    "name": "The carpenter's workshop",
+    "description": "Wood, tools, the carpenter, making furniture and working with boards",
+    "words": [
+        [
+            "carpenter",
+            "The carpenter makes furniture."
+        ],
+        [
+            "workshop",
+            "The workshop is in the garage."
+        ],
+        [
+            "wood",
+            "Wood smells of resin."
+        ],
+        [
+            "board",
+            "The board is smooth."
+        ],
+        [
+            "beam",
+            "The beam lies on the floor."
+        ],
+        [
+            "log",
+            "The log is very heavy."
+        ],
+        [
+            "plywood",
+            "The plywood is thin."
+        ],
+        [
+            "pine",
+            "Pine is soft."
+        ],
+        [
+            "oak",
+            "Oak is hard and strong."
+        ],
+        [
+            "birch",
+            "Birch is light."
+        ],
+        [
+            "knot",
+            "There is a knot in the board."
+        ],
+        [
+            "sawdust",
+            "There is sawdust on the floor."
+        ],
+        [
+            "shaving",
+            "Shavings curl into rings."
+        ],
+        [
+            "saw",
+            "The saw is sharp."
+        ],
+        [
+            "hammer",
+            "The hammer lies on the workbench."
+        ],
+        [
+            "nail",
+            "A nail is hammered in."
+        ],
+        [
+            "screw",
+            "A screw is driven in with a screwdriver."
+        ],
+        [
+            "screwdriver",
+            "The screwdriver is a Phillips."
+        ],
+        [
+            "plane",
+            "Boards are planed with a plane."
+        ],
+        [
+            "chisel",
+            "A groove is cut with a chisel."
+        ],
+        [
+            "axe",
+            "The axe is heavy."
+        ],
+        [
+            "drill",
+            "The drill makes a hole."
+        ],
+        [
+            "sanding",
+            "Sanding takes a lot of time."
+        ],
+        [
+            "sandpaper",
+            "The board is sanded with sandpaper."
+        ],
+        [
+            "glue",
+            "Glue dries in an hour."
+        ],
+        [
+            "varnish",
+            "The table is covered with varnish."
+        ],
+        [
+            "paint",
+            "The paint goes on evenly."
+        ],
+        [
+            "workbench",
+            "The workbench stands by the wall."
+        ],
+        [
+            "vise",
+            "The board is clamped in a vise."
+        ],
+        [
+            "tape measure",
+            "You measure length with a tape measure."
+        ],
+        [
+            "ruler",
+            "The ruler lies on the board."
+        ],
+        [
+            "pencil",
+            "Measurements are marked with a pencil."
+        ],
+        [
+            "drawing",
+            "A cupboard is made from a drawing."
+        ],
+        [
+            "table",
+            "The carpenter makes a table."
+        ],
+        [
+            "chair",
+            "The chair is sturdy."
+        ],
+        [
+            "cupboard",
+            "The cupboard stands in the corner."
+        ],
+        [
+            "shelf",
+            "The shelf hangs on the wall."
+        ],
+        [
+            "door",
+            "The door creaks."
+        ],
+        [
+            "window",
+            "The window frame is wooden."
+        ],
+        [
+            "bench",
+            "The bench stands in the garden."
+        ],
+        [
+            "to saw",
+            "The board must be sawn."
+        ],
+        [
+            "to plane",
+            "The board must be planed."
+        ],
+        [
+            "to hammer in",
+            "He hammers in nails."
+        ],
+        [
+            "to drill",
+            "A hole is drilled with a drill."
+        ],
+        [
+            "to glue",
+            "The parts are glued together."
+        ],
+        [
+            "to paint",
+            "The door is painted blue."
+        ],
+        [
+            "to measure",
+            "First the board is measured."
+        ],
+        [
+            "to assemble",
+            "Furniture is assembled from parts."
+        ],
+        [
+            "sturdy",
+            "The table is very sturdy."
+        ],
+        [
+            "smooth",
+            "The board is smooth."
+        ]
+    ],
+    "story": {
+        "title": "Grandpa's workshop",
+        "text": "Mi{my} abuelo{grandfather} es{is} carpintero{carpenter}. Tiene{he has} un{a} taller{workshop} en{in} el{the} garaje{garage}. Allí{there} hay{there is} madera{wood}, tablas{boards} y{and} vigas{beams}. El{the} taller{workshop} huele{smells} a{of} resina{resin}. En{on} el{the} suelo{floor} hay{there are} serrín{sawdust} y{and} virutas{shavings}.\n\nEl{the} abuelo{grandfather} mide{measures} la{the} tabla{board} con{with} la{the} cinta{tape} métrica{—}, la{it} marca{marks} con{with} un{a} lápiz{pencil} y{and} la{it} sierra{saws}. Luego{then} la{it} cepilla{planes} y{and} la{it} lija{sands} con{with} papel{paper} de{—} lija{—}. Usa{he uses} un{a} martillo{hammer}, clavos{nails} y{and} un{a} destornillador{screwdriver}.\n\nCon{with} el{the} pegamento{glue} monta{assembles} las{the} piezas{parts}. Hace{he makes} una{a} mesa{table}, una{a} silla{chair} y{and} un{a} armario{cupboard}. Al{at the} final{end} cubre{covers} la{the} mesa{table} con{with} barniz{varnish}. ¡La{the} mesa{table} es{is} muy{very} resistente{sturdy}!"
+    }
+}

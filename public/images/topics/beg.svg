@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fed7aa"/>
+      <stop offset="1" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="270" cy="44" r="22" fill="#fde047"/>
+  <!-- track -->
+  <path d="M0 176 H320 V200 H0z" fill="#dc2626"/>
+  <path d="M0 188 H320" stroke="#fff" stroke-width="3" stroke-dasharray="14 8"/>
+  <!-- runner -->
+  <g transform="translate(150 0)">
+    <circle cx="10" cy="56" r="12" fill="#fcd9b6" stroke="#92400e" stroke-width="2"/>
+    <path d="M2 70 L-6 112 L22 112 L22 70z" fill="#2563eb" stroke="#1e3a8a" stroke-width="2.5"/>
+    <path d="M4 76 L-26 92 M20 76 L44 62" stroke="#fcd9b6" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-2 112 L-30 140 L-24 168 M18 112 L44 128 L72 120" stroke="#fcd9b6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="-34" y="166" width="22" height="10" rx="4" fill="#ef4444"/><rect x="64" y="114" width="22" height="10" rx="4" fill="#ef4444"/>
+  </g>
+  <!-- speed lines -->
+  <path d="M30 70 h50 M10 96 h60 M40 122 h40" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- finish flag -->
+  <path d="M290 176 V90" stroke="#475569" stroke-width="4"/>
+  <path d="M290 90 h26 v20 h-26z" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+  <path d="M290 90 h9 v10 h-9z M308 90 h8 v10 h-8z M299 100 h9 v10 h-9z" fill="#1c1917"/>
+</svg>

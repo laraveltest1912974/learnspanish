@@ -1,0 +1,210 @@
+{
+    "name": "Drawing and paints",
+    "description": "Pencils, paints, brushes, paper, drawing and painting at home and at school",
+    "words": [
+        [
+            "drawing",
+            "Drawing is my favorite lesson."
+        ],
+        [
+            "drawing",
+            "My drawing hangs on the wall."
+        ],
+        [
+            "painting",
+            "This painting is very beautiful."
+        ],
+        [
+            "painter",
+            "The painter is painting a landscape."
+        ],
+        [
+            "paper",
+            "The paper is white."
+        ],
+        [
+            "sketchbook",
+            "There are many drawings in the sketchbook."
+        ],
+        [
+            "pencil",
+            "A simple pencil lies on the table."
+        ],
+        [
+            "colored pencil",
+            "Colored pencils lie in a box."
+        ],
+        [
+            "felt-tip pen",
+            "The felt-tip pen is red."
+        ],
+        [
+            "crayon",
+            "They draw on asphalt with chalk."
+        ],
+        [
+            "paint",
+            "The paint dries quickly."
+        ],
+        [
+            "watercolor",
+            "Watercolor is light and transparent."
+        ],
+        [
+            "oil paint",
+            "The painting is painted in oil."
+        ],
+        [
+            "brush",
+            "The brush is wet."
+        ],
+        [
+            "palette",
+            "There are many paints on the palette."
+        ],
+        [
+            "easel",
+            "The easel stands by the window."
+        ],
+        [
+            "canvas",
+            "The canvas is stretched on a frame."
+        ],
+        [
+            "jar",
+            "The brush is washed in a glass of water."
+        ],
+        [
+            "apron",
+            "The apron protects clothes."
+        ],
+        [
+            "eraser",
+            "The eraser removes lines."
+        ],
+        [
+            "line",
+            "The line is thin."
+        ],
+        [
+            "outline",
+            "First the outline is drawn."
+        ],
+        [
+            "shape",
+            "The shape is simple."
+        ],
+        [
+            "color",
+            "The color is very bright."
+        ],
+        [
+            "red",
+            "Red is the color of fire."
+        ],
+        [
+            "blue",
+            "The sky is blue."
+        ],
+        [
+            "yellow",
+            "The sun is yellow."
+        ],
+        [
+            "green",
+            "The grass is green."
+        ],
+        [
+            "shade",
+            "The shade is very delicate."
+        ],
+        [
+            "portrait",
+            "I am drawing a portrait of Mom."
+        ],
+        [
+            "landscape",
+            "A landscape with a river."
+        ],
+        [
+            "still life",
+            "A still life with apples."
+        ],
+        [
+            "sketch",
+            "The sketch is ready."
+        ],
+        [
+            "shadow",
+            "The shadow is made with dark paint."
+        ],
+        [
+            "light",
+            "The light falls from the left."
+        ],
+        [
+            "style",
+            "The artist has his own style."
+        ],
+        [
+            "exhibition",
+            "There is an exhibition of drawings at school."
+        ],
+        [
+            "teacher",
+            "The teacher praises the drawing."
+        ],
+        [
+            "to draw",
+            "I love to draw."
+        ],
+        [
+            "to paint",
+            "He paints in oil."
+        ],
+        [
+            "to color in",
+            "The children color in the picture."
+        ],
+        [
+            "to paint over",
+            "The mistake is painted over in white."
+        ],
+        [
+            "to mix",
+            "Blue and yellow are mixed."
+        ],
+        [
+            "to hatch",
+            "The shadow is hatched with a pencil."
+        ],
+        [
+            "to erase",
+            "A line is erased with an eraser."
+        ],
+        [
+            "to dry",
+            "The drawing is dried on the table."
+        ],
+        [
+            "to hang",
+            "The drawing is hung on the wall."
+        ],
+        [
+            "bright",
+            "Bright paints please the eye."
+        ],
+        [
+            "delicate",
+            "A delicate pink color."
+        ],
+        [
+            "dark",
+            "A dark background."
+        ]
+    ],
+    "story": {
+        "title": "A drawing lesson",
+        "text": "Hoy{today} tenemos{we have} una{a} clase{lesson} de{of} dibujo{drawing}. Me{me} pongo{I put on} un{a} delantal{apron} y{and} saco{I take out} el{the} cuaderno{sketchbook} de{—} dibujo{—}, los{the} lápices{pencils} de{—} color{coloured} y{and} la{the} goma{eraser}. El{the} profesor{teacher} nos{us} pone{puts} un{a} bodegón{still life} con{with} manzanas{apples}.\n\nPrimero{first} dibujo{I draw} el{the} contorno{outline} con{with} un{a} lápiz{pencil}. Después{then} mezclo{I mix} las{the} pinturas{paints} en{on} la{the} paleta{palette}: el{the} rojo{red} y{and} el{the} amarillo{yellow}. Pinto{I paint} con{with} un{a} pincel{brush} mojado{wet} en{on} papel{paper} blanco{white}.\n\nHago{I make} la{the} sombra{shadow} con{with} un{a} color{colour} oscuro{dark}. La{the} luz{light} cae{falls} desde{from} la{the} izquierda{left}. Cuando{when} el{the} dibujo{drawing} se{—} seca{dries}, lo{it} cuelgo{I hang} en{on} la{the} pared{wall}. ¡Me{me} encanta{I love} dibujar{to draw}!"
+    }
+}

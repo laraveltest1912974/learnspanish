@@ -116,6 +116,7 @@ ancla	sidro	ancla	anchor
 anda	hoda	andar	walks
 andén	peron	andén	platform
 anestesia	anesteziju	anestesia	anaesthesia
+anfibio	vodozemac	anfibio	amphibian
 anfitriona	domaćica	anfitriona	hostess
 anfitrión	domaćin	anfitrión	host
 anillo	prsten	anillo	ring
@@ -286,6 +287,7 @@ bigote	brkove	bigote	moustache
 bigotes	brkove	bigote	whiskers
 billete	kartu	billete	ticket
 billetes	novčanice	billete	banknotes
+biología	biologije	biología	biology
 bizcocho	kolač	bizcocho	cake
 blanca	beli	blanco	white
 blancas	bele	blanco	white
@@ -412,6 +414,7 @@ camina	hoda	caminar	walks
 camino	put	camino	road
 camisa	košulju	camisa	shirt
 camisas	košulje	camisa	shirts
+camiseta	majicu	camiseta	T-shirt
 camisetas	majice	camiseta	T-shirts
 camión	kamion	camión	truck
 campamento	logor	campamento	camp
@@ -501,6 +504,7 @@ cenamos	večeramo	cenar	we have dinner
 cenar	večeru	cenar	dinner
 ceno	večeravam	cenar	I have dinner
 centro	centru	centro	centre
+cepilla	rendiše	cepillar	planes
 cepillar	da čistim	cepillar	brush
 cepillo	perem	cepillarse	brush
 cera	vosak	cera	wax
@@ -508,6 +512,7 @@ cerca	blizu	cerca	nearby
 cerdo	svinjetinu	cerdo	pork
 cerebro	mozak	cerebro	brain
 ceremonia	ceremoniji	ceremonia	ceremony
+cerezos	trešnje	cerezo	cherry trees
 cero	nula	cero	zero
 cesta	korpu	cesta	basket
 ceño	čelo	ceño	brow
@@ -538,6 +543,7 @@ cinta	selotejpom	cinta	tape
 cinturón	pojas	cinturón	belt
 circo	cirkus	circo	circus
 ciruelas	šljiva	ciruela	plums
+ciruelos	šljive	ciruelo	plum trees
 cirujano	hirurg	cirujano	surgeon
 cisne	labud	cisne	swan
 cita	sastanak	cita	date
@@ -650,6 +656,7 @@ contenedores	kontejnere	contenedor	containers
 contento	zadovoljan	contento	happy
 contentos	zadovoljni	contento	happy
 continentes	kontinenata	continente	continents
+contorno	konturu	contorno	outline
 contraseña	lozinku	contraseña	password
 contrato	ugovor	contrato	contract
 control	kontrolu	control	check
@@ -668,6 +675,7 @@ correa	povocem	correa	lead
 correcta	tačan	correcto	correct
 corren	trče	correr	run
 correos	imejlove	correo	emails
+correr	trčim	correr	run
 corresponsal	dopisnik	corresponsal	correspondent
 corriente	struja	corriente	current
 corro	trčim	correr	I run
@@ -693,6 +701,7 @@ crepes	palačinke	crepe	pancakes
 creó	napravio je	crear	created
 cristal	kristal	cristal	crystal
 crol	kraul	crol	front crawl
+cronómetro	štopericu	cronómetro	stopwatch
 cruce	raskrsnici	cruce	crossroads
 crujen	šušti	crujir	rustle
 crujiente	hrskava	crujiente	crispy
@@ -752,6 +761,8 @@ cuánto	koliko	cuánto	how much
 cálida	toplu	cálido	warm
 cálido	topla	cálido	warm
 cámara	kameru	cámara	camera
+célula	ćelija	célula	cell
+células	ćelija	célula	cells
 círculo	krug	círculo	circle
 código	brojem	código	code
 cómo	kako	cómo	how
@@ -762,6 +773,7 @@ cúpula	kupolom	cúpula	dome
 da	gleda	dar	looks
 damos	dajemo	dar	we give
 dan	daju	dar	they give
+darwin	Darvin	Darwin	Darwin
 darán	daće	dar	will give
 de	—	de	of
 debajo	ispod	debajo	under
@@ -836,6 +848,7 @@ diagnóstico	dijagnostiku	diagnóstico	diagnostics
 diamante	dijamant	diamante	diamond
 diana	—	diana	—
 dibujamos	crtamo	dibujar	we draw
+dibujar	da crtam	dibujar	to draw
 dibujo	crtam	dibujar	I draw
 diccionario	rečnik	diccionario	dictionary
 dice	kaže	decir	he says
@@ -1111,6 +1124,7 @@ estómago	stomak	estómago	stomach
 etapa	doba	etapa	time
 europa	Evropi	Europa	Europe
 evacuación	evakuacija	evacuación	evacuation
+evolución	evolucije	evolución	evolution
 examen	ispita	examen	exam
 examina	pregleda	examinar	examines
 examinó	pregledao	examinar	examined
@@ -1140,6 +1154,7 @@ fantasma	duhu	fantasma	ghost
 farmacia	apoteci	farmacia	pharmacy
 farmacéutico	farmaceut	farmacéutico	pharmacist
 faro	svetionik	faro	lighthouse
+fascinante	fascinantna	fascinante	fascinating
 favor	—	favor	—
 favorita	omiljenu	favorito	favourite
 favoritas	omiljene	favorito	favourite
@@ -1184,6 +1199,7 @@ foto	fotografijom	foto	photo
 fotografiar	da fotografišem	fotografiar	to photograph
 fotografía	fotografiju	fotografía	photograph
 fotos	fotografija	foto	photos
+fotosíntesis	fotosintezi	fotosíntesis	photosynthesis
 frambuesas	maline	frambuesa	raspberries
 francés	Francuzom	francés	Frenchman
 fregona	džogerom	fregona	mop
@@ -1203,6 +1219,7 @@ frontera	granica	frontera	border
 frota	trlja	frotar	rubs
 frunce	mršti	fruncir	frowns
 fruta	voća	fruta	fruit
+frutal	—	frutal	—
 frutos	bobicama	fruto	berries
 frágil	krto	frágil	fragile
 fría	hladnom	frío	cold
@@ -1236,6 +1253,7 @@ ganamos	pobeđujemo	ganar	we win
 gano	pobeđujem	ganar	I win
 gansos	gusaka	ganso	geese
 gané	pobedio sam	ganar	I won
+garaje	garaži	garaje	garage
 garantía	garancija	garantía	warranty
 garganta	grlo	garganta	throat
 gas	gas	gas	gas
@@ -1272,6 +1290,7 @@ golpean	udaraju	golpear	hit
 golpeo	udaram	golpear	I hit
 goma	gumicom	goma	eraser
 gong	gong	gong	gong
+gorra	kačket	gorra	cap
 gorriones	vrapci	gorrión	sparrows
 gorro	kapu	gorro	hat
 goteo	kapanje	goteo	dripping
@@ -1347,6 +1366,7 @@ hay	ima	haber	there is
 he	sam	haber	I have
 hechizo	čarolijom	hechizo	spell
 hecho	napravio	hacer	made
+hechos	sastavljeni	hecho	made
 helada	mraza	helada	frost
 heladas	mrazeva	helada	frosts
 helado	sladoled	helado	ice cream
@@ -1507,6 +1527,7 @@ júpiter	Jupiter	Júpiter	Jupiter
 kamchatka	Kamčatke	Kamchatka	Kamchatka
 kazán	Kazanju	Kazán	Kazan
 kilo	kilogram	kilo	kilo
+kilómetros	kilometara	kilómetro	kilometres
 kremlin	kremlj	kremlin	kremlin
 kvas	kvas	kvas	kvass
 kéfir	kefira	kéfir	kefir
@@ -1572,6 +1593,7 @@ liebre	zec	liebre	hare
 ligera	laka	ligero	light
 ligero	lak	ligero	light
 ligeros	lake	ligero	light
+lija	brusi	lijar	sands
 lila	jorgovan	lila	lilac
 lilas	jorgovani	lila	lilacs
 limonada	limunadu	limonada	lemonade
@@ -1635,6 +1657,7 @@ lunes	u ponedeljak	lunes	on Monday
 lupa	lupa	lupa	magnifying glass
 luz	svetlo	luz	light
 lámpara	lampu	lámpara	lamp
+lápices	olovke	lápiz	pencils
 lápiz	olovku	lápiz	pencil
 líder	vođa	líder	leader
 línea	linija	línea	line
@@ -1657,6 +1680,7 @@ maleta	kofer	maleta	suitcase
 maletas	kofere	maleta	suitcases
 maleza	korov	maleza	weeds
 mamá	mama	mamá	Mum
+mamífero	sisar	mamífero	mammal
 mancuerna	tegove	mancuerna	dumbbell
 mandarinas	mandarina	mandarina	tangerines
 mando	daljinskim	mando	remote
@@ -1675,9 +1699,11 @@ manuscrito	rukopis	manuscrito	manuscript
 manzana	jabuka	manzana	apple
 manzanas	jabuke	manzana	apples
 manzano	jabuka	manzano	apple tree
+manzanos	jabuke	manzano	apple trees
 mapa	mapi	mapa	map
 maqueta	maketa	maqueta	model
 mar	more	mar	sea
+maratón	maraton	maratón	marathon
 maravillosa	divan	maravilloso	wonderful
 marca	daje	marcar	scores
 marcador	rezultat	marcador	score
@@ -1719,6 +1745,7 @@ medio	sredinu	medio	middle
 mediodía	podne	mediodía	noon
 medusa	meduzu	medusa	jellyfish
 mejor	najbolji	mejor	best
+mejorado	poboljšao	mejorar	improved
 mejores	najbolje	mejor	best
 melocotones	breskvi	melocotón	peaches
 melocotón	breskva	melocotón	peach
@@ -1740,6 +1767,7 @@ meto	ulazim	meterse	I get
 metro	metro	metro	underground
 mezcla	meša	mezclar	she mixes
 mezclar	mešati	mezclar	mix
+mezclo	mešam	mezclar	I mix
 mi	mojom	mi	my
 microscopio	mikroskop	microscopio	microscope
 micrófono	mikrofon	micrófono	microphone
@@ -1764,6 +1792,7 @@ mochila	ranac	mochila	backpack
 moda	moda	moda	fashion
 modales	manire	modal	manners
 moderno	modernu	moderno	modern
+mojado	mokrom	mojado	wet
 molinillo	mlinu	molinillo	grinder
 monedas	novčića	moneda	coins
 monitor	instruktor	monitor	instructor
@@ -1809,6 +1838,7 @@ más	više	más	more
 máscara	masku	máscara	mask
 máster	master	máster	master's
 médico	lekara	médico	doctor
+métrica	—	métrico	—
 mí	mene	mí	me
 móvil	telefon	móvil	phone
 músculos	mišići	músculo	muscles
@@ -1880,6 +1910,7 @@ nuevo	nov	nuevo	new
 nuevos	nove	nuevo	new
 nunca	nikad	nunca	never
 néctar	nektar	néctar	nectar
+núcleo	—	núcleo	nucleus
 número	broj	número	number
 o	ili	o	or
 oasis	oaze	oasis	oasis
@@ -1914,6 +1945,7 @@ orden	red	orden	order
 ordena	sprema	ordenar	tidies
 ordenador	računaru	ordenador	computer
 ordeña	muze	ordeñar	milks
+organismos	organizmi	organismo	organisms
 orgulloso	—	orgulloso	proud
 orgullosos	ponosni	orgulloso	proud
 orilla	obali	orilla	shore
@@ -1955,6 +1987,7 @@ palabras	reči	palabra	words
 palacio	dvorac	palacio	palace
 palangana	lavoru	palangana	basin
 paleontólogo	paleontologom	paleontólogo	palaeontologist
+paleta	paleti	paleta	palette
 palo	štap	palo	stick
 palomas	golubovima	paloma	pigeons
 palomitas	kokice	palomita	popcorn
@@ -2049,6 +2082,7 @@ pepinos	krastavce	pepino	cucumbers
 pequeña	maloj	pequeño	small
 pequeño	malom	pequeño	small
 pequeños	mali	pequeño	small
+perales	kruške	peral	pear trees
 peras	krušaka	pera	pears
 percas	grgeča	perca	perch
 perdemos	gubimo	perder	we lose
@@ -2105,6 +2139,7 @@ pinta	farba	pintarse	paints
 pintamos	farbamo	pintar	we paint
 pinto	farbam	pintar	I paint
 pintor	slikar	pintor	painter
+pinturas	boje	pintura	paints
 pinzas	štipaljkama	pinza	pegs
 piolet	cepin	piolet	ice axe
 pirata	gusar	pirata	pirate
@@ -2266,6 +2301,7 @@ rastrillo	grabljama	rastrillo	rake
 rayo	munja	rayo	lightning
 rayos	munjama	rayo	lightning
 raíces	korenje	raíz	roots
+raíz	koren	raíz	root
 reacción	reakcija	reacción	reaction
 realiza	izvršava	realizarse	goes through
 rebanada	krišku	rebanada	slice
@@ -2304,6 +2340,7 @@ registro	prijavi	registro	check-in
 regla	lenjirom	regla	ruler
 reglas	pravila	regla	rules
 regreso	vraćam se	regresar	I return
+regularidad	—	regularidad	—
 reina	kraljicu	reina	queen
 reino	kraljevstvo	reino	kingdom
 relajo	opuštam	relajarse	I relax
@@ -2324,6 +2361,7 @@ repollo	kupus	repollo	cabbage
 reportero	reporter	reportero	reporter
 repostar	natočimo gorivo	repostar	fill up
 representación	predstava	representación	performance
+reptil	gmizavac	reptil	reptile
 requesón	svež sir	requesón	cottage cheese
 requiere	traži	requerir	requires
 requieren	zahtevaju	requerir	require
@@ -2332,6 +2370,7 @@ reserva	rezervaciju	reserva	reservation
 reservado	rezervisali	reservar	booked
 reseñas	recenzije	reseña	reviews
 residencia	studentskom domu	residencia	dormitory
+resina	smolu	resina	resin
 resistencia	izdržljivost	resistencia	endurance
 resistente	čvršći	resistente	durable
 resolver	rešiti	resolver	solve
@@ -2446,6 +2485,7 @@ secas	suve	seco	dry
 sección	odeljenju	sección	section
 seco	brišem	secarse	dry
 secretaria	sekretarica	secretaria	secretary
+secreto	tajna	secreto	secret
 secretos	tajne	secreto	secrets
 seda	svile	seda	silk
 seguimiento	praćenje	seguimiento	tracking
@@ -2474,6 +2514,7 @@ serbia	Srbije	Serbia	Serbia
 serbio	Srbin	serbio	Serb
 serio	ozbiljan	serio	serious
 serpiente	zmiju	serpiente	snake
+serrín	strugotine	serrín	sawdust
 servilletas	salvete	servilleta	napkins
 será	biće	ser	will be
 sesión	—	sesión	—
@@ -2496,6 +2537,7 @@ silbato	zvižduk	silbato	whistle
 silencio	tišina	silencio	silence
 silenciosa	tiha	silencioso	quiet
 silencioso	tih	silencioso	quiet
+silla	stolicu	silla	chair
 sillas	stolice	silla	chairs
 sillón	fotelje	sillón	armchair
 siluro	som	siluro	catfish
@@ -2571,6 +2613,7 @@ sé	znam	saber	know
 sí	da	sí	yes
 sílabas	slogove	sílaba	syllables
 tabla	tablu	tabla	board
+tablas	dasaka	tabla	boards
 tablero	tablu	tablero	board
 taiga	tajgu	taiga	taiga
 taladra	buši	taladrar	drills
@@ -2578,6 +2621,7 @@ taladro	bušilicu	taladro	drill
 talento	talenat	talento	talent
 talla	broj	talla	size
 taller	radionici	taller	workshop
+tallo	stabljiku	tallo	stem
 tallos	stabljika	tallo	stems
 también	takođe	también	also
 tambor	bubanj	tambor	drum
@@ -2820,6 +2864,7 @@ vigila	čuva	vigilar	guards
 vino	vino	vino	wine
 violín	violina	violín	violin
 virus	virus	virus	virus
+virutas	ivera	viruta	shavings
 visado	viza	visado	visa
 visitamos	posećujemo	visitar	we visit
 visitan	posećuju	visitar	visit
