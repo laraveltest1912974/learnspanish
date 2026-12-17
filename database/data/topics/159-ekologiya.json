@@ -1,0 +1,313 @@
+{
+    "slug": "ekologiya",
+    "name_es": "Ecología y reciclaje",
+    "name_sr": "Ekologija i reciklaža",
+    "description": "Zaštita prirode, otpad, reciklaža, čist vazduh i briga o planeti",
+    "words": [
+        [
+            "la ecología",
+            "ekologija",
+            "La ecología es una ciencia importante.",
+            "Ekologija je važna nauka."
+        ],
+        [
+            "la naturaleza",
+            "priroda",
+            "Hay que proteger la naturaleza.",
+            "Moramo čuvati prirodu."
+        ],
+        [
+            "el planeta",
+            "planeta",
+            "Nuestro planeta es muy hermoso.",
+            "Naša planeta je veoma lepa."
+        ],
+        [
+            "el medio ambiente",
+            "životna sredina",
+            "El medio ambiente está contaminado.",
+            "Životna sredina je zagađena."
+        ],
+        [
+            "la basura",
+            "đubre",
+            "En la calle hay basura.",
+            "Đubre leži na ulici."
+        ],
+        [
+            "los residuos",
+            "otpad",
+            "Los residuos se recogen cada semana.",
+            "Otpad se odvozi svake nedelje."
+        ],
+        [
+            "el contenedor",
+            "kontejner",
+            "Hay un contenedor azul para el papel.",
+            "Za papir postoji plavi kontejner."
+        ],
+        [
+            "la bolsa",
+            "kesa",
+            "No cojas una bolsa de más.",
+            "Ne uzimaj suvišnu kesu."
+        ],
+        [
+            "el plástico",
+            "plastika",
+            "El plástico tarda cientos de años en descomponerse.",
+            "Plastika se raspada stotinama godina."
+        ],
+        [
+            "el papel",
+            "papir",
+            "El papel se entrega para reciclar.",
+            "Papir se predaje na reciklažu."
+        ],
+        [
+            "el vidrio",
+            "staklo",
+            "El vidrio se puede reciclar.",
+            "Staklo se može reciklirati."
+        ],
+        [
+            "el metal",
+            "metal",
+            "Las latas son de metal.",
+            "Konzerve su napravljene od metala."
+        ],
+        [
+            "la botella",
+            "flaša",
+            "Una botella vacía se devuelve.",
+            "Prazna flaša se vraća."
+        ],
+        [
+            "la pila",
+            "baterija",
+            "Las pilas viejas se entregan aparte.",
+            "Stare baterije se predaju odvojeno."
+        ],
+        [
+            "el reciclaje",
+            "reciklaža",
+            "El reciclaje ayuda a la naturaleza.",
+            "Reciklaža pomaže prirodi."
+        ],
+        [
+            "la clasificación",
+            "sortiranje",
+            "Clasificar la basura es algo sencillo.",
+            "Sortiranje smeća je jednostavna stvar."
+        ],
+        [
+            "la fábrica",
+            "fabrika",
+            "La fábrica contamina el aire.",
+            "Fabrika zagađuje vazduh."
+        ],
+        [
+            "el humo",
+            "dim",
+            "El humo de la chimenea es negro.",
+            "Dim iz dimnjaka je crn."
+        ],
+        [
+            "la contaminación",
+            "zagađenje",
+            "La contaminación del aire aumenta.",
+            "Zagađenje vazduha raste."
+        ],
+        [
+            "el aire",
+            "vazduh",
+            "El aire del bosque es limpio.",
+            "U šumi je čist vazduh."
+        ],
+        [
+            "el agua",
+            "voda",
+            "Hay que ahorrar agua.",
+            "Vodu treba čuvati."
+        ],
+        [
+            "el río",
+            "reka",
+            "El río se ha vuelto más limpio.",
+            "Reka je postala čistija."
+        ],
+        [
+            "el bosque",
+            "šuma",
+            "El bosque hay que protegerlo.",
+            "Šumu treba čuvati."
+        ],
+        [
+            "el árbol",
+            "drvo",
+            "Plantamos un árbol joven.",
+            "Posadili smo mlado drvo."
+        ],
+        [
+            "el animal",
+            "životinja",
+            "Los animales raros están protegidos.",
+            "Retke životinje su pod zaštitom."
+        ],
+        [
+            "la reserva natural",
+            "rezervat",
+            "La reserva natural protege la naturaleza.",
+            "Rezervat štiti prirodu."
+        ],
+        [
+            "el clima",
+            "klima",
+            "El clima de la Tierra está cambiando.",
+            "Klima na Zemlji se menja."
+        ],
+        [
+            "el calentamiento",
+            "zagrevanje",
+            "El calentamiento global es peligroso.",
+            "Globalno zagrevanje je opasno."
+        ],
+        [
+            "el hielo",
+            "led",
+            "El hielo del Ártico se derrite.",
+            "Led na Arktiku se topi."
+        ],
+        [
+            "la energía",
+            "energija",
+            "Hace falta energía limpia.",
+            "Potrebna je čista energija."
+        ],
+        [
+            "el sol",
+            "sunce",
+            "El sol da energía.",
+            "Sunce daje energiju."
+        ],
+        [
+            "el viento",
+            "vetar",
+            "El viento mueve la turbina.",
+            "Vetar okreće turbinu."
+        ],
+        [
+            "la electricidad",
+            "struja",
+            "Hay que ahorrar electricidad.",
+            "Struju treba štedeti."
+        ],
+        [
+            "la bicicleta",
+            "bicikl",
+            "La bicicleta no contamina el aire.",
+            "Bicikl ne zagađuje vazduh."
+        ],
+        [
+            "la bolsa de tela",
+            "torba",
+            "Una bolsa de tela es mejor que una de plástico.",
+            "Torba za višekratnu upotrebu je bolja od kese."
+        ],
+        [
+            "reutilizable",
+            "za višekratnu upotrebu",
+            "Es una botella reutilizable.",
+            "Ovo je flaša za višekratnu upotrebu."
+        ],
+        [
+            "el voluntario",
+            "volonter",
+            "Los voluntarios limpian el parque.",
+            "Volonteri čiste park."
+        ],
+        [
+            "la jornada de limpieza",
+            "akcija čišćenja",
+            "El sábado habrá una jornada de limpieza.",
+            "U subotu će biti akcija čišćenja."
+        ],
+        [
+            "cuidar",
+            "čuvati",
+            "Hay que cuidar el agua.",
+            "Treba čuvati vodu."
+        ],
+        [
+            "limpiar",
+            "čistiti",
+            "Limpiamos el patio.",
+            "Čistimo dvorište."
+        ],
+        [
+            "tirar",
+            "bacati",
+            "No tires botellas al río.",
+            "Ne bacaj flaše u reku."
+        ],
+        [
+            "clasificar",
+            "sortirati",
+            "Clasificamos la basura en casa.",
+            "Sortiramo smeće kod kuće."
+        ],
+        [
+            "reciclar",
+            "reciklirati",
+            "El papel se recicla.",
+            "Papir se reciklira."
+        ],
+        [
+            "ahorrar",
+            "štedeti",
+            "Hay que ahorrar agua.",
+            "Treba štedeti vodu."
+        ],
+        [
+            "contaminar",
+            "zagađivati",
+            "Las fábricas contaminan los ríos.",
+            "Fabrike zagađuju reke."
+        ],
+        [
+            "plantar",
+            "saditi",
+            "En primavera plantamos árboles.",
+            "U proleće sadimo drveće."
+        ],
+        [
+            "proteger",
+            "štititi",
+            "Las reservas naturales protegen a los animales.",
+            "Rezervati štite životinje."
+        ],
+        [
+            "limpio",
+            "čist",
+            "Nos encanta el aire limpio.",
+            "Volimo čist vazduh."
+        ],
+        [
+            "perjudicial",
+            "štetan",
+            "El humo es perjudicial para la salud.",
+            "Dim je štetan po zdravlje."
+        ],
+        [
+            "ecológico",
+            "ekološki",
+            "Es un transporte ecológico.",
+            "Ovo je ekološki prevoz."
+        ]
+    ],
+    "story": {
+        "title_es": "Un patio limpio",
+        "title_sr": "Čisto dvorište",
+        "text": "Mi{moje|mi} patio{dvorište|patio} era{je bilo|ser} sucio{prljavo|sucio}. Había{bila je|haber} basura{đubre|basura} por{svuda|por} todas{—|todo} partes{—|parte}. Los{—|el} vecinos{komšije|vecino} decidieron{odlučili su|decidir} hacer{da urade|hacer} una{jednu|un} jornada{akciju|jornada} de{—|de} limpieza{čišćenja|limpieza}. Los{—|el} voluntarios{volonteri|voluntario} limpiaron{očistili su|limpiar} el{—|el} patio{dvorište|patio}.\n\nClasificamos{sortiramo|clasificar} la{—|el} basura{đubre|basura}: el{—|el} papel{papir|papel}, el{—|el} vidrio{staklo|vidrio}, el{—|el} plástico{plastiku|plástico} y{i|y} el{—|el} metal{metal|metal}. En{u|en} el{—|el} patio{dvorištu|patio} hay{ima|haber} contenedores{kontejnera|contenedor} de{—|de} colores{različitih boja|color}. Las{—|el} botellas{flaše|botella} y{i|y} las{—|el} pilas{baterije|pila} se{se|se} entregan{predaju|entregar} aparte{posebno|aparte}.\n\nPlantamos{sadimo|plantar} también{takođe|también} un{jedno|un} árbol{drvo|árbol} joven{mlado|joven}. El{—|el} aire{vazduh|aire} es{je|ser} más{čistiji|más} limpio{—|limpio} sin{bez|sin} basura{đubreta|basura}. Hay{treba|haber} que{—|que} cuidar{čuvati|cuidar} la{—|el} naturaleza{prirodu|naturaleza} y{i|y} el{—|el} planeta{planetu|planeta}. ¡Es{je|ser} un{jedan|un} patio{dvorište|patio} ecológico{ekološko|ecológico}!"
+    }
+}

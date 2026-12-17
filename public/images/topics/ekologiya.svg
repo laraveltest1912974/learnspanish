@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d1fae5"/>
+      <stop offset="1" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="168" width="320" height="32" fill="#16a34a" opacity=".6"/>
+  <!-- recycling arrows -->
+  <g transform="translate(110 92)" fill="none" stroke="#16a34a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-10 -46 L30 -46 L48 -12"/><path d="M38 -28 L48 -12 L30 -10"/>
+    <path d="M60 22 L40 56 L-4 56"/><path d="M6 44 L-4 56 L8 66"/>
+    <path d="M-46 30 L-66 -4 L-48 -38"/><path d="M-60 -22 L-48 -38 L-32 -26"/>
+  </g>
+  <!-- bins -->
+  <g transform="translate(236 0)">
+    <rect x="-34" y="116" width="26" height="50" rx="4" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2.5"/>
+    <rect x="0" y="116" width="26" height="50" rx="4" fill="#22c55e" stroke="#166534" stroke-width="2.5"/>
+    <rect x="34" y="116" width="26" height="50" rx="4" fill="#eab308" stroke="#854d0e" stroke-width="2.5"/>
+    <rect x="-37" y="110" width="32" height="8" rx="3" fill="#1e40af"/><rect x="-3" y="110" width="32" height="8" rx="3" fill="#15803d"/><rect x="31" y="110" width="32" height="8" rx="3" fill="#a16207"/>
+  </g>
+  <!-- sapling -->
+  <path d="M40 166 v-34" stroke="#78350f" stroke-width="5"/>
+  <ellipse cx="40" cy="120" rx="16" ry="18" fill="#4ade80" stroke="#166534" stroke-width="2.5"/>
+</svg>

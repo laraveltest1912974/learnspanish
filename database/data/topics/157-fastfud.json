@@ -1,0 +1,313 @@
+{
+    "slug": "fastfud",
+    "name_es": "Comida rápida y reparto a domicilio",
+    "name_sr": "Brza hrana i dostava",
+    "description": "Brza hrana, burgeri, pica, dostava, kuriri i porudžbina preko aplikacije",
+    "words": [
+        [
+            "la comida rápida",
+            "brza hrana",
+            "Rara vez comemos comida rápida.",
+            "Retko jedemo brzu hranu."
+        ],
+        [
+            "la hamburguesa",
+            "burger",
+            "Una hamburguesa con queso está muy rica.",
+            "Burger sa sirom je veoma ukusan."
+        ],
+        [
+            "la pizza",
+            "pica",
+            "Pedimos una pizza grande.",
+            "Poručili smo veliku picu."
+        ],
+        [
+            "las patatas fritas",
+            "pomfrit",
+            "Las patatas fritas están calientes y saladas.",
+            "Pomfrit je vruć i slan."
+        ],
+        [
+            "el perrito caliente",
+            "hot-dog",
+            "Los perritos calientes se venden en la calle.",
+            "Hot-dog se prodaje na ulici."
+        ],
+        [
+            "el shawarma",
+            "šavarma",
+            "El shawarma en pan lavash es jugoso.",
+            "Šavarma u lavašu je sočna."
+        ],
+        [
+            "el sushi",
+            "suši",
+            "El sushi llega en media hora.",
+            "Suši dovoze za pola sata."
+        ],
+        [
+            "el bocadillo",
+            "sendvič",
+            "El bocadillo está en la bolsa.",
+            "Sendvič leži u kesi."
+        ],
+        [
+            "la bebida",
+            "piće",
+            "¿Qué bebida quiere?",
+            "Koje piće želite?"
+        ],
+        [
+            "el refresco",
+            "gazirano piće",
+            "El refresco es muy dulce.",
+            "Gazirano piće je veoma slatko."
+        ],
+        [
+            "la salsa",
+            "sos",
+            "Añade un poco de salsa picante.",
+            "Dodajte ljuti sos."
+        ],
+        [
+            "el kétchup",
+            "kečap",
+            "El kétchup está sobre la mesa.",
+            "Kečap stoji na stolu."
+        ],
+        [
+            "el postre",
+            "dezert",
+            "De postre tomaremos helado.",
+            "Za dezert ćemo uzeti sladoled."
+        ],
+        [
+            "la carta",
+            "meni",
+            "Por favor, dame la carta.",
+            "Dajte, molim vas, meni."
+        ],
+        [
+            "el pedido",
+            "porudžbina",
+            "Su pedido está listo.",
+            "Vaša porudžbina je gotova."
+        ],
+        [
+            "la ración",
+            "porcija",
+            "La ración es muy grande.",
+            "Porcija je veoma velika."
+        ],
+        [
+            "el cajero",
+            "kasir",
+            "El cajero toma el pedido.",
+            "Kasir prima porudžbinu."
+        ],
+        [
+            "la caja",
+            "kasa",
+            "La cola está en la caja.",
+            "Red stoji kod kase."
+        ],
+        [
+            "la cola",
+            "red",
+            "Hoy hay una cola larga.",
+            "Danas je veliki red."
+        ],
+        [
+            "la mesita",
+            "stočić",
+            "Junto a la ventana hay una mesita libre.",
+            "Slobodan stočić je kraj prozora."
+        ],
+        [
+            "la bandeja",
+            "poslužavnik",
+            "La bandeja está sobre la mesa.",
+            "Poslužavnik stoji na stolu."
+        ],
+        [
+            "la servilleta",
+            "salveta",
+            "Coge una servilleta.",
+            "Uzmi salvetu."
+        ],
+        [
+            "la bolsa",
+            "kesa",
+            "Pon la comida en una bolsa.",
+            "Stavite hranu u kesu."
+        ],
+        [
+            "el envase",
+            "kutija",
+            "La pizza está en un envase.",
+            "Pica leži u kutiji."
+        ],
+        [
+            "el vaso",
+            "čaša",
+            "El café está en un vaso de papel.",
+            "Kafa je u papirnoj čaši."
+        ],
+        [
+            "la pajita",
+            "slamka",
+            "Dame una pajita para el zumo.",
+            "Dajte slamku za sok."
+        ],
+        [
+            "el reparto",
+            "dostava",
+            "El reparto es gratuito.",
+            "Dostava je besplatna."
+        ],
+        [
+            "el repartidor",
+            "kurir",
+            "El repartidor llama al timbre.",
+            "Kurir zvoni na vrata."
+        ],
+        [
+            "la aplicación",
+            "aplikacija",
+            "El pedido se hace por la aplicación.",
+            "Porudžbina se pravi preko aplikacije."
+        ],
+        [
+            "la dirección",
+            "adresa",
+            "Escribe tu dirección.",
+            "Napišite svoju adresu."
+        ],
+        [
+            "el portero automático",
+            "interfon",
+            "El repartidor llamó al portero automático.",
+            "Kurir je pozvao preko interfona."
+        ],
+        [
+            "el portal",
+            "ulaz u zgradu",
+            "El portal está a la izquierda.",
+            "Ulaz u zgradu je sleva."
+        ],
+        [
+            "la planta",
+            "sprat",
+            "Vivimos en la quinta planta.",
+            "Živimo na petom spratu."
+        ],
+        [
+            "el tiempo",
+            "vreme",
+            "El tiempo de entrega es de cuarenta minutos.",
+            "Vreme dostave je četrdeset minuta."
+        ],
+        [
+            "el precio",
+            "cena",
+            "El precio no es alto.",
+            "Cena nije visoka."
+        ],
+        [
+            "el descuento",
+            "popust",
+            "Hoy hay descuento en la pizza.",
+            "Danas je popust na picu."
+        ],
+        [
+            "la propina",
+            "napojnica",
+            "Al repartidor se le deja una propina.",
+            "Kuriru se ostavlja napojnica."
+        ],
+        [
+            "la valoración",
+            "ocena",
+            "Dejé una buena valoración.",
+            "Ostavio sam dobru ocenu."
+        ],
+        [
+            "pedir",
+            "poručivati",
+            "Pedimos la cena a domicilio.",
+            "Poručujemo večeru kući."
+        ],
+        [
+            "repartir",
+            "dostavljati",
+            "El repartidor reparte comida.",
+            "Kurir dostavlja hranu."
+        ],
+        [
+            "esperar",
+            "čekati",
+            "Esperamos el pedido media hora.",
+            "Čekamo porudžbinu pola sata."
+        ],
+        [
+            "pagar",
+            "plaćati",
+            "Pago con tarjeta.",
+            "Plaćam karticom."
+        ],
+        [
+            "recalentar",
+            "podgrevati",
+            "Las sobras se pueden recalentar.",
+            "Ostaci mogu da se podgreju."
+        ],
+        [
+            "coger",
+            "uzimati",
+            "Cojo una hamburguesa y un zumo.",
+            "Uzimam burger i sok."
+        ],
+        [
+            "comer",
+            "jesti",
+            "Comemos con las manos.",
+            "Jedemo rukama."
+        ],
+        [
+            "beber",
+            "piti",
+            "Bebo zumo frío.",
+            "Pijem hladan sok."
+        ],
+        [
+            "rápido",
+            "brz",
+            "La comida fue rápida.",
+            "Ručak je bio brz."
+        ],
+        [
+            "caliente",
+            "vruć",
+            "La pizza aún está caliente.",
+            "Pica je još vruća."
+        ],
+        [
+            "picante",
+            "ljut",
+            "La salsa es muy picante.",
+            "Sos je veoma ljut."
+        ],
+        [
+            "poco saludable",
+            "nezdrav",
+            "La comida rápida es poco saludable.",
+            "Brza hrana je nezdrava hrana."
+        ]
+    ],
+    "story": {
+        "title_es": "Pidiendo la cena",
+        "title_sr": "Poručivanje večere",
+        "text": "Hoy{danas|hoy} no{ne|no} queremos{želimo|querer} cocinar{da kuvamo|cocinar}. Abrimos{otvaramo|abrir} la{—|el} aplicación{aplikaciju|aplicación} y{i|y} pedimos{poručujemo|pedir} una{jednu|un} pizza{picu|pizza}, hamburguesas{burgere|hamburguesa} y{i|y} patatas{pomfrit|patata} fritas{—|frito}. Elegimos{biramo|elegir} también{takođe|también} un{jedan|un} refresco{gazirano piće|refresco} y{i|y} un{jedan|un} postre{dezert|postre}.\n\nEscribo{pišem|escribir} la{—|el} dirección{adresu|dirección} y{i|y} pago{plaćam|pagar} con{sa|con} tarjeta{karticom|tarjeta}. Hay{ima|haber} un{jedan|un} descuento{popust|descuento} y{i|y} el{—|el} reparto{dostava|reparto} es{je|ser} gratuito{besplatna|gratuito}. El{—|el} tiempo{vreme|tiempo} de{—|de} entrega{isporuke|entrega} es{je|ser} de{—|de} cuarenta{četrdeset|cuarenta} minutos{minuta|minuto}. Esperamos{čekamo|esperar}.\n\nEl{—|el} repartidor{kurir|repartidor} llama{zove|llamar} al{na|a} portero{interfon|portero} automático{—|automático}. Sube{penje se|subir} a{na|a} la{—|el} quinta{peti|quinto} planta{sprat|planta}. Le{mu|le} damos{damo|dar} una{jednu|un} propina{napojnicu|propina}. La{—|el} pizza{pica|pizza} está{je|estar} caliente{vruća|caliente}. ¡Comemos{jedemo|comer} con{sa|con} las{—|el} manos{rukama|mano}!"
+    }
+}

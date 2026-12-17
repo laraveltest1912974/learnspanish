@@ -1,0 +1,210 @@
+{
+    "name": "Fast food and food delivery",
+    "description": "Fast food, burgers, pizza, delivery, couriers and ordering through an app",
+    "words": [
+        [
+            "fast food",
+            "We rarely eat fast food."
+        ],
+        [
+            "burger",
+            "A burger with cheese is very tasty."
+        ],
+        [
+            "pizza",
+            "We ordered a big pizza."
+        ],
+        [
+            "french fries",
+            "The french fries are hot and salty."
+        ],
+        [
+            "hot dog",
+            "Hot dogs are sold on the street."
+        ],
+        [
+            "shawarma",
+            "The shawarma in lavash is juicy."
+        ],
+        [
+            "sushi",
+            "Sushi is delivered in half an hour."
+        ],
+        [
+            "sandwich",
+            "The sandwich is in the bag."
+        ],
+        [
+            "drink",
+            "Which drink would you like?"
+        ],
+        [
+            "soda",
+            "The soda is very sweet."
+        ],
+        [
+            "sauce",
+            "Add some hot sauce."
+        ],
+        [
+            "ketchup",
+            "The ketchup is on the table."
+        ],
+        [
+            "dessert",
+            "For dessert we will take ice cream."
+        ],
+        [
+            "menu",
+            "Please give me the menu."
+        ],
+        [
+            "order",
+            "Your order is ready."
+        ],
+        [
+            "portion",
+            "The portion is very big."
+        ],
+        [
+            "cashier",
+            "The cashier takes the order."
+        ],
+        [
+            "checkout",
+            "The queue is at the checkout."
+        ],
+        [
+            "queue",
+            "Today there is a long queue."
+        ],
+        [
+            "small table",
+            "There is a free table by the window."
+        ],
+        [
+            "tray",
+            "The tray stands on the table."
+        ],
+        [
+            "napkin",
+            "Take a napkin."
+        ],
+        [
+            "bag",
+            "Put the food in a bag."
+        ],
+        [
+            "box",
+            "The pizza is in a box."
+        ],
+        [
+            "cup",
+            "The coffee is in a paper cup."
+        ],
+        [
+            "straw",
+            "Give me a straw for the juice."
+        ],
+        [
+            "delivery",
+            "Delivery is free."
+        ],
+        [
+            "courier",
+            "The courier rings the doorbell."
+        ],
+        [
+            "app",
+            "The order is made through the app."
+        ],
+        [
+            "address",
+            "Write your address."
+        ],
+        [
+            "intercom",
+            "The courier dialed on the intercom."
+        ],
+        [
+            "entrance",
+            "The entrance is on the left."
+        ],
+        [
+            "floor",
+            "We live on the fifth floor."
+        ],
+        [
+            "time",
+            "The delivery time is forty minutes."
+        ],
+        [
+            "price",
+            "The price is not high."
+        ],
+        [
+            "discount",
+            "There is a discount on pizza today."
+        ],
+        [
+            "tip",
+            "You leave the courier a tip."
+        ],
+        [
+            "review",
+            "I left a good review."
+        ],
+        [
+            "to order",
+            "We order dinner to be delivered home."
+        ],
+        [
+            "to deliver",
+            "The courier delivers food."
+        ],
+        [
+            "to wait",
+            "We wait for the order for half an hour."
+        ],
+        [
+            "to pay",
+            "I pay by card."
+        ],
+        [
+            "to reheat",
+            "The leftovers can be reheated."
+        ],
+        [
+            "to take",
+            "I take a burger and a juice."
+        ],
+        [
+            "to eat",
+            "We eat with our hands."
+        ],
+        [
+            "to drink",
+            "I drink cold juice."
+        ],
+        [
+            "fast",
+            "The lunch was quick."
+        ],
+        [
+            "hot",
+            "The pizza is still hot."
+        ],
+        [
+            "spicy",
+            "The sauce is very spicy."
+        ],
+        [
+            "unhealthy",
+            "Fast food is unhealthy food."
+        ]
+    ],
+    "story": {
+        "title": "Ordering dinner",
+        "text": "Hoy{today} no{do not} queremos{we want} cocinar{to cook}. Abrimos{we open} la{the} aplicación{app} y{and} pedimos{we order} una{a} pizza{pizza}, hamburguesas{burgers} y{and} patatas{french} fritas{fries}. Elegimos{we choose} también{also} un{a} refresco{soda} y{and} un{a} postre{dessert}.\n\nEscribo{I write} la{the} dirección{address} y{and} pago{I pay} con{with} tarjeta{card}. Hay{there is} un{a} descuento{discount} y{and} el{the} reparto{delivery} es{is} gratuito{free}. El{the} tiempo{time} de{of} entrega{delivery} es{is} de{—} cuarenta{forty} minutos{minutes}. Esperamos{we wait}.\n\nEl{the} repartidor{courier} llama{calls} al{on the} portero{intercom} automático{—}. Sube{he comes up} a{to} la{the} quinta{fifth} planta{floor}. Le{him} damos{we give} una{a} propina{tip}. La{the} pizza{pizza} está{is} caliente{hot}. ¡Comemos{we eat} con{with} las{the} manos{hands}!"
+    }
+}

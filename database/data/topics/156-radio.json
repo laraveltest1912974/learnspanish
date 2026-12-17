@@ -1,0 +1,313 @@
+{
+    "slug": "radio",
+    "name_es": "Radio y pódcast",
+    "name_sr": "Radio i podkasti",
+    "description": "Radio, emisije, voditelji, podkasti, slušalice i slušanje muzike",
+    "words": [
+        [
+            "la radio",
+            "radio",
+            "Papá escucha la radio en la cocina.",
+            "Tata sluša radio u kuhinji."
+        ],
+        [
+            "el aparato de radio",
+            "radio-aparat",
+            "El aparato de radio está en la estantería.",
+            "Radio-aparat stoji na polici."
+        ],
+        [
+            "la onda",
+            "talas",
+            "Busca la onda adecuada.",
+            "Pronađi pravi talas."
+        ],
+        [
+            "la frecuencia",
+            "frekvencija",
+            "Esta emisora emite en otra frecuencia.",
+            "Ova stanica emituje na drugoj frekvenciji."
+        ],
+        [
+            "la emisora",
+            "stanica",
+            "Mi emisora favorita pone jazz.",
+            "Moja omiljena stanica pušta džez."
+        ],
+        [
+            "el programa",
+            "emisija",
+            "El programa de la noche es muy interesante.",
+            "Večernja emisija je veoma zanimljiva."
+        ],
+        [
+            "el aire",
+            "etar",
+            "El programa sale en directo al aire.",
+            "Emisija ide uživo u etru."
+        ],
+        [
+            "el presentador",
+            "voditelj",
+            "El presentador habla con una voz agradable.",
+            "Voditelj govori prijatnim glasom."
+        ],
+        [
+            "el locutor",
+            "spiker",
+            "El locutor lee las noticias.",
+            "Spiker čita vesti."
+        ],
+        [
+            "las noticias",
+            "vesti",
+            "Escuchamos las noticias por la mañana.",
+            "Slušamo vesti ujutru."
+        ],
+        [
+            "el pronóstico",
+            "prognoza",
+            "El pronóstico del tiempo va después de las noticias.",
+            "Posle vesti ide vremenska prognoza."
+        ],
+        [
+            "la entrevista",
+            "intervju",
+            "Da una entrevista en la radio.",
+            "On daje intervju na radiju."
+        ],
+        [
+            "la voz",
+            "glas",
+            "Ella tiene una voz preciosa.",
+            "Ona ima lep glas."
+        ],
+        [
+            "el anuncio",
+            "reklama",
+            "Entre las canciones suenan anuncios.",
+            "Između pesama ide reklama."
+        ],
+        [
+            "la canción",
+            "pesma",
+            "Me gusta esta canción.",
+            "Ova pesma mi se sviđa."
+        ],
+        [
+            "la música",
+            "muzika",
+            "La música suena bajito.",
+            "Muzika svira tiho."
+        ],
+        [
+            "el concierto",
+            "koncert",
+            "El concierto se retransmite por la radio.",
+            "Koncert se prenosi na radiju."
+        ],
+        [
+            "la petición",
+            "zahtev",
+            "Llama a la radio y haz una petición.",
+            "Pozovi radio i zatraži pesmu."
+        ],
+        [
+            "la llamada",
+            "poziv",
+            "Un oyente llamó al estudio.",
+            "Slušalac je pozvao studio."
+        ],
+        [
+            "el oyente",
+            "slušalac",
+            "Los oyentes llaman a la radio.",
+            "Slušaoci zovu radio."
+        ],
+        [
+            "el estudio",
+            "studio",
+            "En el estudio hay una lámpara roja encendida.",
+            "U studiju gori crvena lampa."
+        ],
+        [
+            "el micrófono",
+            "mikrofon",
+            "El presentador habla al micrófono.",
+            "Voditelj govori u mikrofon."
+        ],
+        [
+            "el pódcast",
+            "podkast",
+            "Escucho un pódcast por el camino.",
+            "Slušam podkast usput."
+        ],
+        [
+            "el episodio",
+            "epizoda",
+            "Un episodio nuevo sale los viernes.",
+            "Nova epizoda izlazi petkom."
+        ],
+        [
+            "el tema",
+            "tema",
+            "El tema del episodio de hoy es la historia.",
+            "Tema današnje epizode je istorija."
+        ],
+        [
+            "el autor",
+            "autor",
+            "El autor del pódcast habla de libros.",
+            "Autor podkasta priča o knjigama."
+        ],
+        [
+            "la suscripción",
+            "pretplata",
+            "La suscripción al pódcast es gratuita.",
+            "Pretplata na podkast je besplatna."
+        ],
+        [
+            "los auriculares",
+            "slušalice",
+            "Escucho pódcast con auriculares.",
+            "Slušam podkaste u slušalicama."
+        ],
+        [
+            "el altavoz",
+            "zvučnik",
+            "El altavoz está sobre la mesa.",
+            "Zvučnik stoji na stolu."
+        ],
+        [
+            "el volumen",
+            "jačina zvuka",
+            "Baja el volumen.",
+            "Smanji jačinu zvuka."
+        ],
+        [
+            "el sonido",
+            "zvuk",
+            "El sonido es muy claro.",
+            "Zvuk je veoma čist."
+        ],
+        [
+            "la pila",
+            "baterija",
+            "Se ha gastado la pila de la radio.",
+            "Radiju se ispraznila baterija."
+        ],
+        [
+            "el botón",
+            "dugme",
+            "Pulsa el botón.",
+            "Pritisni dugme."
+        ],
+        [
+            "el teléfono",
+            "telefon",
+            "El pódcast se descarga en el teléfono.",
+            "Podkast je preuzet na telefon."
+        ],
+        [
+            "internet",
+            "internet",
+            "Se puede escuchar la radio por internet.",
+            "Radio se može slušati na internetu."
+        ],
+        [
+            "escuchar",
+            "slušati",
+            "Me gusta escuchar la radio.",
+            "Volim da slušam radio."
+        ],
+        [
+            "encender",
+            "uključivati",
+            "Por la mañana enciendo la radio.",
+            "Ujutru uključujem radio."
+        ],
+        [
+            "apagar",
+            "isključivati",
+            "Por la noche apago la radio.",
+            "Uveče isključujem radio."
+        ],
+        [
+            "sintonizar",
+            "podešavati",
+            "Papá sintoniza el receptor.",
+            "Tata podešava prijemnik."
+        ],
+        [
+            "cambiar",
+            "menjati",
+            "Cambia a otra emisora.",
+            "Prebaci na drugu stanicu."
+        ],
+        [
+            "emitir",
+            "emitovati",
+            "La emisora emite las veinticuatro horas.",
+            "Stanica emituje non-stop."
+        ],
+        [
+            "retransmitir",
+            "prenositi",
+            "El partido se retransmite por la radio.",
+            "Utakmica se prenosi na radiju."
+        ],
+        [
+            "grabar",
+            "snimati",
+            "El presentador graba el episodio.",
+            "Voditelj snima epizodu."
+        ],
+        [
+            "descargar",
+            "preuzimati",
+            "Descargo episodios nuevos.",
+            "Preuzimam nove epizode."
+        ],
+        [
+            "suscribirse",
+            "pretplatiti se",
+            "Me suscribo a pódcast interesantes.",
+            "Pretplaćujem se na zanimljive podkaste."
+        ],
+        [
+            "llamar",
+            "zvati telefonom",
+            "Los oyentes llaman al estudio.",
+            "Slušaoci zovu studio."
+        ],
+        [
+            "alto",
+            "glasan",
+            "La música está demasiado alta.",
+            "Muzika je preglasna."
+        ],
+        [
+            "bajo",
+            "tih",
+            "El presentador habla en voz baja.",
+            "Voditelj govori tihim glasom."
+        ],
+        [
+            "en directo",
+            "uživo",
+            "Es una emisión en directo.",
+            "Ovo je emisija uživo."
+        ],
+        [
+            "popular",
+            "popularan",
+            "Es una emisora popular.",
+            "Ovo je popularna stanica."
+        ]
+    ],
+    "story": {
+        "title_es": "En la radio y con auriculares",
+        "title_sr": "Uz radio i slušalice",
+        "text": "Por{ujutru|por} la{—|el} mañana{—|mañana} papá{tata|papá} enciende{uključuje|encender} la{—|el} radio{radio|radio} en{u|en} la{—|el} cocina{kuhinji|cocina}. Sintoniza{podešava|sintonizar} su{svoju|su} emisora{stanicu|emisora} favorita{omiljenu|favorito}. Primero{prvo|primero} el{—|el} locutor{spiker|locutor} lee{čita|leer} las{—|el} noticias{vesti|noticia} y{i|y} después{posle|después} dan{daju|dar} el{—|el} pronóstico{prognozu|pronóstico} del{—|de} tiempo{vremena|tiempo}.\n\nYo{ja|yo} prefiero{više volim|preferir} los{—|el} pódcast{podkaste|pódcast}. Los{ih|los} descargo{preuzimam|descargar} en{na|en} el{—|el} teléfono{telefon|teléfono} y{i|y} los{ih|los} escucho{slušam|escuchar} con{sa|con} los{—|el} auriculares{slušalicama|auricular}. Cada{svake|cada} semana{nedelje|semana} sale{izlazi|salir} un{jedna|un} episodio{epizoda|episodio} nuevo{nova|nuevo}. Me{se|me} suscribo{pretplaćujem|suscribirse} a{na|a} los{—|el} que{—|que} me{mi|me} gustan{sviđaju se|gustar}.\n\nA{ponekad|a} veces{—|vez} un{jedan|un} oyente{slušalac|oyente} llama{zove|llamar} al{u|a} estudio{studio|estudio} y{i|y} hace{traži|hacer} una{jednu|un} petición{zahtev|petición}: quiere{želi|querer} una{jednu|un} canción{pesmu|canción}. El{—|el} presentador{voditelj|presentador} habla{govori|hablar} al{u|a} micrófono{mikrofon|micrófono} con{sa|con} una{jednim|un} voz{glasom|voz} agradable{prijatnim|agradable}. ¡Me{mi|me} encanta{sviđa se|encantar} escuchar{da slušam|escuchar} música{muziku|música}!"
+    }
+}

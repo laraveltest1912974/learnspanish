@@ -1,0 +1,210 @@
+{
+    "name": "The gallery and the exhibition",
+    "description": "Paintings, artists, exhibitions, sculptures and visiting a gallery",
+    "words": [
+        [
+            "gallery",
+            "We are going to the gallery."
+        ],
+        [
+            "exhibition",
+            "The exhibition opened yesterday."
+        ],
+        [
+            "painting",
+            "This painting is very beautiful."
+        ],
+        [
+            "painter",
+            "The painter is painting a portrait."
+        ],
+        [
+            "portrait",
+            "The portrait hangs on the wall."
+        ],
+        [
+            "landscape",
+            "The painting shows a summer landscape."
+        ],
+        [
+            "still life",
+            "The still life with fruit is very bright."
+        ],
+        [
+            "frame",
+            "The painting is in a golden frame."
+        ],
+        [
+            "wall",
+            "Paintings hang on the wall."
+        ],
+        [
+            "hall",
+            "Russian painters are in the first hall."
+        ],
+        [
+            "sculpture",
+            "The sculpture stands in the center of the hall."
+        ],
+        [
+            "statue",
+            "The statue is made of marble."
+        ],
+        [
+            "marble",
+            "Marble is cold and smooth."
+        ],
+        [
+            "bronze",
+            "The bronze figure is heavy."
+        ],
+        [
+            "exhibit",
+            "Every exhibit has a sign."
+        ],
+        [
+            "plaque",
+            "The plaque shows the painter's name."
+        ],
+        [
+            "ticket",
+            "A ticket to the gallery costs a hundred rubles."
+        ],
+        [
+            "ticket office",
+            "The ticket office is by the entrance."
+        ],
+        [
+            "cloakroom",
+            "The jacket is left in the cloakroom."
+        ],
+        [
+            "guide",
+            "The guide tells the history of the painting."
+        ],
+        [
+            "tour",
+            "The tour lasts an hour."
+        ],
+        [
+            "visitor",
+            "Visitors walk quietly through the halls."
+        ],
+        [
+            "collection",
+            "The gallery has a big collection."
+        ],
+        [
+            "masterpiece",
+            "This is a real masterpiece."
+        ],
+        [
+            "original",
+            "This is an original, not a copy."
+        ],
+        [
+            "copy",
+            "The copy hangs in the corridor."
+        ],
+        [
+            "paint",
+            "The paint on the picture is bright."
+        ],
+        [
+            "brush",
+            "The artist works with a brush."
+        ],
+        [
+            "canvas",
+            "The painting is painted on canvas."
+        ],
+        [
+            "easel",
+            "The easel stands by the window."
+        ],
+        [
+            "watercolor",
+            "Watercolor is very delicate."
+        ],
+        [
+            "drawing",
+            "A child's drawing hangs on the wall."
+        ],
+        [
+            "sketch",
+            "The sketch is made in pencil."
+        ],
+        [
+            "style",
+            "This is the style of impressionism."
+        ],
+        [
+            "color",
+            "The colors of the painting are very warm."
+        ],
+        [
+            "light",
+            "Light falls from the window."
+        ],
+        [
+            "shadow",
+            "The shadow in the painting is dark."
+        ],
+        [
+            "impression",
+            "The exhibition made a strong impression."
+        ],
+        [
+            "to look",
+            "We look at the paintings carefully."
+        ],
+        [
+            "to draw",
+            "He loves to draw."
+        ],
+        [
+            "to paint",
+            "The artist paints in oil."
+        ],
+        [
+            "to exhibit",
+            "The museum exhibits new works."
+        ],
+        [
+            "to admire",
+            "We admire this painting."
+        ],
+        [
+            "to photograph",
+            "You may not take photos here."
+        ],
+        [
+            "to be silent",
+            "You must be silent in the hall."
+        ],
+        [
+            "to touch",
+            "The paintings must not be touched."
+        ],
+        [
+            "famous",
+            "This is a famous painter."
+        ],
+        [
+            "ancient",
+            "There are ancient icons here."
+        ],
+        [
+            "contemporary",
+            "Contemporary art is unusual."
+        ],
+        [
+            "unusual",
+            "This is an unusual sculpture."
+        ]
+    ],
+    "story": {
+        "title": "In the art gallery",
+        "text": "Hoy{today} visitamos{we visit} una{a} galería{gallery} de{of} arte{art}. Dejamos{we leave} las{the} chaquetas{jackets} en{in} el{the} guardarropa{cloakroom} y{and} compramos{we buy} las{the} entradas{tickets}. Un{a} guía{guide} nos{us} cuenta{tells} la{the} historia{history} de{of} cada{each} obra{work}.\n\nEn{in} la{the} primera{first} sala{hall} hay{there are} retratos{portraits}, paisajes{landscapes} y{and} bodegones{still lifes}. Los{the} cuadros{paintings} están{are} en{in} marcos{frames} dorados{golden}. Miramos{we look at} los{the} colores{colours} y{and} la{the} luz{light}. Es{is} una{a} obra{masterpiece} maestra{—}.\n\nEn{in} otra{another} sala{hall} hay{there are} esculturas{sculptures} de{of} mármol{marble} y{and} de{of} bronce{bronze}. Los{the} visitantes{visitors} admiran{admire} las{the} piezas{exhibits}, pero{but} no{do not} pueden{may} tocarlas{touch}. ¡La{the} exposición{exhibition} causa{makes} una{a} gran{—} impresión{impression}!"
+    }
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#e7e5e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="164" width="320" height="36" fill="#78716c" opacity=".4"/>
+  <!-- frame 1 landscape -->
+  <rect x="30" y="34" width="110" height="84" fill="#b45309" stroke="#78350f" stroke-width="3"/>
+  <rect x="40" y="44" width="90" height="64" fill="#bae6fd"/>
+  <path d="M40 108 V86 q20 -22 40 -4 q20 -20 50 4 v22z" fill="#4ade80"/>
+  <circle cx="108" cy="62" r="9" fill="#fde047"/>
+  <!-- frame 2 portrait -->
+  <rect x="164" y="30" width="62" height="86" fill="#b45309" stroke="#78350f" stroke-width="3"/>
+  <rect x="172" y="38" width="46" height="70" fill="#fecaca"/>
+  <circle cx="195" cy="62" r="12" fill="#fcd9b6" stroke="#92400e" stroke-width="2"/>
+  <path d="M174 108 q4 -28 21 -28 q17 0 21 28z" fill="#6366f1"/>
+  <!-- frame 3 -->
+  <rect x="244" y="48" width="56" height="56" fill="#b45309" stroke="#78350f" stroke-width="3"/>
+  <rect x="252" y="56" width="40" height="40" fill="#fde68a"/>
+  <circle cx="272" cy="76" r="12" fill="#ef4444"/><path d="M252 96 l20 -20 l20 20z" fill="#3b82f6" opacity=".7"/>
+  <!-- statue -->
+  <rect x="140" y="142" width="40" height="22" fill="#d6d3d1" stroke="#78716c" stroke-width="2"/>
+  <circle cx="160" cy="112" r="14" fill="#e7e5e4" stroke="#78716c" stroke-width="2"/>
+  <path d="M146 142 q0 -26 14 -26 q14 0 14 26z" fill="#e7e5e4" stroke="#78716c" stroke-width="2"/>
+</svg>

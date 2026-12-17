@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#fef9c3"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="166" width="320" height="34" fill="#a8a29e" opacity=".5"/>
+  <!-- church body -->
+  <rect x="100" y="104" width="120" height="62" fill="#fafaf9" stroke="#57534e" stroke-width="3"/>
+  <path d="M130 104 v-20 h60 v20" fill="#fafaf9" stroke="#57534e" stroke-width="3"/>
+  <!-- main dome -->
+  <path d="M138 84 q22 -42 44 0z" fill="#facc15" stroke="#a16207" stroke-width="3"/>
+  <path d="M160 52 v-24 M152 38 h16" stroke="#a16207" stroke-width="4" stroke-linecap="round"/>
+  <!-- side domes -->
+  <path d="M104 104 q8 -26 16 0z" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
+  <path d="M200 104 q8 -26 16 0z" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
+  <!-- door -->
+  <path d="M146 166 v-30 a14 14 0 0 1 28 0 v30z" fill="#92400e" stroke="#451a03" stroke-width="2"/>
+  <!-- windows -->
+  <rect x="112" y="124" width="12" height="20" rx="6" fill="#bae6fd" stroke="#57534e" stroke-width="2"/>
+  <rect x="196" y="124" width="12" height="20" rx="6" fill="#bae6fd" stroke="#57534e" stroke-width="2"/>
+  <!-- bell tower -->
+  <rect x="246" y="76" width="30" height="90" fill="#fafaf9" stroke="#57534e" stroke-width="3"/>
+  <path d="M244 76 l17 -30 l17 30z" fill="#dc2626" stroke="#7f1d1d" stroke-width="3"/>
+  <path d="M254 96 a7 7 0 0 1 14 0 v10 h-14z" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+  <!-- candle -->
+  <rect x="48" y="132" width="10" height="34" fill="#fef3c7" stroke="#a16207" stroke-width="2"/>
+  <path d="M53 130 q-6 -10 0 -18 q6 8 0 18z" fill="#f97316"/>
+</svg>

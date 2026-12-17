@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fee2e2"/>
+      <stop offset="1" stop-color="#fef9c3"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="168" width="320" height="32" fill="#78716c" opacity=".3"/>
+  <!-- burger -->
+  <g transform="translate(110 0)">
+    <path d="M-52 98 q0 -52 52 -52 q52 0 52 52z" fill="#f59e0b" stroke="#92400e" stroke-width="3"/>
+    <circle cx="-18" cy="70" r="2.5" fill="#fde68a"/><circle cx="6" cy="64" r="2.5" fill="#fde68a"/><circle cx="24" cy="76" r="2.5" fill="#fde68a"/>
+    <path d="M-56 104 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 16 0 v-6 h-116z" fill="#84cc16" stroke="#365314" stroke-width="2"/>
+    <rect x="-56" y="108" width="112" height="12" rx="5" fill="#7c2d12" stroke="#431407" stroke-width="2"/>
+    <path d="M-52 120 h104 l-8 8 h-8 l-8 -8 l-8 8 h-8 l-8 -8 l-8 8 h-8 l-8 -8z" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+    <path d="M-52 132 h104 v8 q0 14 -14 14 h-76 q-14 0 -14 -14z" fill="#f59e0b" stroke="#92400e" stroke-width="3"/>
+  </g>
+  <!-- fries -->
+  <g transform="translate(240 0)">
+    <g fill="#fde047" stroke="#a16207" stroke-width="2"><rect x="-22" y="64" width="8" height="46" rx="2"/><rect x="-12" y="58" width="8" height="52" rx="2"/><rect x="-2" y="66" width="8" height="44" rx="2"/><rect x="8" y="60" width="8" height="50" rx="2"/><rect x="18" y="68" width="8" height="42" rx="2"/></g>
+    <path d="M-30 100 h60 l-8 60 h-44z" fill="#dc2626" stroke="#7f1d1d" stroke-width="3"/>
+  </g>
+  <!-- cup -->
+  <path d="M34 100 h34 l-6 58 h-22z" fill="#fff" stroke="#dc2626" stroke-width="3"/>
+  <path d="M50 100 l8 -24" stroke="#dc2626" stroke-width="3"/>
+</svg>

@@ -1,0 +1,313 @@
+{
+    "slug": "cerkov",
+    "name_es": "La iglesia y la fe",
+    "name_sr": "Crkva i vera",
+    "description": "Pravoslavna crkva, ikone, zvona, molitva i verski praznici",
+    "words": [
+        [
+            "la iglesia",
+            "crkva",
+            "La iglesia está en una colina.",
+            "Crkva stoji na brdu."
+        ],
+        [
+            "el templo",
+            "hram",
+            "El templo es muy antiguo.",
+            "Hram je veoma star."
+        ],
+        [
+            "la catedral",
+            "sabor",
+            "La catedral se ve desde lejos.",
+            "Sabor se vidi izdaleka."
+        ],
+        [
+            "el monasterio",
+            "manastir",
+            "El monasterio está en el bosque.",
+            "Manastir se nalazi u šumi."
+        ],
+        [
+            "la cúpula",
+            "kupola",
+            "La cúpula dorada brilla al sol.",
+            "Zlatna kupola sija na suncu."
+        ],
+        [
+            "la cruz",
+            "krst",
+            "En la cúpula hay una cruz.",
+            "Na kupoli stoji krst."
+        ],
+        [
+            "la campana",
+            "zvono",
+            "La campana suena los domingos.",
+            "Zvono zvoni nedeljom."
+        ],
+        [
+            "el campanario",
+            "zvonik",
+            "El campanario es muy alto.",
+            "Zvonik je veoma visok."
+        ],
+        [
+            "el icono",
+            "ikona",
+            "En el templo cuelga un icono antiguo.",
+            "U hramu visi stara ikona."
+        ],
+        [
+            "el altar",
+            "oltar",
+            "El altar está al fondo del templo.",
+            "Oltar je u dubini hrama."
+        ],
+        [
+            "la vela",
+            "sveća",
+            "Encendí una vela.",
+            "Postavio sam sveću."
+        ],
+        [
+            "el oficio",
+            "bogosluženje",
+            "El oficio empieza por la mañana.",
+            "Bogosluženje počinje ujutru."
+        ],
+        [
+            "el sacerdote",
+            "sveštenik",
+            "El sacerdote lee una oración.",
+            "Sveštenik čita molitvu."
+        ],
+        [
+            "el cura",
+            "pop",
+            "El cura bendice a la gente.",
+            "Pop blagosilja ljude."
+        ],
+        [
+            "el monje",
+            "monah",
+            "El monje vive en el monasterio.",
+            "Monah živi u manastiru."
+        ],
+        [
+            "el coro",
+            "hor",
+            "El coro canta de maravilla.",
+            "Hor peva lepo."
+        ],
+        [
+            "la oración",
+            "molitva",
+            "La abuela reza una oración.",
+            "Baka čita molitvu."
+        ],
+        [
+            "la fe",
+            "vera",
+            "Ella tiene una fe fuerte.",
+            "Ona ima jaku veru."
+        ],
+        [
+            "Dios",
+            "Bog",
+            "La gente cree en Dios.",
+            "Ljudi veruju u Boga."
+        ],
+        [
+            "el alma",
+            "duša",
+            "El alma encuentra la paz.",
+            "Duša nalazi mir."
+        ],
+        [
+            "el pecado",
+            "greh",
+            "Mentir es un pecado.",
+            "Lagati je greh."
+        ],
+        [
+            "el perdón",
+            "oproštaj",
+            "Pide perdón.",
+            "On traži oproštaj."
+        ],
+        [
+            "la bendición",
+            "blagoslov",
+            "Recibimos una bendición.",
+            "Dobili smo blagoslov."
+        ],
+        [
+            "la Biblia",
+            "Biblija",
+            "La Biblia está sobre la mesa.",
+            "Biblija leži na stolu."
+        ],
+        [
+            "la Pascua",
+            "Vaskrs",
+            "La Pascua es la fiesta principal.",
+            "Vaskrs je glavni praznik."
+        ],
+        [
+            "la Navidad",
+            "Božić",
+            "La Navidad se celebra el siete de enero.",
+            "Božić se slavi sedmog januara."
+        ],
+        [
+            "el ayuno",
+            "post",
+            "Antes de la Pascua hay un ayuno largo.",
+            "Pred Vaskrs je dug post."
+        ],
+        [
+            "los dulces de Pascua",
+            "uskršnji kolači",
+            "Para la Pascua se hacen dulces de Pascua.",
+            "Uskršnji kolači se peku za Vaskrs."
+        ],
+        [
+            "los huevos teñidos",
+            "ofarbana jaja",
+            "Teñimos los huevos de rojo.",
+            "Farbamo jaja u crveno."
+        ],
+        [
+            "el bautizo",
+            "krštenje",
+            "El bautizo de un niño es una gran fiesta.",
+            "Krštenje deteta je veliki praznik."
+        ],
+        [
+            "la boda religiosa",
+            "venčanje",
+            "La boda religiosa fue en el templo.",
+            "Venčanje je održano u hramu."
+        ],
+        [
+            "la fiesta",
+            "praznik",
+            "Es una fiesta religiosa.",
+            "Ovo je crkveni praznik."
+        ],
+        [
+            "el domingo",
+            "nedelja",
+            "Los domingos vamos a la iglesia.",
+            "Nedeljom idemo u crkvu."
+        ],
+        [
+            "el pañuelo",
+            "marama",
+            "La mujer se pone un pañuelo.",
+            "Žena stavlja maramu."
+        ],
+        [
+            "el peregrino",
+            "hodočasnik",
+            "Los peregrinos van a pie al monasterio.",
+            "Hodočasnici idu ka manastiru."
+        ],
+        [
+            "el santo",
+            "svetac",
+            "El santo ayuda a la gente.",
+            "Svetac pomaže ljudima."
+        ],
+        [
+            "el milagro",
+            "čudo",
+            "La gente cree en los milagros.",
+            "Ljudi veruju u čudo."
+        ],
+        [
+            "la verdad",
+            "istina",
+            "Buscan la verdad.",
+            "Oni traže istinu."
+        ],
+        [
+            "el amor",
+            "ljubav",
+            "El amor es lo más importante.",
+            "Ljubav je najvažnija."
+        ],
+        [
+            "la misericordia",
+            "milosrđe",
+            "La misericordia hace más buena a la gente.",
+            "Milosrđe čini ljude boljima."
+        ],
+        [
+            "creer",
+            "verovati",
+            "Creo en la bondad.",
+            "Verujem u dobro."
+        ],
+        [
+            "rezar",
+            "moliti se",
+            "Rezamos por la noche.",
+            "Molimo se uveče."
+        ],
+        [
+            "santiguarse",
+            "krstiti se",
+            "Se santigua a la entrada.",
+            "On se krsti na ulazu."
+        ],
+        [
+            "colocar",
+            "postavljati",
+            "Coloco una vela ante el icono.",
+            "Postavljam sveću ispred ikone."
+        ],
+        [
+            "cantar",
+            "pevati",
+            "El coro canta en la iglesia.",
+            "Hor peva u crkvi."
+        ],
+        [
+            "tañer",
+            "zvoniti",
+            "Las campanas tañen fuerte.",
+            "Zvona zvone glasno."
+        ],
+        [
+            "ayunar",
+            "postiti",
+            "Muchos ayunan antes de la Pascua.",
+            "Mnogi poste pre Vaskrsa."
+        ],
+        [
+            "perdonar",
+            "praštati",
+            "Hay que saber perdonar.",
+            "Treba umeti praštati."
+        ],
+        [
+            "agradecer",
+            "zahvaljivati",
+            "Agradecemos a Dios.",
+            "Zahvaljujemo Bogu."
+        ],
+        [
+            "ortodoxo",
+            "pravoslavni",
+            "Somos ortodoxos.",
+            "Mi smo pravoslavni."
+        ]
+    ],
+    "story": {
+        "title_es": "La Pascua en la iglesia",
+        "title_sr": "Vaskrs u crkvi",
+        "text": "El{—|el} domingo{nedelju|domingo} de{—|de} Pascua{Vaskrsa|Pascua} vamos{idemo|ir} a{u|a} la{—|el} iglesia{crkvu|iglesia}. Las{—|el} campanas{zvona|campana} tañen{zvone|tañer} desde{sa|desde} el{—|el} campanario{zvonika|campanario}. La{—|el} cúpula{kupola|cúpula} dorada{zlatna|dorado} brilla{sija|brillar} y{i|y} en{na|en} ella{njoj|ella} hay{ima|haber} una{jedan|un} cruz{krst|cruz}.\n\nDentro{unutra|dentro} del{—|de} templo{hrama|templo} encendemos{palimo|encender} velas{sveće|vela} ante{ispred|ante} el{—|el} icono{ikone|icono}. El{—|el} coro{hor|coro} canta{peva|cantar} y{i|y} el{—|el} sacerdote{sveštenik|sacerdote} lee{čita|leer} una{molitvu|un} oración{—|oración}. Mi{moja|mi} abuela{baka|abuela} se{se|se} santigua{krsti|santiguarse} y{i|y} reza{moli se|rezar}. Tiene{ima|tener} una{jaku|un} fe{veru|fe} fuerte{—|fuerte}.\n\nAntes{pre|antes} de{—|de} la{—|el} Pascua{Vaskrsa|Pascua} hay{ima|haber} un{dug|un} ayuno{post|ayuno} largo{—|largo}. Ahora{sada|ahora} comemos{jedemo|comer} dulces{kolače|dulce} de{—|de} Pascua{uskršnje|Pascua} y{i|y} huevos{jaja|huevo} teñidos{ofarbana|teñido}. ¡Agradecemos{zahvaljujemo|agradecer} a{—|a} Dios{Bogu|Dios}!"
+    }
+}
