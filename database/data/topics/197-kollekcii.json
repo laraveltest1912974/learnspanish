@@ -1,0 +1,313 @@
+{
+    "slug": "kollekcii",
+    "name_es": "Colecciones y aficiones",
+    "name_sr": "Kolekcije i hobiji",
+    "description": "Sakupljanje maraka, novčića, kolekcije, izložbe i strast prema sakupljanju",
+    "words": [
+        [
+            "la colección",
+            "kolekcija",
+            "El abuelo tiene una gran colección.",
+            "Deda ima veliku kolekciju."
+        ],
+        [
+            "el coleccionista",
+            "kolekcionar",
+            "El coleccionista colecciona sellos.",
+            "Kolekcionar skuplja marke."
+        ],
+        [
+            "la afición",
+            "hobi",
+            "Coleccionar es su afición.",
+            "Kolekcionarstvo je njegov hobi."
+        ],
+        [
+            "el sello",
+            "poštanska marka",
+            "Un sello antiguo es caro.",
+            "Stara marka je skupa."
+        ],
+        [
+            "el sobre",
+            "koverat",
+            "En el sobre hay un sello precioso.",
+            "Na koverti je lepa marka."
+        ],
+        [
+            "el álbum",
+            "album",
+            "Los sellos están en un álbum.",
+            "Marke leže u albumu."
+        ],
+        [
+            "la moneda",
+            "novčić",
+            "Esta moneda es muy antigua.",
+            "Ovaj novčić je veoma star."
+        ],
+        [
+            "el billete",
+            "novčanica",
+            "Un billete antiguo se guarda en un marco.",
+            "Stara novčanica se čuva u ramu."
+        ],
+        [
+            "la insignia",
+            "značka",
+            "Tiene cientos de insignias.",
+            "On ima stotine značaka."
+        ],
+        [
+            "la postal",
+            "razglednica",
+            "La postal vino de París.",
+            "Razglednica je stigla iz Pariza."
+        ],
+        [
+            "el juguete",
+            "igračka",
+            "Un juguete antiguo es una verdadera rareza.",
+            "Stara igračka je prava retkost."
+        ],
+        [
+            "la muñeca",
+            "lutka",
+            "La muñeca es de porcelana.",
+            "Lutka je napravljena od porcelana."
+        ],
+        [
+            "el cochecito",
+            "autić",
+            "El cochecito es muy pequeño.",
+            "Autić je veoma mali."
+        ],
+        [
+            "el libro",
+            "knjiga",
+            "En la estantería hay un libro raro.",
+            "Retka knjiga stoji na polici."
+        ],
+        [
+            "el disco",
+            "ploča",
+            "Un disco de vinilo suena cálido.",
+            "Vinilna ploča zvuči toplo."
+        ],
+        [
+            "la fotografía",
+            "fotografija",
+            "La fotografía antigua se ha puesto amarilla.",
+            "Stara fotografija je požutela."
+        ],
+        [
+            "el mineral",
+            "mineral",
+            "El mineral se encontró en las montañas.",
+            "Mineral je pronađen u planinama."
+        ],
+        [
+            "la piedra",
+            "kamen",
+            "Una piedra hermosa está sobre la mesa.",
+            "Lep kamen leži na stolu."
+        ],
+        [
+            "la concha",
+            "školjka",
+            "Las conchas se trajeron del mar.",
+            "Školjke su donete sa mora."
+        ],
+        [
+            "la mariposa",
+            "leptir",
+            "La mariposa está clavada.",
+            "Leptir je prikačen iglom."
+        ],
+        [
+            "el herbario",
+            "herbarijum",
+            "Un herbario se hace con hojas.",
+            "Herbarijum se pravi od lišća."
+        ],
+        [
+            "la vitrina",
+            "vitrina",
+            "La colección está en una vitrina.",
+            "Kolekcija leži u vitrini."
+        ],
+        [
+            "el estante",
+            "polica",
+            "En el estante hay figuritas.",
+            "Figurice stoje na polici."
+        ],
+        [
+            "la figurita",
+            "figurica",
+            "Una figurita de madera.",
+            "Figurica od drveta."
+        ],
+        [
+            "el catálogo",
+            "katalog",
+            "El catálogo indica el precio.",
+            "U katalogu je cena."
+        ],
+        [
+            "el precio",
+            "cena",
+            "El precio es muy alto.",
+            "Cena je veoma visoka."
+        ],
+        [
+            "la rareza",
+            "retkost",
+            "Este sello es una rareza.",
+            "Ova marka je retkost."
+        ],
+        [
+            "el valor",
+            "vrednost",
+            "El valor crece con los años.",
+            "Vrednost raste sa godinama."
+        ],
+        [
+            "la subasta",
+            "aukcija",
+            "La moneda rara se vendió en una subasta.",
+            "Retki novčić je prodat na aukciji."
+        ],
+        [
+            "la feria",
+            "vašar",
+            "En la feria se venden objetos antiguos.",
+            "Na vašaru se prodaju starinske stvari."
+        ],
+        [
+            "el mercadillo",
+            "buvljak",
+            "En el mercadillo hay muchas cosas interesantes.",
+            "Na buvljaku ima mnogo zanimljivog."
+        ],
+        [
+            "la exposición",
+            "izložba",
+            "La exposición de colecciones está abierta.",
+            "Izložba kolekcija je otvorena."
+        ],
+        [
+            "el club",
+            "klub",
+            "El club de coleccionistas se reúne los viernes.",
+            "Klub kolekcionara se okuplja petkom."
+        ],
+        [
+            "la pasión",
+            "strast",
+            "Coleccionar es su pasión.",
+            "Kolekcionarstvo je njegova strast."
+        ],
+        [
+            "la paciencia",
+            "strpljenje",
+            "Hace falta mucha paciencia.",
+            "Potrebno je veliko strpljenje."
+        ],
+        [
+            "el orden",
+            "red",
+            "En la colección siempre hay orden.",
+            "U kolekciji je uvek red."
+        ],
+        [
+            "la historia",
+            "istorija",
+            "Cada objeto tiene su historia.",
+            "Svaka stvar ima svoju istoriju."
+        ],
+        [
+            "el recuerdo",
+            "sećanje",
+            "Las cosas guardan el recuerdo de las personas.",
+            "Stvari čuvaju sećanje na ljude."
+        ],
+        [
+            "coleccionar",
+            "skupljati",
+            "El abuelo colecciona monedas.",
+            "Deda skuplja novčiće."
+        ],
+        [
+            "guardar",
+            "čuvati",
+            "La colección se guarda en un lugar seco.",
+            "Kolekcija se čuva na suvom mestu."
+        ],
+        [
+            "intercambiar",
+            "razmenjivati",
+            "Intercambiamos sellos.",
+            "Razmenjujemo marke."
+        ],
+        [
+            "comprar",
+            "kupovati",
+            "Compra monedas raras.",
+            "On kupuje retke novčiće."
+        ],
+        [
+            "vender",
+            "prodavati",
+            "Vende los duplicados.",
+            "On prodaje duplikate."
+        ],
+        [
+            "buscar",
+            "tražiti",
+            "Buscamos un sello raro.",
+            "Tražimo retku marku."
+        ],
+        [
+            "encontrar",
+            "nalaziti",
+            "Encontré una moneda antigua.",
+            "Našao sam stari novčić."
+        ],
+        [
+            "mostrar",
+            "pokazivati",
+            "Muestra la colección a sus amigos.",
+            "On pokazuje kolekciju prijateljima."
+        ],
+        [
+            "estudiar",
+            "proučavati",
+            "Estudia la historia de las monedas.",
+            "On proučava istoriju novčića."
+        ],
+        [
+            "raro",
+            "redak",
+            "Es un sello muy raro.",
+            "Ovo je veoma retka marka."
+        ],
+        [
+            "antiguo",
+            "starinski",
+            "La moneda antigua brilla.",
+            "Starinski novčić sija."
+        ],
+        [
+            "valioso",
+            "vredan",
+            "Es un hallazgo valioso.",
+            "Ovo je vredan nalaz."
+        ]
+    ],
+    "story": {
+        "title_es": "La colección del abuelo",
+        "title_sr": "Dedina kolekcija",
+        "text": "Mi{moj|mi} abuelo{deda|abuelo} es{je|ser} coleccionista{kolekcionar|coleccionista}. Su{njegov|su} hobby{hobi|hobby} es{je|ser} coleccionar{da skuplja|coleccionar} sellos{marke|sello} y{i|y} monedas{novčiće|moneda}. Tiene{ima|tener} una{jednu|un} colección{kolekciju|colección} enorme{ogromnu|enorme}. Los{—|el} sellos{marke|sello} están{su|estar} en{u|en} un{jednom|un} álbum{albumu|álbum} y{i|y} las{—|el} monedas{novčići|moneda} en{u|en} una{jednoj|un} vitrina{vitrini|vitrina}.\n\nCada{svaki|cada} objeto{predmet|objeto} tiene{ima|tener} su{svoju|su} historia{istoriju|historia} y{i|y} su{svoju|su} valor{vrednost|valor}. Un{jedna|un} sello{marka|sello} raro{retka|raro} es{je|ser} una{jedna|un} rareza{retkost|rareza}. El{—|el} abuelo{deda|abuelo} busca{traži|buscar} piezas{komade|pieza} nuevas{nove|nuevo} en{na|en} el{—|el} mercadillo{buvljaku|mercadillo} y{i|y} en{na|en} las{—|el} ferias{vašarima|feria}. A{ponekad|a} veces{—|vez} compra{kupuje|comprar}, intercambia{razmenjuje|intercambiar} o{ili|o} vende{prodaje|vender}.\n\nLos{—|el} viernes{petkom|viernes} va{ide|ir} al{u|a} club{klub|club} de{—|de} coleccionistas{kolekcionara|coleccionista}. Allí{tamo|allí} enseña{pokazuje|enseñar} su{svoju|su} colección{kolekciju|colección}. Coleccionar{skupljanje|coleccionar} requiere{zahteva|requerir} paciencia{strpljenje|paciencia} y{i|y} orden{red|orden}. ¡Es{je|ser} su{njegova|su} pasión{strast|pasión}!"
+    }
+}

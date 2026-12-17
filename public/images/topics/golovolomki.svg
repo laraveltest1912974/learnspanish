@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ede9fe"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="170" width="320" height="30" fill="#7c3aed" opacity=".2"/>
+  <!-- jigsaw pieces -->
+  <path d="M50 60 h40 q-8 -10 4 -16 q12 -4 12 8 q0 8 -8 8 h20 v40 q10 -8 16 4 q4 12 -8 12 q-8 0 -8 -8 v20 h-40 v-20 q10 6 12 -4 q2 -12 -10 -12 q-10 0 -8 10 q-6 -6 -6 -16z" fill="#a78bfa" stroke="#5b21b6" stroke-width="3"/>
+  <path d="M122 100 h40 v20 q10 -8 16 2 q4 12 -8 14 q-10 0 -8 -10 v20 h-40z" fill="#fbbf24" stroke="#a16207" stroke-width="3"/>
+  <!-- crossword -->
+  <g transform="translate(190 36)" stroke="#334155" stroke-width="2.5" fill="#fff">
+    <rect width="30" height="30"/><rect x="30" width="30" height="30"/><rect x="60" width="30" height="30" fill="#1e293b"/>
+    <rect y="30" width="30" height="30" fill="#1e293b"/><rect x="30" y="30" width="30" height="30"/><rect x="60" y="30" width="30" height="30"/>
+    <rect y="60" width="30" height="30"/><rect x="30" y="60" width="30" height="30"/><rect x="60" y="60" width="30" height="30"/>
+  </g>
+  <g font-family="sans-serif" font-size="20" font-weight="700" fill="#7c3aed" text-anchor="middle"><text x="205" y="58">Я</text><text x="235" y="58">Б</text><text x="235" y="88">Л</text><text x="265" y="88">О</text><text x="205" y="118">К</text><text x="235" y="118">О</text></g>
+  <!-- question mark -->
+  <circle cx="270" cy="160" r="20" fill="#ec4899" stroke="#9d174d" stroke-width="3"/>
+  <text x="270" y="168" font-family="sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">?</text>
+</svg>

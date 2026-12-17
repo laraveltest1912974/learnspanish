@@ -1,0 +1,210 @@
+{
+    "name": "Islands and archipelagos",
+    "description": "Islands, coasts, lagoons, corals, sea voyages and life on a small island",
+    "words": [
+        [
+            "island",
+            "This island is very small."
+        ],
+        [
+            "archipelago",
+            "The archipelago consists of a hundred islands."
+        ],
+        [
+            "peninsula",
+            "Crimea is a peninsula."
+        ],
+        [
+            "mainland",
+            "The island is far from the mainland."
+        ],
+        [
+            "shore",
+            "The shore is covered with sand."
+        ],
+        [
+            "beach",
+            "There is white sand on the beach."
+        ],
+        [
+            "sand",
+            "The sand is warm."
+        ],
+        [
+            "cliff",
+            "The cliff rises above the sea."
+        ],
+        [
+            "cape",
+            "The lighthouse stands on a cape."
+        ],
+        [
+            "bay",
+            "The bay is sheltered from the wind."
+        ],
+        [
+            "cove",
+            "Yachts stand in the cove."
+        ],
+        [
+            "lagoon",
+            "The water in the lagoon is blue."
+        ],
+        [
+            "reef",
+            "There is a coral reef by the island."
+        ],
+        [
+            "coral",
+            "Corals are bright and beautiful."
+        ],
+        [
+            "shell",
+            "I found a beautiful shell."
+        ],
+        [
+            "palm",
+            "A palm grows on the shore."
+        ],
+        [
+            "coconut",
+            "A coconut fell from the palm."
+        ],
+        [
+            "jungle",
+            "There is a jungle in the center of the island."
+        ],
+        [
+            "volcano",
+            "There is a volcano on the island."
+        ],
+        [
+            "cave",
+            "There is a cave on the shore."
+        ],
+        [
+            "waterfall",
+            "A waterfall is hidden in the jungle."
+        ],
+        [
+            "fresh water",
+            "Fresh water is a great value."
+        ],
+        [
+            "fisherman",
+            "The fisherman goes out to sea."
+        ],
+        [
+            "boat",
+            "The boat stands by the shore."
+        ],
+        [
+            "ferry",
+            "A ferry goes to the island."
+        ],
+        [
+            "port",
+            "There are many boats in the port."
+        ],
+        [
+            "pier",
+            "The ferry stands at the pier."
+        ],
+        [
+            "lighthouse",
+            "The lighthouse shines at night."
+        ],
+        [
+            "village",
+            "There is one village on the island."
+        ],
+        [
+            "resident",
+            "The island's residents fish."
+        ],
+        [
+            "tourist",
+            "Tourists come in summer."
+        ],
+        [
+            "hotel",
+            "The hotel stands on the seashore."
+        ],
+        [
+            "tent",
+            "We pitch a tent on the beach."
+        ],
+        [
+            "map",
+            "The island is not on the map."
+        ],
+        [
+            "navigator",
+            "The navigator discovered the island."
+        ],
+        [
+            "tropics",
+            "It is always warm in the tropics."
+        ],
+        [
+            "heat",
+            "It is hot during the day."
+        ],
+        [
+            "high tide",
+            "The high tide raises the water."
+        ],
+        [
+            "low tide",
+            "The reef is visible at low tide."
+        ],
+        [
+            "wave",
+            "A wave washes over the shore."
+        ],
+        [
+            "seagull",
+            "A seagull cries above the sea."
+        ],
+        [
+            "turtle",
+            "A sea turtle comes ashore."
+        ],
+        [
+            "to sail",
+            "We sail to the island."
+        ],
+        [
+            "to dive",
+            "We dive with a mask."
+        ],
+        [
+            "to sunbathe",
+            "Tourists sunbathe on the beach."
+        ],
+        [
+            "to collect",
+            "The children collect shells."
+        ],
+        [
+            "to explore",
+            "We explore the island."
+        ],
+        [
+            "to rest",
+            "We rest on the island."
+        ],
+        [
+            "distant",
+            "This is a distant island."
+        ],
+        [
+            "tropical",
+            "A tropical island is very beautiful."
+        ]
+    ],
+    "story": {
+        "title": "A holiday on an island",
+        "text": "Este{this} verano{summer} pasamos{we spend} las{the} vacaciones{holiday} en{on} una{a} isla{island} tropical{tropical}. Llegamos{we arrive} en{by} ferri{ferry} y{and} bajamos{we get off} en{at} el{the} muelle{pier}. Hay{there is} un{a} pueblo{village} pequeño{small} y{and} un{a} faro{lighthouse} en{on} un{a} cabo{cape}.\n\nEn{on} la{the} playa{beach} hay{there is} arena{sand} blanca{white} y{and} palmeras{palms}. Montamos{we pitch} una{a} tienda{tent} de{—} campaña{—}. Los{the} niños{children} recogen{collect} conchas{shells} y{and} yo{I} buceo{dive} con{with} máscara{a mask} junto{by} al{the} arrecife{reef}. Veo{I see} corales{corals} y{and} peces{fish}.\n\nPor{in} la{the} tarde{evening} tomamos{we sunbathe} el{the} sol{—} y{and} exploramos{we explore} la{the} selva{jungle}. En{in} la{the} orilla{shore} hay{there is} una{a} cueva{cave}. ¡Qué{what a} lugar{place} tan{so} lejano{distant} y{and} hermoso{beautiful}!"
+    }
+}

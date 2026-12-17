@@ -1,0 +1,313 @@
+{
+    "slug": "veterinar",
+    "name_es": "La clínica veterinaria",
+    "name_sr": "Veterinarska ambulanta",
+    "description": "Veterinar, pregled ljubimca, vakcina, lekovi i briga o zdravlju životinja",
+    "words": [
+        [
+            "el veterinario",
+            "veterinar",
+            "El veterinario examina al perro.",
+            "Veterinar pregleda psa."
+        ],
+        [
+            "la clínica",
+            "ambulanta",
+            "La clínica abre hasta las ocho.",
+            "Ambulanta je otvorena do osam."
+        ],
+        [
+            "la cita",
+            "pregled",
+            "La cita empieza a las diez.",
+            "Pregled počinje u deset."
+        ],
+        [
+            "la recepción",
+            "prijem",
+            "Las citas se piden en la recepción.",
+            "Na prijemu se zakazuje pregled."
+        ],
+        [
+            "la cola",
+            "red",
+            "Los dueños con sus animales esperan en la cola.",
+            "U redu sede vlasnici sa životinjama."
+        ],
+        [
+            "el dueño",
+            "vlasnik",
+            "El dueño sostiene al gato en brazos.",
+            "Vlasnik drži mačku u rukama."
+        ],
+        [
+            "la mascota",
+            "ljubimac",
+            "La mascota está muy nerviosa.",
+            "Ljubimac se veoma uzbuđuje."
+        ],
+        [
+            "el transportín",
+            "transporter",
+            "El gato está en un transportín.",
+            "Mačka sedi u transporteru."
+        ],
+        [
+            "la correa",
+            "povodac",
+            "El perro va con correa.",
+            "Pas je na povodcu."
+        ],
+        [
+            "el bozal",
+            "brnjica",
+            "El bozal protege de las mordeduras.",
+            "Brnjica štiti od ujeda."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "El animal se pone sobre la mesa.",
+            "Životinja se stavlja na sto."
+        ],
+        [
+            "la revisión",
+            "pregled",
+            "La revisión dura diez minutos.",
+            "Pregled traje deset minuta."
+        ],
+        [
+            "la temperatura",
+            "temperatura",
+            "El gato tiene la temperatura alta.",
+            "Mačka ima visoku temperaturu."
+        ],
+        [
+            "el termómetro",
+            "termometar",
+            "La temperatura se toma con un termómetro.",
+            "Temperatura se meri termometrom."
+        ],
+        [
+            "el peso",
+            "težina",
+            "El peso del perro es de veinte kilos.",
+            "Težina psa je dvadeset kilograma."
+        ],
+        [
+            "el pelo",
+            "dlaka",
+            "El pelo está apagado.",
+            "Dlaka je mutna."
+        ],
+        [
+            "la piel",
+            "koža",
+            "La piel está roja.",
+            "Koža je crvena."
+        ],
+        [
+            "la oreja",
+            "uvo",
+            "La oreja está inflamada.",
+            "Uvo je upaljeno."
+        ],
+        [
+            "el diente",
+            "zub",
+            "El diente necesita limpieza.",
+            "Zub treba očistiti."
+        ],
+        [
+            "la pata",
+            "šapa",
+            "La pata duele.",
+            "Šapa boli."
+        ],
+        [
+            "el ojo",
+            "oko",
+            "El ojo lagrimea.",
+            "Oko suzi."
+        ],
+        [
+            "la barriga",
+            "stomak",
+            "La barriga del gato está blanda.",
+            "Stomak mačke je mekan."
+        ],
+        [
+            "la enfermedad",
+            "bolest",
+            "La enfermedad no es peligrosa.",
+            "Bolest nije opasna."
+        ],
+        [
+            "el síntoma",
+            "simptom",
+            "El síntoma principal es la tos.",
+            "Glavni simptom je kašalj."
+        ],
+        [
+            "el diagnóstico",
+            "dijagnoza",
+            "Ya está hecho el diagnóstico.",
+            "Dijagnoza je postavljena."
+        ],
+        [
+            "el análisis",
+            "analiza",
+            "Hace falta un análisis de sangre.",
+            "Treba uraditi analizu krvi."
+        ],
+        [
+            "la radiografía",
+            "rendgen",
+            "La radiografía mostró una fractura.",
+            "Rendgen je pokazao prelom."
+        ],
+        [
+            "la fractura",
+            "prelom",
+            "El perro tiene una pata rota.",
+            "Pas ima prelom šape."
+        ],
+        [
+            "la herida",
+            "rana",
+            "La herida se trató.",
+            "Rana je obrađena."
+        ],
+        [
+            "la operación",
+            "operacija",
+            "La operación fue bien.",
+            "Operacija je prošla uspešno."
+        ],
+        [
+            "el medicamento",
+            "lek",
+            "El medicamento hay que darlo por la mañana.",
+            "Lek treba davati ujutru."
+        ],
+        [
+            "la pastilla",
+            "tableta",
+            "La pastilla se da con la comida.",
+            "Tableta se daje uz hranu."
+        ],
+        [
+            "la inyección",
+            "injekcija",
+            "La inyección se pone en la pata.",
+            "Injekcija se daje u šapu."
+        ],
+        [
+            "las gotas",
+            "kapi",
+            "Las gotas se echan en la oreja.",
+            "Kapi se stavljaju u uvo."
+        ],
+        [
+            "la pomada",
+            "mast",
+            "La pomada se aplica en la herida.",
+            "Mast se nanosi na ranu."
+        ],
+        [
+            "la vacuna",
+            "vakcina",
+            "La vacuna se pone una vez al año.",
+            "Vakcina se daje jednom godišnje."
+        ],
+        [
+            "el pasaporte",
+            "pasoš",
+            "En el pasaporte de la mascota constan las vacunas.",
+            "U veterinarskom pasošu su upisane vakcine."
+        ],
+        [
+            "la comida",
+            "hrana",
+            "El médico recomienda una comida especial.",
+            "Lekar savetuje posebnu hranu."
+        ],
+        [
+            "la dieta",
+            "dijeta",
+            "El perro necesita una dieta.",
+            "Psu je potrebna dijeta."
+        ],
+        [
+            "el cuidado",
+            "nega",
+            "Hace falta un buen cuidado.",
+            "Potrebna je dobra nega."
+        ],
+        [
+            "la atención",
+            "briga",
+            "Cuidar a una mascota es importante.",
+            "Briga o ljubimcu je važna."
+        ],
+        [
+            "examinar",
+            "pregledati",
+            "El médico examina al gato.",
+            "Lekar pregleda mačku."
+        ],
+        [
+            "tratar",
+            "lečiti",
+            "El veterinario trata a los animales.",
+            "Veterinar leči životinje."
+        ],
+        [
+            "medir",
+            "meriti",
+            "La temperatura se mide con un termómetro.",
+            "Temperatura se meri termometrom."
+        ],
+        [
+            "pesar",
+            "meriti na vagi",
+            "Se pesa al perro.",
+            "Pas se meri na vagi."
+        ],
+        [
+            "calmar",
+            "smirivati",
+            "El dueño calma a la mascota.",
+            "Vlasnik smiruje ljubimca."
+        ],
+        [
+            "preocuparse",
+            "brinuti se",
+            "El dueño está preocupado.",
+            "Vlasnik se brine."
+        ],
+        [
+            "recuperarse",
+            "oporavljati se",
+            "El gato se recupera.",
+            "Mačka se oporavlja."
+        ],
+        [
+            "sano",
+            "zdrav",
+            "Ahora el perro está sano.",
+            "Sada je pas zdrav."
+        ],
+        [
+            "enfermo",
+            "bolestan",
+            "El gato está enfermo.",
+            "Mačor je bolestan."
+        ]
+    ],
+    "story": {
+        "title_es": "Una visita al veterinario",
+        "title_sr": "Poseta veterinaru",
+        "text": "Mi{moj|mi} gato{mačak|gato} está{je|estar} enfermo{bolestan|enfermo}. Lo{ga|lo} llevo{nosim|llevar} a{u|a} la{—|el} clínica{kliniku|clínica} veterinaria{—|veterinario} en{u|en} un{jednom|un} transportín{transporteru|transportín}. En{u|en} la{—|el} recepción{prijemu|recepción} pido{zakazujem|pedir} una{jedan|un} cita{termin|cita}. Hay{ima|haber} una{jedan|un} cola{red|cola} de{—|de} dueños{vlasnika|dueño} con{sa|con} sus{svojim|su} mascotas{ljubimcima|mascota}.\n\nEl{—|el} veterinario{veterinar|veterinario} pone{stavlja|poner} al{—|a} gato{mačka|gato} sobre{na|sobre} la{—|el} mesa{sto|mesa}. Toma{meri|tomar} la{—|el} temperatura{temperaturu|temperatura} con{sa|con} un{jednim|un} termómetro{termometrom|termómetro} y{i|y} lo{ga|lo} pesa{meri na vagi|pesar}. Examina{pregleda|examinar} la{—|el} oreja{uvo|oreja} y{i|y} la{—|el} piel{kožu|piel}. El{—|el} síntoma{simptom|síntoma} principal{glavni|principal} es{je|ser} la{—|el} tos{kašalj|tos}.\n\nHace{radi|hacer} un{jedan|un} análisis{analizu|análisis} y{i|y} un{jedan|un} diagnóstico{dijagnozu|diagnóstico}. Nos{nam|nos} da{daje|dar} un{jedan|un} medicamento{lek|medicamento}, unas{nekoliko|uno} gotas{kapi|gota} y{i|y} una{jedan|un} pomada{mast|pomada}. Pone{stavlja|poner} una{jednu|un} vacuna{vakcinu|vacuna}. Estoy{sam|estar} preocupado{zabrinut|preocupado}, pero{ali|pero} el{—|el} gato{mačak|gato} se{se|se} recupera{oporavlja|recuperarse}. ¡Pronto{uskoro|pronto} estará{biće|estar} sano{zdrav|sano}!"
+    }
+}

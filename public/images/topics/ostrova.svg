@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="44" cy="34" r="20" fill="#fde047"/>
+  <rect y="110" width="320" height="90" fill="#38bdf8"/>
+  <path d="M0 122 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 V200 H0z" fill="#0ea5e9"/>
+  <!-- island -->
+  <path d="M90 140 q10 -34 70 -34 q60 0 76 34 q-70 18 -146 0z" fill="#fde68a" stroke="#a16207" stroke-width="3"/>
+  <path d="M110 128 q14 -18 50 -18 q34 0 48 18z" fill="#4ade80" stroke="#166534" stroke-width="2.5"/>
+  <!-- palm -->
+  <path d="M168 120 q8 -30 -4 -58" stroke="#78350f" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M164 62 q-26 -8 -40 10 q24 -4 40 -10z M164 62 q26 -10 44 6 q-26 0 -44 -6z M164 62 q-6 -22 -26 -26 q16 10 26 26z M164 62 q10 -22 32 -22 q-18 8 -32 22z" fill="#16a34a" stroke="#166534" stroke-width="2"/>
+  <circle cx="160" cy="68" r="5" fill="#92400e"/><circle cx="170" cy="70" r="5" fill="#92400e"/>
+  <!-- boat -->
+  <path d="M236 152 h46 l-8 14 h-30z" fill="#b45309" stroke="#78350f" stroke-width="2.5"/>
+  <path d="M259 152 V120 l22 28z" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+  <!-- bird -->
+  <path d="M60 70 q6 -6 12 0 q6 -6 12 0" stroke="#475569" stroke-width="3" fill="none"/>
+</svg>

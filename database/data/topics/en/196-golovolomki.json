@@ -1,0 +1,210 @@
+{
+    "name": "Riddles and puzzles",
+    "description": "Riddles, jigsaw puzzles, crosswords, logic and thinking games",
+    "words": [
+        [
+            "riddle",
+            "I know one riddle."
+        ],
+        [
+            "puzzle",
+            "This puzzle is very hard."
+        ],
+        [
+            "jigsaw",
+            "The jigsaw consists of a thousand pieces."
+        ],
+        [
+            "piece",
+            "One piece is missing."
+        ],
+        [
+            "crossword",
+            "I am solving a crossword."
+        ],
+        [
+            "square",
+            "A letter is written in the square."
+        ],
+        [
+            "word",
+            "A word of six letters."
+        ],
+        [
+            "letter",
+            "The first letter is A."
+        ],
+        [
+            "rebus",
+            "A rebus shows a word with pictures."
+        ],
+        [
+            "charade",
+            "We are playing charades."
+        ],
+        [
+            "sudoku",
+            "Sudoku is a game with numbers."
+        ],
+        [
+            "digit",
+            "Digits from one to nine."
+        ],
+        [
+            "number",
+            "Which number is missing?"
+        ],
+        [
+            "problem",
+            "A logic problem."
+        ],
+        [
+            "logic",
+            "Logic helps to find the answer."
+        ],
+        [
+            "answer",
+            "The answer is six."
+        ],
+        [
+            "solution",
+            "The solution turned out to be simple."
+        ],
+        [
+            "hint",
+            "Give me a hint."
+        ],
+        [
+            "secret",
+            "That is the secret."
+        ],
+        [
+            "trap",
+            "There is a trap in the question."
+        ],
+        [
+            "maze",
+            "The maze is very tangled."
+        ],
+        [
+            "path",
+            "Find the way out."
+        ],
+        [
+            "exit",
+            "The exit is hidden in the corner."
+        ],
+        [
+            "match",
+            "A square was laid out of matches."
+        ],
+        [
+            "cube",
+            "The Rubik's cube is very complicated."
+        ],
+        [
+            "chess",
+            "Chess develops thinking."
+        ],
+        [
+            "checkers",
+            "We play checkers."
+        ],
+        [
+            "trick",
+            "He showed a coin trick."
+        ],
+        [
+            "joke",
+            "It is just a joke."
+        ],
+        [
+            "proverb",
+            "Every proverb has a meaning."
+        ],
+        [
+            "tongue twister",
+            "A tongue twister is hard to pronounce."
+        ],
+        [
+            "game",
+            "This is an interesting game."
+        ],
+        [
+            "team",
+            "Our team solves faster."
+        ],
+        [
+            "time",
+            "Time is passing."
+        ],
+        [
+            "victory",
+            "The victory went to me."
+        ],
+        [
+            "prize",
+            "The prize is a chocolate bar."
+        ],
+        [
+            "to solve",
+            "We solve the puzzle."
+        ],
+        [
+            "to guess",
+            "He is solving the riddle."
+        ],
+        [
+            "to put together",
+            "We put the jigsaw together."
+        ],
+        [
+            "to guess",
+            "Guess what this is!"
+        ],
+        [
+            "to think",
+            "You need to think hard."
+        ],
+        [
+            "to look for",
+            "Look for the answer carefully."
+        ],
+        [
+            "to find",
+            "He finds the correct answer."
+        ],
+        [
+            "to make a mistake",
+            "Everyone makes mistakes sometimes."
+        ],
+        [
+            "to give up",
+            "Don't give up!"
+        ],
+        [
+            "complicated",
+            "The problem is very complicated."
+        ],
+        [
+            "simple",
+            "The riddle is simple."
+        ],
+        [
+            "tangled",
+            "The plot is tangled."
+        ],
+        [
+            "clever",
+            "You are very clever."
+        ],
+        [
+            "correct",
+            "The answer is correct."
+        ]
+    ],
+    "story": {
+        "title": "A puzzle evening",
+        "text": "Esta{this} tarde{evening} jugamos{we play} con{with} rompecabezas{puzzles}. Mi{my} abuelo{grandfather} trae{brings} un{a} puzle{jigsaw} de{of} mil{a thousand} piezas{pieces}. Lo{it} montamos{we put together} juntos{together}, pero{but} falta{is missing} una{a} pieza{piece}.\n\nDespués{then} resuelvo{I solve} un{a} crucigrama{crossword}. Escribo{I write} una{a} palabra{word} de{of} seis{six} letras{letters} en{in} las{the} casillas{squares}. Mi{my} hermana{sister} me{me} da{gives} una{a} pista{hint}. Luego{then} adivinamos{we guess} un{a} acertijo{riddle}.\n\nTambién{also} jugamos{we play} al{—} sudoku{sudoku} y{and} al{—} ajedrez{chess}. Hay{there is} que{—} pensar{to think} mucho{a lot}. A{—} veces{—} nos{ourselves} equivocamos{we make mistakes}, pero{but} no{do not} nos{ourselves} rendimos{give up}. ¡La{the} solución{solution} siempre{always} es{is} sencilla{simple}!"
+    }
+}

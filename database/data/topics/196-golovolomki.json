@@ -1,0 +1,313 @@
+{
+    "slug": "golovolomki",
+    "name_es": "Acertijos y rompecabezas",
+    "name_sr": "Zagonetke i slagalice",
+    "description": "Zagonetke, slagalice, ukrštenice, logika i igre za razmišljanje",
+    "words": [
+        [
+            "el acertijo",
+            "zagonetka",
+            "Conozco un acertijo.",
+            "Znam jednu zagonetku."
+        ],
+        [
+            "el rompecabezas",
+            "slagalica",
+            "Este rompecabezas es muy difícil.",
+            "Ova slagalica je veoma teška."
+        ],
+        [
+            "el puzle",
+            "slagalica",
+            "El puzle consta de mil piezas.",
+            "Slagalica se sastoji od hiljadu delova."
+        ],
+        [
+            "la pieza",
+            "deo",
+            "Falta una pieza.",
+            "Jednog dela nedostaje."
+        ],
+        [
+            "el crucigrama",
+            "ukrštenica",
+            "Estoy resolviendo un crucigrama.",
+            "Rešavam ukrštenicu."
+        ],
+        [
+            "la casilla",
+            "polje",
+            "En la casilla se escribe una letra.",
+            "U polje se upisuje slovo."
+        ],
+        [
+            "la palabra",
+            "reč",
+            "Una palabra de seis letras.",
+            "Reč od šest slova."
+        ],
+        [
+            "la letra",
+            "slovo",
+            "La primera letra es la A.",
+            "Prvo slovo je A."
+        ],
+        [
+            "el jeroglífico",
+            "rebus",
+            "Un jeroglífico muestra una palabra con dibujos.",
+            "Rebus prikazuje reč slikama."
+        ],
+        [
+            "las charadas",
+            "šarada",
+            "Jugamos a las charadas.",
+            "Igramo šaradu."
+        ],
+        [
+            "el sudoku",
+            "sudoku",
+            "El sudoku es un juego con números.",
+            "Sudoku je igra sa ciframa."
+        ],
+        [
+            "el dígito",
+            "cifra",
+            "Dígitos del uno al nueve.",
+            "Cifre od jedan do devet."
+        ],
+        [
+            "el número",
+            "broj",
+            "¿Qué número falta?",
+            "Koji broj nedostaje?"
+        ],
+        [
+            "el problema",
+            "zadatak",
+            "Es un problema de lógica.",
+            "Zadatak iz logike."
+        ],
+        [
+            "la lógica",
+            "logika",
+            "La lógica ayuda a encontrar la respuesta.",
+            "Logika pomaže da se nađe odgovor."
+        ],
+        [
+            "la respuesta",
+            "odgovor",
+            "La respuesta es seis.",
+            "Odgovor je šest."
+        ],
+        [
+            "la solución",
+            "rešenje",
+            "La solución resultó sencilla.",
+            "Rešenje se pokazalo jednostavnim."
+        ],
+        [
+            "la pista",
+            "nagoveštaj",
+            "Dame una pista.",
+            "Daj mi nagoveštaj."
+        ],
+        [
+            "el secreto",
+            "tajna",
+            "Ese es el secreto.",
+            "U tome je tajna."
+        ],
+        [
+            "la trampa",
+            "zamka",
+            "En la pregunta hay una trampa.",
+            "U pitanju ima zamka."
+        ],
+        [
+            "el laberinto",
+            "lavirint",
+            "El laberinto es muy enredado.",
+            "Lavirint je veoma zamršen."
+        ],
+        [
+            "el camino",
+            "put",
+            "Encuentra el camino de salida.",
+            "Nađi put do izlaza."
+        ],
+        [
+            "la salida",
+            "izlaz",
+            "La salida está escondida en el rincón.",
+            "Izlaz je skriven u uglu."
+        ],
+        [
+            "la cerilla",
+            "šibica",
+            "Con cerillas se formó un cuadrado.",
+            "Od šibica je složen kvadrat."
+        ],
+        [
+            "el cubo",
+            "kockica",
+            "El cubo de Rubik es muy complicado.",
+            "Rubikova kocka je veoma komplikovana."
+        ],
+        [
+            "el ajedrez",
+            "šah",
+            "El ajedrez desarrolla el pensamiento.",
+            "Šah razvija mišljenje."
+        ],
+        [
+            "las damas",
+            "dama",
+            "Jugamos a las damas.",
+            "Igramo damu."
+        ],
+        [
+            "el truco",
+            "trik",
+            "Mostró un truco con una moneda.",
+            "Pokazao je trik sa novčićem."
+        ],
+        [
+            "la broma",
+            "šala",
+            "Es solo una broma.",
+            "To je samo šala."
+        ],
+        [
+            "el refrán",
+            "poslovica",
+            "Cada refrán tiene un sentido.",
+            "Svaka poslovica ima smisao."
+        ],
+        [
+            "el trabalenguas",
+            "brzalica",
+            "Un trabalenguas es difícil de pronunciar.",
+            "Brzalicu je teško izgovoriti."
+        ],
+        [
+            "el juego",
+            "igra",
+            "Es un juego interesante.",
+            "Ovo je zanimljiva igra."
+        ],
+        [
+            "el equipo",
+            "tim",
+            "Nuestro equipo resuelve más rápido.",
+            "Naš tim rešava brže."
+        ],
+        [
+            "el tiempo",
+            "vreme",
+            "El tiempo pasa.",
+            "Vreme prolazi."
+        ],
+        [
+            "la victoria",
+            "pobeda",
+            "La victoria fue para mí.",
+            "Pobeda je pripala meni."
+        ],
+        [
+            "el premio",
+            "nagrada",
+            "El premio es una chocolatina.",
+            "Nagrada je čokoladica."
+        ],
+        [
+            "resolver",
+            "rešavati",
+            "Resolvemos el rompecabezas.",
+            "Rešavamo slagalicu."
+        ],
+        [
+            "descifrar",
+            "odgonetati",
+            "Descifra el acertijo.",
+            "On odgoneta zagonetku."
+        ],
+        [
+            "montar",
+            "slagati",
+            "Montamos el puzle.",
+            "Slažemo slagalicu."
+        ],
+        [
+            "adivinar",
+            "pogađati",
+            "¡Adivina qué es esto!",
+            "Pogodi šta je ovo!"
+        ],
+        [
+            "pensar",
+            "razmišljati",
+            "Hay que pensar mucho.",
+            "Treba dobro razmisliti."
+        ],
+        [
+            "buscar",
+            "tražiti",
+            "Busca la respuesta con atención.",
+            "Traži odgovor pažljivo."
+        ],
+        [
+            "encontrar",
+            "nalaziti",
+            "Encuentra la respuesta correcta.",
+            "On nalazi tačan odgovor."
+        ],
+        [
+            "equivocarse",
+            "grešiti",
+            "A veces todos se equivocan.",
+            "Svi ponekad greše."
+        ],
+        [
+            "rendirse",
+            "predavati se",
+            "¡No te rindas!",
+            "Ne predaj se!"
+        ],
+        [
+            "complicado",
+            "težak",
+            "El problema es muy complicado.",
+            "Zadatak je veoma težak."
+        ],
+        [
+            "sencillo",
+            "jednostavan",
+            "El acertijo es sencillo.",
+            "Zagonetka je jednostavna."
+        ],
+        [
+            "enredado",
+            "zamršen",
+            "La trama es enredada.",
+            "Zaplet je zamršen."
+        ],
+        [
+            "listo",
+            "pametan",
+            "Eres muy listo.",
+            "Veoma si pametan."
+        ],
+        [
+            "correcto",
+            "tačan",
+            "La respuesta es correcta.",
+            "Odgovor je tačan."
+        ]
+    ],
+    "story": {
+        "title_es": "Una tarde de rompecabezas",
+        "title_sr": "Veče slagalica",
+        "text": "Esta{ove|este} tarde{večeri|tarde} jugamos{igramo|jugar} con{sa|con} rompecabezas{slagalicama|rompecabezas}. Mi{moj|mi} abuelo{deda|abuelo} trae{donosi|traer} un{jedan|un} puzle{slagalicu|puzle} de{od|de} mil{hiljadu|mil} piezas{delova|pieza}. Lo{ga|lo} montamos{slažemo|montar} juntos{zajedno|junto}, pero{ali|pero} falta{nedostaje|faltar} una{jedan|un} pieza{deo|pieza}.\n\nDespués{posle|después} resuelvo{rešavam|resolver} un{jednu|un} crucigrama{ukrštenicu|crucigrama}. Escribo{pišem|escribir} una{jedno|un} palabra{reč|palabra} de{od|de} seis{šest|seis} letras{slova|letra} en{u|en} las{—|el} casillas{polja|casilla}. Mi{moja|mi} hermana{sestra|hermana} me{mi|me} da{daje|dar} una{nagoveštaj|un} pista{—|pista}. Luego{zatim|luego} adivinamos{pogađamo|adivinar} un{jedan|un} acertijo{zagonetku|acertijo}.\n\nTambién{takođe|también} jugamos{igramo|jugar} al{—|a} sudoku{sudoku|sudoku} y{i|y} al{—|a} ajedrez{šah|ajedrez}. Hay{ima|haber} que{—|que} pensar{da se razmišlja|pensar} mucho{mnogo|mucho}. A{ponekad|a} veces{—|vez} nos{se|nos} equivocamos{grešimo|equivocarse}, pero{ali|pero} no{ne|no} nos{se|nos} rendimos{predajemo|rendirse}. ¡La{—|el} solución{rešenje|solución} siempre{uvek|siempre} es{je|ser} sencilla{jednostavno|sencillo}!"
+    }
+}

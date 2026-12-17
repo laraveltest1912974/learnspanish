@@ -1,0 +1,313 @@
+{
+    "slug": "zagotovki",
+    "name_es": "Conservas para el invierno",
+    "name_sr": "Zimnica",
+    "description": "Kiseljenje, džemovi, kompoti, turšija, podrum i priprema hrane za zimu",
+    "words": [
+        [
+            "las conservas",
+            "zimnica",
+            "La abuela hace conservas para el invierno.",
+            "Baka pravi zimnicu za zimu."
+        ],
+        [
+            "el invierno",
+            "zima",
+            "El invierno es largo y frío.",
+            "Zima je duga i hladna."
+        ],
+        [
+            "el otoño",
+            "jesen",
+            "La cosecha se recoge en otoño.",
+            "Na jesen se bere berba."
+        ],
+        [
+            "la cosecha",
+            "berba",
+            "Este año la cosecha es rica.",
+            "Berba je ove godine bogata."
+        ],
+        [
+            "el pepino",
+            "krastavac",
+            "Los pepinos se encurten en un barril.",
+            "Krastavci se kisele u buretu."
+        ],
+        [
+            "el tomate",
+            "paradajz",
+            "Los tomates se conservan en tarros.",
+            "Paradajz se konzervira u teglama."
+        ],
+        [
+            "el repollo",
+            "kupus",
+            "El repollo se fermenta en otoño.",
+            "Kupus se kiseli na jesen."
+        ],
+        [
+            "el pimiento",
+            "paprika",
+            "Escabecho pimientos con ajo.",
+            "Papriku marinira sa belim lukom."
+        ],
+        [
+            "el ajo",
+            "beli luk",
+            "A la salmuera se le añade ajo.",
+            "Beli luk se dodaje u salamuru."
+        ],
+        [
+            "el eneldo",
+            "mirođija",
+            "El eneldo se pone en el tarro.",
+            "Mirođija se stavlja u teglu."
+        ],
+        [
+            "el rábano picante",
+            "ren",
+            "El rábano picante deja crujientes los pepinos.",
+            "Ren čini krastavce hrskavim."
+        ],
+        [
+            "la grosella",
+            "ribizla",
+            "De las grosellas se hace mermelada.",
+            "Od ribizle se kuva džem."
+        ],
+        [
+            "la frambuesa",
+            "malina",
+            "Las frambuesas huelen a verano.",
+            "Malina miriše na leto."
+        ],
+        [
+            "la manzana",
+            "jabuka",
+            "Las manzanas se secan para el invierno.",
+            "Jabuke se suše za zimu."
+        ],
+        [
+            "la pera",
+            "kruška",
+            "Las peras van a la compota.",
+            "Kruške idu u kompot."
+        ],
+        [
+            "la ciruela",
+            "šljiva",
+            "Las ciruelas se cuecen con azúcar.",
+            "Šljive se kuvaju u šećeru."
+        ],
+        [
+            "la mermelada",
+            "džem",
+            "La mermelada está en el estante.",
+            "Džem stoji na polici."
+        ],
+        [
+            "la compota",
+            "kompot",
+            "La compota se bebe fría.",
+            "Kompot se pije hladan."
+        ],
+        [
+            "el zumo",
+            "sok",
+            "El zumo de manzana se echa en botellas.",
+            "Sok od jabuke se sipa u flaše."
+        ],
+        [
+            "los encurtidos",
+            "turšija",
+            "Los encurtidos son un aperitivo favorito.",
+            "Turšija je omiljena zakuska."
+        ],
+        [
+            "el escabeche",
+            "marinada",
+            "El escabeche se hace con vinagre.",
+            "Marinada se pravi od sirćeta."
+        ],
+        [
+            "la salmuera",
+            "salamura",
+            "La salmuera es agua con sal.",
+            "Salamura je voda sa solju."
+        ],
+        [
+            "la sal",
+            "so",
+            "Se añade una cucharada de sal.",
+            "Soli se stavlja jedna kašika."
+        ],
+        [
+            "el azúcar",
+            "šećer",
+            "La mermelada lleva mucho azúcar.",
+            "Za džem treba mnogo šećera."
+        ],
+        [
+            "el vinagre",
+            "sirće",
+            "Al escabeche se le añade vinagre.",
+            "Sirće se dodaje u marinadu."
+        ],
+        [
+            "el tarro",
+            "tegla",
+            "Los tarros hay que lavarlos.",
+            "Tegle treba oprati."
+        ],
+        [
+            "la tapa",
+            "poklopac",
+            "La tapa se enrosca bien.",
+            "Poklopac se čvrsto zavrće."
+        ],
+        [
+            "la cerradora",
+            "ključ",
+            "La tapa se cierra con una cerradora.",
+            "Poklopac se zatvara ključem."
+        ],
+        [
+            "la olla",
+            "šerpa",
+            "La mermelada se cuece en una olla.",
+            "Džem se kuva u šerpi."
+        ],
+        [
+            "el horno",
+            "šporet",
+            "Los tarros se esterilizan en el horno.",
+            "Tegle se sterilizuju u šporetu."
+        ],
+        [
+            "la esterilización",
+            "sterilizacija",
+            "La esterilización dura media hora.",
+            "Sterilizacija traje pola sata."
+        ],
+        [
+            "la bodega",
+            "podrum",
+            "Los tarros se guardan en la bodega.",
+            "Tegle se čuvaju u podrumu."
+        ],
+        [
+            "el estante",
+            "polica",
+            "Los tarros están en el estante.",
+            "Tegle stoje na polici."
+        ],
+        [
+            "el barril",
+            "bure",
+            "El repollo se fermenta en un barril.",
+            "Kupus se kiseli u buretu."
+        ],
+        [
+            "la seta",
+            "pečurka",
+            "Las setas se salan para el invierno.",
+            "Pečurke se soli za zimu."
+        ],
+        [
+            "la receta",
+            "recept",
+            "La receta de la abuela es la más rica.",
+            "Bakin recept je najukusniji."
+        ],
+        [
+            "el sabor",
+            "ukus",
+            "La mermelada tiene un sabor especial.",
+            "Džem ima poseban ukus."
+        ],
+        [
+            "crujir",
+            "hrskati",
+            "Los pepinos crujen.",
+            "Krastavci hrskaju."
+        ],
+        [
+            "lavar",
+            "prati",
+            "Hay que lavar las verduras.",
+            "Povrće treba oprati."
+        ],
+        [
+            "cortar",
+            "seći",
+            "Las verduras se cortan en cubos.",
+            "Povrće se seče na kockice."
+        ],
+        [
+            "salar",
+            "soliti",
+            "Las setas se salan en un barril.",
+            "Pečurke se soli u buretu."
+        ],
+        [
+            "fermentar",
+            "kiseliti",
+            "El repollo se fermenta una semana.",
+            "Kupus se kiseli nedelju dana."
+        ],
+        [
+            "escabechar",
+            "marinirati",
+            "Los pepinos se escabechan en un tarro.",
+            "Krastavci se marinira u tegli."
+        ],
+        [
+            "hervir",
+            "kuvati",
+            "La mermelada se hierve una hora.",
+            "Džem se kuva sat vremena."
+        ],
+        [
+            "cerrar",
+            "zatvarati teglu",
+            "Los tarros se cierran calientes.",
+            "Tegle se zatvaraju vruće."
+        ],
+        [
+            "guardar",
+            "čuvati",
+            "Los tarros se guardan en un lugar fresco.",
+            "Tegle se čuvaju na hladnom."
+        ],
+        [
+            "secar",
+            "sušiti",
+            "Las manzanas se secan al sol.",
+            "Jabuke se suše na suncu."
+        ],
+        [
+            "abrir",
+            "otvarati",
+            "En invierno abrimos un tarro de mermelada.",
+            "Zimi otvaramo teglu džema."
+        ],
+        [
+            "sabroso",
+            "ukusan",
+            "La mermelada está sabrosa.",
+            "Džem je ukusan."
+        ],
+        [
+            "casero",
+            "domaći",
+            "Los encurtidos caseros son los mejores.",
+            "Domaća turšija je najbolja."
+        ]
+    ],
+    "story": {
+        "title_es": "Las conservas de la abuela",
+        "title_sr": "Bakina zimnica",
+        "text": "En{u|en} otoño{jesen|otoño} mi{moja|mi} abuela{baka|abuela} hace{pravi|hacer} conservas{zimnicu|conserva} para{za|para} el{—|el} invierno{zimu|invierno}. La{—|el} cosecha{žetva|cosecha} es{je|ser} rica{bogata|rico} este{ove|este} año{godine|año}. Lava{pere|lavar} los{—|el} pepinos{krastavce|pepino} y{i|y} los{—|el} tomates{paradajz|tomate}, y{i|y} los{ih|los} corta{seče|cortar}.\n\nPone{stavlja|poner} en{u|en} el{—|el} tarro{teglu|tarro} eneldo{mirođiju|eneldo}, ajo{beli luk|ajo} y{i|y} rábano{ren|rábano} picante{—|picante}. Hace{pravi|hacer} la{—|el} salmuera{salamuru|salmuera} con{sa|con} agua{vodom|agua} y{i|y} sal{solju|sal}. Los{—|el} pepinos{krastavci|pepino} se{se|se} escabechan{kisele|escabechar} y{i|y} después{posle|después} cierra{zatvara|cerrar} los{—|el} tarros{tegle|tarro} con{sa|con} la{—|el} tapa{poklopcem|tapa}.\n\nTambién{takođe|también} hace{pravi|hacer} mermelada{džem|mermelada} de{od|de} grosellas{ribizle|grosella}, compota{kompot|compota} de{od|de} manzanas{jabuka|manzana} y{i|y} peras{krušaka|pera}. Los{—|el} tarros{tegle|tarro} se{se|se} guardan{čuvaju|guardar} en{u|en} la{—|el} bodega{podrumu|bodega}, en{na|en} el{—|el} estante{polici|estante}. En{u|en} invierno{zimu|invierno} abrimos{otvaramos|abrir} un{jednu|un} tarro{teglu|tarro}. ¡Es{je|ser} un{jedan|un} sabor{ukus|sabor} casero{domaći|casero} y{i|y} sabroso{ukusan|sabroso}!"
+    }
+}

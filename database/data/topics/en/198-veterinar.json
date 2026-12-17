@@ -1,0 +1,210 @@
+{
+    "name": "The veterinary clinic",
+    "description": "The vet, a pet's check-up, vaccination, medicine and caring for animals' health",
+    "words": [
+        [
+            "vet",
+            "The vet examines the dog."
+        ],
+        [
+            "clinic",
+            "The clinic is open until eight."
+        ],
+        [
+            "appointment",
+            "The appointment starts at ten."
+        ],
+        [
+            "reception",
+            "Appointments are made at reception."
+        ],
+        [
+            "queue",
+            "Owners with animals sit in the queue."
+        ],
+        [
+            "owner",
+            "The owner holds the cat in his arms."
+        ],
+        [
+            "pet",
+            "The pet is very nervous."
+        ],
+        [
+            "carrier",
+            "The cat sits in a carrier."
+        ],
+        [
+            "leash",
+            "The dog is on a leash."
+        ],
+        [
+            "muzzle",
+            "The muzzle protects from bites."
+        ],
+        [
+            "table",
+            "The animal is placed on the table."
+        ],
+        [
+            "examination",
+            "The examination lasts ten minutes."
+        ],
+        [
+            "temperature",
+            "The cat has a high temperature."
+        ],
+        [
+            "thermometer",
+            "Temperature is taken with a thermometer."
+        ],
+        [
+            "weight",
+            "The dog's weight is twenty kilograms."
+        ],
+        [
+            "fur",
+            "The fur is dull."
+        ],
+        [
+            "skin",
+            "The skin is red."
+        ],
+        [
+            "ear",
+            "The ear is inflamed."
+        ],
+        [
+            "tooth",
+            "The tooth needs cleaning."
+        ],
+        [
+            "paw",
+            "The paw hurts."
+        ],
+        [
+            "eye",
+            "The eye is watering."
+        ],
+        [
+            "belly",
+            "The cat's belly is soft."
+        ],
+        [
+            "disease",
+            "The disease is not dangerous."
+        ],
+        [
+            "symptom",
+            "The main symptom is a cough."
+        ],
+        [
+            "diagnosis",
+            "The diagnosis has been made."
+        ],
+        [
+            "test",
+            "A blood test is needed."
+        ],
+        [
+            "X-ray",
+            "The X-ray showed a fracture."
+        ],
+        [
+            "fracture",
+            "The dog has a broken paw."
+        ],
+        [
+            "wound",
+            "The wound was treated."
+        ],
+        [
+            "operation",
+            "The operation went well."
+        ],
+        [
+            "medicine",
+            "The medicine should be given in the morning."
+        ],
+        [
+            "pill",
+            "The pill is given with food."
+        ],
+        [
+            "injection",
+            "The injection is given in the paw."
+        ],
+        [
+            "drops",
+            "Drops are put in the ear."
+        ],
+        [
+            "ointment",
+            "Ointment is applied to the wound."
+        ],
+        [
+            "vaccination",
+            "The vaccination is given once a year."
+        ],
+        [
+            "passport",
+            "The pet passport records the vaccinations."
+        ],
+        [
+            "food",
+            "The doctor recommends special food."
+        ],
+        [
+            "diet",
+            "The dog needs a diet."
+        ],
+        [
+            "care",
+            "Good care is needed."
+        ],
+        [
+            "care",
+            "Caring for a pet is important."
+        ],
+        [
+            "to examine",
+            "The doctor examines the cat."
+        ],
+        [
+            "to treat",
+            "The vet treats animals."
+        ],
+        [
+            "to measure",
+            "Temperature is measured with a thermometer."
+        ],
+        [
+            "to weigh",
+            "The dog is weighed."
+        ],
+        [
+            "to calm",
+            "The owner calms the pet."
+        ],
+        [
+            "to worry",
+            "The owner is worried."
+        ],
+        [
+            "to recover",
+            "The cat is recovering."
+        ],
+        [
+            "healthy",
+            "Now the dog is healthy."
+        ],
+        [
+            "sick",
+            "The cat is sick."
+        ]
+    ],
+    "story": {
+        "title": "A visit to the vet",
+        "text": "Mi{my} gato{cat} está{is} enfermo{sick}. Lo{him} llevo{I take} a{to} la{the} clínica{clinic} veterinaria{—} en{in} un{a} transportín{carrier}. En{in} la{the} recepción{reception} pido{I ask for} una{a} cita{appointment}. Hay{there is} una{a} cola{queue} de{of} dueños{owners} con{with} sus{their} mascotas{pets}.\n\nEl{the} veterinario{vet} pone{puts} al{the} gato{cat} sobre{on} la{the} mesa{table}. Toma{he takes} la{the} temperatura{temperature} con{with} un{a} termómetro{thermometer} y{and} lo{him} pesa{weighs}. Examina{he examines} la{the} oreja{ear} y{and} la{the} piel{skin}. El{the} síntoma{symptom} principal{main} es{is} la{the} tos{cough}.\n\nHace{he does} un{a} análisis{test} y{and} un{a} diagnóstico{diagnosis}. Nos{us} da{gives} un{a} medicamento{medicine}, unas{some} gotas{drops} y{and} una{a} pomada{ointment}. Pone{he gives} una{a} vacuna{vaccination}. Estoy{I am} preocupado{worried}, pero{but} el{the} gato{cat} se{—} recupera{recovers}. ¡Pronto{soon} estará{will be} sano{healthy}!"
+    }
+}

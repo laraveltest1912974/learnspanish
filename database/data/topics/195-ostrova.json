@@ -1,0 +1,313 @@
+{
+    "slug": "ostrova",
+    "name_es": "Islas y archipiélagos",
+    "name_sr": "Ostrva i arhipelazi",
+    "description": "Ostrva, obale, laguna, korali, mornarska putovanja i život na malom ostrvu",
+    "words": [
+        [
+            "la isla",
+            "ostrvo",
+            "Esta isla es muy pequeña.",
+            "Ovo ostrvo je veoma malo."
+        ],
+        [
+            "el archipiélago",
+            "arhipelag",
+            "El archipiélago consta de cien islas.",
+            "Arhipelag se sastoji od sto ostrva."
+        ],
+        [
+            "la península",
+            "poluostrvo",
+            "Crimea es una península.",
+            "Krim je poluostrvo."
+        ],
+        [
+            "el continente",
+            "kontinent",
+            "La isla está lejos del continente.",
+            "Ostrvo je daleko od kontinenta."
+        ],
+        [
+            "la orilla",
+            "obala",
+            "La orilla está cubierta de arena.",
+            "Obala je prekrivena peskom."
+        ],
+        [
+            "la playa",
+            "plaža",
+            "En la playa hay arena blanca.",
+            "Na plaži je beli pesak."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "La arena está tibia.",
+            "Pesak je topao."
+        ],
+        [
+            "el acantilado",
+            "stena",
+            "El acantilado se alza sobre el mar.",
+            "Stena se uzdiže nad morem."
+        ],
+        [
+            "el cabo",
+            "rt",
+            "El faro está en un cabo.",
+            "Svetionik stoji na rtu."
+        ],
+        [
+            "la bahía",
+            "zaliv",
+            "La bahía está resguardada del viento.",
+            "Zaliv je zaštićen od vetra."
+        ],
+        [
+            "la cala",
+            "uvala",
+            "En la cala hay yates.",
+            "U uvali stoje jahte."
+        ],
+        [
+            "la laguna",
+            "laguna",
+            "El agua de la laguna es azul.",
+            "Voda u laguni je plava."
+        ],
+        [
+            "el arrecife",
+            "greben",
+            "Junto a la isla hay un arrecife de coral.",
+            "Uz ostrvo je koralni greben."
+        ],
+        [
+            "el coral",
+            "koral",
+            "Los corales son vivos y hermosos.",
+            "Koralji su jarki i lepi."
+        ],
+        [
+            "la concha",
+            "školjka",
+            "Encontré una concha preciosa.",
+            "Našao sam lepu školjku."
+        ],
+        [
+            "la palmera",
+            "palma",
+            "En la orilla crece una palmera.",
+            "Palma raste na obali."
+        ],
+        [
+            "el coco",
+            "kokos",
+            "Un coco cayó de la palmera.",
+            "Kokos je pao sa palme."
+        ],
+        [
+            "la selva",
+            "džungla",
+            "En el centro de la isla hay una selva.",
+            "U centru ostrva je džungla."
+        ],
+        [
+            "el volcán",
+            "vulkan",
+            "En la isla hay un volcán.",
+            "Na ostrvu ima vulkan."
+        ],
+        [
+            "la cueva",
+            "pećina",
+            "En la orilla hay una cueva.",
+            "Na obali ima pećina."
+        ],
+        [
+            "la cascada",
+            "vodopad",
+            "En la selva se esconde una cascada.",
+            "U džungli je skriven vodopad."
+        ],
+        [
+            "el agua dulce",
+            "slatka voda",
+            "El agua dulce es un gran valor.",
+            "Slatka voda je velika vrednost."
+        ],
+        [
+            "el pescador",
+            "ribar",
+            "El pescador sale al mar.",
+            "Ribar izlazi na more."
+        ],
+        [
+            "el bote",
+            "čamac",
+            "El bote está junto a la orilla.",
+            "Čamac stoji kraj obale."
+        ],
+        [
+            "el ferri",
+            "skela",
+            "Un ferri va a la isla.",
+            "Na ostrvo ide skela."
+        ],
+        [
+            "el puerto",
+            "luka",
+            "En el puerto hay muchos barcos.",
+            "U luci ima mnogo čamaca."
+        ],
+        [
+            "el muelle",
+            "mol",
+            "El ferri está en el muelle.",
+            "Skela stoji uz mol."
+        ],
+        [
+            "el faro",
+            "svetionik",
+            "El faro brilla por la noche.",
+            "Svetionik svetli noću."
+        ],
+        [
+            "el pueblo",
+            "selo",
+            "En la isla hay un pueblo.",
+            "Na ostrvu je jedno selo."
+        ],
+        [
+            "el habitante",
+            "stanovnik",
+            "Los habitantes de la isla pescan.",
+            "Stanovnici ostrva love ribu."
+        ],
+        [
+            "el turista",
+            "turista",
+            "Los turistas vienen en verano.",
+            "Turisti dolaze leti."
+        ],
+        [
+            "el hotel",
+            "hotel",
+            "El hotel está a la orilla del mar.",
+            "Hotel stoji na obali mora."
+        ],
+        [
+            "la tienda de campaña",
+            "šator",
+            "Montamos una tienda de campaña en la playa.",
+            "Postavljamo šator na plaži."
+        ],
+        [
+            "el mapa",
+            "mapa",
+            "La isla no está en el mapa.",
+            "Ostrva nema na mapi."
+        ],
+        [
+            "el navegante",
+            "moreplovac",
+            "El navegante descubrió la isla.",
+            "Moreplovac je otkrio ostrvo."
+        ],
+        [
+            "los trópicos",
+            "tropi",
+            "En los trópicos siempre hace calor.",
+            "U tropima je uvek toplo."
+        ],
+        [
+            "el calor",
+            "vrućina",
+            "De día hace calor.",
+            "Danju je vrućina."
+        ],
+        [
+            "la marea alta",
+            "plima",
+            "La marea alta sube el agua.",
+            "Plima podiže vodu."
+        ],
+        [
+            "la marea baja",
+            "oseka",
+            "El arrecife se ve con la marea baja.",
+            "Za vreme oseke vidi se greben."
+        ],
+        [
+            "la ola",
+            "talas",
+            "Una ola baña la orilla.",
+            "Talas zapljuskuje obalu."
+        ],
+        [
+            "la gaviota",
+            "galeb",
+            "Una gaviota grita sobre el mar.",
+            "Galeb vrišti nad morem."
+        ],
+        [
+            "la tortuga",
+            "kornjača",
+            "Una tortuga marina sale a la orilla.",
+            "Morska kornjača izlazi na obalu."
+        ],
+        [
+            "navegar",
+            "ploviti",
+            "Navegamos hacia la isla.",
+            "Plovimo na ostrvo."
+        ],
+        [
+            "bucear",
+            "roniti",
+            "Buceamos con máscara.",
+            "Ronimo sa maskom."
+        ],
+        [
+            "tomar el sol",
+            "sunčati se",
+            "Los turistas toman el sol en la playa.",
+            "Turisti se sunčaju na plaži."
+        ],
+        [
+            "recoger",
+            "skupljati",
+            "Los niños recogen conchas.",
+            "Deca skupljaju školjke."
+        ],
+        [
+            "explorar",
+            "istraživati",
+            "Exploramos la isla.",
+            "Istražujemo ostrvo."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Descansamos en la isla.",
+            "Odmaramo se na ostrvu."
+        ],
+        [
+            "lejano",
+            "dalek",
+            "Es una isla lejana.",
+            "Ovo je daleko ostrvo."
+        ],
+        [
+            "tropical",
+            "tropski",
+            "Una isla tropical es muy hermosa.",
+            "Tropsko ostrvo je veoma lepo."
+        ]
+    ],
+    "story": {
+        "title_es": "Vacaciones en una isla",
+        "title_sr": "Odmor na ostrvu",
+        "text": "Este{ovog|este} verano{leta|verano} pasamos{provodimo|pasar} las{—|el} vacaciones{odmor|vacaciones} en{na|en} una{jednom|un} isla{ostrvu|isla} tropical{tropskom|tropical}. Llegamos{stižemo|llegar} en{—|en} ferri{skelom|ferri} y{i|y} bajamos{silazimo|bajar} en{na|en} el{—|el} muelle{mol|muelle}. Hay{ima|haber} un{jedan|un} pueblo{selo|pueblo} pequeño{malo|pequeño} y{i|y} un{jedan|un} faro{svetionik|faro} en{na|en} un{jednom|un} cabo{rtu|cabo}.\n\nEn{na|en} la{—|el} playa{plaži|playa} hay{ima|haber} arena{pesak|arena} blanca{beli|blanco} y{i|y} palmeras{palme|palmera}. Montamos{postavljamo|montar} una{jedan|un} tienda{šator|tienda} de{—|de} campaña{—|campaña}. Los{—|el} niños{deca|niño} recogen{skupljaju|recoger} conchas{školjke|concha} y{i|y} yo{ja|yo} buceo{ronim|bucear} con{sa|con} máscara{maskom|máscara} junto{pored|junto} al{—|a} arrecife{grebena|arrecife}. Veo{vidim|ver} corales{korale|coral} y{i|y} peces{ribe|pez}.\n\nPor{uveče|por} la{—|el} tarde{—|tarde} tomamos{sunčamo se|tomar} el{—|el} sol{—|sol} y{i|y} exploramos{istražujemo|explorar} la{—|el} selva{džunglu|selva}. En{u|en} la{—|el} orilla{obali|orilla} hay{ima|haber} una{jedna|un} cueva{pećina|cueva}. ¡Qué{kakvo|qué} lugar{mesto|lugar} tan{tako|tan} lejano{daleko|lejano} y{i|y} hermoso{lepo|hermoso}!"
+    }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#e7e5e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="172" width="320" height="28" fill="#92400e" opacity=".3"/>
+  <!-- display case -->
+  <rect x="30" y="30" width="260" height="130" rx="6" fill="#1e293b" stroke="#78350f" stroke-width="5"/>
+  <rect x="38" y="38" width="244" height="114" fill="#334155"/>
+  <path d="M38 96 H282" stroke="#78350f" stroke-width="4"/>
+  <!-- stamps -->
+  <g stroke-dasharray="3 2" stroke="#fff" stroke-width="2.5">
+    <rect x="50" y="50" width="34" height="38" fill="#ef4444"/><rect x="92" y="50" width="34" height="38" fill="#3b82f6"/><rect x="134" y="50" width="34" height="38" fill="#22c55e"/>
+  </g>
+  <circle cx="67" cy="66" r="7" fill="#fecaca"/><path d="M96 80 l13 -22 l13 22z" fill="#bfdbfe"/><rect x="143" y="62" width="16" height="14" fill="#bbf7d0"/>
+  <!-- coins -->
+  <g stroke-width="2.5" stroke="#a16207"><circle cx="206" cy="68" r="16" fill="#facc15"/><circle cx="244" cy="68" r="16" fill="#e2e8f0" stroke="#64748b"/><circle cx="222" cy="40" r="0" fill="none"/></g>
+  <circle cx="206" cy="68" r="8" fill="none" stroke="#a16207" stroke-width="2"/><circle cx="244" cy="68" r="8" fill="none" stroke="#64748b" stroke-width="2"/>
+  <!-- bottom row -->
+  <g stroke="#a16207" stroke-width="2.5"><circle cx="60" cy="126" r="14" fill="#fde047"/><circle cx="96" cy="126" r="14" fill="#facc15"/></g>
+  <rect x="130" y="110" width="40" height="30" fill="#fff" stroke="#94a3b8" stroke-width="2.5"/><path d="M134 130 l12 -14 l10 10 l8 -8 l4 6v14z" fill="#86efac"/>
+  <path d="M200 140 q8 -26 24 -26 q16 0 22 26z" fill="#a78bfa" stroke="#5b21b6" stroke-width="2.5"/>
+  <circle cx="266" cy="126" r="14" fill="#f97316" stroke="#7c2d12" stroke-width="2.5"/>
+</svg>
