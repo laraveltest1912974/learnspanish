@@ -1,0 +1,210 @@
+{
+    "name": "Healthy eating",
+    "description": "Healthy food, vitamins, meals, fruit, vegetables and eating habits",
+    "words": [
+        [
+            "nutrition",
+            "Proper nutrition is important."
+        ],
+        [
+            "health",
+            "Food affects health."
+        ],
+        [
+            "diet",
+            "The doctor recommends a diet."
+        ],
+        [
+            "weight",
+            "The weight does not change."
+        ],
+        [
+            "calorie",
+            "There are few calories in an apple."
+        ],
+        [
+            "vitamin",
+            "There is a lot of vitamin C in an orange."
+        ],
+        [
+            "protein",
+            "Protein is found in meat and curd cheese."
+        ],
+        [
+            "fat",
+            "Fat is needed in small amounts."
+        ],
+        [
+            "carbohydrate",
+            "Carbohydrates give energy."
+        ],
+        [
+            "fiber",
+            "There is a lot of fiber in vegetables."
+        ],
+        [
+            "breakfast",
+            "Breakfast is the most important."
+        ],
+        [
+            "lunch",
+            "Lunch is at one o'clock."
+        ],
+        [
+            "dinner",
+            "Dinner should be light."
+        ],
+        [
+            "snack",
+            "I take an apple for a snack."
+        ],
+        [
+            "portion",
+            "The portion should be small."
+        ],
+        [
+            "vegetables",
+            "Vegetables are eaten every day."
+        ],
+        [
+            "fruit",
+            "Fruit is good for children."
+        ],
+        [
+            "berries",
+            "Berries are rich in vitamins."
+        ],
+        [
+            "nuts",
+            "Nuts are good for the brain."
+        ],
+        [
+            "porridge",
+            "Oatmeal porridge is a healthy breakfast."
+        ],
+        [
+            "buckwheat",
+            "Buckwheat is very healthy."
+        ],
+        [
+            "rice",
+            "Rice is served with vegetables."
+        ],
+        [
+            "bread",
+            "Whole grain bread is healthier than white."
+        ],
+        [
+            "fish",
+            "You should eat fish twice a week."
+        ],
+        [
+            "meat",
+            "Lean meat is healthy."
+        ],
+        [
+            "egg",
+            "I eat an egg for breakfast."
+        ],
+        [
+            "milk",
+            "Milk is good for the bones."
+        ],
+        [
+            "yoghurt",
+            "Natural yoghurt without sugar."
+        ],
+        [
+            "cheese",
+            "Cheese is rich in calcium."
+        ],
+        [
+            "oil",
+            "The salad is dressed with oil."
+        ],
+        [
+            "sugar",
+            "It is better to eat less sugar."
+        ],
+        [
+            "salt",
+            "Little salt is needed."
+        ],
+        [
+            "water",
+            "Drink two liters of water a day."
+        ],
+        [
+            "juice",
+            "Fresh juice is better than store-bought."
+        ],
+        [
+            "tea",
+            "Green tea is healthy."
+        ],
+        [
+            "sweets",
+            "Sweets are eaten rarely."
+        ],
+        [
+            "soda",
+            "It is better not to drink soda."
+        ],
+        [
+            "routine",
+            "A meal routine helps health."
+        ],
+        [
+            "habit",
+            "This is a good habit."
+        ],
+        [
+            "recipe",
+            "We are looking for a new recipe."
+        ],
+        [
+            "to cook",
+            "At home I cook myself."
+        ],
+        [
+            "to boil",
+            "It is better to steam vegetables."
+        ],
+        [
+            "to fry",
+            "Fried food is bad to eat."
+        ],
+        [
+            "to bake",
+            "Fish is baked in the oven."
+        ],
+        [
+            "to eat",
+            "Eat slowly."
+        ],
+        [
+            "to drink",
+            "Drink more water."
+        ],
+        [
+            "to lose weight",
+            "She wants to lose weight."
+        ],
+        [
+            "healthy",
+            "This salad is very healthy."
+        ],
+        [
+            "unhealthy",
+            "Fast food is unhealthy."
+        ],
+        [
+            "fresh",
+            "Fresh vegetables are tastier."
+        ]
+    ],
+    "story": {
+        "title": "Our healthy breakfast",
+        "text": "Mamá{Mum} dice{says}: «La{the} alimentación{nutrition} sana{healthy} es{is} muy{very} importante{important}». Por{in} la{the} mañana{morning} preparamos{we prepare} un{a} desayuno{breakfast} sano{healthy}. Hacemos{we make} gachas{porridge} de{of} avena{oats} con{with} leche{milk} y{and} frutos{berries} rojos{—}.\n\nComemos{we eat} también{also} un{a} huevo{egg}, pan{bread} integral{wholegrain} y{and} queso{cheese}. Bebemos{we drink} agua{water} y{and} té{tea} verde{green}. No{do not} comemos{we eat} muchos{many} dulces{sweets} ni{nor} bebemos{drink} refrescos{soda}.\n\nPara{for} el{the} almuerzo{lunch} hay{there are} verduras{vegetables}, arroz{rice} y{and} pescado{fish} horneado{baked}. La{the} cena{dinner} es{is} ligera{light}. ¡La{the} fruta{fruit} fresca{fresh} es{is} muy{very} sabrosa{tasty}! Es{is} un{a} buen{good} hábito{habit}."
+    }
+}

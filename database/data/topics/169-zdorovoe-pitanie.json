@@ -1,0 +1,313 @@
+{
+    "slug": "zdorovoe-pitanie",
+    "name_es": "La alimentación sana",
+    "name_sr": "Zdrava ishrana",
+    "description": "Zdrava hrana, vitamini, obroci, voće, povrće i navike u ishrani",
+    "words": [
+        [
+            "la alimentación",
+            "ishrana",
+            "La alimentación correcta es importante.",
+            "Pravilna ishrana je važna."
+        ],
+        [
+            "la salud",
+            "zdravlje",
+            "La comida influye en la salud.",
+            "Hrana utiče na zdravlje."
+        ],
+        [
+            "la dieta",
+            "dijeta",
+            "El médico recomienda una dieta.",
+            "Lekar savetuje dijetu."
+        ],
+        [
+            "el peso",
+            "težina",
+            "El peso no cambia.",
+            "Težina se ne menja."
+        ],
+        [
+            "la caloría",
+            "kalorija",
+            "Una manzana tiene pocas calorías.",
+            "U jabuci ima malo kalorija."
+        ],
+        [
+            "la vitamina",
+            "vitamin",
+            "La naranja tiene mucha vitamina C.",
+            "U pomorandži ima mnogo vitamina C."
+        ],
+        [
+            "la proteína",
+            "protein",
+            "La proteína está en la carne y el requesón.",
+            "Proteina ima u mesu i svežem siru."
+        ],
+        [
+            "la grasa",
+            "mast",
+            "La grasa hace falta en pequeñas cantidades.",
+            "Mast je potrebna u maloj količini."
+        ],
+        [
+            "el carbohidrato",
+            "ugljeni hidrat",
+            "Los carbohidratos dan energía.",
+            "Ugljeni hidrati daju energiju."
+        ],
+        [
+            "la fibra",
+            "vlakna",
+            "Las verduras tienen mucha fibra.",
+            "U povrću ima mnogo vlakana."
+        ],
+        [
+            "el desayuno",
+            "doručak",
+            "El desayuno es lo más importante.",
+            "Doručak je najvažniji."
+        ],
+        [
+            "el almuerzo",
+            "ručak",
+            "El almuerzo es a la una.",
+            "Ručak je u jedan popodne."
+        ],
+        [
+            "la cena",
+            "večera",
+            "La cena debe ser ligera.",
+            "Večera treba da bude lagana."
+        ],
+        [
+            "la merienda",
+            "užina",
+            "Para la merienda me llevo una manzana.",
+            "Za užinu uzimam jabuku."
+        ],
+        [
+            "la ración",
+            "porcija",
+            "La ración debe ser pequeña.",
+            "Porcija treba da bude mala."
+        ],
+        [
+            "las verduras",
+            "povrće",
+            "Las verduras se comen cada día.",
+            "Povrće se jede svakog dana."
+        ],
+        [
+            "la fruta",
+            "voće",
+            "La fruta es buena para los niños.",
+            "Voće je korisno za decu."
+        ],
+        [
+            "los frutos rojos",
+            "bobice",
+            "Los frutos rojos son ricos en vitaminas.",
+            "Bobice su bogate vitaminima."
+        ],
+        [
+            "las nueces",
+            "orasi",
+            "Las nueces son buenas para el cerebro.",
+            "Orasi su korisni za mozak."
+        ],
+        [
+            "las gachas",
+            "kaša",
+            "Las gachas de avena son un desayuno sano.",
+            "Ovsena kaša je koristan doručak."
+        ],
+        [
+            "el trigo sarraceno",
+            "heljda",
+            "El trigo sarraceno es muy sano.",
+            "Heljda je veoma korisna."
+        ],
+        [
+            "el arroz",
+            "pirinač",
+            "El arroz se sirve con verduras.",
+            "Pirinač se služi sa povrćem."
+        ],
+        [
+            "el pan",
+            "hleb",
+            "El pan integral es más sano que el blanco.",
+            "Integralni hleb je zdraviji od belog."
+        ],
+        [
+            "el pescado",
+            "riba",
+            "Hay que comer pescado dos veces por semana.",
+            "Ribu treba jesti dva puta nedeljno."
+        ],
+        [
+            "la carne",
+            "meso",
+            "La carne magra es sana.",
+            "Posno meso je zdravo."
+        ],
+        [
+            "el huevo",
+            "jaje",
+            "Como un huevo para desayunar.",
+            "Za doručak jedem jaje."
+        ],
+        [
+            "la leche",
+            "mleko",
+            "La leche es buena para los huesos.",
+            "Mleko je korisno za kosti."
+        ],
+        [
+            "el yogur",
+            "jogurt",
+            "Yogur natural sin azúcar.",
+            "Prirodni jogurt bez šećera."
+        ],
+        [
+            "el queso",
+            "sir",
+            "El queso es rico en calcio.",
+            "Sir je bogat kalcijumom."
+        ],
+        [
+            "el aceite",
+            "ulje",
+            "La ensalada se aliña con aceite.",
+            "Salata se začinjava uljem."
+        ],
+        [
+            "el azúcar",
+            "šećer",
+            "Es mejor comer menos azúcar.",
+            "Šećera je bolje jesti manje."
+        ],
+        [
+            "la sal",
+            "so",
+            "Hace falta poca sal.",
+            "Soli treba malo."
+        ],
+        [
+            "el agua",
+            "voda",
+            "Bebe dos litros de agua al día.",
+            "Pij dva litra vode dnevno."
+        ],
+        [
+            "el zumo",
+            "sok",
+            "El zumo natural es mejor que el comprado.",
+            "Svež sok je bolji od kupovnog."
+        ],
+        [
+            "el té",
+            "čaj",
+            "El té verde es sano.",
+            "Zeleni čaj je koristan."
+        ],
+        [
+            "los dulces",
+            "slatkiši",
+            "Los dulces se comen raras veces.",
+            "Slatkiši se retko jedu."
+        ],
+        [
+            "el refresco",
+            "gazirano piće",
+            "Es mejor no beber refrescos.",
+            "Bolje je ne piti gazirano piće."
+        ],
+        [
+            "el horario de comidas",
+            "režim",
+            "Un horario de comidas ayuda a la salud.",
+            "Režim ishrane pomaže zdravlju."
+        ],
+        [
+            "el hábito",
+            "navika",
+            "Es un buen hábito.",
+            "Ovo je dobra navika."
+        ],
+        [
+            "la receta",
+            "recept",
+            "Buscamos una receta nueva.",
+            "Tražimo nov recept."
+        ],
+        [
+            "cocinar",
+            "kuvati",
+            "En casa cocino yo mismo.",
+            "Kod kuće kuvam sam."
+        ],
+        [
+            "hervir",
+            "kuvati u vodi",
+            "Es mejor cocer las verduras al vapor.",
+            "Povrće je bolje kuvati na pari."
+        ],
+        [
+            "freír",
+            "pržiti",
+            "La comida frita es mala para comer.",
+            "Prženo je štetno jesti."
+        ],
+        [
+            "hornear",
+            "peći",
+            "El pescado se hornea en el horno.",
+            "Riba se peče u rerni."
+        ],
+        [
+            "comer",
+            "jesti",
+            "Come despacio.",
+            "Jedi polako."
+        ],
+        [
+            "beber",
+            "piti",
+            "Bebe más agua.",
+            "Pij više vode."
+        ],
+        [
+            "adelgazar",
+            "mršaviti",
+            "Ella quiere adelgazar.",
+            "Ona želi da mršavi."
+        ],
+        [
+            "sano",
+            "koristan",
+            "Esta ensalada es muy sana.",
+            "Ova salata je veoma korisna."
+        ],
+        [
+            "perjudicial",
+            "štetan",
+            "La comida rápida es perjudicial.",
+            "Brza hrana je štetna."
+        ],
+        [
+            "fresco",
+            "svež",
+            "Las verduras frescas son más sabrosas.",
+            "Sveže povrće je ukusnije."
+        ]
+    ],
+    "story": {
+        "title_es": "Nuestro desayuno sano",
+        "title_sr": "Naš zdrav doručak",
+        "text": "Mamá{mama|mamá} dice{kaže|decir}: «La{—|el} alimentación{ishrana|alimentación} sana{zdrava|sano} es{je|ser} muy{veoma|muy} importante{važna|importante}». Por{ujutru|por} la{—|el} mañana{—|mañana} preparamos{pripremamo|preparar} un{jedan|un} desayuno{doručak|desayuno} sano{zdrav|sano}. Hacemos{pravimo|hacer} gachas{kašu|gacha} de{od|de} avena{ovsa|avena} con{sa|con} leche{mlekom|leche} y{i|y} frutos{bobicama|fruto} rojos{—|rojo}.\n\nComemos{jedemo|comer} también{takođe|también} un{jedno|un} huevo{jaje|huevo}, pan{hleb|pan} integral{integralni|integral} y{i|y} queso{sir|queso}. Bebemos{pijemo|beber} agua{vodu|agua} y{i|y} té{čaj|té} verde{zeleni|verde}. No{ne|no} comemos{jedemo|comer} muchos{mnogo|mucho} dulces{slatkiša|dulce} ni{ni|ni} bebemos{pijemo|beber} refrescos{gazirana pića|refresco}.\n\nPara{za|para} el{—|el} almuerzo{ručak|almuerzo} hay{ima|haber} verduras{povrće|verdura}, arroz{pirinač|arroz} y{i|y} pescado{riba|pescado} horneado{pečena|horneado}. La{—|el} cena{večera|cena} es{je|ser} ligera{laka|ligero}. ¡La{—|el} fruta{voće|fruta} fresca{sveža|fresco} es{je|ser} muy{veoma|muy} sabrosa{ukusno|sabroso}! Es{je|ser} un{jedna|un} buen{dobra|bueno} hábito{navika|hábito}."
+    }
+}

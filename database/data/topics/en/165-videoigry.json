@@ -1,0 +1,210 @@
+{
+    "name": "Video games",
+    "description": "The console, the computer, players, levels, playing with friends and rules",
+    "words": [
+        [
+            "video game",
+            "This is a new video game."
+        ],
+        [
+            "game",
+            "The game is very interesting."
+        ],
+        [
+            "console",
+            "The console stands under the TV."
+        ],
+        [
+            "computer",
+            "The computer is on."
+        ],
+        [
+            "screen",
+            "The screen is very bright."
+        ],
+        [
+            "gamepad",
+            "The gamepad lies on the sofa."
+        ],
+        [
+            "joystick",
+            "The joystick moves to the right."
+        ],
+        [
+            "keyboard",
+            "The keyboard glows."
+        ],
+        [
+            "mouse",
+            "The mouse works without a cable."
+        ],
+        [
+            "headphones",
+            "He plays with headphones."
+        ],
+        [
+            "player",
+            "The player chooses a hero."
+        ],
+        [
+            "hero",
+            "The hero runs forward."
+        ],
+        [
+            "character",
+            "My character is very strong."
+        ],
+        [
+            "enemy",
+            "The enemy attacks us."
+        ],
+        [
+            "monster",
+            "The monster hides in a cave."
+        ],
+        [
+            "sword",
+            "The hero has a sharp sword."
+        ],
+        [
+            "weapon",
+            "The weapon lies in the chest."
+        ],
+        [
+            "chest",
+            "There are coins in the chest."
+        ],
+        [
+            "coin",
+            "You need to collect all the coins."
+        ],
+        [
+            "map",
+            "The map shows the way."
+        ],
+        [
+            "level",
+            "This is the last level."
+        ],
+        [
+            "mission",
+            "The mission is very difficult."
+        ],
+        [
+            "task",
+            "The task must be completed."
+        ],
+        [
+            "boss",
+            "The boss is very strong."
+        ],
+        [
+            "life",
+            "The hero has three lives."
+        ],
+        [
+            "points",
+            "I scored a thousand points."
+        ],
+        [
+            "record",
+            "He broke my record."
+        ],
+        [
+            "victory",
+            "The victory was not easy."
+        ],
+        [
+            "defeat",
+            "The defeat was frustrating."
+        ],
+        [
+            "rules",
+            "The rules of the game are simple."
+        ],
+        [
+            "team",
+            "Our team plays together."
+        ],
+        [
+            "friend",
+            "My friend plays with me online."
+        ],
+        [
+            "online",
+            "We play online."
+        ],
+        [
+            "chat",
+            "Players write in the chat."
+        ],
+        [
+            "tournament",
+            "There is a game tournament tomorrow."
+        ],
+        [
+            "stream",
+            "He hosts a stream every evening."
+        ],
+        [
+            "viewer",
+            "The stream has many viewers."
+        ],
+        [
+            "password",
+            "Don't tell anyone the password."
+        ],
+        [
+            "speed",
+            "Internet speed is important."
+        ],
+        [
+            "save",
+            "The save was at the start of the level."
+        ],
+        [
+            "to play",
+            "I like to play in the evening."
+        ],
+        [
+            "to win",
+            "We often win."
+        ],
+        [
+            "to lose",
+            "He doesn't like to lose."
+        ],
+        [
+            "to shoot",
+            "In the game you have to shoot at targets."
+        ],
+        [
+            "to jump",
+            "The hero jumps over the chasm."
+        ],
+        [
+            "to run",
+            "You have to run fast."
+        ],
+        [
+            "to collect",
+            "The player collects coins."
+        ],
+        [
+            "to press",
+            "Press the button quickly."
+        ],
+        [
+            "exciting",
+            "This is an exciting game."
+        ],
+        [
+            "difficult",
+            "The level is very difficult."
+        ]
+    ],
+    "story": {
+        "title": "An evening with a game",
+        "text": "Esta{this} tarde{evening} jugamos{we play} a{—} un{a} videojuego{video game} nuevo{new}. Conecto{I connect} la{the} consola{console} al{to the} televisor{television} y{and} cojo{I take} el{the} mando{gamepad}. Mi{my} amigo{friend} juega{plays} conmigo{with me} en{—} línea{online}.\n\nElijo{I choose} un{a} héroe{hero}. Mi{my} personaje{character} tiene{has} una{a} espada{sword} y{and} corre{runs} por{through} el{the} mapa{map}. Recoge{He collects} monedas{coins} y{and} salta{jumps} sobre{over} un{a} abismo{chasm}. Un{a} monstruo{monster} y{and} un{a} enemigo{enemy} nos{us} atacan{attack}.\n\nAl{at the} final{end} del{of the} nivel{level} hay{there is} un{a} jefe{boss} muy{very} fuerte{strong}. Perdemos{we lose} una{a} vida{life}, pero{but} luego{then} ganamos{we win}. ¡Es{is} un{a} juego{game} emocionante{exciting}!"
+    }
+}

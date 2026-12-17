@@ -1,0 +1,313 @@
+{
+    "slug": "videoigry",
+    "name_es": "Los videojuegos",
+    "name_sr": "Video-igre",
+    "description": "Konzola, računar, igrači, nivoi, igranje sa prijateljima i pravila",
+    "words": [
+        [
+            "el videojuego",
+            "video-igra",
+            "Es un videojuego nuevo.",
+            "Ovo je nova video-igra."
+        ],
+        [
+            "el juego",
+            "igra",
+            "El juego es muy interesante.",
+            "Igra je veoma zanimljiva."
+        ],
+        [
+            "la consola",
+            "konzola",
+            "La consola está bajo el televisor.",
+            "Konzola stoji ispod televizora."
+        ],
+        [
+            "el ordenador",
+            "računar",
+            "El ordenador está encendido.",
+            "Računar je uključen."
+        ],
+        [
+            "la pantalla",
+            "ekran",
+            "La pantalla es muy brillante.",
+            "Ekran je veoma jarak."
+        ],
+        [
+            "el mando",
+            "džojped",
+            "El mando está en el sofá.",
+            "Džojped leži na kauču."
+        ],
+        [
+            "la palanca de mando",
+            "džojstik",
+            "La palanca de mando se mueve a la derecha.",
+            "Džojstik se pomera udesno."
+        ],
+        [
+            "el teclado",
+            "tastatura",
+            "El teclado se ilumina.",
+            "Tastatura svetli."
+        ],
+        [
+            "el ratón",
+            "miš",
+            "El ratón funciona sin cable.",
+            "Miš radi bez kabla."
+        ],
+        [
+            "los auriculares",
+            "slušalice",
+            "Juega con auriculares.",
+            "On igra sa slušalicama."
+        ],
+        [
+            "el jugador",
+            "igrač",
+            "El jugador elige un héroe.",
+            "Igrač bira heroja."
+        ],
+        [
+            "el héroe",
+            "heroj",
+            "El héroe corre hacia delante.",
+            "Heroj trči napred."
+        ],
+        [
+            "el personaje",
+            "lik",
+            "Mi personaje es muy fuerte.",
+            "Moj lik je veoma jak."
+        ],
+        [
+            "el enemigo",
+            "neprijatelj",
+            "El enemigo nos ataca.",
+            "Neprijatelj nas napada."
+        ],
+        [
+            "el monstruo",
+            "čudovište",
+            "El monstruo se esconde en una cueva.",
+            "Čudovište se krije u pećini."
+        ],
+        [
+            "la espada",
+            "mač",
+            "El héroe tiene una espada afilada.",
+            "Heroj ima oštar mač."
+        ],
+        [
+            "el arma",
+            "oružje",
+            "El arma está en el cofre.",
+            "Oružje leži u sanduku."
+        ],
+        [
+            "el cofre",
+            "sanduk",
+            "En el cofre hay monedas.",
+            "U sanduku leže novčići."
+        ],
+        [
+            "la moneda",
+            "novčić",
+            "Hay que recoger todas las monedas.",
+            "Treba skupiti sve novčiće."
+        ],
+        [
+            "el mapa",
+            "mapa",
+            "El mapa muestra el camino.",
+            "Mapa pokazuje put."
+        ],
+        [
+            "el nivel",
+            "nivo",
+            "Es el último nivel.",
+            "Ovo je poslednji nivo."
+        ],
+        [
+            "la misión",
+            "misija",
+            "La misión es muy difícil.",
+            "Misija je veoma teška."
+        ],
+        [
+            "la tarea",
+            "zadatak",
+            "La tarea hay que cumplirla.",
+            "Zadatak treba izvršiti."
+        ],
+        [
+            "el jefe",
+            "šef",
+            "El jefe es muy fuerte.",
+            "Šef je veoma jak."
+        ],
+        [
+            "la vida",
+            "život",
+            "El héroe tiene tres vidas.",
+            "Heroj ima tri života."
+        ],
+        [
+            "los puntos",
+            "poeni",
+            "Conseguí mil puntos.",
+            "Osvojio sam hiljadu poena."
+        ],
+        [
+            "el récord",
+            "rekord",
+            "Batió mi récord.",
+            "On je oborio moj rekord."
+        ],
+        [
+            "la victoria",
+            "pobeda",
+            "La victoria no fue fácil.",
+            "Pobeda nije bila laka."
+        ],
+        [
+            "la derrota",
+            "poraz",
+            "La derrota fue frustrante.",
+            "Poraz je bio uvredljiv."
+        ],
+        [
+            "las reglas",
+            "pravila",
+            "Las reglas del juego son sencillas.",
+            "Pravila igre su jednostavna."
+        ],
+        [
+            "el equipo",
+            "tim",
+            "Nuestro equipo juega junto.",
+            "Naš tim igra zajedno."
+        ],
+        [
+            "el amigo",
+            "prijatelj",
+            "Mi amigo juega conmigo en línea.",
+            "Prijatelj igra sa mnom onlajn."
+        ],
+        [
+            "en línea",
+            "onlajn",
+            "Jugamos en línea.",
+            "Igramo onlajn."
+        ],
+        [
+            "el chat",
+            "čet",
+            "Los jugadores escriben en el chat.",
+            "U četu pišu igrači."
+        ],
+        [
+            "el torneo",
+            "turnir",
+            "Mañana hay un torneo de juegos.",
+            "Sutra je turnir u igri."
+        ],
+        [
+            "la retransmisión",
+            "strim",
+            "Hace una retransmisión cada noche.",
+            "On vodi strim svake večeri."
+        ],
+        [
+            "el espectador",
+            "gledalac",
+            "La retransmisión tiene muchos espectadores.",
+            "Strim ima mnogo gledalaca."
+        ],
+        [
+            "la contraseña",
+            "lozinka",
+            "No le digas la contraseña a nadie.",
+            "Ne govori nikome lozinku."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad de internet es importante.",
+            "Brzina interneta je važna."
+        ],
+        [
+            "la partida guardada",
+            "čuvanje igre",
+            "La partida guardada estaba al inicio del nivel.",
+            "Čuvanje igre je bilo na početku nivoa."
+        ],
+        [
+            "jugar",
+            "igrati",
+            "Me gusta jugar por la noche.",
+            "Volim da igram uveče."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "A menudo ganamos.",
+            "Često pobeđujemo."
+        ],
+        [
+            "perder",
+            "gubiti",
+            "No le gusta perder.",
+            "On ne voli da gubi."
+        ],
+        [
+            "disparar",
+            "pucati",
+            "En el juego hay que disparar a los objetivos.",
+            "U igri treba pucati u mete."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "El héroe salta sobre el abismo.",
+            "Heroj skače preko provalije."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Hay que correr rápido.",
+            "Treba brzo trčati."
+        ],
+        [
+            "recoger",
+            "skupljati",
+            "El jugador recoge monedas.",
+            "Igrač skuplja novčiće."
+        ],
+        [
+            "pulsar",
+            "pritiskati",
+            "Pulsa el botón rápido.",
+            "Pritiskaj dugme brzo."
+        ],
+        [
+            "emocionante",
+            "zanimljiv",
+            "Es un juego emocionante.",
+            "Ovo je zanimljiva igra."
+        ],
+        [
+            "difícil",
+            "težak",
+            "El nivel es muy difícil.",
+            "Nivo je veoma težak."
+        ]
+    ],
+    "story": {
+        "title_es": "Una tarde con un juego",
+        "title_sr": "Veče uz igru",
+        "text": "Esta{ove|este} tarde{večeri|tarde} jugamos{igramo|jugar} a{—|a} un{jednu|un} videojuego{video-igru|videojuego} nuevo{novu|nuevo}. Conecto{povezujem|conectar} la{—|el} consola{konzolu|consola} al{na|a} televisor{televizor|televisor} y{i|y} cojo{uzimam|coger} el{—|el} mando{džojped|mando}. Mi{moj|mi} amigo{prijatelj|amigo} juega{igra|jugar} conmigo{sa mnom|conmigo} en{—|en} línea{onlajn|línea}.\n\nElijo{biram|elegir} un{jednog|un} héroe{heroja|héroe}. Mi{moj|mi} personaje{lik|personaje} tiene{ima|tener} una{jedan|un} espada{mač|espada} y{i|y} corre{trči|correr} por{kroz|por} el{—|el} mapa{mapu|mapa}. Recoge{skuplja|recoger} monedas{novčiće|moneda} y{i|y} salta{skače|saltar} sobre{preko|sobre} un{jedan|un} abismo{ponor|abismo}. Un{jedan|un} monstruo{čudovište|monstruo} y{i|y} un{jedan|un} enemigo{neprijatelj|enemigo} nos{nas|nos} atacan{napadaju|atacar}.\n\nAl{na|a} final{kraju|final} del{—|de} nivel{nivoa|nivel} hay{ima|haber} un{jedan|un} jefe{šef|jefe} muy{veoma|muy} fuerte{jak|fuerte}. Perdemos{gubimo|perder} una{jedan|un} vida{život|vida}, pero{ali|pero} luego{zatim|luego} ganamos{pobeđujemo|ganar}. ¡Es{je|ser} un{jedna|un} juego{igra|juego} emocionante{zanimljiva|emocionante}!"
+    }
+}

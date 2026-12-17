@@ -1,0 +1,313 @@
+{
+    "slug": "armiya",
+    "name_es": "El ejército",
+    "name_sr": "Vojska",
+    "description": "Vojnik, čin, kasarna, vojna obuka, oprema i služenje domovini",
+    "words": [
+        [
+            "el ejército",
+            "vojska",
+            "Sirve en el ejército.",
+            "On služi u vojsci."
+        ],
+        [
+            "el soldado",
+            "vojnik",
+            "El soldado está de guardia.",
+            "Vojnik stoji na straži."
+        ],
+        [
+            "el oficial",
+            "oficir",
+            "El oficial da una orden.",
+            "Oficir izdaje naređenje."
+        ],
+        [
+            "el general",
+            "general",
+            "El general llegó a la unidad.",
+            "General je stigao u jedinicu."
+        ],
+        [
+            "el capitán",
+            "kapetan",
+            "El capitán manda la compañía.",
+            "Kapetan komanduje četom."
+        ],
+        [
+            "el sargento",
+            "narednik",
+            "El sargento forma a los soldados.",
+            "Narednik postrojava vojnike."
+        ],
+        [
+            "el recluta",
+            "redov",
+            "El recluta cumple la orden.",
+            "Redov izvršava naređenje."
+        ],
+        [
+            "el rango",
+            "čin",
+            "Tiene un rango alto.",
+            "On ima visok čin."
+        ],
+        [
+            "las hombreras",
+            "epolete",
+            "En las hombreras hay estrellas.",
+            "Na epoletama su zvezde."
+        ],
+        [
+            "el uniforme",
+            "uniforma",
+            "El uniforme es verde.",
+            "Uniforma je zelene boje."
+        ],
+        [
+            "la boina",
+            "beretka",
+            "La boina es azul.",
+            "Beretka je plave boje."
+        ],
+        [
+            "las botas",
+            "čizme",
+            "Las botas son pesadas.",
+            "Čizme su teške."
+        ],
+        [
+            "el cinturón",
+            "kaiš",
+            "El cinturón se aprieta firmemente.",
+            "Kaiš je čvrsto zategnut."
+        ],
+        [
+            "el casco",
+            "šlem",
+            "El casco protege la cabeza.",
+            "Šlem štiti glavu."
+        ],
+        [
+            "la mochila",
+            "ranac",
+            "La mochila pesa mucho.",
+            "Ranac je veoma težak."
+        ],
+        [
+            "la unidad",
+            "vojna jedinica",
+            "Mi unidad está en el bosque.",
+            "Moja jedinica je u šumi."
+        ],
+        [
+            "el cuartel",
+            "kasarna",
+            "En el cuartel hay orden.",
+            "U kasarni je red."
+        ],
+        [
+            "la tienda",
+            "šator",
+            "Los soldados duermen en una tienda.",
+            "Vojnici spavaju u šatoru."
+        ],
+        [
+            "el comedor",
+            "menza",
+            "En el comedor es la hora de comer.",
+            "U menzi je ručak."
+        ],
+        [
+            "el toque de diana",
+            "ustajanje",
+            "El toque de diana es a las seis de la mañana.",
+            "Ustajanje je u šest ujutru."
+        ],
+        [
+            "la formación",
+            "postrojavanje",
+            "La formación es en el campo de maniobras.",
+            "Postrojavanje je na poligonu."
+        ],
+        [
+            "el campo de maniobras",
+            "poligon",
+            "En el campo de maniobras hay instrucción.",
+            "Na poligonu se izvodi stroj."
+        ],
+        [
+            "la marcha",
+            "marš",
+            "La marcha dura todo el día.",
+            "Marš traje ceo dan."
+        ],
+        [
+            "la orden",
+            "naređenje",
+            "La orden hay que cumplirla.",
+            "Naređenje treba izvršiti."
+        ],
+        [
+            "la voz de mando",
+            "komanda",
+            "La voz de mando suena fuerte.",
+            "Komanda zvuči glasno."
+        ],
+        [
+            "la disciplina",
+            "disciplina",
+            "En el ejército hay una disciplina estricta.",
+            "U vojsci je stroga disciplina."
+        ],
+        [
+            "el juramento",
+            "zakletva",
+            "El soldado presta juramento.",
+            "Vojnik polaže zakletvu."
+        ],
+        [
+            "la patria",
+            "domovina",
+            "Defiende la patria.",
+            "On brani domovinu."
+        ],
+        [
+            "la frontera",
+            "granica",
+            "La frontera está lejos.",
+            "Granica je daleko."
+        ],
+        [
+            "la defensa",
+            "odbrana",
+            "La defensa del país es importante.",
+            "Odbrana zemlje je važna."
+        ],
+        [
+            "el arma",
+            "oružje",
+            "Las armas se guardan en una caja fuerte.",
+            "Oružje se čuva u sefu."
+        ],
+        [
+            "el fusil",
+            "automat",
+            "El fusil está en el armero.",
+            "Automat leži u oružarnici."
+        ],
+        [
+            "el tanque",
+            "tank",
+            "El tanque va por el campo.",
+            "Tank vozi po polju."
+        ],
+        [
+            "el avión",
+            "avion",
+            "Un avión militar vuela alto.",
+            "Vojni avion leti visoko."
+        ],
+        [
+            "los ejercicios",
+            "vežbe",
+            "Los ejercicios se hacen cada año.",
+            "Vežbe se održavaju svake godine."
+        ],
+        [
+            "la instrucción",
+            "obuka",
+            "La instrucción empieza temprano.",
+            "Obuka počinje rano."
+        ],
+        [
+            "el tiro",
+            "gađanje",
+            "El tiro se hace en el campo de tiro.",
+            "Gađanje se obavlja na strelištu."
+        ],
+        [
+            "el permiso",
+            "odsustvo",
+            "El soldado se va de permiso.",
+            "Vojnik ide na odsustvo."
+        ],
+        [
+            "servir",
+            "služiti",
+            "Mi hermano sirve en el ejército.",
+            "Brat služi u vojsci."
+        ],
+        [
+            "vigilar",
+            "čuvati",
+            "El soldado vigila la entrada.",
+            "Vojnik čuva ulaz."
+        ],
+        [
+            "defender",
+            "braniti",
+            "El ejército defiende el país.",
+            "Vojska brani zemlju."
+        ],
+        [
+            "cumplir",
+            "izvršavati",
+            "Las órdenes hay que cumplirlas.",
+            "Treba izvršavati naređenja."
+        ],
+        [
+            "marchar",
+            "marširati",
+            "Los soldados marchan por el campo de maniobras.",
+            "Vojnici marširaju po poligonu."
+        ],
+        [
+            "disparar",
+            "pucati",
+            "Se aprende a disparar en el campo de tiro.",
+            "Na strelištu se uči pucanje."
+        ],
+        [
+            "levantarse",
+            "ustajati",
+            "Todos se levantan temprano por la mañana.",
+            "Rano ujutru svi ustaju."
+        ],
+        [
+            "volver",
+            "vraćati se",
+            "Tras el servicio vuelve a casa.",
+            "Posle službe vraća se kući."
+        ],
+        [
+            "valiente",
+            "hrabar",
+            "Un soldado valiente no tiene miedo.",
+            "Hrabar vojnik se ne boji."
+        ],
+        [
+            "estricto",
+            "strog",
+            "El comandante es muy estricto.",
+            "Komandir je veoma strog."
+        ],
+        [
+            "militar",
+            "vojni",
+            "Es una unidad militar.",
+            "Ovo je vojna jedinica."
+        ],
+        [
+            "la infantería",
+            "pešadija",
+            "La infantería va a pie.",
+            "Pešadija ide pešice."
+        ]
+    ],
+    "story": {
+        "title_es": "El servicio militar",
+        "title_sr": "Služba u vojsci",
+        "text": "Mi{moj|mi} hermano{brat|hermano} sirve{služi|servir} en{u|en} el{—|el} ejército{vojsci|ejército}. Vive{živi|vivir} en{u|en} un{jednoj|un} cuartel{kasarni|cuartel} y{i|y} lleva{nosi|llevar} un{jednu|un} uniforme{uniformu|uniforme} verde{zelenu|verde}, botas{čizme|bota} y{i|y} una{jednu|un} boina{beretku|boina}. A{u|a} las{—|el} seis{šest|seis} suena{zvoni|sonar} el{—|el} toque{ustajanje|toque} de{—|de} diana{—|diana} y{i|y} todos{svi|todo} se{se|se} levantan{ustaju|levantarse}.\n\nDespués{posle|después} hay{ima|haber} formación{postrojavanje|formación} en{na|en} el{—|el} campo{poligonu|campo} de{—|de} maniobras{—|maniobra}. El{—|el} sargento{narednik|sargento} da{daje|dar} una{jednu|un} orden{naredbu|orden} y{i|y} los{—|el} soldados{vojnici|soldado} marchan{marširaju|marchar}. Hay{ima|haber} una{stroga|un} disciplina{disciplina|disciplina} estricta{—|estricto}. Aprenden{uče|aprender} a{da|a} disparar{pucaju|disparar} en{na|en} el{—|el} campo{streljani|campo} de{—|de} tiro{—|tiro}.\n\nMi{moj|mi} hermano{brat|hermano} defiende{brani|defender} la{—|el} patria{domovinu|patria}. Es{je|ser} un{jedan|un} soldado{vojnik|soldado} valiente{hrabar|valiente}. Algunos{neki|alguno} fines{vikendi|fin} de{—|de} semana{—|semana} tiene{ima|tener} un{jedan|un} permiso{odsustvo|permiso} y{i|y} vuelve{vraća se|volver} a{kući|a} casa{—|casa}. ¡Estamos{smo|estar} orgullosos{ponosni|orgulloso} de{na|de} él{njega|él}!"
+    }
+}

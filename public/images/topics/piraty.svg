@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fed7aa"/>
+      <stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="270" cy="38" r="20" fill="#fde047"/>
+  <rect y="140" width="320" height="60" fill="#0284c7"/>
+  <path d="M0 150 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 V200 H0z" fill="#0369a1"/>
+  <!-- ship hull -->
+  <path d="M70 128 H250 L224 168 H96z" fill="#78350f" stroke="#451a03" stroke-width="3"/>
+  <path d="M96 140 h128 M104 152 h112" stroke="#451a03" stroke-width="2"/>
+  <!-- mast and sails -->
+  <path d="M160 128 V28" stroke="#451a03" stroke-width="6"/>
+  <path d="M164 36 q40 28 0 74z" fill="#fafaf9" stroke="#78716c" stroke-width="2.5"/>
+  <path d="M156 44 q-34 24 0 60z" fill="#fafaf9" stroke="#78716c" stroke-width="2.5"/>
+  <!-- flag -->
+  <path d="M160 28 h34 l-8 10 l8 10 h-34z" fill="#1c1917"/>
+  <circle cx="173" cy="38" r="3.5" fill="#fff"/>
+  <!-- treasure -->
+  <rect x="24" y="170" width="40" height="22" rx="3" fill="#b45309" stroke="#451a03" stroke-width="2.5"/>
+  <path d="M24 170 q20 -14 40 0z" fill="#d97706" stroke="#451a03" stroke-width="2.5"/>
+  <circle cx="44" cy="166" r="4" fill="#facc15"/><circle cx="34" cy="168" r="3" fill="#facc15"/>
+</svg>

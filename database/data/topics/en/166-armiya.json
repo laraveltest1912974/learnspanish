@@ -1,0 +1,210 @@
+{
+    "name": "The army",
+    "description": "The soldier, rank, barracks, military training, equipment and serving the homeland",
+    "words": [
+        [
+            "army",
+            "He serves in the army."
+        ],
+        [
+            "soldier",
+            "The soldier stands on guard."
+        ],
+        [
+            "officer",
+            "The officer gives an order."
+        ],
+        [
+            "general",
+            "The general arrived at the unit."
+        ],
+        [
+            "captain",
+            "The captain commands the company."
+        ],
+        [
+            "sergeant",
+            "The sergeant lines up the soldiers."
+        ],
+        [
+            "private",
+            "The private carries out the order."
+        ],
+        [
+            "rank",
+            "He has a high rank."
+        ],
+        [
+            "shoulder straps",
+            "There are stars on the shoulder straps."
+        ],
+        [
+            "uniform",
+            "The uniform is green."
+        ],
+        [
+            "beret",
+            "The beret is blue."
+        ],
+        [
+            "boots",
+            "The boots are heavy."
+        ],
+        [
+            "belt",
+            "The belt is tightened firmly."
+        ],
+        [
+            "helmet",
+            "The helmet protects the head."
+        ],
+        [
+            "backpack",
+            "The backpack is very heavy."
+        ],
+        [
+            "unit",
+            "My unit is in the forest."
+        ],
+        [
+            "barracks",
+            "There is order in the barracks."
+        ],
+        [
+            "tent",
+            "The soldiers sleep in a tent."
+        ],
+        [
+            "canteen",
+            "It is lunchtime in the canteen."
+        ],
+        [
+            "reveille",
+            "Reveille is at six in the morning."
+        ],
+        [
+            "formation",
+            "Formation is on the parade ground."
+        ],
+        [
+            "parade ground",
+            "Drill is held on the parade ground."
+        ],
+        [
+            "march",
+            "The march lasts all day."
+        ],
+        [
+            "order",
+            "The order must be carried out."
+        ],
+        [
+            "command",
+            "The command sounds loud."
+        ],
+        [
+            "discipline",
+            "There is strict discipline in the army."
+        ],
+        [
+            "oath",
+            "The soldier takes the oath."
+        ],
+        [
+            "homeland",
+            "He defends the homeland."
+        ],
+        [
+            "border",
+            "The border is far away."
+        ],
+        [
+            "defense",
+            "The defense of the country is important."
+        ],
+        [
+            "weapon",
+            "Weapons are kept in a safe."
+        ],
+        [
+            "assault rifle",
+            "The rifle lies in the armory."
+        ],
+        [
+            "tank",
+            "The tank drives across the field."
+        ],
+        [
+            "aircraft",
+            "A military aircraft flies high."
+        ],
+        [
+            "exercises",
+            "Exercises take place every year."
+        ],
+        [
+            "training",
+            "Training starts early."
+        ],
+        [
+            "shooting",
+            "Shooting takes place at the range."
+        ],
+        [
+            "leave",
+            "The soldier goes on leave."
+        ],
+        [
+            "to serve",
+            "My brother serves in the army."
+        ],
+        [
+            "to guard",
+            "The soldier guards the entrance."
+        ],
+        [
+            "to defend",
+            "The army defends the country."
+        ],
+        [
+            "to carry out",
+            "Orders must be carried out."
+        ],
+        [
+            "to march",
+            "The soldiers march across the parade ground."
+        ],
+        [
+            "to shoot",
+            "People learn to shoot at the range."
+        ],
+        [
+            "to get up",
+            "Everyone gets up early in the morning."
+        ],
+        [
+            "to return",
+            "After service he returns home."
+        ],
+        [
+            "brave",
+            "A brave soldier is not afraid."
+        ],
+        [
+            "strict",
+            "The commander is very strict."
+        ],
+        [
+            "military",
+            "This is a military unit."
+        ],
+        [
+            "infantry",
+            "The infantry goes on foot."
+        ]
+    ],
+    "story": {
+        "title": "Service in the army",
+        "text": "Mi{my} hermano{brother} sirve{serves} en{in} el{the} ejército{army}. Vive{he lives} en{in} un{a} cuartel{barracks} y{and} lleva{wears} un{a} uniforme{uniform} verde{green}, botas{boots} y{and} una{a} boina{beret}. A{at} las{the} seis{six} suena{sounds} el{the} toque{reveille} de{—} diana{—} y{and} todos{everyone} se{—} levantan{get up}.\n\nDespués{then} hay{there is} formación{formation} en{on} el{the} campo{parade} de{—} maniobras{ground}. El{the} sargento{sergeant} da{gives} una{a} orden{order} y{and} los{the} soldados{soldiers} marchan{march}. Hay{there is} una{a} disciplina{discipline} estricta{—}. Aprenden{they learn} a{to} disparar{shoot} en{at} el{the} campo{range} de{—} tiro{—}.\n\nMi{my} hermano{brother} defiende{defends} la{the} patria{homeland}. Es{is} un{a} soldado{soldier} valiente{brave}. Algunos{some} fines{weekends} de{—} semana{—} tiene{he has} un{a} permiso{leave} y{and} vuelve{returns} a{home} casa{—}. ¡Estamos{we are} orgullosos{proud} de{of} él{him}!"
+    }
+}

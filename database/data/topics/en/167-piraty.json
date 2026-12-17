@@ -1,0 +1,210 @@
+{
+    "name": "Pirates and treasure",
+    "description": "Pirates, the ship, the map, treasure, the island and adventures at sea",
+    "words": [
+        [
+            "pirate",
+            "The pirate stands on the deck."
+        ],
+        [
+            "captain",
+            "The captain commands the ship."
+        ],
+        [
+            "sailor",
+            "The sailor raises the sails."
+        ],
+        [
+            "crew",
+            "The pirate crew is very brave."
+        ],
+        [
+            "ship",
+            "The ship sails across the sea."
+        ],
+        [
+            "deck",
+            "It is noisy on the deck."
+        ],
+        [
+            "sail",
+            "The white sail fills with wind."
+        ],
+        [
+            "mast",
+            "The sailor climbs the mast."
+        ],
+        [
+            "flag",
+            "The black flag flutters."
+        ],
+        [
+            "anchor",
+            "The anchor was dropped to the bottom."
+        ],
+        [
+            "helm",
+            "The captain holds the helm."
+        ],
+        [
+            "spyglass",
+            "The spyglass shows the island."
+        ],
+        [
+            "island",
+            "An island can be seen far away."
+        ],
+        [
+            "shore",
+            "The boat approaches the shore."
+        ],
+        [
+            "beach",
+            "There is white sand on the beach."
+        ],
+        [
+            "cave",
+            "The treasure is hidden in a cave."
+        ],
+        [
+            "treasure",
+            "They are looking for treasure."
+        ],
+        [
+            "chest",
+            "The chest is heavy."
+        ],
+        [
+            "gold",
+            "Gold lies in the chest."
+        ],
+        [
+            "coin",
+            "The gold coin shines."
+        ],
+        [
+            "jewel",
+            "The jewels lie in a sack."
+        ],
+        [
+            "map",
+            "The old map shows the way."
+        ],
+        [
+            "cross",
+            "A red cross is drawn on the map."
+        ],
+        [
+            "compass",
+            "The compass shows north."
+        ],
+        [
+            "shovel",
+            "They dig with a shovel."
+        ],
+        [
+            "sword",
+            "The pirate has a sharp sword."
+        ],
+        [
+            "pistol",
+            "The pistol hangs from the belt."
+        ],
+        [
+            "cannon",
+            "The cannon fires at the ship."
+        ],
+        [
+            "barrel",
+            "There is rum in the barrel."
+        ],
+        [
+            "bottle",
+            "The letter lies in a bottle."
+        ],
+        [
+            "parrot",
+            "A parrot sits on his shoulder."
+        ],
+        [
+            "eye patch",
+            "There is a black patch on the eye."
+        ],
+        [
+            "hook",
+            "He has a hook instead of a hand."
+        ],
+        [
+            "beard",
+            "The pirate has a long beard."
+        ],
+        [
+            "hat",
+            "He wears a tricorn hat on his head."
+        ],
+        [
+            "storm",
+            "The ship got caught in a storm."
+        ],
+        [
+            "wave",
+            "A wave hit the side."
+        ],
+        [
+            "tempest",
+            "The tempest lasted all night."
+        ],
+        [
+            "adventure",
+            "This is a big adventure."
+        ],
+        [
+            "danger",
+            "There are many dangers around."
+        ],
+        [
+            "to sail",
+            "The ship sails to the island."
+        ],
+        [
+            "to search",
+            "We are searching for treasure."
+        ],
+        [
+            "to find",
+            "They find a chest."
+        ],
+        [
+            "to dig",
+            "You need to dig deep."
+        ],
+        [
+            "to hide",
+            "Pirates hide gold."
+        ],
+        [
+            "to fight",
+            "Pirates fight with swords."
+        ],
+        [
+            "to seize",
+            "They seize the ship."
+        ],
+        [
+            "to fear",
+            "The captain fears nothing."
+        ],
+        [
+            "brave",
+            "The brave sailor goes first."
+        ],
+        [
+            "greedy",
+            "The greedy pirate wants all the gold."
+        ]
+    ],
+    "story": {
+        "title": "Treasure Island",
+        "text": "Soy{I am} un{a} pirata{pirate}. Mi{my} barco{ship} navega{sails} por{across} el{the} mar{sea} con{with} la{the} bandera{flag} negra{black}. Tengo{I have} una{a} espada{sword}, un{a} loro{parrot} en{on} el{the} hombro{shoulder} y{and} un{a} parche{patch} en{on} el{the} ojo{eye}.\n\nTenemos{we have} un{a} mapa{map} antiguo{old} con{with} una{a} cruz{cross} roja{red}. Con{with} el{the} catalejo{spyglass} vemos{we see} una{a} isla{island} lejana{distant}. Llegamos{we arrive} a{at} la{the} orilla{shore} en{in} un{a} bote{boat}.\n\nCavamos{we dig} con{with} una{a} pala{shovel} y{and} encontramos{we find} un{a} cofre{chest} pesado{heavy}. Dentro{inside} hay{there are} monedas{coins} de{of} oro{gold} y{and} joyas{jewels}. ¡Es{is} el{the} tesoro{treasure}! ¡Qué{what an} aventura{adventure}!"
+    }
+}

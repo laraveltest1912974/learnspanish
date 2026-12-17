@@ -1,0 +1,210 @@
+{
+    "name": "Castles and knights",
+    "description": "The castle, the knight, the king, armor, the tournament and life in the Middle Ages",
+    "words": [
+        [
+            "castle",
+            "The old castle stands on a hill."
+        ],
+        [
+            "fortress",
+            "The fortress is surrounded by walls."
+        ],
+        [
+            "wall",
+            "The wall is very thick."
+        ],
+        [
+            "tower",
+            "A guard stands on the tower."
+        ],
+        [
+            "gate",
+            "The gate opens in the morning."
+        ],
+        [
+            "bridge",
+            "The drawbridge is lowered."
+        ],
+        [
+            "moat",
+            "There is a deep moat around the castle."
+        ],
+        [
+            "courtyard",
+            "Horses stand in the courtyard."
+        ],
+        [
+            "hall",
+            "A big table is set in the hall."
+        ],
+        [
+            "dungeon",
+            "It is cold and dark in the dungeon."
+        ],
+        [
+            "king",
+            "The king sits on the throne."
+        ],
+        [
+            "queen",
+            "The queen wears a crown."
+        ],
+        [
+            "prince",
+            "The prince loves hunting."
+        ],
+        [
+            "princess",
+            "The princess lives in the tower."
+        ],
+        [
+            "throne",
+            "The throne is made of gold."
+        ],
+        [
+            "crown",
+            "The king wears a crown on his head."
+        ],
+        [
+            "knight",
+            "The knight defends the castle."
+        ],
+        [
+            "armor",
+            "The armor is very heavy."
+        ],
+        [
+            "helmet",
+            "The helmet covers the face."
+        ],
+        [
+            "shield",
+            "A lion is drawn on the shield."
+        ],
+        [
+            "sword",
+            "The knight draws his sword."
+        ],
+        [
+            "spear",
+            "The spear is three meters long."
+        ],
+        [
+            "bow",
+            "The archer shoots with a bow."
+        ],
+        [
+            "arrow",
+            "The arrow flies fast."
+        ],
+        [
+            "archer",
+            "The archer stands on the wall."
+        ],
+        [
+            "steed",
+            "The knight sits on a steed."
+        ],
+        [
+            "tournament",
+            "The knights' tournament gathers many people."
+        ],
+        [
+            "banner",
+            "The banner flutters on the tower."
+        ],
+        [
+            "coat of arms",
+            "An eagle is shown on the coat of arms."
+        ],
+        [
+            "dragon",
+            "The dragon guards the gold."
+        ],
+        [
+            "wizard",
+            "The wizard brews a potion."
+        ],
+        [
+            "legend",
+            "There is a legend about this castle."
+        ],
+        [
+            "ghost",
+            "A ghost lives in the castle."
+        ],
+        [
+            "Middle Ages",
+            "The Middle Ages are the time of knights."
+        ],
+        [
+            "history",
+            "The castle keeps history."
+        ],
+        [
+            "museum",
+            "There is a museum in the castle now."
+        ],
+        [
+            "tour",
+            "The tour starts at the gate."
+        ],
+        [
+            "guide",
+            "The guide tells about the knights."
+        ],
+        [
+            "tourist",
+            "The tourists photograph the tower."
+        ],
+        [
+            "staircase",
+            "The staircase is very narrow."
+        ],
+        [
+            "window",
+            "A forest can be seen from the window."
+        ],
+        [
+            "to defend",
+            "Knights defend the fortress."
+        ],
+        [
+            "to attack",
+            "Enemies attack the castle."
+        ],
+        [
+            "to fight",
+            "Knights fight with swords."
+        ],
+        [
+            "to rule",
+            "The king rules the country."
+        ],
+        [
+            "to hunt",
+            "The prince hunts in the forest."
+        ],
+        [
+            "to build",
+            "The castle was built for a hundred years."
+        ],
+        [
+            "to visit",
+            "Tourists visit the castle."
+        ],
+        [
+            "ancient",
+            "This is an ancient castle."
+        ],
+        [
+            "majestic",
+            "The castle looks majestic."
+        ]
+    ],
+    "story": {
+        "title": "A tour of the castle",
+        "text": "Hoy{today} visitamos{we visit} un{a} castillo{castle} antiguo{ancient}. Está{is} en{on} una{a} colina{hill} y{and} tiene{has} una{a} muralla{wall} gruesa{thick}, una{a} torre{tower} alta{tall} y{and} un{a} foso{moat} profundo{deep}. Cruzamos{we cross} el{the} puente{bridge} levadizo{—}.\n\nEl{the} guía{guide} nos{us} cuenta{tells} la{the} historia{history}. En{in} el{the} salón{hall} el{the} rey{king} se{—} sentaba{sat} en{on} el{the} trono{throne} con{with} la{the} corona{crown}. Los{the} caballeros{knights} llevaban{wore} una{a} armadura{armour}, un{a} yelmo{helmet} y{and} un{a} escudo{shield}. Defendían{defended} el{the} castillo{castle}.\n\nVemos{we see} también{also} la{the} mazmorra{dungeon} oscura{dark}. Hay{there is} una{a} leyenda{legend} de{about} un{a} fantasma{ghost}. Subimos{we climb} por{up} la{the} escalera{staircase} estrecha{narrow} y{and} miramos{we look} por{through} la{the} ventana{window}. ¡El{the} castillo{castle} es{is} majestuoso{majestic}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "zamki",
+    "name_es": "Castillos y caballeros",
+    "name_sr": "Dvorci i vitezovi",
+    "description": "Dvorac, vitez, kralj, oklop, turnir i život u srednjem veku",
+    "words": [
+        [
+            "el castillo",
+            "dvorac",
+            "El viejo castillo está en una colina.",
+            "Stari dvorac stoji na brdu."
+        ],
+        [
+            "la fortaleza",
+            "tvrđava",
+            "La fortaleza está rodeada de murallas.",
+            "Tvrđava je okružena zidovima."
+        ],
+        [
+            "la muralla",
+            "zid",
+            "La muralla es muy gruesa.",
+            "Zid je veoma debeo."
+        ],
+        [
+            "la torre",
+            "kula",
+            "Un guardia está en la torre.",
+            "Na kuli stoji stražar."
+        ],
+        [
+            "la puerta",
+            "kapija",
+            "La puerta se abre por la mañana.",
+            "Kapija se otvara ujutru."
+        ],
+        [
+            "el puente levadizo",
+            "most",
+            "El puente levadizo está bajado.",
+            "Podizni most se spušta."
+        ],
+        [
+            "el foso",
+            "jarak",
+            "Alrededor del castillo hay un foso profundo.",
+            "Oko dvorca je dubok jarak."
+        ],
+        [
+            "el patio",
+            "dvorište",
+            "En el patio hay caballos.",
+            "U dvorištu stoje konji."
+        ],
+        [
+            "el salón",
+            "sala",
+            "En el salón hay una mesa grande puesta.",
+            "U sali je postavljen veliki sto."
+        ],
+        [
+            "la mazmorra",
+            "tamnica",
+            "En la mazmorra hace frío y está oscuro.",
+            "U tamnici je hladno i mračno."
+        ],
+        [
+            "el rey",
+            "kralj",
+            "El rey se sienta en el trono.",
+            "Kralj sedi na prestolu."
+        ],
+        [
+            "la reina",
+            "kraljica",
+            "La reina lleva una corona.",
+            "Kraljica nosi krunu."
+        ],
+        [
+            "el príncipe",
+            "princ",
+            "Al príncipe le gusta cazar.",
+            "Princ voli lov."
+        ],
+        [
+            "la princesa",
+            "princeza",
+            "La princesa vive en la torre.",
+            "Princeza živi u kuli."
+        ],
+        [
+            "el trono",
+            "presto",
+            "El trono es de oro.",
+            "Presto je napravljeno od zlata."
+        ],
+        [
+            "la corona",
+            "kruna",
+            "El rey lleva una corona en la cabeza.",
+            "Na glavi kralja je kruna."
+        ],
+        [
+            "el caballero",
+            "vitez",
+            "El caballero defiende el castillo.",
+            "Vitez brani dvorac."
+        ],
+        [
+            "la armadura",
+            "oklop",
+            "La armadura es muy pesada.",
+            "Oklop je veoma težak."
+        ],
+        [
+            "el yelmo",
+            "šlem",
+            "El yelmo cubre la cara.",
+            "Šlem pokriva lice."
+        ],
+        [
+            "el escudo",
+            "štit",
+            "En el escudo hay un león dibujado.",
+            "Na štitu je nacrtan lav."
+        ],
+        [
+            "la espada",
+            "mač",
+            "El caballero desenvaina la espada.",
+            "Vitez vadi mač."
+        ],
+        [
+            "la lanza",
+            "koplje",
+            "La lanza mide tres metros.",
+            "Koplje je dugo tri metra."
+        ],
+        [
+            "el arco",
+            "luk",
+            "El arquero dispara con un arco.",
+            "Strelac gađa lukom."
+        ],
+        [
+            "la flecha",
+            "strela",
+            "La flecha vuela rápido.",
+            "Strela leti brzo."
+        ],
+        [
+            "el arquero",
+            "strelac",
+            "El arquero está en la muralla.",
+            "Strelac stoji na zidu."
+        ],
+        [
+            "el corcel",
+            "konj",
+            "El caballero va sobre un corcel.",
+            "Vitez sedi na konju."
+        ],
+        [
+            "el torneo",
+            "turnir",
+            "El torneo de caballeros reúne a mucha gente.",
+            "Viteški turnir okuplja mnogo ljudi."
+        ],
+        [
+            "el estandarte",
+            "zastava",
+            "El estandarte ondea en la torre.",
+            "Zastava se vijori na kuli."
+        ],
+        [
+            "el escudo de armas",
+            "grb",
+            "En el escudo de armas hay un águila.",
+            "Na grbu je prikazan orao."
+        ],
+        [
+            "el dragón",
+            "zmaj",
+            "El dragón vigila el oro.",
+            "Zmaj čuva zlato."
+        ],
+        [
+            "el mago",
+            "čarobnjak",
+            "El mago prepara una poción.",
+            "Čarobnjak kuva napitak."
+        ],
+        [
+            "la leyenda",
+            "legenda",
+            "Hay una leyenda sobre este castillo.",
+            "O ovom dvorcu postoji legenda."
+        ],
+        [
+            "el fantasma",
+            "duh",
+            "En el castillo vive un fantasma.",
+            "U dvorcu živi duh."
+        ],
+        [
+            "la Edad Media",
+            "srednji vek",
+            "La Edad Media es la época de los caballeros.",
+            "Srednji vek je doba vitezova."
+        ],
+        [
+            "la historia",
+            "istorija",
+            "El castillo guarda la historia.",
+            "Dvorac čuva istoriju."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "Ahora en el castillo hay un museo.",
+            "Sada je u dvorcu muzej."
+        ],
+        [
+            "la visita",
+            "obilazak",
+            "La visita empieza en la puerta.",
+            "Obilazak počinje kod kapije."
+        ],
+        [
+            "el guía",
+            "vodič",
+            "El guía cuenta cosas de los caballeros.",
+            "Vodič priča o vitezovima."
+        ],
+        [
+            "el turista",
+            "turista",
+            "Los turistas fotografían la torre.",
+            "Turisti fotografišu kulu."
+        ],
+        [
+            "la escalera",
+            "stepenice",
+            "La escalera es muy estrecha.",
+            "Stepenice su veoma uske."
+        ],
+        [
+            "la ventana",
+            "prozor",
+            "Desde la ventana se ve un bosque.",
+            "Kroz prozor se vidi šuma."
+        ],
+        [
+            "defender",
+            "braniti",
+            "Los caballeros defienden la fortaleza.",
+            "Vitezovi brane tvrđavu."
+        ],
+        [
+            "atacar",
+            "napadati",
+            "Los enemigos atacan el castillo.",
+            "Neprijatelji napadaju dvorac."
+        ],
+        [
+            "luchar",
+            "boriti se",
+            "Los caballeros luchan con espadas.",
+            "Vitezovi se bore mačevima."
+        ],
+        [
+            "gobernar",
+            "vladati",
+            "El rey gobierna el país.",
+            "Kralj vlada zemljom."
+        ],
+        [
+            "cazar",
+            "loviti",
+            "El príncipe caza en el bosque.",
+            "Princ lovi u šumi."
+        ],
+        [
+            "construir",
+            "graditi",
+            "El castillo se construyó en cien años.",
+            "Dvorac su gradili sto godina."
+        ],
+        [
+            "visitar",
+            "posećivati",
+            "Los turistas visitan el castillo.",
+            "Turisti posećuju dvorac."
+        ],
+        [
+            "antiguo",
+            "drevan",
+            "Es un castillo antiguo.",
+            "Ovo je drevni dvorac."
+        ],
+        [
+            "majestuoso",
+            "veličanstven",
+            "El castillo parece majestuoso.",
+            "Dvorac izgleda veličanstveno."
+        ]
+    ],
+    "story": {
+        "title_es": "Una visita al castillo",
+        "title_sr": "Obilazak dvorca",
+        "text": "Hoy{danas|hoy} visitamos{posećujemo|visitar} un{jedan|un} castillo{dvorac|castillo} antiguo{drevni|antiguo}. Está{je|estar} en{na|en} una{jednom|un} colina{brdu|colina} y{i|y} tiene{ima|tener} una{jedan|un} muralla{zid|muralla} gruesa{debeo|grueso}, una{jednu|un} torre{kulu|torre} alta{visoku|alto} y{i|y} un{jedan|un} foso{jarak|foso} profundo{dubok|profundo}. Cruzamos{prelazimo|cruzar} el{—|el} puente{most|puente} levadizo{—|levadizo}.\n\nEl{—|el} guía{vodič|guía} nos{nam|nos} cuenta{priča|contar} la{—|el} historia{istoriju|historia}. En{u|en} el{—|el} salón{sali|salón} el{—|el} rey{kralj|rey} se{se|se} sentaba{sedeo|sentarse} en{na|en} el{—|el} trono{prestolu|trono} con{sa|con} la{—|el} corona{krunom|corona}. Los{—|el} caballeros{vitezovi|caballero} llevaban{nosili|llevar} una{jedan|un} armadura{oklop|armadura}, un{jedan|un} yelmo{šlem|yelmo} y{i|y} un{jedan|un} escudo{štit|escudo}. Defendían{branili|defender} el{—|el} castillo{dvorac|castillo}.\n\nVemos{vidimo|ver} también{takođe|también} la{—|el} mazmorra{tamnicu|mazmorra} oscura{mračnu|oscuro}. Hay{ima|haber} una{jedna|un} leyenda{legenda|leyenda} de{o|de} un{jednom|un} fantasma{duhu|fantasma}. Subimos{penjemo se|subir} por{uz|por} la{—|el} escalera{stepenice|escalera} estrecha{uske|estrecho} y{i|y} miramos{gledamo|mirar} por{kroz|por} la{—|el} ventana{prozor|ventana}. ¡El{—|el} castillo{dvorac|castillo} es{je|ser} majestuoso{veličanstven|majestuoso}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "piraty",
+    "name_es": "Piratas y tesoros",
+    "name_sr": "Pirati i blago",
+    "description": "Gusari, brod, mapa, blago, ostrvo i pustolovine na moru",
+    "words": [
+        [
+            "el pirata",
+            "gusar",
+            "El pirata está en la cubierta.",
+            "Gusar stoji na palubi."
+        ],
+        [
+            "el capitán",
+            "kapetan",
+            "El capitán manda el barco.",
+            "Kapetan komanduje brodom."
+        ],
+        [
+            "el marinero",
+            "mornar",
+            "El marinero icha las velas.",
+            "Mornar diže jedra."
+        ],
+        [
+            "la tripulación",
+            "posada",
+            "La tripulación pirata es muy valiente.",
+            "Posada gusara je veoma hrabra."
+        ],
+        [
+            "el barco",
+            "brod",
+            "El barco navega por el mar.",
+            "Brod plovi morem."
+        ],
+        [
+            "la cubierta",
+            "paluba",
+            "En la cubierta hay ruido.",
+            "Na palubi je bučno."
+        ],
+        [
+            "la vela",
+            "jedro",
+            "La vela blanca se llena de viento.",
+            "Belo jedro se nadima od vetra."
+        ],
+        [
+            "el mástil",
+            "katarka",
+            "El marinero sube al mástil.",
+            "Mornar se penje na katarku."
+        ],
+        [
+            "la bandera",
+            "zastava",
+            "La bandera negra ondea.",
+            "Crna zastava se vijori."
+        ],
+        [
+            "el ancla",
+            "sidro",
+            "El ancla cayó al fondo.",
+            "Sidro je spušteno na dno."
+        ],
+        [
+            "el timón",
+            "kormilo",
+            "El capitán sostiene el timón.",
+            "Kapetan drži kormilo."
+        ],
+        [
+            "el catalejo",
+            "durbin",
+            "El catalejo muestra la isla.",
+            "Durbin pokazuje ostrvo."
+        ],
+        [
+            "la isla",
+            "ostrvo",
+            "A lo lejos se ve una isla.",
+            "Daleko se vidi ostrvo."
+        ],
+        [
+            "la orilla",
+            "obala",
+            "El bote se acerca a la orilla.",
+            "Čamac pristaje uz obalu."
+        ],
+        [
+            "la playa",
+            "plaža",
+            "En la playa hay arena blanca.",
+            "Na plaži je beli pesak."
+        ],
+        [
+            "la cueva",
+            "pećina",
+            "El tesoro está escondido en una cueva.",
+            "Blago je sakriveno u pećini."
+        ],
+        [
+            "el tesoro",
+            "blago",
+            "Buscan un tesoro.",
+            "Oni traže blago."
+        ],
+        [
+            "el cofre",
+            "sanduk",
+            "El cofre pesa mucho.",
+            "Sanduk je težak."
+        ],
+        [
+            "el oro",
+            "zlato",
+            "En el cofre hay oro.",
+            "U sanduku leži zlato."
+        ],
+        [
+            "la moneda",
+            "novčić",
+            "La moneda de oro brilla.",
+            "Zlatni novčić sija."
+        ],
+        [
+            "la joya",
+            "dragulj",
+            "Las joyas están en un saco.",
+            "Dragulji leže u vreći."
+        ],
+        [
+            "el mapa",
+            "mapa",
+            "El mapa antiguo muestra el camino.",
+            "Stara mapa pokazuje put."
+        ],
+        [
+            "la cruz",
+            "krstić",
+            "En el mapa hay una cruz roja.",
+            "Na mapi je nacrtan crveni krstić."
+        ],
+        [
+            "la brújula",
+            "kompas",
+            "La brújula señala el norte.",
+            "Kompas pokazuje sever."
+        ],
+        [
+            "la pala",
+            "lopata",
+            "Cavan con una pala.",
+            "Oni kopaju lopatom."
+        ],
+        [
+            "la espada",
+            "mač",
+            "El pirata tiene una espada afilada.",
+            "Gusar ima oštar mač."
+        ],
+        [
+            "la pistola",
+            "pištolj",
+            "La pistola cuelga del cinturón.",
+            "Pištolj visi o pojasu."
+        ],
+        [
+            "el cañón",
+            "top",
+            "El cañón dispara al barco.",
+            "Top gađa brod."
+        ],
+        [
+            "el barril",
+            "bure",
+            "En el barril hay ron.",
+            "U buretu je rum."
+        ],
+        [
+            "la botella",
+            "flaša",
+            "La carta está en una botella.",
+            "Pismo leži u flaši."
+        ],
+        [
+            "el loro",
+            "papagaj",
+            "Un loro está en su hombro.",
+            "Na ramenu sedi papagaj."
+        ],
+        [
+            "el parche",
+            "poveza",
+            "En el ojo lleva un parche negro.",
+            "Na oku je crna poveza."
+        ],
+        [
+            "el garfio",
+            "kuka",
+            "Tiene un garfio en lugar de mano.",
+            "Umesto ruke ima kuku."
+        ],
+        [
+            "la barba",
+            "brada",
+            "El pirata tiene una barba larga.",
+            "Gusar ima dugu bradu."
+        ],
+        [
+            "el sombrero",
+            "šešir",
+            "Lleva un sombrero de tres picos.",
+            "Na glavi je trorogi šešir."
+        ],
+        [
+            "la tormenta",
+            "oluja",
+            "El barco fue atrapado por una tormenta.",
+            "Brod je upao u oluju."
+        ],
+        [
+            "la ola",
+            "talas",
+            "Una ola golpeó el costado.",
+            "Talas je udario u bok broda."
+        ],
+        [
+            "la tempestad",
+            "bura",
+            "La tempestad duró toda la noche.",
+            "Bura je trajala celu noć."
+        ],
+        [
+            "la aventura",
+            "pustolovina",
+            "Es una gran aventura.",
+            "Ovo je velika pustolovina."
+        ],
+        [
+            "el peligro",
+            "opasnost",
+            "Alrededor hay muchos peligros.",
+            "Svuda ima mnogo opasnosti."
+        ],
+        [
+            "navegar",
+            "ploviti",
+            "El barco navega hacia la isla.",
+            "Brod plovi ka ostrvu."
+        ],
+        [
+            "buscar",
+            "tražiti",
+            "Buscamos un tesoro.",
+            "Tražimo blago."
+        ],
+        [
+            "encontrar",
+            "nalaziti",
+            "Encuentran un cofre.",
+            "Oni nalaze sanduk."
+        ],
+        [
+            "cavar",
+            "kopati",
+            "Hay que cavar hondo.",
+            "Treba kopati duboko."
+        ],
+        [
+            "esconder",
+            "kriti",
+            "Los piratas esconden el oro.",
+            "Gusari kriju zlato."
+        ],
+        [
+            "luchar",
+            "boriti se",
+            "Los piratas luchan con espadas.",
+            "Gusari se bore mačevima."
+        ],
+        [
+            "apoderarse",
+            "zauzimati",
+            "Se apoderan del barco.",
+            "Oni zauzimaju brod."
+        ],
+        [
+            "temer",
+            "bojati se",
+            "El capitán no teme nada.",
+            "Kapetan se ničega ne boji."
+        ],
+        [
+            "valiente",
+            "hrabar",
+            "El marinero valiente va primero.",
+            "Hrabar mornar ide prvi."
+        ],
+        [
+            "codicioso",
+            "pohlepan",
+            "El pirata codicioso quiere todo el oro.",
+            "Pohlepan gusar želi sve zlato."
+        ]
+    ],
+    "story": {
+        "title_es": "La isla del tesoro",
+        "title_sr": "Ostrvo s blagom",
+        "text": "Soy{ja sam|ser} un{jedan|un} pirata{gusar|pirata}. Mi{moj|mi} barco{brod|barco} navega{plovi|navegar} por{po|por} el{—|el} mar{moru|mar} con{sa|con} la{—|el} bandera{zastavom|bandera} negra{crnom|negro}. Tengo{imam|tener} una{jednu|un} espada{mač|espada}, un{jedan|un} loro{papagaj|loro} en{na|en} el{—|el} hombro{ramenu|hombro} y{i|y} un{jedan|un} parche{povez|parche} en{na|en} el{—|el} ojo{oku|ojo}.\n\nTenemos{imamo|tener} un{jednu|un} mapa{mapu|mapa} antiguo{staru|antiguo} con{sa|con} una{jednim|un} cruz{krstićem|cruz} roja{crvenim|rojo}. Con{sa|con} el{—|el} catalejo{durbinom|catalejo} vemos{vidimo|ver} una{jedno|un} isla{ostrvo|isla} lejana{daleko|lejano}. Llegamos{stižemo|llegar} a{na|a} la{—|el} orilla{obalu|orilla} en{u|en} un{jednom|un} bote{čamcu|bote}.\n\nCavamos{kopamo|cavar} con{sa|con} una{jednom|un} pala{lopatom|pala} y{i|y} encontramos{nalazimo|encontrar} un{jedan|un} cofre{sanduk|cofre} pesado{težak|pesado}. Dentro{unutra|dentro} hay{ima|haber} monedas{novčića|moneda} de{od|de} oro{zlata|oro} y{i|y} joyas{dragulja|joya}. ¡Es{je|ser} el{—|el} tesoro{blago|tesoro}! ¡Qué{kakva|qué} aventura{pustolovina|aventura}!"
+    }
+}
