@@ -12,6 +12,8 @@ abrocho	vezujem	abrochar	I fasten
 abuela	baka	abuela	grandmother
 abuelo	deda	abuelo	grandfather
 abuelos	deda i baka	abuelo	grandparents
+acaba	troši	acabar	runs out
+accidente	nesreća	accidente	accident
 acróbata	akrobata	acróbata	acrobat
 actor	glumac	actor	actor
 actores	glumci	actor	actors
@@ -40,6 +42,7 @@ alegre	veseo	alegre	cheerful
 alegría	radost	alegría	joy
 alemán	Nemcem	alemán	German
 alfombra	tepih	alfombra	rug
+algún	neki	algún	some
 allí	tamo	allí	there
 almuerzo	ručam	almorzar	I have lunch
 alta	—	alto	—
@@ -75,6 +78,7 @@ apuntes	beleške	apunte	notes
 araña	pauk	araña	spider
 arbusto	žbun	arbusto	bush
 arce	javora	arce	maple
+archivo	fajl	archivo	file
 arcoíris	duga	arcoíris	rainbow
 arena	pesak	arena	sand
 armario	orman	armario	wardrobe
@@ -82,6 +86,7 @@ arquitecto	arhitekta	arquitecto	architect
 arregla	popravlja	arreglar	fixes
 arriba	gore	arriba	upstairs
 artificiales	—	artificial	—
+artículo	članak	artículo	article
 ascensor	lifta	ascensor	lift
 asiento	sedište	asiento	seat
 asientos	mesta	asiento	seats
@@ -161,11 +166,13 @@ bosque	šumi	bosque	forest
 bosques	šume	bosque	forests
 botas	čizme	bota	boots
 botones	nosač	botones	porter
+botón	dugme	botón	button
 brazos	ruke	brazo	arms
 brilla	sija	brillar	shines
 brillante	jarko	brillante	bright
 brindis	zdravicu	brindis	toast
 brocha	četkom	brocha	brush
+brújula	kompas	brújula	compass
 buceo	ronjenje	buceo	diving
 buen	lepo	bueno	good
 buena	dobru	bueno	good
@@ -189,6 +196,7 @@ cajero	blagajnik	cajero	cashier
 cajón	peskovniku	cajón	sandpit
 calabaza	bundeva	calabaza	pumpkin
 calcetines	čarape	calcetín	socks
+calculadora	kalkulator	calculadora	calculator
 caldo	čorbu	caldo	broth
 calendario	kalendar	calendario	calendar
 caliente	vruć	caliente	hot
@@ -222,6 +230,7 @@ capataz	poslovođa	capataz	foreman
 capital	glavni grad	capital	capital
 capítulo	poglavlje	capítulo	chapter
 cara	lice	cara	face
+cargo	punim	cargar	I charge
 carne	meso	carne	meat
 carnicería	mesara	carnicería	butcher's
 carné	dozvola	carné	licence
@@ -260,6 +269,7 @@ chaparrón	pljusak	chaparrón	downpour
 chaqueta	jaknu	chaqueta	jacket
 chaquetas	jakne	chaqueta	jackets
 charcos	bara	charco	puddles
+chat	četu	chat	chat
 chico	momak	chico	boy
 chuta	šutira	chutar	shoots
 cielo	nebu	cielo	sky
@@ -286,6 +296,7 @@ cliente	klijentom	cliente	client
 clima	klima	clima	climate
 clásica	klasičnu	clásico	classical
 cobertizo	šupa	cobertizo	shed
+cobertura	veza	cobertura	signal
 coche	kolima	coche	car
 cochecito	autićem	cochecito	toy car
 cocina	kuhinja	cocina	kitchen
@@ -307,6 +318,7 @@ comedia	komedija	comedia	comedy
 comedor	trpezariji	comedor	canteen
 comemos	jedemo	comer	we eat
 comen	jedu	comer	eat
+comentario	komentar	comentario	comment
 comer	da jedu	comer	to eat
 cometió	počinio je	cometer	committed
 comida	hrane	comida	food
@@ -314,6 +326,7 @@ como	kao	como	like
 compartimento	kupeu	compartimento	compartment
 compartimos	delimo	compartir	we share
 compañeros	kolega	compañero	colleagues
+compleja	složena	complejo	complex
 compra	kupuje	comprar	buys
 comprado	kupio	comprar	bought
 compramos	kupujemo	comprar	we buy
@@ -323,6 +336,7 @@ con	sa	con	with
 conchas	školjke	concha	shells
 concierto	koncert	concierto	concert
 conductor	vozač	conductor	driver
+conexión	veza	conexión	connection
 conferencias	predavanja	conferencia	lectures
 confianza	poverenje	confianza	trust
 conoce	upoznaje	conocer	he meets
@@ -331,18 +345,23 @@ construcción	gradnja	construcción	construction
 construye	gradi	construir	builds
 construyen	grade	construir	they build
 consulado	konzulat	consulado	consulate
+contactos	kontakata	contacto	contacts
 contento	zadovoljan	contento	happy
 contentos	zadovoljni	contento	happy
+continentes	kontinenata	continente	continents
 contraseña	lozinku	contraseña	password
 contrato	ugovor	contrato	contract
 control	kontrolu	control	check
+conversación	razgovor	conversación	conversation
 copa	pehar	copa	cup
 copia	kopiju	copia	copy
 corazón	srce	corazón	heart
 coro	hor	coro	choir
 corre	trči	correr	runs
+correcta	tačan	correcto	correct
 corren	trče	correr	run
 correos	imejlove	correo	emails
+corresponsal	dopisnik	corresponsal	correspondent
 corrían	trčali su	correr	ran
 corta	seče	cortar	cuts
 corte	kroj	corte	cut
@@ -350,6 +369,7 @@ corteza	kora	corteza	crust
 cortinas	zavese	cortina	curtains
 corto	kratak	corto	short
 cosmonauta	kosmonaut	cosmonauta	cosmonaut
+costa	obali	costa	coast
 costumbres	običaje	costumbre	customs
 crece	raste	crecer	grows
 crecen	rastu	crecer	grow
@@ -370,6 +390,7 @@ cuello	vratom	cuello	neck
 cuenta	priča	contar	tells
 cuento	pričam	contar	I tell
 cuesta	košta	costar	costs
+cuidado	pažnja	cuidado	careful
 cuidar	brinuti	cuidar	to take care
 culpable	kriv	culpable	guilty
 cumple	puni	cumplir	turns
@@ -394,10 +415,12 @@ debemos	moramo	deber	we must
 deberes	domaći	deber	homework
 debo	moram	deber	I must
 decir	reći	decir	to say
+dedo	prstom	dedo	finger
 dedos	prstima	dedo	fingers
 defiende	brani	defender	defends
 dejamos	ostavljamo	dejar	we leave
 dejan	ostavljaju	dejar	leave
+dejo	ostavljam	dejar	I leave
 del	—	de	of the
 delantal	keceljicu	delantal	apron
 delante	ispred	delante	in front
@@ -405,6 +428,7 @@ delantero	napadač	delantero	forward
 deliciosamente	divno	deliciosamente	deliciously
 delicioso	ukusno	delicioso	delicious
 dentro	unutra	dentro	inside
+deporte	sportu	deporte	sport
 derrite	topi	derretirse	melts
 desayuno	doručak	desayuno	breakfast
 descansa	odmara se	descansar	she rests
@@ -416,6 +440,7 @@ desde	sa	desde	from
 deseamos	želimo	desear	we wish
 desean	žele	desear	wish
 desherba	plevi	desherbar	weeds
+desierto	pustinja	desierto	desert
 despacio	—	despacio	slowly
 despegue	poletanje	despegue	take-off
 despierto	budim	despertarse	wake up
@@ -425,6 +450,7 @@ destornillador	šrafciger	destornillador	screwdriver
 detergente	deterdžentom	detergente	detergent
 detrás	iza	detrás	behind
 devolver	vratim	devolver	return
+dibujamos	crtamo	dibujar	we draw
 dibujo	crtam	dibujar	I draw
 diccionario	rečnik	diccionario	dictionary
 dice	kaže	decir	he says
@@ -433,6 +459,7 @@ dicta	donosi	dictar	passes
 dientes	zube	diente	teeth
 diez	deset	diez	ten
 difícil	težak	difícil	difficult
+diga	halo	diga	hello
 dinero	novac	dinero	money
 dirección	adresom	dirección	address
 director	reditelj	director	director
@@ -440,6 +467,8 @@ distintas	različite	distinto	different
 divertida	zabavno	divertido	fun
 divertido	zabavan	divertido	fun
 divertimos	zabavljamo	divertirse	we have fun
+división	deljenje	división	division
+diámetro	prečnik	diámetro	diameter
 doble	dvokrevetnu	doble	double
 documento	dokumenta	documento	document
 documentos	dokumente	documento	documents
@@ -462,6 +491,7 @@ día	dan	día	day
 días	dana	día	days
 dónde	gde	dónde	where
 eco	jeka	eco	echo
+ecuación	jednačinu	ecuación	equation
 edito	obrađujem	editar	I edit
 el	—	el	the
 electricista	električar	electricista	electrician
@@ -474,6 +504,7 @@ embarque	ukrcavanje	embarque	boarding
 empanada	pitu	empanada	pie
 empieza	počinje	empezar	starts
 empiezan	počinju	empezar	start
+empiezo	počinjem	empezar	I start
 empleado	službenik	empleado	clerk
 empresa	firmi	empresa	company
 en	u	en	in
@@ -508,6 +539,7 @@ entre	među	entre	among
 entrega	uručuje	entregar	delivers
 entrego	predajem	entregar	I hand in
 entrenador	trener	entrenador	coach
+entrevista	intervju	entrevista	interview
 entro	ulazim	entrar	I go
 enviarle	da joj pošaljem	enviar	to send her
 envidia	zavist	envidia	envy
@@ -521,6 +553,7 @@ escribe	piše	escribir	writes
 escribo	pišem	escribir	I write
 escritor	pisca	escritor	writer
 escritorio	sto	escritorio	desk
+escucha	sluša	escuchar	listens to
 escuchan	slušaju	escuchar	listen
 escuela	školi	escuela	school
 eso	—	eso	—
@@ -546,6 +579,7 @@ estadio	stadionu	estadio	stadium
 estamos	smo	estar	we are
 estantería	polica	estantería	shelf
 estantes	policama	estante	shelves
+estar	biti	estar	to be
 estaré	biću	estar	I will be
 este	ovog	este	this
 estepa	stepu	estepa	steppe
@@ -640,11 +674,13 @@ garganta	grlo	garganta	throat
 gasolinera	benzinskoj pumpi	gasolinera	petrol station
 gastos	troškove	gasto	expenses
 gaviota	galeb	gaviota	seagull
+geografía	geografija	geografía	geography
 gimnasia	gimnastiku	gimnasia	exercises
 gira	skreni	girar	turn
 girar	skrenemo	girar	turn
 giro	skrećem	girar	I turn
 glaciares	glečera	glaciar	glaciers
+globo	globus	globo	globe
 gol	gol	gol	a goal
 golondrina	lasta	golondrina	swallow
 gorriones	vrapci	gorrión	sparrows
@@ -749,10 +785,13 @@ infancia	detinjstvo	infancia	childhood
 infantil	dečji	infantil	children's
 infinito	beskrajna	infinito	infinite
 inflo	naduvam	inflar	I pump up
+informa	izveštava	informar	reports
+informado	informisan	informado	informed
 informe	izveštaj	informe	report
 ingeniero	inženjer	ingeniero	engineer
 inglés	engleski	inglés	English
 ingravidez	bestežinskom stanju	ingravidez	weightlessness
+inicio	prijavljujem se	iniciar	I log in
 inocente	nevin	inocente	innocent
 interesante	zanimljiv	interesante	interesting
 interior	enterijer	interior	interior
@@ -763,6 +802,7 @@ invernadero	stakleniku	invernadero	greenhouse
 invierno	zimi	invierno	winter
 invitados	gosti	invitado	guests
 ir	ići	ir	go
+isla	ostrvo	isla	island
 italiano	Italijanom	italiano	Italian
 izquierda	levo	izquierda	left
 jabón	sapunice	jabón	soap
@@ -835,6 +875,7 @@ listos	spremni	listo	ready
 litera	gornji	litera	berth
 literas	ležaja	litera	berths
 llama	zove	llamar	calls
+llamar	da pozovem	llamar	to call
 llamas	zoveš	llamarse	are called
 llamo	zovem	llamarse	I am called
 llamó	pozvao je	llamar	called
@@ -861,6 +902,7 @@ los	—	el	the
 luces	lampice	luz	lights
 lucio	štuku	lucio	pike
 luego	zatim	luego	later
+lugar	mesta	lugar	place
 luna	mesec	luna	moon
 lunes	u ponedeljak	lunes	on Monday
 lámpara	lampu	lámpara	lamp
@@ -872,6 +914,7 @@ madrid	Madrida	Madrid	Madrid
 madura	zrelu	maduro	ripe
 maestra	remek	maestro	masterpiece
 maestro	učitelj	maestro	teacher
+mala	loša	malo	bad
 malas	loše	malo	bad
 maleta	kofer	maleta	suitcase
 maletas	kofere	maleta	suitcases
@@ -889,6 +932,7 @@ martes	u utorak	martes	on Tuesday
 martillo	čekić	martillo	hammer
 maría	Marija	María	María
 masa	testo	masa	dough
+matemáticas	matematike	matemáticas	maths
 matutina	jutarnju	matutino	morning
 mayor	starijeg	mayor	older
 mañana	jutro	mañana	morning
@@ -905,6 +949,7 @@ melocotón	breskva	melocotón	peach
 melodía	melodiju	melodía	melody
 melón	dinju	melón	melon
 mensaje	poruku	mensaje	message
+mensajes	poruke	mensaje	messages
 menudo	često	menudo	often
 mercado	pijacu	mercado	market
 mermelada	džemom	mermelada	jam
@@ -940,6 +985,7 @@ mudado	preselili	mudarse	moved
 muebles	nameštaj	mueble	furniture
 mueve	miče	moverse	moves
 multa	kaznu	multa	fine
+multiplicación	množenje	multiplicación	multiplication
 mundo	svetu	mundo	world
 muros	zidovi	muro	walls
 museo	muzej	museo	museum
@@ -948,6 +994,7 @@ muñeco	sneška	muñeco	snowman
 más	više	más	more
 máster	master	máster	master's
 médico	lekara	médico	doctor
+móvil	telefon	móvil	phone
 música	muziku	música	music
 nada	nema na čemu	nada	not at all
 nadan	plivaju	nadar	swim
@@ -976,6 +1023,8 @@ nombre	imenom	nombre	first name
 normal	običan	normal	ordinary
 norte	severu	norte	north
 nos	nam	nos	us
+noticia	vest	noticia	news item
+noticias	vesti	noticia	news
 novela	roman	novela	novel
 novia	nevesta	novia	bride
 novio	mladoženja	novio	groom
@@ -998,11 +1047,15 @@ ochenta	osamdeset	ochenta	eighty
 ocho	osam	ocho	eight
 ocupada	zauzetu	ocupado	busy
 ocupado	zauzet	ocupado	busy
+océanos	okeana	océano	oceans
+oeste	zapad	oeste	west
 oferta	akcija	oferta	special offer
 oficina	kancelariju	oficina	office
+oigo	čujem	oír	I hear
 ojos	oči	ojo	eyes
 olla	lonac	olla	pot
 once	jedanaest	once	eleven
+opinión	mišljenje	opinión	opinion
 orden	red	orden	order
 ordena	sprema	ordenar	tidies
 ordenador	računaru	ordenador	computer
@@ -1051,6 +1104,7 @@ parte	deo	parte	part
 parterre	leju	parterre	flower bed
 partes	—	parte	—
 partido	meč	partido	match
+parís	Pariza	París	Paris
 pasa	prolazi	pasar	passes
 pasamos	prolazimo	pasar	we go through
 pasaporte	pasošem	pasaporte	passport
@@ -1095,7 +1149,9 @@ pequeño	malom	pequeño	small
 peras	krušaka	pera	pears
 perejil	peršun	perejil	parsley
 perfecta	savršena	perfecto	perfect
+perfil	profilu	perfil	profile
 perfume	parfem	perfume	perfume
+periódico	novine	periódico	newspaper
 pero	ali	pero	but
 personas	ljudi	persona	people
 pesa	meri	pesar	weighs
@@ -1155,6 +1211,7 @@ prefiere	više voli	preferir	prefers
 pregunta	pita	preguntar	asks
 prepara	sprema	preparar	prepares
 preparamos	pripremamo	preparar	we prepare
+presentador	voditelj	presentador	presenter
 presento	predstavljam	presentar	I present
 prestada	na pozajmicu	prestado	borrowed
 primavera	proleće	primavera	spring
@@ -1163,9 +1220,11 @@ primera	prvu	primero	first
 primero	prvo	primero	first
 primos	rođaka	primo	cousins
 principal	glavni	principal	main
+problema	zadatak	problema	problem
 profesión	zanimanje	profesión	profession
 profesor	profesor	profesor	professor
 profesora	profesorka	profesora	teacher
+profundo	dubokog	profundo	deep
 profundos	dubokih	profundo	deep
 programador	programer	programador	programmer
 pronto	uskoro	pronto	soon
@@ -1177,6 +1236,7 @@ proyección	projekcija	proyección	screening
 proyecto	projekat	proyecto	project
 pruebas	dokaza	prueba	evidence
 pruebo	probam	probarse	I try on
+publica	objavljuje	publicar	posts
 pueblo	selu	pueblo	village
 puede	može	poder	can
 puedes	možeš	poder	can you
@@ -1187,6 +1247,7 @@ puerta	vrata	puerta	door
 puertas	vrata	puerta	doors
 puerto	luci	puerto	port
 puesta	zalazak	puesta	setting
+pulso	pritiskam	pulsar	I press
 puntas	vrhove	punta	ends
 punto	—	punto	knitting
 puntual	na vreme	puntual	on time
@@ -1203,6 +1264,7 @@ quinto	petom	quinto	fifth
 quito	brišem	quitar	I remove
 quizás	možda	quizás	maybe
 qué	kakva	qué	what a
+radio	radio	radio	radio
 rama	grane	rama	branch
 rastrear	pratiti	rastrear	to track
 rastrillo	grabljama	rastrillo	rake
@@ -1231,9 +1293,11 @@ regadera	kantom	regadera	watering can
 regalo	poklon	regalo	present
 regalos	pokloni	regalo	presents
 registro	prijavi	registro	check-in
+regla	lenjirom	regla	ruler
 regreso	vraćam se	regresar	I return
 relleno	popunjavam	rellenar	I fill in
 remitente	pošiljaoca	remitente	sender
+reportero	reporter	reportero	reporter
 repostar	natočimo gorivo	repostar	fill up
 representación	predstava	representación	performance
 requesón	svež sir	requesón	cottage cheese
@@ -1241,8 +1305,11 @@ requiere	traži	requerir	requires
 reserva	rezervaciju	reserva	reservation
 reservado	rezervisali	reservar	booked
 residencia	studentskom domu	residencia	dormitory
+resolver	rešiti	resolver	solve
 respeto	poštovanje	respeto	respect
 respondo	odgovaram	responder	I reply
+respuesta	odgovor	respuesta	answer
+resta	oduzimanje	resta	subtraction
 restaurante	restoranu	restaurante	restaurant
 resultado	rezultat	resultado	score
 resultó	nije bio	resultar	was
@@ -1272,6 +1339,7 @@ rublos	rubalja	rublo	roubles
 rueda	točak	rueda	wheel
 rugir	riče	rugir	roar
 ruiseñor	slavuj	ruiseñor	nightingale
+rumores	glasina	rumor	rumours
 rusia	Rusija	Rusia	Russia
 ruso	ruski	ruso	Russian
 rápida	brza	rápido	fast
@@ -1327,12 +1395,14 @@ serbia	Srbije	Serbia	Serbia
 serbio	Srbin	serbio	Serb
 serio	ozbiljan	serio	serious
 será	biće	ser	will be
+sesión	—	sesión	—
 si	ako	si	if
 siempre	uvek	siempre	always
 sienta	seda	sentarse	sits
 siento	osećam	sentir	I feel
 sierra	testeru	sierra	saw
 siete	sedam	siete	seven
+sigo	idem	seguir	I follow
 sigue	idi	seguir	go
 silbato	zvižduk	silbato	whistle
 silencio	tišina	silencio	silence
@@ -1352,19 +1422,23 @@ sombra	hlada	sombra	shade
 sombrilla	suncobrana	sombrilla	beach umbrella
 somos	smo	ser	we are
 son	su	ser	are
+sonríe	se smeši	sonreír	smiles
 sopa	supom	sopa	soup
 soy	sam	ser	am
+spam	spama	spam	spam
 su	svom	su	its
 suave	nežno	suave	gentle
 sube	penje	subir	he goes
 subida	usponu	subida	climb
 subimos	penjemo se	subir	we go up
+subo	pojačavam	subir	I turn up
 suelo	podu	suelo	floor
 suena	zvuči	sonar	sounds
 suerte	—	suerte	luck
 sueño	san	sueño	dream
 sueños	snovima	sueño	dreams
 suficiente	dovoljno	suficiente	enough
+suma	sabiranje	suma	addition
 superior	—	superior	upper
 supermercado	supermarket	supermercado	supermarket
 supuesto	—	supuesto	—
@@ -1408,6 +1482,7 @@ termo	termosa	termo	flask
 termómetro	termometrom	termómetro	thermometer
 ternera	teletine	ternera	veal
 terraza	terasi	terraza	terrace
+terráqueo	—	terráqueo	—
 testigo	svedok	testigo	witness
 testimonio	iskaz	testimonio	testimony
 ticket	račun	ticket	receipt
@@ -1421,6 +1496,7 @@ tierra	Zemlje	Tierra	Earth
 tigre	tigar	tigre	tiger
 tijeras	makaze	tijera	scissors
 tira	spušta	tirarse	he goes down
+titulares	naslove	titular	headlines
 toalla	peškir	toalla	towel
 tobogán	tobogan	tobogán	slide
 toca	svira	tocar	plays
@@ -1435,6 +1511,7 @@ tomamos	uzimamo	tomar	we have
 tomate	paradajzom	tomate	tomato
 tomates	paradajzi	tomate	tomatoes
 tomo	uzimam	tomar	I take
+tono	signal	tono	tone
 tormenta	oluja	tormenta	storm
 tormentas	oluja	tormenta	storms
 tornillos	šrafove	tornillo	screws
@@ -1506,6 +1583,7 @@ ventanas	prozore	ventana	windows
 ventanilla	šalteru	ventanilla	counter
 veo	vidim	ver	I see
 verano	leta	verano	summer
+verdad	istina	verdad	truth
 verde	zelena	verde	green
 verdura	povrće	verdura	vegetables
 verás	videćeš	ver	you will see
@@ -1525,6 +1603,7 @@ viernes	u petak	viernes	on Friday
 vigas	grede	viga	beams
 vino	vino	vino	wine
 violín	violina	violín	violin
+virus	virus	virus	virus
 visado	viza	visado	visa
 visitamos	posećujemo	visitar	we visit
 vistas	pogledom	vista	a view
@@ -1537,6 +1616,7 @@ vivo	živim	vivir	I live
 vivos	jarkih	vivo	bright
 volar	da letim	volar	to fly
 volcanes	vulkana	volcán	volcanoes
+volumen	zvuk	volumen	volume
 votos	zakletve	voto	vows
 voy	idem	ir	I go
 voz	—	voz	—
@@ -1548,6 +1628,7 @@ vuelven	postaje	volverse	turn
 vuelvo	vraćam se	volver	I go back
 válido	važeća	válido	valid
 vídeo	video	vídeo	video
+web	—	web	—
 y	i	y	and
 ya	već	ya	already
 yo	ja	yo	I

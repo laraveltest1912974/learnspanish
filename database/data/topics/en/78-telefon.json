@@ -1,0 +1,210 @@
+{
+    "name": "Phones and communication",
+    "description": "Calls, messages, chargers and talking on the phone",
+    "words": [
+        [
+            "phone",
+            "My phone is ringing."
+        ],
+        [
+            "receiver",
+            "Pick up the phone."
+        ],
+        [
+            "number",
+            "Write down my number."
+        ],
+        [
+            "call",
+            "A call rang at night."
+        ],
+        [
+            "dialling",
+            "The dialling failed."
+        ],
+        [
+            "dial tone",
+            "There is a long tone in the receiver."
+        ],
+        [
+            "message",
+            "I sent a message."
+        ],
+        [
+            "signal",
+            "The signal is bad here."
+        ],
+        [
+            "signal",
+            "There is no signal."
+        ],
+        [
+            "antenna",
+            "The antenna is on the roof."
+        ],
+        [
+            "balance",
+            "There is little money on the balance."
+        ],
+        [
+            "tariff",
+            "This tariff is cheap."
+        ],
+        [
+            "charger",
+            "The charger is in the bag."
+        ],
+        [
+            "battery",
+            "The battery drains quickly."
+        ],
+        [
+            "headphones",
+            "The headphones are on the table."
+        ],
+        [
+            "microphone",
+            "The microphone isn't working."
+        ],
+        [
+            "speaker",
+            "The speaker is too quiet."
+        ],
+        [
+            "volume",
+            "Turn up the volume."
+        ],
+        [
+            "screen",
+            "The screen is broken."
+        ],
+        [
+            "button",
+            "Press the call button."
+        ],
+        [
+            "contact",
+            "There are many contacts on the list."
+        ],
+        [
+            "list",
+            "This is the call list."
+        ],
+        [
+            "conversation",
+            "The conversation was short."
+        ],
+        [
+            "subscriber",
+            "The subscriber is unavailable."
+        ],
+        [
+            "operator",
+            "The operator answers quickly."
+        ],
+        [
+            "to call",
+            "I need to call Mom."
+        ],
+        [
+            "to dial",
+            "He is dialling the number."
+        ],
+        [
+            "to answer",
+            "She is not answering."
+        ],
+        [
+            "to call back",
+            "I'll call back later."
+        ],
+        [
+            "to listen",
+            "I'm listening to you."
+        ],
+        [
+            "to speak",
+            "Speak more slowly."
+        ],
+        [
+            "to wait",
+            "I'm waiting for a call."
+        ],
+        [
+            "to connect",
+            "The operator connects us."
+        ],
+        [
+            "to turn on",
+            "I turn the phone on."
+        ],
+        [
+            "to turn off",
+            "You should turn off the sound in the cinema."
+        ],
+        [
+            "to charge",
+            "I charge my phone at night."
+        ],
+        [
+            "to lose",
+            "Don't lose your phone."
+        ],
+        [
+            "to find",
+            "I quickly find a number in the list."
+        ],
+        [
+            "busy",
+            "Her line is always busy."
+        ],
+        [
+            "hello",
+            "Hello, who is this?"
+        ],
+        [
+            "audible",
+            "I can hardly hear you."
+        ],
+        [
+            "badly",
+            "The connection works badly."
+        ],
+        [
+            "loudly",
+            "Don't speak so loudly."
+        ],
+        [
+            "quietly",
+            "Speak quietly."
+        ],
+        [
+            "far",
+            "Grandma lives far away."
+        ],
+        [
+            "important",
+            "This is an important conversation."
+        ],
+        [
+            "urgent",
+            "I have an urgent matter."
+        ],
+        [
+            "expensive",
+            "I don't need an expensive tariff."
+        ],
+        [
+            "cheap",
+            "This is a cheap phone."
+        ],
+        [
+            "voice",
+            "Grandma has a kind voice."
+        ]
+    ],
+    "story": {
+        "title": "A call to Grandma",
+        "text": "Hoy{today} quiero{I want} llamar{to call} a{—} mi{my} abuela{grandmother}. Vive{she lives} lejos{far} y{and} no{does not} tiene{have} internet{internet}. Busco{I look for} su{her} número{number} en{in} la{the} lista{list} de{of} contactos{contacts} y{and} pulso{I press} el{the} botón{button}.\n\nPrimero{first} el{the} teléfono{phone} da{gives} un{a} tono{tone} largo{long}. Luego{then} oigo{I hear} su{her} voz{voice} amable{kind}: «¡Diga{hello}!» No{not} se{—} oye{is heard} muy{very} bien{well} porque{because} la{the} cobertura{signal} es{is} mala{bad}. Subo{I turn up} el{the} volumen{volume} y{and} hablamos{we talk}.\n\nLa{the} conversación{conversation} es{is} larga{long}. Después{after} cargo{I charge} el{the} móvil{phone} porque{because} la{the} batería{battery} se{—} acaba{runs out}. ¡Qué{how} alegre{happy} está{is} la{the} abuela{grandmother}!"
+    }
+}

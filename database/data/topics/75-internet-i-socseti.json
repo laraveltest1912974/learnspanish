@@ -1,0 +1,313 @@
+{
+    "slug": "internet-i-socseti",
+    "name_es": "Internet y las redes sociales",
+    "name_sr": "Internet i mreže",
+    "description": "Sajtovi, poruke, nalozi i život na mreži",
+    "words": [
+        [
+            "internet",
+            "internet",
+            "En casa hay internet.",
+            "U kući ima interneta."
+        ],
+        [
+            "la red",
+            "mreža",
+            "La red va lenta hoy.",
+            "Mreža je danas spora."
+        ],
+        [
+            "el sitio web",
+            "sajt",
+            "Me gusta este sitio web.",
+            "Sviđa mi se ovaj sajt."
+        ],
+        [
+            "la página",
+            "stranica",
+            "La página no se abre.",
+            "Stranica se ne otvara."
+        ],
+        [
+            "el enlace",
+            "veza",
+            "Envíame el enlace.",
+            "Pošalji mi vezu."
+        ],
+        [
+            "la contraseña",
+            "lozinka",
+            "La contraseña debe ser compleja.",
+            "Lozinka mora biti složena."
+        ],
+        [
+            "el nombre de usuario",
+            "korisničko ime",
+            "Escribe tu nombre de usuario.",
+            "Unesi korisničko ime."
+        ],
+        [
+            "la cuenta",
+            "nalog",
+            "Tengo dos cuentas.",
+            "Imam dva naloga."
+        ],
+        [
+            "el perfil",
+            "profil",
+            "La foto del perfil es nueva.",
+            "Fotografija profila je nova."
+        ],
+        [
+            "el mensaje",
+            "poruka",
+            "He recibido tu mensaje.",
+            "Primio sam tvoju poruku."
+        ],
+        [
+            "el chat",
+            "čet",
+            "Escribimos en el chat.",
+            "Pišemo u četu."
+        ],
+        [
+            "la publicación",
+            "objava",
+            "Esta publicación es muy popular.",
+            "Ova objava je veoma popularna."
+        ],
+        [
+            "el comentario",
+            "komentar",
+            "Hay muchos comentarios bajo la publicación.",
+            "Ispod objave ima mnogo komentara."
+        ],
+        [
+            "el me gusta",
+            "lajk",
+            "Él dio un me gusta.",
+            "On je stavio lajk."
+        ],
+        [
+            "el seguidor",
+            "pratilac",
+            "Ella tiene mil seguidores.",
+            "Ona ima hiljadu pratilaca."
+        ],
+        [
+            "la suscripción",
+            "pretplata",
+            "La suscripción es gratuita.",
+            "Pretplata je besplatna."
+        ],
+        [
+            "el vídeo",
+            "video",
+            "Estoy viendo un vídeo gracioso.",
+            "Gledam smešan video."
+        ],
+        [
+            "el canal",
+            "kanal",
+            "Este es mi canal favorito.",
+            "Ovo je moj omiljeni kanal."
+        ],
+        [
+            "el blog",
+            "blog",
+            "Lleva un blog de viajes.",
+            "On vodi blog o putovanjima."
+        ],
+        [
+            "el bloguero",
+            "bloger",
+            "El bloguero escribe sobre comida.",
+            "Bloger piše o hrani."
+        ],
+        [
+            "la búsqueda",
+            "pretraga",
+            "La búsqueda duró un segundo.",
+            "Pretraga je trajala sekundu."
+        ],
+        [
+            "el navegador",
+            "pregledač",
+            "Abre el navegador.",
+            "Otvori pregledač."
+        ],
+        [
+            "la pestaña",
+            "kartica",
+            "Tengo diez pestañas abiertas.",
+            "Imam otvoreno deset kartica."
+        ],
+        [
+            "la aplicación",
+            "aplikacija",
+            "Esta aplicación es gratuita.",
+            "Ova aplikacija je besplatna."
+        ],
+        [
+            "descargar",
+            "preuzimati",
+            "Estoy descargando una película.",
+            "Preuzimam film."
+        ],
+        [
+            "enviar",
+            "slati",
+            "Envío una carta.",
+            "Šaljem pismo."
+        ],
+        [
+            "recibir",
+            "primati",
+            "Recibimos muchos mensajes.",
+            "Primamo mnogo poruka."
+        ],
+        [
+            "escribir",
+            "pisati",
+            "Le escribo a un amigo.",
+            "Pišem prijatelju."
+        ],
+        [
+            "leer",
+            "čitati",
+            "A ella le encanta leer blogs.",
+            "Ona voli da čita blogove."
+        ],
+        [
+            "buscar",
+            "tražiti",
+            "Busco una receta.",
+            "Tražim recept."
+        ],
+        [
+            "hacer clic",
+            "pritiskati",
+            "No hagas clic en este enlace.",
+            "Ne pritiskaj ovu vezu."
+        ],
+        [
+            "iniciar sesión",
+            "prijavljivati se",
+            "Inicio sesión en mi cuenta.",
+            "Prijavljujem se na nalog."
+        ],
+        [
+            "registrarse",
+            "registrovati se",
+            "Hay que registrarse en el sitio.",
+            "Treba se registrovati na sajtu."
+        ],
+        [
+            "el anuncio",
+            "reklama",
+            "El anuncio molesta al leer.",
+            "Reklama smeta pri čitanju."
+        ],
+        [
+            "el spam",
+            "spam",
+            "En el correo hay mucho spam.",
+            "U pošti ima mnogo spama."
+        ],
+        [
+            "el virus",
+            "virus",
+            "El ordenador tiene un virus.",
+            "Na računaru je virus."
+        ],
+        [
+            "la seguridad",
+            "bezbednost",
+            "La seguridad en la red es importante.",
+            "Bezbednost na mreži je važna."
+        ],
+        [
+            "la conexión",
+            "konekcija",
+            "Se cortó la conexión.",
+            "Konekcija se prekinula."
+        ],
+        [
+            "el router",
+            "ruter",
+            "El router está en el pasillo.",
+            "Ruter stoji u hodniku."
+        ],
+        [
+            "el ordenador",
+            "računar",
+            "Mi ordenador funciona.",
+            "Moj računar radi."
+        ],
+        [
+            "el portátil",
+            "laptop",
+            "El portátil está sobre la mesa.",
+            "Laptop leži na stolu."
+        ],
+        [
+            "el móvil",
+            "pametni telefon",
+            "Mi móvil siempre está conmigo.",
+            "Pametni telefon je uvek sa mnom."
+        ],
+        [
+            "el teclado",
+            "tastatura",
+            "Mi teclado es nuevo.",
+            "Tastatura mi je nova."
+        ],
+        [
+            "el ratón",
+            "miš",
+            "El ratón no funciona.",
+            "Miš ne radi."
+        ],
+        [
+            "el archivo",
+            "fajl",
+            "El archivo es muy grande.",
+            "Fajl je veoma veliki."
+        ],
+        [
+            "la carpeta",
+            "folder",
+            "El archivo está en una carpeta.",
+            "Fajl je u folderu."
+        ],
+        [
+            "gratuito",
+            "besplatan",
+            "El envío es gratuito.",
+            "Dostava je besplatna."
+        ],
+        [
+            "en línea",
+            "na mreži",
+            "Quedamos en línea.",
+            "Sastajemo se na mreži."
+        ],
+        [
+            "el amigo",
+            "prijatelj",
+            "Mi amigo vive en otra ciudad.",
+            "Moj prijatelj živi u drugom gradu."
+        ],
+        [
+            "las novedades",
+            "fid",
+            "Las novedades se han actualizado.",
+            "Fid vesti se osvežio."
+        ]
+    ],
+    "story": {
+        "title_es": "Una tarde en línea",
+        "title_sr": "Veče na mreži",
+        "text": "Por{uveče|por} la{—|el} tarde{veče|tarde} me{se|me} siento{sedam|sentarse} delante{ispred|delante} del{—|de} ordenador{računara|ordenador}. Abro{otvaram|abrir} el{—|el} navegador{pregledač|navegador} y{i|y} inicio{prijavljujem se|iniciar} sesión{—|sesión} en{na|en} mi{moj|mi} cuenta{nalog|cuenta}. La{—|el} contraseña{lozinka|contraseña} es{je|ser} compleja{složena|complejo}, pero{ali|pero} la{—|el} conexión{veza|conexión} funciona{radi|funcionar} bien{dobro|bien}.\n\nLeo{čitam|leer} los{—|el} mensajes{poruke|mensaje} y{i|y} escribo{pišem|escribir} a{—|a} mis{svojim|mi} amigos{prijateljima|amigo} en{u|en} el{—|el} chat{četu|chat}. Veo{gledam|ver} un{jedan|un} vídeo{video|vídeo} gracioso{smešan|gracioso} y{i|y} dejo{ostavljam|dejar} un{jedan|un} comentario{komentar|comentario}. Mi{moj|mi} amigo{prijatelj|amigo} publica{objavljuje|publicar} una{jednu|un} foto{fotografiju|foto} nueva{novu|nuevo} en{na|en} su{svom|su} perfil{profilu|perfil}, y{i|y} le{mu|le} doy{dajem|dar} un{jedan|un} me{—|me} gusta{lajk|gusta}.\n\nDespués{posle|después} busco{tražim|buscar} una{jedan|un} receta{recept|receta} en{na|en} un{jednom|un} sitio{sajtu|sitio} web{—|web} y{i|y} descargo{preuzimam|descargar} un{jedan|un} archivo{fajl|archivo}. Cuidado{pažnja|cuidado}: hay{ima|haber} mucho{mnogo|mucho} spam{spama|spam} y{i|y} algún{neki|algún} virus{virus|virus}. ¡La{—|el} seguridad{bezbednost|seguridad} es{je|ser} importante{važna|importante}!"
+    }
+}

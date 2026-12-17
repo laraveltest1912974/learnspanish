@@ -1,0 +1,210 @@
+{
+    "name": "Geography and maps",
+    "description": "Continents, rivers, mountains, countries and directions",
+    "words": [
+        [
+            "geography",
+            "Geography is my favourite subject."
+        ],
+        [
+            "map",
+            "A river is visible on the map."
+        ],
+        [
+            "globe",
+            "The globe stands on the shelf."
+        ],
+        [
+            "continent",
+            "Africa is a big continent."
+        ],
+        [
+            "ocean",
+            "The ocean is very deep."
+        ],
+        [
+            "sea",
+            "The Black Sea is warm."
+        ],
+        [
+            "island",
+            "There are no people on the island."
+        ],
+        [
+            "peninsula",
+            "Crimea is a peninsula."
+        ],
+        [
+            "river",
+            "The Volga is a big river."
+        ],
+        [
+            "lake",
+            "Baikal is the deepest lake."
+        ],
+        [
+            "waterfall",
+            "The waterfall roars."
+        ],
+        [
+            "mountain",
+            "The mountain is very high."
+        ],
+        [
+            "volcano",
+            "The volcano is dormant."
+        ],
+        [
+            "desert",
+            "It is hot in the desert."
+        ],
+        [
+            "forest",
+            "The forest takes up a lot of space."
+        ],
+        [
+            "steppe",
+            "The wind blows on the steppe."
+        ],
+        [
+            "plain",
+            "The plain is very wide."
+        ],
+        [
+            "valley",
+            "The village lies in a valley."
+        ],
+        [
+            "coast",
+            "We are holidaying on the coast."
+        ],
+        [
+            "bay",
+            "The bay is deep."
+        ],
+        [
+            "strait",
+            "The strait connects two seas."
+        ],
+        [
+            "country",
+            "Russia is a big country."
+        ],
+        [
+            "capital",
+            "Moscow is the capital of Russia."
+        ],
+        [
+            "city",
+            "This is an old city."
+        ],
+        [
+            "border",
+            "The border runs along the river."
+        ],
+        [
+            "north",
+            "It is cold in the north."
+        ],
+        [
+            "south",
+            "It is warm in the south."
+        ],
+        [
+            "east",
+            "The sun rises in the east."
+        ],
+        [
+            "west",
+            "The sun sets in the west."
+        ],
+        [
+            "latitude",
+            "The latitude is marked on the map."
+        ],
+        [
+            "longitude",
+            "The longitude is also marked."
+        ],
+        [
+            "climate",
+            "The climate here is mild."
+        ],
+        [
+            "population",
+            "The city's population is growing."
+        ],
+        [
+            "territory",
+            "The country's territory is huge."
+        ],
+        [
+            "region",
+            "This region is very beautiful."
+        ],
+        [
+            "scale",
+            "The scale of the map is small."
+        ],
+        [
+            "compass",
+            "The compass points north."
+        ],
+        [
+            "route",
+            "We plan a route on the map."
+        ],
+        [
+            "traveller",
+            "The traveller goes on foot."
+        ],
+        [
+            "explorer",
+            "The explorer discovered an island."
+        ],
+        [
+            "to discover",
+            "People discovered new lands."
+        ],
+        [
+            "to be located",
+            "The city is located on a river."
+        ],
+        [
+            "to flow",
+            "The river flows through the city."
+        ],
+        [
+            "to wash",
+            "The sea washes the shores."
+        ],
+        [
+            "to border",
+            "Russia borders China."
+        ],
+        [
+            "to be situated",
+            "The village is situated by the river."
+        ],
+        [
+            "northern",
+            "The North Pole is very cold."
+        ],
+        [
+            "southern",
+            "The south wind is warm."
+        ],
+        [
+            "high",
+            "The high mountain is covered with snow."
+        ],
+        [
+            "deep",
+            "The lake is very deep."
+        ]
+    ],
+    "story": {
+        "title": "A journey on the map",
+        "text": "Me{me} encanta{I love} la{the} geografía{geography}. Hoy{today} miro{I look at} el{the} mapa{map} y{and} el{the} globo{globe} terráqueo{—}. En{on} la{the} Tierra{Earth} hay{there are} cinco{five} océanos{oceans} y{and} muchos{many} continentes{continents}.\n\nViajo{I travel} con{with} el{the} dedo{finger} por{across} el{the} mapa{map}. Empiezo{I start} en{in} la{the} capital{capital} de{of} un{a} país{country} grande{big}, voy{I go} hacia{towards} el{the} norte{north} y{and} llego{I reach} a{to} un{a} lago{lake} profundo{deep}. Después{then} sigo{I follow} un{a} río{river} hasta{to} el{the} mar{sea}.\n\nEn{in} el{the} sur{south} hay{there are} montañas{mountains} altas{high} y{and} un{a} desierto{desert}. En{on} la{the} costa{coast} hay{there is} una{a} isla{island} bonita{beautiful}. Uso{I use} una{a} brújula{compass}: el{the} este{east} y{and} el{the} oeste{west} están{are} lejos{far}. ¡Qué{what a} viaje{journey} tan{so} largo{long}!"
+    }
+}

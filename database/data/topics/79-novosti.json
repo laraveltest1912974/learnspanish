@@ -1,0 +1,313 @@
+{
+    "slug": "novosti",
+    "name_es": "Las noticias y los periódicos",
+    "name_sr": "Vesti i novine",
+    "description": "Novine, televizija, novinari i vesti dana",
+    "words": [
+        [
+            "las noticias",
+            "vesti",
+            "¿Qué noticias hay hoy?",
+            "Kakve su danas vesti?"
+        ],
+        [
+            "el periódico",
+            "novine",
+            "Papá lee el periódico.",
+            "Tata čita novine."
+        ],
+        [
+            "la revista",
+            "časopis",
+            "Esta revista sale cada mes.",
+            "Ovaj časopis izlazi jednom mesečno."
+        ],
+        [
+            "el artículo",
+            "članak",
+            "El artículo es muy interesante.",
+            "Članak je veoma zanimljiv."
+        ],
+        [
+            "el titular",
+            "naslov",
+            "El titular es demasiado llamativo.",
+            "Naslov je preglasan."
+        ],
+        [
+            "el reportero",
+            "reporter",
+            "El reportero está junto al edificio.",
+            "Reporter stoji ispred zgrade."
+        ],
+        [
+            "el periodista",
+            "novinar",
+            "El periodista hace preguntas.",
+            "Novinar postavlja pitanja."
+        ],
+        [
+            "el redactor",
+            "urednik",
+            "El redactor lee el artículo.",
+            "Urednik čita članak."
+        ],
+        [
+            "la redacción",
+            "redakcija",
+            "La redacción está en el centro.",
+            "Redakcija je u centru."
+        ],
+        [
+            "el corresponsal",
+            "dopisnik",
+            "Nuestro corresponsal está en París.",
+            "Naš dopisnik je u Parizu."
+        ],
+        [
+            "la entrevista",
+            "intervju",
+            "Es una entrevista interesante.",
+            "Ovo je zanimljiv intervju."
+        ],
+        [
+            "el reportaje",
+            "reportaža",
+            "El reportaje viene del centro de la ciudad.",
+            "Reportaža se emituje iz centra grada."
+        ],
+        [
+            "la cadena de televisión",
+            "televizijski kanal",
+            "Esta cadena de televisión da las noticias.",
+            "Ovaj televizijski kanal prikazuje vesti."
+        ],
+        [
+            "el presentador",
+            "voditelj",
+            "El presentador sonríe.",
+            "Voditelj se osmehuje."
+        ],
+        [
+            "el locutor",
+            "spiker",
+            "El locutor lee el texto.",
+            "Spiker čita tekst."
+        ],
+        [
+            "la radio",
+            "radio",
+            "Mamá escucha la radio.",
+            "Mama sluša radio."
+        ],
+        [
+            "la emisión",
+            "etar",
+            "El programa está en emisión.",
+            "Program ide u etru."
+        ],
+        [
+            "la edición",
+            "izdanje",
+            "La edición de la noche del telediario.",
+            "Večernje izdanje vesti."
+        ],
+        [
+            "el acontecimiento",
+            "događaj",
+            "Es un acontecimiento importante.",
+            "Ovo je važan događaj."
+        ],
+        [
+            "el incidente",
+            "incident",
+            "El incidente ocurrió por la noche.",
+            "Incident se dogodio noću."
+        ],
+        [
+            "el accidente",
+            "nesreća",
+            "Hubo un accidente en la carretera.",
+            "Na putu se dogodila nesreća."
+        ],
+        [
+            "el incendio",
+            "požar",
+            "El incendio se apagó rápido.",
+            "Požar je brzo ugašen."
+        ],
+        [
+            "la política",
+            "politika",
+            "La política no me interesa.",
+            "Politika me ne zanima."
+        ],
+        [
+            "la economía",
+            "ekonomija",
+            "La economía del país crece.",
+            "Ekonomija zemlje raste."
+        ],
+        [
+            "el deporte",
+            "sport",
+            "Las noticias tienen una sección de deportes.",
+            "U vestima ima odeljak o sportu."
+        ],
+        [
+            "la cultura",
+            "kultura",
+            "El periódico tiene una página de cultura.",
+            "U novinama ima stranica o kulturi."
+        ],
+        [
+            "la opinión",
+            "mišljenje",
+            "Mi opinión es distinta.",
+            "Moje mišljenje je drugačije."
+        ],
+        [
+            "el hecho",
+            "činjenica",
+            "Esto no es un rumor, es un hecho.",
+            "Ovo nije glasina, već činjenica."
+        ],
+        [
+            "el rumor",
+            "glasina",
+            "Es solo un rumor.",
+            "Ovo je samo glasina."
+        ],
+        [
+            "la verdad",
+            "istina",
+            "Dime la verdad.",
+            "Reci mi istinu."
+        ],
+        [
+            "la mentira",
+            "laž",
+            "Es una mentira.",
+            "Ovo je laž."
+        ],
+        [
+            "la fuente",
+            "izvor",
+            "La fuente de información es fiable.",
+            "Izvor informacije je pouzdan."
+        ],
+        [
+            "la tirada",
+            "tiraž",
+            "La tirada del periódico es grande.",
+            "Tiraž novina je veliki."
+        ],
+        [
+            "el quiosco",
+            "kiosk",
+            "Compraremos el periódico en un quiosco.",
+            "Novine ćemo kupiti u kiosku."
+        ],
+        [
+            "el lector",
+            "čitalac",
+            "El lector escribe una carta a la redacción.",
+            "Čitalac piše pismo redakciji."
+        ],
+        [
+            "el oyente",
+            "slušalac",
+            "Un oyente llama a la radio.",
+            "Slušalac zove radio."
+        ],
+        [
+            "publicar",
+            "objavljivati",
+            "El periódico publicará el artículo.",
+            "Novine će objaviti članak."
+        ],
+        [
+            "informar",
+            "javljati",
+            "La radio informa del tiempo.",
+            "Radio javlja o vremenu."
+        ],
+        [
+            "contar",
+            "pričati",
+            "El periodista cuenta lo ocurrido.",
+            "Novinar priča o događaju."
+        ],
+        [
+            "enterarse",
+            "saznavati",
+            "Me entero de las noticias por el periódico.",
+            "Saznajem vesti iz novina."
+        ],
+        [
+            "comentar",
+            "razgovarati o",
+            "Comentamos las noticias.",
+            "Razgovaramo o vestima."
+        ],
+        [
+            "ocurrir",
+            "događati se",
+            "¿Qué ocurre en la ciudad?",
+            "Šta se događa u gradu?"
+        ],
+        [
+            "mostrar",
+            "prikazivati",
+            "El canal muestra un reportaje.",
+            "Kanal prikazuje reportažu."
+        ],
+        [
+            "último",
+            "poslednji",
+            "Son las últimas noticias.",
+            "Ovo su poslednje vesti."
+        ],
+        [
+            "principal",
+            "glavni",
+            "La noticia principal del día es un accidente.",
+            "Glavna vest dana je nesreća."
+        ],
+        [
+            "oficial",
+            "zvaničan",
+            "Es un comunicado oficial.",
+            "Ovo je zvanično saopštenje."
+        ],
+        [
+            "local",
+            "lokalni",
+            "Las noticias locales son interesantes.",
+            "Lokalne vesti su zanimljive."
+        ],
+        [
+            "internacional",
+            "međunarodni",
+            "Las noticias internacionales van primero.",
+            "Međunarodne vesti idu prve."
+        ],
+        [
+            "popular",
+            "popularan",
+            "Es una revista popular.",
+            "Ovo je popularan časopis."
+        ],
+        [
+            "la gacetilla",
+            "beleška",
+            "En el periódico hay una gacetilla sobre nosotros.",
+            "U novinama ima beleška o nama."
+        ]
+    ],
+    "story": {
+        "title_es": "Las noticias de la mañana",
+        "title_sr": "Jutarnje vesti",
+        "text": "Por{ujutru|por} la{—|el} mañana{jutro|mañana} papá{tata|papá} lee{čita|leer} el{—|el} periódico{novine|periódico} y{i|y} mamá{mama|mamá} escucha{sluša|escuchar} la{—|el} radio{radio|radio}. Yo{ja|yo} veo{gledam|ver} las{—|el} noticias{vesti|noticia} en{na|en} la{—|el} televisión{televiziji|televisión}. El{—|el} presentador{voditelj|presentador} sonríe{se smeši|sonreír} y{i|y} lee{čita|leer} los{—|el} titulares{naslove|titular}.\n\nLa{—|el} noticia{vest|noticia} principal{glavna|principal} es{je|ser} un{jedna|un} accidente{nesreća|accidente} en{na|en} la{—|el} carretera{putu|carretera}. Un{jedan|un} reportero{reporter|reportero} habla{govori|hablar} desde{sa|desde} el{—|el} lugar{mesta|lugar} y{i|y} un{jedan|un} corresponsal{dopisnik|corresponsal} informa{izveštava|informar} desde{iz|desde} París{Pariza|París}. Después{posle|después} hay{ima|haber} una{jedan|un} entrevista{intervju|entrevista} interesante{zanimljiv|interesante}.\n\nLuego{zatim|luego} leo{čitam|leer} un{jedan|un} artículo{članak|artículo} sobre{o|sobre} deporte{sportu|deporte}. Mi{moje|mi} opinión{mišljenje|opinión} es{je|ser} que{da|que} hay{ima|haber} muchos{mnogo|mucho} rumores{glasina|rumor}, pero{ali|pero} la{—|el} verdad{istina|verdad} es{je|ser} importante{važna|importante}. ¡Es{je|ser} bueno{dobro|bueno} estar{biti|estar} informado{informisan|informado}!"
+    }
+}

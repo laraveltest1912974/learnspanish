@@ -1,0 +1,210 @@
+{
+    "name": "Maths and geometry",
+    "description": "Numbers, calculation, shapes and measuring",
+    "words": [
+        [
+            "maths",
+            "Maths is a difficult subject."
+        ],
+        [
+            "number",
+            "This is a prime number."
+        ],
+        [
+            "digit",
+            "The number has five digits."
+        ],
+        [
+            "addition",
+            "Addition is easy."
+        ],
+        [
+            "subtraction",
+            "I know subtraction too."
+        ],
+        [
+            "multiplication",
+            "Multiplication is learned by heart."
+        ],
+        [
+            "division",
+            "Division is harder."
+        ],
+        [
+            "plus",
+            "Two plus three is five."
+        ],
+        [
+            "minus",
+            "Five minus two is three."
+        ],
+        [
+            "equation",
+            "Solve the equation."
+        ],
+        [
+            "example",
+            "This is a simple example."
+        ],
+        [
+            "problem",
+            "The problem is very interesting."
+        ],
+        [
+            "answer",
+            "My answer is correct."
+        ],
+        [
+            "solution",
+            "The solution takes a page."
+        ],
+        [
+            "mistake",
+            "There is a mistake in the example."
+        ],
+        [
+            "formula",
+            "The formula is written on the board."
+        ],
+        [
+            "fraction",
+            "One half is a fraction."
+        ],
+        [
+            "percent",
+            "The discount is ten percent."
+        ],
+        [
+            "half",
+            "Half the class came."
+        ],
+        [
+            "quarter",
+            "One quarter of a circle."
+        ],
+        [
+            "square",
+            "A square has four sides."
+        ],
+        [
+            "circle",
+            "Draw a circle."
+        ],
+        [
+            "triangle",
+            "A triangle has three angles."
+        ],
+        [
+            "rectangle",
+            "A door is a rectangle."
+        ],
+        [
+            "line",
+            "Draw a straight line."
+        ],
+        [
+            "angle",
+            "This is a right angle."
+        ],
+        [
+            "point",
+            "Put a dot."
+        ],
+        [
+            "side",
+            "One side is longer."
+        ],
+        [
+            "diameter",
+            "The diameter of the circle is ten centimetres."
+        ],
+        [
+            "radius",
+            "The radius is half the diameter."
+        ],
+        [
+            "area",
+            "The area of the room is twenty metres."
+        ],
+        [
+            "length",
+            "The length of the table is two metres."
+        ],
+        [
+            "width",
+            "The width of the window is a metre."
+        ],
+        [
+            "height",
+            "The height of the wall is three metres."
+        ],
+        [
+            "volume",
+            "The volume of the bottle is a litre."
+        ],
+        [
+            "graph",
+            "Look at the graph."
+        ],
+        [
+            "calculator",
+            "The calculator is in the bag."
+        ],
+        [
+            "ruler",
+            "Length is measured with a ruler."
+        ],
+        [
+            "compass",
+            "A circle is drawn with a compass."
+        ],
+        [
+            "notebook",
+            "Write it in the notebook."
+        ],
+        [
+            "board",
+            "The teacher writes on the board."
+        ],
+        [
+            "teacher",
+            "The teacher explains the lesson."
+        ],
+        [
+            "to count",
+            "The little one can count to ten."
+        ],
+        [
+            "to solve",
+            "I am solving a problem."
+        ],
+        [
+            "to add",
+            "We add numbers."
+        ],
+        [
+            "to subtract",
+            "You must subtract the smaller from the larger."
+        ],
+        [
+            "to multiply",
+            "We multiply two by three."
+        ],
+        [
+            "to divide",
+            "Ten must be divided by two."
+        ],
+        [
+            "to measure",
+            "We measure the length of the table."
+        ],
+        [
+            "to draw",
+            "The engineer draws a plan."
+        ]
+    ],
+    "story": {
+        "title": "A maths lesson",
+        "text": "Hoy{today} tenemos{we have} una{a} clase{class} de{of} matemáticas{maths}. El{the} profesor{teacher} escribe{writes} un{a} problema{problem} en{on} la{the} pizarra{board}: hay{one must} que{—} resolver{solve} una{a} ecuación{equation}.\n\nYo{I} escribo{write} en{in} mi{my} cuaderno{notebook} y{and} uso{I use} la{the} calculadora{calculator}. Primero{first} hago{I do} una{a} suma{addition} y{and} una{a} resta{subtraction}; después{then} una{a} multiplicación{multiplication} y{and} una{a} división{division}. Dos{two} más{plus} tres{three} son{is} cinco{five}.\n\nLuego{then} dibujamos{we draw} un{a} círculo{circle}, un{a} cuadrado{square} y{and} un{a} triángulo{triangle}. Medimos{we measure} el{the} diámetro{diameter} con{with} una{a} regla{ruler}. Mi{my} respuesta{answer} es{is} correcta{correct}. ¡Me{me} gustan{I like} las{the} matemáticas{maths}!"
+    }
+}

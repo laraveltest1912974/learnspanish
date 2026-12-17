@@ -1,0 +1,210 @@
+{
+    "name": "The internet and social media",
+    "description": "Websites, messages, accounts and life online",
+    "words": [
+        [
+            "internet",
+            "There is internet in the house."
+        ],
+        [
+            "network",
+            "The network is slow today."
+        ],
+        [
+            "website",
+            "I like this website."
+        ],
+        [
+            "page",
+            "The page won't open."
+        ],
+        [
+            "link",
+            "Send me the link."
+        ],
+        [
+            "password",
+            "The password must be complex."
+        ],
+        [
+            "username",
+            "Enter your username."
+        ],
+        [
+            "account",
+            "I have two accounts."
+        ],
+        [
+            "profile",
+            "The profile photo is new."
+        ],
+        [
+            "message",
+            "I received your message."
+        ],
+        [
+            "chat",
+            "We write in the chat."
+        ],
+        [
+            "post",
+            "This post is very popular."
+        ],
+        [
+            "comment",
+            "There are many comments under the post."
+        ],
+        [
+            "like",
+            "He gave a like."
+        ],
+        [
+            "follower",
+            "She has a thousand followers."
+        ],
+        [
+            "subscription",
+            "The subscription is free."
+        ],
+        [
+            "video",
+            "I am watching a funny video."
+        ],
+        [
+            "channel",
+            "This is my favourite channel."
+        ],
+        [
+            "blog",
+            "He runs a travel blog."
+        ],
+        [
+            "blogger",
+            "The blogger writes about food."
+        ],
+        [
+            "search",
+            "The search took a second."
+        ],
+        [
+            "browser",
+            "Open the browser."
+        ],
+        [
+            "tab",
+            "I have ten tabs open."
+        ],
+        [
+            "app",
+            "This app is free."
+        ],
+        [
+            "to download",
+            "I am downloading a film."
+        ],
+        [
+            "to send",
+            "I am sending a letter."
+        ],
+        [
+            "to receive",
+            "We receive a lot of messages."
+        ],
+        [
+            "to write",
+            "I am writing to a friend."
+        ],
+        [
+            "to read",
+            "She loves reading blogs."
+        ],
+        [
+            "to search",
+            "I am looking for a recipe."
+        ],
+        [
+            "to click",
+            "Don't click this link."
+        ],
+        [
+            "to log in",
+            "I am logging into my account."
+        ],
+        [
+            "to register",
+            "You need to register on the site."
+        ],
+        [
+            "advert",
+            "The advert gets in the way of reading."
+        ],
+        [
+            "spam",
+            "There is a lot of spam in the mail."
+        ],
+        [
+            "virus",
+            "The computer has a virus."
+        ],
+        [
+            "security",
+            "Online security is important."
+        ],
+        [
+            "connection",
+            "The connection dropped."
+        ],
+        [
+            "router",
+            "The router is in the hallway."
+        ],
+        [
+            "computer",
+            "My computer is working."
+        ],
+        [
+            "laptop",
+            "The laptop is on the table."
+        ],
+        [
+            "smartphone",
+            "My smartphone is always with me."
+        ],
+        [
+            "keyboard",
+            "My keyboard is new."
+        ],
+        [
+            "mouse",
+            "The mouse isn't working."
+        ],
+        [
+            "file",
+            "The file is very big."
+        ],
+        [
+            "folder",
+            "The file is in a folder."
+        ],
+        [
+            "free",
+            "Delivery is free."
+        ],
+        [
+            "online",
+            "We meet online."
+        ],
+        [
+            "friend",
+            "My friend lives in another city."
+        ],
+        [
+            "feed",
+            "The news feed has refreshed."
+        ]
+    ],
+    "story": {
+        "title": "An evening online",
+        "text": "Por{in} la{the} tarde{evening} me{myself} siento{I sit} delante{in front} del{of the} ordenador{computer}. Abro{I open} el{the} navegador{browser} y{and} inicio{I log in} sesión{—} en{on} mi{my} cuenta{account}. La{the} contraseña{password} es{is} compleja{complex}, pero{but} la{the} conexión{connection} funciona{works} bien{well}.\n\nLeo{I read} los{the} mensajes{messages} y{and} escribo{I write} a{to} mis{my} amigos{friends} en{in} el{the} chat{chat}. Veo{I watch} un{a} vídeo{video} gracioso{funny} y{and} dejo{I leave} un{a} comentario{comment}. Mi{my} amigo{friend} publica{posts} una{a} foto{photo} nueva{new} en{on} su{his} perfil{profile}, y{and} le{him} doy{I give} un{a} me{—} gusta{like}.\n\nDespués{then} busco{I search for} una{a} receta{recipe} en{on} un{a} sitio{site} web{—} y{and} descargo{I download} un{a} archivo{file}. Cuidado{careful}: hay{there is} mucho{a lot of} spam{spam} y{and} algún{some} virus{virus}. ¡La{the} seguridad{security} es{is} importante{important}!"
+    }
+}

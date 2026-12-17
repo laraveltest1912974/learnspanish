@@ -1,0 +1,313 @@
+{
+    "slug": "matematika",
+    "name_es": "Matemáticas y geometría",
+    "name_sr": "Matematika i geometrija",
+    "description": "Brojevi, računanje, oblici i merenje",
+    "words": [
+        [
+            "las matemáticas",
+            "matematika",
+            "Las matemáticas son una asignatura difícil.",
+            "Matematika je težak predmet."
+        ],
+        [
+            "el número",
+            "broj",
+            "Este es un número primo.",
+            "Ovo je prost broj."
+        ],
+        [
+            "la cifra",
+            "cifra",
+            "El número tiene cinco cifras.",
+            "U broju ima pet cifara."
+        ],
+        [
+            "la suma",
+            "sabiranje",
+            "La suma es fácil.",
+            "Sabiranje je lako."
+        ],
+        [
+            "la resta",
+            "oduzimanje",
+            "La resta también la sé.",
+            "Oduzimanje takođe znam."
+        ],
+        [
+            "la multiplicación",
+            "množenje",
+            "La multiplicación se aprende de memoria.",
+            "Množenje se uči napamet."
+        ],
+        [
+            "la división",
+            "deljenje",
+            "La división es más difícil.",
+            "Deljenje je teže."
+        ],
+        [
+            "más",
+            "plus",
+            "Dos más tres son cinco.",
+            "Dva plus tri je pet."
+        ],
+        [
+            "menos",
+            "minus",
+            "Cinco menos dos son tres.",
+            "Pet minus dva je tri."
+        ],
+        [
+            "la ecuación",
+            "jednačina",
+            "Resuelve la ecuación.",
+            "Rešite jednačinu."
+        ],
+        [
+            "el ejemplo",
+            "primer",
+            "Es un ejemplo sencillo.",
+            "Ovo je jednostavan primer."
+        ],
+        [
+            "el problema",
+            "zadatak",
+            "El problema es muy interesante.",
+            "Zadatak je veoma zanimljiv."
+        ],
+        [
+            "la respuesta",
+            "odgovor",
+            "Mi respuesta es correcta.",
+            "Moj odgovor je tačan."
+        ],
+        [
+            "la solución",
+            "rešenje",
+            "La solución ocupa una página.",
+            "Rešenje zauzima stranicu."
+        ],
+        [
+            "el error",
+            "greška",
+            "Hay un error en el ejemplo.",
+            "U primeru ima greška."
+        ],
+        [
+            "la fórmula",
+            "formula",
+            "La fórmula está escrita en la pizarra.",
+            "Formula je napisana na tabli."
+        ],
+        [
+            "la fracción",
+            "razlomak",
+            "Un medio es una fracción.",
+            "Jedna druga je razlomak."
+        ],
+        [
+            "el porcentaje",
+            "procenat",
+            "El descuento es del diez por ciento.",
+            "Popust je deset procenata."
+        ],
+        [
+            "la mitad",
+            "polovina",
+            "Vino la mitad de la clase.",
+            "Polovina odeljenja je došla."
+        ],
+        [
+            "el cuarto",
+            "četvrtina",
+            "Un cuarto de círculo.",
+            "Jedna četvrtina kruga."
+        ],
+        [
+            "el cuadrado",
+            "kvadrat",
+            "Un cuadrado tiene cuatro lados.",
+            "Kvadrat ima četiri stranice."
+        ],
+        [
+            "el círculo",
+            "krug",
+            "Dibuja un círculo.",
+            "Nacrtaj krug."
+        ],
+        [
+            "el triángulo",
+            "trougao",
+            "Un triángulo tiene tres ángulos.",
+            "Trougao ima tri ugla."
+        ],
+        [
+            "el rectángulo",
+            "pravougaonik",
+            "Una puerta es un rectángulo.",
+            "Vrata su pravougaonik."
+        ],
+        [
+            "la línea",
+            "linija",
+            "Traza una línea recta.",
+            "Povuci pravu liniju."
+        ],
+        [
+            "el ángulo",
+            "ugao",
+            "Es un ángulo recto.",
+            "Ovo je prav ugao."
+        ],
+        [
+            "el punto",
+            "tačka",
+            "Pon un punto.",
+            "Stavi tačku."
+        ],
+        [
+            "el lado",
+            "stranica",
+            "Un lado es más largo.",
+            "Jedna stranica je duža."
+        ],
+        [
+            "el diámetro",
+            "prečnik",
+            "El diámetro del círculo es de diez centímetros.",
+            "Prečnik kruga je deset centimetara."
+        ],
+        [
+            "el radio",
+            "poluprečnik",
+            "El radio es la mitad del diámetro.",
+            "Poluprečnik je upola manji od prečnika."
+        ],
+        [
+            "el área",
+            "površina",
+            "El área de la habitación es de veinte metros.",
+            "Površina sobe je dvadeset metara."
+        ],
+        [
+            "la longitud",
+            "dužina",
+            "La longitud de la mesa es de dos metros.",
+            "Dužina stola je dva metra."
+        ],
+        [
+            "la anchura",
+            "širina",
+            "La anchura de la ventana es de un metro.",
+            "Širina prozora je metar."
+        ],
+        [
+            "la altura",
+            "visina",
+            "La altura de la pared es de tres metros.",
+            "Visina zida je tri metra."
+        ],
+        [
+            "el volumen",
+            "zapremina",
+            "El volumen de la botella es de un litro.",
+            "Zapremina flaše je litar."
+        ],
+        [
+            "el gráfico",
+            "grafikon",
+            "Mira el gráfico.",
+            "Pogledaj grafikon."
+        ],
+        [
+            "la calculadora",
+            "kalkulator",
+            "La calculadora está en la mochila.",
+            "Kalkulator je u torbi."
+        ],
+        [
+            "la regla",
+            "lenjir",
+            "La longitud se mide con una regla.",
+            "Lenjirom se meri dužina."
+        ],
+        [
+            "el compás",
+            "šestar",
+            "El círculo se dibuja con un compás.",
+            "Šestarom se crta krug."
+        ],
+        [
+            "el cuaderno",
+            "sveska",
+            "Escríbelo en el cuaderno.",
+            "Zapiši u svesku."
+        ],
+        [
+            "la pizarra",
+            "tabla",
+            "El profesor escribe en la pizarra.",
+            "Nastavnik piše na tabli."
+        ],
+        [
+            "el profesor",
+            "nastavnik",
+            "El profesor explica la lección.",
+            "Nastavnik objašnjava čas."
+        ],
+        [
+            "contar",
+            "računati",
+            "El pequeño sabe contar hasta diez.",
+            "Mališan ume da broji do deset."
+        ],
+        [
+            "resolver",
+            "rešavati",
+            "Resuelvo un problema.",
+            "Rešavam zadatak."
+        ],
+        [
+            "sumar",
+            "sabirati",
+            "Sumamos números.",
+            "Sabiramo brojeve."
+        ],
+        [
+            "restar",
+            "oduzimati",
+            "Hay que restar el menor del mayor.",
+            "Treba oduzimati manje od većeg."
+        ],
+        [
+            "multiplicar",
+            "množiti",
+            "Multiplicamos dos por tres.",
+            "Množimo dva sa tri."
+        ],
+        [
+            "dividir",
+            "deliti",
+            "Hay que dividir diez entre dos.",
+            "Deset treba deliti sa dva."
+        ],
+        [
+            "medir",
+            "meriti",
+            "Medimos la longitud de la mesa.",
+            "Merimo dužinu stola."
+        ],
+        [
+            "dibujar",
+            "crtati",
+            "El ingeniero dibuja un plano.",
+            "Inženjer crta plan."
+        ]
+    ],
+    "story": {
+        "title_es": "Una clase de matemáticas",
+        "title_sr": "Čas matematike",
+        "text": "Hoy{danas|hoy} tenemos{imamo|tener} una{jedan|un} clase{čas|clase} de{—|de} matemáticas{matematike|matemáticas}. El{—|el} profesor{nastavnik|profesor} escribe{piše|escribir} un{jedan|un} problema{zadatak|problema} en{na|en} la{—|el} pizarra{tabli|pizarra}: hay{treba|haber} que{—|que} resolver{rešiti|resolver} una{jednu|un} ecuación{jednačinu|ecuación}.\n\nYo{ja|yo} escribo{pišem|escribir} en{u|en} mi{svoju|mi} cuaderno{svesku|cuaderno} y{i|y} uso{koristim|usar} la{—|el} calculadora{kalkulator|calculadora}. Primero{prvo|primero} hago{radim|hacer} una{jedno|un} suma{sabiranje|suma} y{i|y} una{jedno|un} resta{oduzimanje|resta}; después{posle|después} una{jedno|un} multiplicación{množenje|multiplicación} y{i|y} una{jedno|un} división{deljenje|división}. Dos{dva|dos} más{plus|más} tres{tri|tres} son{je|ser} cinco{pet|cinco}.\n\nLuego{zatim|luego} dibujamos{crtamo|dibujar} un{jedan|un} círculo{krug|círculo}, un{jedan|un} cuadrado{kvadrat|cuadrado} y{i|y} un{jedan|un} triángulo{trougao|triángulo}. Medimos{merimo|medir} el{—|el} diámetro{prečnik|diámetro} con{sa|con} una{jednim|un} regla{lenjirom|regla}. Mi{moj|mi} respuesta{odgovor|respuesta} es{je|ser} correcta{tačan|correcto}. ¡Me{mi|me} gustan{sviđaju se|gustar} las{—|el} matemáticas{matematike|matemáticas}!"
+    }
+}

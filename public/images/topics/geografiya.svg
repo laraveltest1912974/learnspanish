@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- map sheet -->
+  <rect x="24" y="22" width="272" height="156" rx="6" fill="#bae6fd" stroke="#92400e" stroke-width="4"/>
+  <path d="M110 22 V178 M200 22 V178 M24 76 H296 M24 126 H296" stroke="#fff" stroke-width="1.5" opacity=".6"/>
+  <!-- continents -->
+  <path d="M52 58 q18 -24 52 -14 q20 12 6 30 q-8 22 -34 24 q-26 -6 -24 -40z" fill="#4ade80" stroke="#15803d" stroke-width="2"/>
+  <path d="M150 50 q28 -14 52 6 q12 22 -6 36 q-4 28 -26 36 q-22 -20 -14 -46 q-16 -14 -6 -32z" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+  <path d="M232 100 q24 -10 44 8 q4 24 -22 32 q-24 -4 -22 -40z" fill="#a3e635" stroke="#15803d" stroke-width="2"/>
+  <path d="M70 130 q18 -6 30 8 q-2 14 -24 14 q-14 -8 -6 -22z" fill="#4ade80" stroke="#15803d" stroke-width="2"/>
+  <!-- mountains -->
+  <path d="M164 74 l8 -12 l8 12z M176 78 l6 -10 l6 10z" fill="#78716c"/>
+  <!-- dotted route -->
+  <path d="M84 84 Q130 120 176 96 T262 118" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <!-- pin -->
+  <g transform="translate(262 118)">
+    <path d="M0 0 q-12 -16 -12 -26 a12 12 0 0 1 24 0 q0 10 -12 26z" fill="#dc2626"/>
+    <circle cy="-26" r="4.5" fill="#fff"/>
+  </g>
+  <!-- compass rose -->
+  <g transform="translate(56 150)">
+    <circle r="16" fill="#fff" stroke="#92400e" stroke-width="2"/>
+    <path d="M0 -14 L4 0 L0 14 L-4 0z" fill="#dc2626"/>
+    <path d="M-14 0 L0 -4 L14 0 L0 4z" fill="#475569"/>
+  </g>
+</svg>

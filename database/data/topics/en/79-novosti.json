@@ -1,0 +1,210 @@
+{
+    "name": "News and newspapers",
+    "description": "Newspapers, television, journalists and the news of the day",
+    "words": [
+        [
+            "news",
+            "What is the news today?"
+        ],
+        [
+            "newspaper",
+            "Dad reads the newspaper."
+        ],
+        [
+            "magazine",
+            "This magazine comes out monthly."
+        ],
+        [
+            "article",
+            "The article is very interesting."
+        ],
+        [
+            "headline",
+            "The headline is too loud."
+        ],
+        [
+            "reporter",
+            "The reporter stands by the building."
+        ],
+        [
+            "journalist",
+            "The journalist asks questions."
+        ],
+        [
+            "editor",
+            "The editor reads the article."
+        ],
+        [
+            "editorial office",
+            "The editorial office is in the centre."
+        ],
+        [
+            "correspondent",
+            "Our correspondent is in Paris."
+        ],
+        [
+            "interview",
+            "This is an interesting interview."
+        ],
+        [
+            "report",
+            "The report comes from the city centre."
+        ],
+        [
+            "TV channel",
+            "This TV channel shows the news."
+        ],
+        [
+            "presenter",
+            "The presenter smiles."
+        ],
+        [
+            "announcer",
+            "The announcer reads the text."
+        ],
+        [
+            "radio",
+            "Mom listens to the radio."
+        ],
+        [
+            "air",
+            "The programme is on air."
+        ],
+        [
+            "edition",
+            "The evening news edition."
+        ],
+        [
+            "event",
+            "This is an important event."
+        ],
+        [
+            "incident",
+            "The incident happened at night."
+        ],
+        [
+            "accident",
+            "There was an accident on the road."
+        ],
+        [
+            "fire",
+            "The fire was quickly put out."
+        ],
+        [
+            "politics",
+            "Politics does not interest me."
+        ],
+        [
+            "economy",
+            "The country's economy is growing."
+        ],
+        [
+            "sport",
+            "The news has a sports section."
+        ],
+        [
+            "culture",
+            "The paper has a culture page."
+        ],
+        [
+            "opinion",
+            "My opinion is different."
+        ],
+        [
+            "fact",
+            "This is not a rumour but a fact."
+        ],
+        [
+            "rumour",
+            "This is only a rumour."
+        ],
+        [
+            "truth",
+            "Tell me the truth."
+        ],
+        [
+            "lie",
+            "This is a lie."
+        ],
+        [
+            "source",
+            "The source of information is reliable."
+        ],
+        [
+            "circulation",
+            "The newspaper's circulation is large."
+        ],
+        [
+            "kiosk",
+            "We'll buy the paper at a kiosk."
+        ],
+        [
+            "reader",
+            "The reader writes a letter to the editors."
+        ],
+        [
+            "listener",
+            "A listener calls the radio."
+        ],
+        [
+            "to publish",
+            "The paper will publish the article."
+        ],
+        [
+            "to report",
+            "The radio reports on the weather."
+        ],
+        [
+            "to tell",
+            "The journalist tells about the event."
+        ],
+        [
+            "to find out",
+            "I find out the news from the paper."
+        ],
+        [
+            "to discuss",
+            "We discuss the news."
+        ],
+        [
+            "to happen",
+            "What is happening in the city?"
+        ],
+        [
+            "to show",
+            "The channel shows a report."
+        ],
+        [
+            "latest",
+            "These are the latest news."
+        ],
+        [
+            "main",
+            "The main news of the day is an accident."
+        ],
+        [
+            "official",
+            "This is an official statement."
+        ],
+        [
+            "local",
+            "Local news is interesting."
+        ],
+        [
+            "international",
+            "International news comes first."
+        ],
+        [
+            "popular",
+            "This is a popular magazine."
+        ],
+        [
+            "short piece",
+            "There is a short piece about us in the paper."
+        ]
+    ],
+    "story": {
+        "title": "The morning news",
+        "text": "Por{in} la{the} mañana{morning} papá{Dad} lee{reads} el{the} periódico{newspaper} y{and} mamá{Mum} escucha{listens to} la{the} radio{radio}. Yo{I} veo{I watch} las{the} noticias{news} en{on} la{the} televisión{television}. El{the} presentador{presenter} sonríe{smiles} y{and} lee{reads} los{the} titulares{headlines}.\n\nLa{the} noticia{news item} principal{main} es{is} un{a} accidente{accident} en{on} la{the} carretera{road}. Un{a} reportero{reporter} habla{speaks} desde{from} el{the} lugar{place} y{and} un{a} corresponsal{correspondent} informa{reports} desde{from} París{Paris}. Después{then} hay{there is} una{a} entrevista{interview} interesante{interesting}.\n\nLuego{then} leo{I read} un{a} artículo{article} sobre{about} deporte{sport}. Mi{my} opinión{opinion} es{is} que{that} hay{there are} muchos{many} rumores{rumours}, pero{but} la{the} verdad{truth} es{is} importante{important}. ¡Es{is} bueno{good} estar{to be} informado{informed}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "geografiya",
+    "name_es": "Geografía y mapas",
+    "name_sr": "Geografija i mapa",
+    "description": "Kontinenti, reke, planine, zemlje i strane sveta",
+    "words": [
+        [
+            "la geografía",
+            "geografija",
+            "La geografía es mi asignatura favorita.",
+            "Geografija je moja omiljena tema."
+        ],
+        [
+            "el mapa",
+            "mapa",
+            "En el mapa se ve un río.",
+            "Na mapi se vidi reka."
+        ],
+        [
+            "el globo terráqueo",
+            "globus",
+            "El globo terráqueo está en la estantería.",
+            "Globus stoji na polici."
+        ],
+        [
+            "el continente",
+            "kontinent",
+            "África es un continente grande.",
+            "Afrika je veliki kontinent."
+        ],
+        [
+            "el océano",
+            "okean",
+            "El océano es muy profundo.",
+            "Okean je veoma dubok."
+        ],
+        [
+            "el mar",
+            "more",
+            "El mar Negro es cálido.",
+            "Crno more je toplo."
+        ],
+        [
+            "la isla",
+            "ostrvo",
+            "En la isla no hay gente.",
+            "Na ostrvu nema ljudi."
+        ],
+        [
+            "la península",
+            "poluostrvo",
+            "Crimea es una península.",
+            "Krim je poluostrvo."
+        ],
+        [
+            "el río",
+            "reka",
+            "El Volga es un río grande.",
+            "Volga je velika reka."
+        ],
+        [
+            "el lago",
+            "jezero",
+            "El Baikal es el lago más profundo.",
+            "Bajkal je najdublje jezero."
+        ],
+        [
+            "la cascada",
+            "vodopad",
+            "La cascada ruge.",
+            "Vodopad šumi."
+        ],
+        [
+            "la montaña",
+            "planina",
+            "La montaña es muy alta.",
+            "Planina je veoma visoka."
+        ],
+        [
+            "el volcán",
+            "vulkan",
+            "El volcán está dormido.",
+            "Vulkan spava."
+        ],
+        [
+            "el desierto",
+            "pustinja",
+            "En el desierto hace calor.",
+            "U pustinji je vruće."
+        ],
+        [
+            "el bosque",
+            "šuma",
+            "El bosque ocupa mucho espacio.",
+            "Šuma zauzima mnogo prostora."
+        ],
+        [
+            "la estepa",
+            "stepa",
+            "En la estepa sopla el viento.",
+            "U stepi duva vetar."
+        ],
+        [
+            "la llanura",
+            "ravnica",
+            "La llanura es muy ancha.",
+            "Ravnica je veoma široka."
+        ],
+        [
+            "el valle",
+            "dolina",
+            "El pueblo está en un valle.",
+            "Selo leži u dolini."
+        ],
+        [
+            "la costa",
+            "obala",
+            "Pasamos las vacaciones en la costa.",
+            "Odmaramo se na obali."
+        ],
+        [
+            "la bahía",
+            "zaliv",
+            "La bahía es profunda.",
+            "Zaliv je dubok."
+        ],
+        [
+            "el estrecho",
+            "moreuz",
+            "El estrecho une dos mares.",
+            "Moreuz spaja dva mora."
+        ],
+        [
+            "el país",
+            "zemlja",
+            "Rusia es un país grande.",
+            "Rusija je velika zemlja."
+        ],
+        [
+            "la capital",
+            "glavni grad",
+            "Moscú es la capital de Rusia.",
+            "Moskva je glavni grad Rusije."
+        ],
+        [
+            "la ciudad",
+            "grad",
+            "Es una ciudad antigua.",
+            "Ovo je stari grad."
+        ],
+        [
+            "la frontera",
+            "granica",
+            "La frontera pasa por el río.",
+            "Granica ide rekom."
+        ],
+        [
+            "el norte",
+            "sever",
+            "En el norte hace frío.",
+            "Na severu je hladno."
+        ],
+        [
+            "el sur",
+            "jug",
+            "En el sur hace calor.",
+            "Na jugu je toplo."
+        ],
+        [
+            "el este",
+            "istok",
+            "El sol sale por el este.",
+            "Sunce izlazi na istoku."
+        ],
+        [
+            "el oeste",
+            "zapad",
+            "El sol se pone por el oeste.",
+            "Sunce zalazi na zapadu."
+        ],
+        [
+            "la latitud",
+            "geografska širina",
+            "La latitud está marcada en el mapa.",
+            "Geografska širina je naznačena na mapi."
+        ],
+        [
+            "la longitud",
+            "geografska dužina",
+            "La longitud también está marcada.",
+            "Geografska dužina je takođe naznačena."
+        ],
+        [
+            "el clima",
+            "klima",
+            "El clima aquí es suave.",
+            "Klima je ovde blaga."
+        ],
+        [
+            "la población",
+            "stanovništvo",
+            "La población de la ciudad crece.",
+            "Stanovništvo grada raste."
+        ],
+        [
+            "el territorio",
+            "teritorija",
+            "El territorio del país es enorme.",
+            "Teritorija zemlje je ogromna."
+        ],
+        [
+            "la región",
+            "region",
+            "Esta región es muy bonita.",
+            "Ovaj region je veoma lep."
+        ],
+        [
+            "la escala",
+            "razmera",
+            "La escala del mapa es pequeña.",
+            "Razmera mape je mala."
+        ],
+        [
+            "la brújula",
+            "kompas",
+            "La brújula señala el norte.",
+            "Kompas pokazuje sever."
+        ],
+        [
+            "el itinerario",
+            "ruta",
+            "Planeamos un itinerario en el mapa.",
+            "Planiramo rutu po mapi."
+        ],
+        [
+            "el viajero",
+            "putnik",
+            "El viajero va a pie.",
+            "Putnik ide peške."
+        ],
+        [
+            "el explorador",
+            "istraživač",
+            "El explorador descubrió una isla.",
+            "Istraživač je otkrio ostrvo."
+        ],
+        [
+            "descubrir",
+            "otkrivati",
+            "La gente descubrió tierras nuevas.",
+            "Ljudi su otkrivali nove zemlje."
+        ],
+        [
+            "estar situado",
+            "nalaziti se",
+            "La ciudad está situada junto a un río.",
+            "Grad se nalazi na reci."
+        ],
+        [
+            "fluir",
+            "proticati",
+            "El río fluye por la ciudad.",
+            "Reka protiče kroz grad."
+        ],
+        [
+            "bañar",
+            "zapljuskivati",
+            "El mar baña las costas.",
+            "More zapljuskuje obale."
+        ],
+        [
+            "limitar",
+            "graničiti se",
+            "Rusia limita con China.",
+            "Rusija se graniči sa Kinom."
+        ],
+        [
+            "encontrarse",
+            "biti smešten",
+            "El pueblo se encuentra junto al río.",
+            "Selo je smešteno kraj reke."
+        ],
+        [
+            "septentrional",
+            "severni",
+            "El Polo Norte es muy frío.",
+            "Severni pol je veoma hladan."
+        ],
+        [
+            "meridional",
+            "južni",
+            "El viento meridional es cálido.",
+            "Južni vetar je topao."
+        ],
+        [
+            "alto",
+            "visok",
+            "La montaña alta está cubierta de nieve.",
+            "Visoka planina je pokrivena snegom."
+        ],
+        [
+            "profundo",
+            "dubok",
+            "El lago es muy profundo.",
+            "Jezero je veoma duboko."
+        ]
+    ],
+    "story": {
+        "title_es": "Un viaje por el mapa",
+        "title_sr": "Putovanje po mapi",
+        "text": "Me{mi|me} encanta{sviđa se|encantar} la{—|el} geografía{geografija|geografía}. Hoy{danas|hoy} miro{gledam|mirar} el{—|el} mapa{mapu|mapa} y{i|y} el{—|el} globo{globus|globo} terráqueo{—|terráqueo}. En{na|en} la{—|el} Tierra{Zemlji|Tierra} hay{ima|haber} cinco{pet|cinco} océanos{okeana|océano} y{i|y} muchos{mnogo|mucho} continentes{kontinenata|continente}.\n\nViajo{putujem|viajar} con{sa|con} el{—|el} dedo{prstom|dedo} por{po|por} el{—|el} mapa{mapi|mapa}. Empiezo{počinjem|empezar} en{u|en} la{—|el} capital{glavnom gradu|capital} de{—|de} un{jedne|un} país{zemlje|país} grande{velike|grande}, voy{idem|ir} hacia{ka|hacia} el{—|el} norte{severu|norte} y{i|y} llego{stižem|llegar} a{do|a} un{jednog|un} lago{jezera|lago} profundo{dubokog|profundo}. Después{posle|después} sigo{idem|seguir} un{jedan|un} río{reku|río} hasta{do|hasta} el{—|el} mar{mora|mar}.\n\nEn{na|en} el{—|el} sur{jugu|sur} hay{ima|haber} montañas{planine|montaña} altas{visoke|alto} y{i|y} un{jedan|un} desierto{pustinja|desierto}. En{na|en} la{—|el} costa{obali|costa} hay{ima|haber} una{jedna|un} isla{ostrvo|isla} bonita{lepo|bonito}. Uso{koristim|usar} una{jednu|un} brújula{kompas|brújula}: el{—|el} este{istok|este} y{i|y} el{—|el} oeste{zapad|oeste} están{su|estar} lejos{daleko|lejos}. ¡Qué{kakvo|qué} viaje{putovanje|viaje} tan{tako|tan} largo{dugo|largo}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "telefon",
+    "name_es": "El teléfono y la comunicación",
+    "name_sr": "Telefon i veza",
+    "description": "Pozivi, poruke, punjači i razgovor preko telefona",
+    "words": [
+        [
+            "el teléfono",
+            "telefon",
+            "Me suena el teléfono.",
+            "Moj telefon zvoni."
+        ],
+        [
+            "el auricular",
+            "slušalica",
+            "Descuelga el teléfono.",
+            "Podigni slušalicu."
+        ],
+        [
+            "el número",
+            "broj",
+            "Apunta mi número.",
+            "Zapiši moj broj."
+        ],
+        [
+            "la llamada",
+            "poziv",
+            "Sonó una llamada por la noche.",
+            "Poziv je zazvonio noću."
+        ],
+        [
+            "la marcación",
+            "pozivanje",
+            "La marcación falló.",
+            "Pozivanje nije uspelo."
+        ],
+        [
+            "el tono",
+            "zvučni signal",
+            "En el auricular se oye un tono largo.",
+            "U slušalici je dug zvučni signal."
+        ],
+        [
+            "el mensaje",
+            "poruka",
+            "He enviado un mensaje.",
+            "Poslao sam poruku."
+        ],
+        [
+            "la cobertura",
+            "veza",
+            "Aquí la cobertura es mala.",
+            "Veza je ovde loša."
+        ],
+        [
+            "la señal",
+            "signal",
+            "No hay señal.",
+            "Nema signala."
+        ],
+        [
+            "la antena",
+            "antena",
+            "La antena está en el tejado.",
+            "Antena stoji na krovu."
+        ],
+        [
+            "el saldo",
+            "stanje na računu",
+            "Hay poco saldo.",
+            "Na računu je malo novca."
+        ],
+        [
+            "la tarifa",
+            "tarifa",
+            "Esta tarifa es barata.",
+            "Ova tarifa je jeftina."
+        ],
+        [
+            "el cargador",
+            "punjač",
+            "El cargador está en el bolso.",
+            "Punjač je u torbi."
+        ],
+        [
+            "la batería",
+            "baterija",
+            "La batería se gasta rápido.",
+            "Baterija se brzo prazni."
+        ],
+        [
+            "los auriculares",
+            "slušalice",
+            "Los auriculares están sobre la mesa.",
+            "Slušalice su na stolu."
+        ],
+        [
+            "el micrófono",
+            "mikrofon",
+            "El micrófono no funciona.",
+            "Mikrofon ne radi."
+        ],
+        [
+            "el altavoz",
+            "zvučnik",
+            "El altavoz suena muy bajo.",
+            "Zvučnik je previše tih."
+        ],
+        [
+            "el volumen",
+            "jačina zvuka",
+            "Sube el volumen.",
+            "Pojačaj jačinu zvuka."
+        ],
+        [
+            "la pantalla",
+            "ekran",
+            "La pantalla está rota.",
+            "Ekran je razbijen."
+        ],
+        [
+            "el botón",
+            "dugme",
+            "Pulsa el botón de llamar.",
+            "Pritisni dugme za poziv."
+        ],
+        [
+            "el contacto",
+            "kontakt",
+            "Hay muchos contactos en la lista.",
+            "Na spisku ima mnogo kontakata."
+        ],
+        [
+            "la lista",
+            "spisak",
+            "Esta es la lista de llamadas.",
+            "Ovo je spisak poziva."
+        ],
+        [
+            "la conversación",
+            "razgovor",
+            "La conversación fue corta.",
+            "Razgovor je bio kratak."
+        ],
+        [
+            "el abonado",
+            "pretplatnik",
+            "El abonado no está disponible.",
+            "Pretplatnik je nedostupan."
+        ],
+        [
+            "el operador",
+            "operater",
+            "El operador contesta rápido.",
+            "Operater odgovara brzo."
+        ],
+        [
+            "llamar",
+            "zvati",
+            "Tengo que llamar a mamá.",
+            "Moram da zovem mamu."
+        ],
+        [
+            "marcar",
+            "birati",
+            "Está marcando el número.",
+            "On bira broj."
+        ],
+        [
+            "contestar",
+            "odgovarati",
+            "Ella no contesta.",
+            "Ona ne odgovara."
+        ],
+        [
+            "devolver la llamada",
+            "ponovo pozvati",
+            "Devolveré la llamada luego.",
+            "Pozvaću ponovo kasnije."
+        ],
+        [
+            "escuchar",
+            "slušati",
+            "Te escucho.",
+            "Slušam te."
+        ],
+        [
+            "hablar",
+            "govoriti",
+            "Habla más despacio.",
+            "Govorite sporije."
+        ],
+        [
+            "esperar",
+            "čekati",
+            "Espero una llamada.",
+            "Čekam poziv."
+        ],
+        [
+            "conectar",
+            "spajati",
+            "El operador nos conecta.",
+            "Operater nas spaja."
+        ],
+        [
+            "encender",
+            "uključivati",
+            "Enciendo el teléfono.",
+            "Uključujem telefon."
+        ],
+        [
+            "apagar",
+            "isključivati",
+            "En el cine hay que apagar el sonido.",
+            "Treba isključivati zvuk u bioskopu."
+        ],
+        [
+            "cargar",
+            "puniti",
+            "Cargo el teléfono por la noche.",
+            "Punim telefon noću."
+        ],
+        [
+            "perder",
+            "gubiti",
+            "No pierdas el teléfono.",
+            "Ne gubi telefon."
+        ],
+        [
+            "encontrar",
+            "nalaziti",
+            "Encuentro rápido un número en la lista.",
+            "Brzo nalazim broj na spisku."
+        ],
+        [
+            "ocupado",
+            "zauzeto",
+            "Su línea siempre está ocupada.",
+            "Kod nje je uvek zauzeto."
+        ],
+        [
+            "diga",
+            "halo",
+            "Diga, ¿quién es?",
+            "Halo, ko je to?"
+        ],
+        [
+            "se oye",
+            "čuje se",
+            "Apenas se te oye.",
+            "Slabo te se čuje."
+        ],
+        [
+            "mal",
+            "loše",
+            "La conexión funciona mal.",
+            "Veza loše radi."
+        ],
+        [
+            "alto",
+            "glasno",
+            "No hables tan alto.",
+            "Ne govori tako glasno."
+        ],
+        [
+            "bajo",
+            "tiho",
+            "Habla bajo.",
+            "Govori tiho."
+        ],
+        [
+            "lejos",
+            "daleko",
+            "La abuela vive lejos.",
+            "Baka živi daleko."
+        ],
+        [
+            "importante",
+            "važan",
+            "Es una conversación importante.",
+            "Ovo je važan razgovor."
+        ],
+        [
+            "urgente",
+            "hitan",
+            "Tengo un asunto urgente.",
+            "Imam hitan posao."
+        ],
+        [
+            "caro",
+            "skup",
+            "No necesito una tarifa cara.",
+            "Skupa tarifa mi ne treba."
+        ],
+        [
+            "barato",
+            "jeftin",
+            "Es un teléfono barato.",
+            "Ovo je jeftin telefon."
+        ],
+        [
+            "la voz",
+            "glas",
+            "La abuela tiene una voz amable.",
+            "Baka ima dobar glas."
+        ]
+    ],
+    "story": {
+        "title_es": "Una llamada a la abuela",
+        "title_sr": "Poziv baki",
+        "text": "Hoy{danas|hoy} quiero{želim|querer} llamar{da pozovem|llamar} a{—|a} mi{svoju|mi} abuela{baku|abuela}. Vive{živi|vivir} lejos{daleko|lejos} y{i|y} no{ne|no} tiene{ima|tener} internet{internet|internet}. Busco{tražim|buscar} su{njen|su} número{broj|número} en{u|en} la{—|el} lista{spisku|lista} de{—|de} contactos{kontakata|contacto} y{i|y} pulso{pritiskam|pulsar} el{—|el} botón{dugme|botón}.\n\nPrimero{prvo|primero} el{—|el} teléfono{telefon|teléfono} da{daje|dar} un{jedan|un} tono{signal|tono} largo{dug|largo}. Luego{zatim|luego} oigo{čujem|oír} su{njen|su} voz{glas|voz} amable{ljubazan|amable}: «¡Diga{halo|diga}!» No{ne|no} se{se|se} oye{čuje|oír} muy{veoma|muy} bien{dobro|bien} porque{jer|porque} la{—|el} cobertura{veza|cobertura} es{je|ser} mala{loša|malo}. Subo{pojačavam|subir} el{—|el} volumen{zvuk|volumen} y{i|y} hablamos{razgovaramo|hablar}.\n\nLa{—|el} conversación{razgovor|conversación} es{je|ser} larga{dug|largo}. Después{posle|después} cargo{punim|cargar} el{—|el} móvil{telefon|móvil} porque{jer|porque} la{—|el} batería{baterija|batería} se{se|se} acaba{troši|acabar}. ¡Qué{kako|qué} alegre{srećna|alegre} está{je|estar} la{—|el} abuela{baka|abuela}!"
+    }
+}
