@@ -1,0 +1,210 @@
+{
+    "name": "Asking the way",
+    "description": "Left, right, straight on and how to get there",
+    "words": [
+        [
+            "to the right",
+            "Turn right at the pharmacy."
+        ],
+        [
+            "to the left",
+            "The museum is on the left."
+        ],
+        [
+            "straight on",
+            "Go straight on to the traffic lights."
+        ],
+        [
+            "nearby",
+            "The bank is nearby."
+        ],
+        [
+            "far",
+            "It is far to the station."
+        ],
+        [
+            "close",
+            "My house is close."
+        ],
+        [
+            "opposite",
+            "The café is opposite the post office."
+        ],
+        [
+            "near, by",
+            "We will meet by the fountain."
+        ],
+        [
+            "between",
+            "The pharmacy is between the bank and the shop."
+        ],
+        [
+            "in front of",
+            "The car is in front of the house."
+        ],
+        [
+            "behind",
+            "The park is behind the school."
+        ],
+        [
+            "corner",
+            "There is a kiosk on the corner."
+        ],
+        [
+            "crossroads",
+            "At the crossroads turn left."
+        ],
+        [
+            "traffic light",
+            "The traffic light is red."
+        ],
+        [
+            "side street",
+            "Our house is in a quiet side street."
+        ],
+        [
+            "square",
+            "We are walking across the square."
+        ],
+        [
+            "street",
+            "This street is very long."
+        ],
+        [
+            "avenue",
+            "The avenue runs through the whole city."
+        ],
+        [
+            "pedestrian crossing",
+            "Cross at the pedestrian crossing."
+        ],
+        [
+            "pavement",
+            "The children walk along the pavement."
+        ],
+        [
+            "bridge",
+            "A bridge leads across the river."
+        ],
+        [
+            "map",
+            "Look at the city map."
+        ],
+        [
+            "signpost",
+            "The signpost points to the station."
+        ],
+        [
+            "satnav",
+            "The satnav takes us to the house."
+        ],
+        [
+            "route",
+            "Which route is the shortest?"
+        ],
+        [
+            "north",
+            "The river flows north."
+        ],
+        [
+            "south",
+            "In summer we go south."
+        ],
+        [
+            "east",
+            "The sun rises in the east."
+        ],
+        [
+            "west",
+            "The sunset is visible in the west."
+        ],
+        [
+            "turn",
+            "The next turn is yours."
+        ],
+        [
+            "bus stop",
+            "The bus stop is round the corner."
+        ],
+        [
+            "entrance",
+            "The entrance to the museum is from the courtyard."
+        ],
+        [
+            "up",
+            "The road goes up."
+        ],
+        [
+            "down",
+            "Go down the stairs."
+        ],
+        [
+            "here",
+            "Please wait here."
+        ],
+        [
+            "there",
+            "The post office is over there."
+        ],
+        [
+            "to look for",
+            "I am looking for a hotel."
+        ],
+        [
+            "to be located",
+            "Where is the pharmacy?"
+        ],
+        [
+            "to get lost",
+            "I got lost in the city."
+        ],
+        [
+            "to turn",
+            "Turn at the next street."
+        ],
+        [
+            "to cross",
+            "We crossed the road."
+        ],
+        [
+            "to get to",
+            "How do I get to the station?"
+        ],
+        [
+            "to walk",
+            "You can walk to the centre."
+        ],
+        [
+            "distance",
+            "The distance is five hundred metres."
+        ],
+        [
+            "landmark",
+            "The tall tower is a good landmark."
+        ],
+        [
+            "side",
+            "The pharmacy is on the other side of the street."
+        ],
+        [
+            "middle",
+            "The fountain is in the middle of the square."
+        ],
+        [
+            "end",
+            "At the end of the street there is a park."
+        ],
+        [
+            "first",
+            "Take the first side street."
+        ],
+        [
+            "to ask",
+            "Let's ask a passer-by."
+        ]
+    ],
+    "story": {
+        "title": "Where is the museum?",
+        "text": "Un{a} turista{tourist} me{me} pregunta{asks}: «¿Dónde{where} está{is} el{the} museo{museum}?» Le{him} explico{I explain}: «Sigue{go} todo{all} recto{straight} hasta{to} el{the} semáforo{traffic light}.»\n\n«En{at} el{the} cruce{crossroads} gira{turn} a{to} la{the} izquierda{left}. Cruza{cross} la{the} plaza{square} y{and} verás{you will see} el{the} museo{museum} enfrente{opposite} de{of} la{the} parada{stop} de{of} autobús{bus}.»\n\n«¿Está{is} lejos{far}?» «No{no}, está{is} cerca{near}. Puedes{you can} ir{go} a{—} pie{on foot}. Mira{look} el{the} mapa{map}: la{the} entrada{entrance} está{is} al{at the} lado{side}.» ¡Gracias{thank you}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "aeroport",
+    "name_es": "El aeropuerto y el vuelo",
+    "name_sr": "Aerodrom i let",
+    "description": "Prijava, prtljag, ukrcavanje i let",
+    "words": [
+        [
+            "el aeropuerto",
+            "aerodrom",
+            "El taxi va al aeropuerto.",
+            "Taksi vozi na aerodrom."
+        ],
+        [
+            "el avión",
+            "avion",
+            "El avión despega a las siete de la mañana.",
+            "Avion poleće u sedam ujutru."
+        ],
+        [
+            "el número de vuelo",
+            "let (oznaka leta)",
+            "El vuelo se retrasa una hora.",
+            "Let kasni sat vremena."
+        ],
+        [
+            "el vuelo",
+            "let (putovanje avionom)",
+            "El vuelo dura tres horas.",
+            "Let traje tri sata."
+        ],
+        [
+            "el billete",
+            "karta",
+            "He comprado un billete por internet.",
+            "Kupio sam kartu preko interneta."
+        ],
+        [
+            "la tarjeta de embarque",
+            "karta za ukrcavanje",
+            "Enseñe su tarjeta de embarque.",
+            "Pokažite kartu za ukrcavanje."
+        ],
+        [
+            "el pasaporte",
+            "pasoš",
+            "No olvides el pasaporte.",
+            "Ne zaboravi da poneseš pasoš."
+        ],
+        [
+            "el visado",
+            "viza",
+            "Para el viaje hace falta un visado.",
+            "Za put je potrebna viza."
+        ],
+        [
+            "el equipaje",
+            "prtljag",
+            "Mi equipaje pesa mucho.",
+            "Moj prtljag je veoma težak."
+        ],
+        [
+            "la maleta",
+            "kofer",
+            "Cerró la maleta con llave.",
+            "Zaključao je kofer."
+        ],
+        [
+            "la mochila",
+            "ranac",
+            "Llevaré la mochila a la cabina.",
+            "Ranac ću poneti u kabinu."
+        ],
+        [
+            "el equipaje de mano",
+            "ručni prtljag",
+            "El equipaje de mano es de hasta ocho kilos.",
+            "Ručni prtljag je do osam kilograma."
+        ],
+        [
+            "el registro",
+            "prijava na let (čekiranje)",
+            "El registro empieza tres horas antes.",
+            "Prijava na let počinje tri sata ranije."
+        ],
+        [
+            "la cola",
+            "red (čekanje)",
+            "En el mostrador hay una cola larga.",
+            "Kod šaltera je dug red."
+        ],
+        [
+            "el exceso de peso",
+            "višak težine",
+            "El exceso de peso se paga aparte.",
+            "Za višak težine mora da se doplati."
+        ],
+        [
+            "la aduana",
+            "carina",
+            "En la aduana revisan las cosas.",
+            "Na carini proveravaju stvari."
+        ],
+        [
+            "el control de seguridad",
+            "bezbednosna kontrola",
+            "El control de seguridad dura diez minutos.",
+            "Kontrola traje deset minuta."
+        ],
+        [
+            "la puerta de embarque",
+            "izlaz (na ukrcavanje)",
+            "Nuestra puerta de embarque es la doce.",
+            "Naš izlaz je broj dvanaest."
+        ],
+        [
+            "el embarque",
+            "ukrcavanje",
+            "El embarque termina en cinco minutos.",
+            "Ukrcavanje se završava za pet minuta."
+        ],
+        [
+            "el despegue",
+            "poletanje",
+            "Durante el despegue cierro los ojos.",
+            "Dok avion poleće, zatvaram oči."
+        ],
+        [
+            "el aterrizaje",
+            "sletanje",
+            "El aterrizaje fue suave.",
+            "Sletanje je bilo meko."
+        ],
+        [
+            "el piloto",
+            "pilot",
+            "El piloto anunció el tiempo.",
+            "Pilot je objavio vremensku prognozu."
+        ],
+        [
+            "la azafata",
+            "stjuardesa",
+            "La azafata sirve las bebidas.",
+            "Stjuardesa služi pića."
+        ],
+        [
+            "el pasajero",
+            "putnik",
+            "Los pasajeros ocupan sus asientos.",
+            "Putnici zauzimaju svoja mesta."
+        ],
+        [
+            "el asiento",
+            "sedište",
+            "Tengo asiento de ventanilla.",
+            "Imam sedište pored prozora."
+        ],
+        [
+            "la ventanilla",
+            "prozor aviona",
+            "Por la ventanilla se ven las nubes.",
+            "Kroz prozor aviona vide se oblaci."
+        ],
+        [
+            "el pasillo",
+            "prolaz (između sedišta)",
+            "No te quedes en el pasillo.",
+            "Ne stojte u prolazu."
+        ],
+        [
+            "el cinturón de seguridad",
+            "sigurnosni pojas",
+            "Abróchese el cinturón de seguridad.",
+            "Vežite sigurnosni pojas."
+        ],
+        [
+            "la cabina",
+            "kabina (aviona)",
+            "En la cabina hay mucho silencio.",
+            "U kabini je veoma tiho."
+        ],
+        [
+            "el panel de vuelos",
+            "tabla sa letovima",
+            "El número de la puerta está en el panel.",
+            "Broj izlaza je na tabli."
+        ],
+        [
+            "la salida",
+            "polazak (leta)",
+            "La salida es a las diez y media.",
+            "Polazak je u deset i trideset."
+        ],
+        [
+            "la llegada",
+            "dolazak (leta)",
+            "La llegada es puntual.",
+            "Dolazak je po redu letenja."
+        ],
+        [
+            "el retraso",
+            "kašnjenje",
+            "El vuelo se retrasó por la niebla.",
+            "Zbog magle je let kasnio."
+        ],
+        [
+            "la cancelación",
+            "otkazivanje",
+            "Un vuelo cancelado es desagradable.",
+            "Otkazivanje leta je neprijatno."
+        ],
+        [
+            "la escala",
+            "presedanje",
+            "Tenemos una escala en Estambul.",
+            "Imamo presedanje u Istanbulu."
+        ],
+        [
+            "la terminal",
+            "terminal",
+            "La terminal está lejos.",
+            "Terminal je daleko."
+        ],
+        [
+            "la pista",
+            "pista",
+            "El avión está en la pista.",
+            "Avion stoji na pisti."
+        ],
+        [
+            "la cinta de equipaje",
+            "traka za prtljag",
+            "Las maletas viajan por la cinta.",
+            "Kofer idu po traci."
+        ],
+        [
+            "el carrito",
+            "kolica",
+            "Coge un carrito para el equipaje.",
+            "Uzmite kolica za prtljag."
+        ],
+        [
+            "la tienda libre de impuestos",
+            "duty free",
+            "Compré perfume en la tienda libre de impuestos.",
+            "U duty free prodavnici kupio sam parfem."
+        ],
+        [
+            "la moneda",
+            "valuta",
+            "¿Cuál es la moneda local aquí?",
+            "Koja je ovde lokalna valuta?"
+        ],
+        [
+            "el seguro",
+            "osiguranje",
+            "El seguro cubre el equipaje perdido.",
+            "Osiguranje pokriva gubitak prtljaga."
+        ],
+        [
+            "volar",
+            "leteti",
+            "Volamos a París.",
+            "Letimo u Pariz."
+        ],
+        [
+            "llegar tarde",
+            "kasniti",
+            "¡Llego tarde a mi vuelo!",
+            "Kasnim na let!"
+        ],
+        [
+            "recibir",
+            "dočekati",
+            "Papá nos recibe en el aeropuerto.",
+            "Tata nas dočekuje na aerodromu."
+        ],
+        [
+            "despedir",
+            "ispratiti",
+            "Mis amigos me despiden en la puerta.",
+            "Prijatelji me prate do izlaza."
+        ],
+        [
+            "el aviso",
+            "najava (razglas)",
+            "Escucha el aviso por megafonía.",
+            "Slušajte najavu preko razglasa."
+        ],
+        [
+            "la turbulencia",
+            "turbulencija",
+            "Empezó una fuerte turbulencia.",
+            "Počela je jaka turbulencija."
+        ],
+        [
+            "la altitud",
+            "visina",
+            "Volamos a diez mil metros de altitud.",
+            "Letimo na visini od deset hiljada metara."
+        ],
+        [
+            "la frontera",
+            "granica",
+            "En la frontera revisan los pasaportes.",
+            "Na granici proveravaju pasoše."
+        ]
+    ],
+    "story": {
+        "title_es": "En el aeropuerto",
+        "title_sr": "Na aerodromu",
+        "text": "Hoy{danas|hoy} viajo{putujem|viajar} a{u|a} España{Španiju|España}. Llego{stižem|llegar} al{na|a} aeropuerto{aerodrom|aeropuerto} dos{dva|dos} horas{sata|hora} antes{pre|antes}. En{na|en} el{—|el} registro{prijavi|registro} hay{ima|haber} una{jedan|un} cola{red|cola} larga{dugačak|largo}. Facturo{predajem|facturar} la{—|el} maleta{kofer|maleta} y{i|y} me{mi|me} dan{daju|dar} la{—|el} tarjeta{karticu|tarjeta} de{za|de} embarque{ukrcavanje|embarque}.\n\nDespués{posle|después} paso{prolazim|pasar} el{—|el} control{kontrolu|control} de{—|de} seguridad{bezbednosnu|seguridad} con{sa|con} el{—|el} pasaporte{pasošem|pasaporte}. Miro{gledam|mirar} el{—|el} panel{tablu|panel} y{i|y} busco{tražim|buscar} la{—|el} puerta{izlaz|puerta} de{za|de} embarque{ukrcavanje|embarque}. Mi{moj|mi} vuelo{let|vuelo} sale{polazi|salir} a{u|a} las{—|el} diez{deset|diez}.\n\nEn{u|en} el{—|el} avión{avionu|avión} tengo{imam|tener} asiento{sedište|asiento} de{do|de} ventanilla{prozora|ventanilla}. Me{mi|me} abrocho{vezujem|abrochar} el{—|el} cinturón{pojas|cinturón} de{—|de} seguridad{—|seguridad}. La{—|el} azafata{stjuardesa|azafata} sirve{služi|servir} bebidas{pića|bebida}. El{—|el} piloto{pilot|piloto} anuncia{najavljuje|anunciar} el{—|el} despegue{poletanje|despegue}. ¡Buen{dobar|buen} viaje{put|viaje}!"
+    }
+}

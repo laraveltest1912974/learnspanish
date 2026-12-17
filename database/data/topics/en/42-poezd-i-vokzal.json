@@ -1,0 +1,210 @@
+{
+    "name": "Train and railway station",
+    "description": "Platform, carriage, ticket and travelling by train",
+    "words": [
+        [
+            "train",
+            "The train leaves at nine in the evening."
+        ],
+        [
+            "railway station",
+            "We will meet at the station."
+        ],
+        [
+            "platform",
+            "Passengers are waiting on the platform."
+        ],
+        [
+            "track",
+            "The train is on track two."
+        ],
+        [
+            "carriage",
+            "My carriage is number five."
+        ],
+        [
+            "compartment",
+            "There are four berths in the compartment."
+        ],
+        [
+            "berth",
+            "I like sleeping on the top berth."
+        ],
+        [
+            "bedding",
+            "The conductor brings clean bedding."
+        ],
+        [
+            "conductor",
+            "The conductor checks the tickets."
+        ],
+        [
+            "ticket",
+            "Please show your ticket."
+        ],
+        [
+            "ticket office",
+            "The ticket office is open until eight."
+        ],
+        [
+            "timetable",
+            "Look at the train timetable."
+        ],
+        [
+            "departure",
+            "Departure is at 21:15."
+        ],
+        [
+            "arrival",
+            "Arrival in Moscow is in the morning."
+        ],
+        [
+            "suburban train",
+            "I go to the dacha by suburban train."
+        ],
+        [
+            "fast train",
+            "The fast train runs without stops."
+        ],
+        [
+            "stop",
+            "The next stop is Tver."
+        ],
+        [
+            "station",
+            "We get off at the next station."
+        ],
+        [
+            "change (of trains)",
+            "You need to change in Kazan."
+        ],
+        [
+            "delay",
+            "The train is half an hour late."
+        ],
+        [
+            "return ticket",
+            "Get the return ticket right away."
+        ],
+        [
+            "top berth",
+            "I have the top berth."
+        ],
+        [
+            "bottom berth",
+            "Grandma needs a bottom berth."
+        ],
+        [
+            "suitcase",
+            "The suitcase is under the berth."
+        ],
+        [
+            "bag",
+            "Put the bag up there."
+        ],
+        [
+            "luggage rack",
+            "The backpack is on the luggage rack."
+        ],
+        [
+            "glass holder",
+            "Tea is served in a glass holder."
+        ],
+        [
+            "seat",
+            "I have a seat by the window."
+        ],
+        [
+            "glass",
+            "The conductor brings a glass of tea."
+        ],
+        [
+            "window",
+            "Fields glide by outside the window."
+        ],
+        [
+            "small table",
+            "There is tea on the small table."
+        ],
+        [
+            "vestibule",
+            "It is cold in the vestibule."
+        ],
+        [
+            "toilet",
+            "The toilet is at the end of the carriage."
+        ],
+        [
+            "train driver",
+            "The driver drives the train."
+        ],
+        [
+            "whistle",
+            "I heard the train whistle."
+        ],
+        [
+            "rails",
+            "The rails glitter in the sun."
+        ],
+        [
+            "signal light",
+            "The signal light is green."
+        ],
+        [
+            "tunnel",
+            "The train enters a tunnel."
+        ],
+        [
+            "bridge",
+            "We crossed a long bridge."
+        ],
+        [
+            "night train",
+            "The night train takes eight hours."
+        ],
+        [
+            "sleeping car",
+            "It is quiet in the sleeping car."
+        ],
+        [
+            "journey, road",
+            "The journey was long."
+        ],
+        [
+            "distance",
+            "The distance is a thousand kilometres."
+        ],
+        [
+            "speed",
+            "The train's speed is one hundred forty."
+        ],
+        [
+            "to depart",
+            "The train departs from track one."
+        ],
+        [
+            "to arrive",
+            "The train arrives on time."
+        ],
+        [
+            "to board",
+            "I get on the train at the station."
+        ],
+        [
+            "to get off",
+            "We get off at the next stop."
+        ],
+        [
+            "to wait",
+            "I have been waiting for the train for an hour."
+        ],
+        [
+            "to travel",
+            "We are travelling to Saint Petersburg."
+        ]
+    ],
+    "story": {
+        "title": "The night train",
+        "text": "Esta{this} noche{night} viajo{I travel} en{in} un{a} tren{train} nocturno{night} a{to} San{Saint} Petersburgo{Petersburg}. Llego{I arrive} a{at} la{the} estación{station} y{and} busco{I look for} mi{my} andén{platform}. Compro{I buy} el{the} billete{ticket} en{at} la{the} taquilla{ticket office}.\n\nMi{my} vagón{carriage} es{is} el{the} cinco{five}. En{in} el{the} compartimento{compartment} hay{there are} cuatro{four} literas{berths}. Mi{my} sitio{place} es{is} la{the} litera{berth} superior{upper}. El{the} revisor{conductor} nos{us} trae{brings} ropa{bedding} de{of} cama{—} y{and} un{a} vaso{glass} de{of} té{tea}.\n\nEl{the} tren{train} sale{leaves} a{at} las{the} nueve{nine} y{and} pasa{goes} por{through} un{a} túnel{tunnel} y{and} sobre{over} un{a} puente{bridge}. Por{through} la{the} ventana{window} veo{I see} los{the} campos{fields}. ¡Mañana{tomorrow} llegamos{we arrive} a{to} San{—} Petersburgo{Petersburg}!"
+    }
+}

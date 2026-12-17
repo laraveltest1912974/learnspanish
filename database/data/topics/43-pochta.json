@@ -1,0 +1,313 @@
+{
+    "slug": "pochta",
+    "name_es": "Correos y envíos",
+    "name_sr": "Pošta i dostava",
+    "description": "Pisma, paketi, adrese i kuriri",
+    "words": [
+        [
+            "el correo",
+            "pošta",
+            "Correos abre a las nueve.",
+            "Pošta se otvara u devet."
+        ],
+        [
+            "la carta",
+            "pismo",
+            "Le escribí una carta a mi abuela.",
+            "Napisao sam baki pismo."
+        ],
+        [
+            "la postal",
+            "razglednica",
+            "Envié una postal de las vacaciones.",
+            "Sa odmora sam poslao razglednicu."
+        ],
+        [
+            "el sobre",
+            "koverta",
+            "Mete la carta en un sobre.",
+            "Stavi pismo u kovertu."
+        ],
+        [
+            "el sello",
+            "marka",
+            "Necesito un sello para la carta.",
+            "Treba mi marka za pismo."
+        ],
+        [
+            "el paquete",
+            "paket",
+            "El paquete tarda dos semanas.",
+            "Paket putuje dve nedelje."
+        ],
+        [
+            "el paquete pequeño",
+            "pošiljka (knjige, papiri)",
+            "Envié los libros como paquete pequeño.",
+            "Knjige sam poslao kao pošiljku."
+        ],
+        [
+            "la dirección",
+            "adresa",
+            "Escribe la dirección con claridad.",
+            "Napišite adresu čitko."
+        ],
+        [
+            "el código postal",
+            "poštanski broj",
+            "¿Cuál es tu código postal?",
+            "Koji je vaš poštanski broj?"
+        ],
+        [
+            "el destinatario",
+            "primalac",
+            "El destinatario es Iván Petrov.",
+            "Primalac je Ivan Petrov."
+        ],
+        [
+            "el remitente",
+            "pošiljalac",
+            "El remitente está escrito en el sobre.",
+            "Pošiljalac je naveden na koverti."
+        ],
+        [
+            "el buzón",
+            "poštansko sanduče",
+            "La carta está en el buzón.",
+            "Pismo je u poštanskom sandučetu."
+        ],
+        [
+            "el cartero",
+            "poštar",
+            "El cartero trae los periódicos.",
+            "Poštar donosi novine."
+        ],
+        [
+            "el mensajero",
+            "kurir",
+            "El mensajero llamó al timbre.",
+            "Kurir je pozvonio na vrata."
+        ],
+        [
+            "el reparto",
+            "dostava",
+            "El reparto es gratuito.",
+            "Dostava je besplatna."
+        ],
+        [
+            "la carta certificada",
+            "preporučeno pismo",
+            "Una carta certificada hay que firmarla.",
+            "Preporučeno pismo mora da se potpiše."
+        ],
+        [
+            "el peso",
+            "težina",
+            "El peso del paquete es de dos kilos.",
+            "Težina paketa je dva kilograma."
+        ],
+        [
+            "la caja",
+            "kutija",
+            "El regalo está en una caja.",
+            "Poklon je u kutiji."
+        ],
+        [
+            "el embalaje",
+            "pakovanje, ambalaža",
+            "Un buen embalaje protege las cosas.",
+            "Dobro pakovanje štiti stvari."
+        ],
+        [
+            "la cinta adhesiva",
+            "selotejp",
+            "Cierra la caja con cinta adhesiva.",
+            "Zalepi kutiju selotejpom."
+        ],
+        [
+            "la etiqueta",
+            "nalepnica",
+            "La caja lleva una etiqueta de «frágil».",
+            "Na kutiji je nalepnica „Lomljivo“."
+        ],
+        [
+            "frágil",
+            "lomljiv",
+            "¡Cuidado, carga frágil!",
+            "Oprezno, lomljiv teret!"
+        ],
+        [
+            "urgente",
+            "hitan",
+            "Es un envío urgente.",
+            "Ovo je hitna dostava."
+        ],
+        [
+            "internacional",
+            "međunarodni",
+            "Un paquete internacional tarda mucho.",
+            "Međunarodni paket dugo putuje."
+        ],
+        [
+            "el correo aéreo",
+            "vazdušna pošta",
+            "La carta llegó por correo aéreo.",
+            "Pismo je stiglo vazdušnom poštom."
+        ],
+        [
+            "la ventanilla",
+            "šalter",
+            "Vaya a la ventanilla número tres.",
+            "Priđite šalteru broj tri."
+        ],
+        [
+            "el formulario",
+            "obrazac",
+            "Rellene el formulario.",
+            "Popunite obrazac."
+        ],
+        [
+            "el recibo",
+            "priznanica",
+            "Guarde el recibo.",
+            "Sačuvajte priznanicu."
+        ],
+        [
+            "el número de seguimiento",
+            "broj za praćenje",
+            "Aquí está el número de seguimiento del paquete.",
+            "Evo broja za praćenje paketa."
+        ],
+        [
+            "rastrear",
+            "pratiti (pošiljku)",
+            "Rastreo el paquete por internet.",
+            "Pratim paket preko interneta."
+        ],
+        [
+            "enviar",
+            "slati",
+            "Envío un regalo a mamá.",
+            "Šaljem poklon mami."
+        ],
+        [
+            "recibir",
+            "primati",
+            "Ayer recibí una carta.",
+            "Juče sam dobio pismo."
+        ],
+        [
+            "repartir",
+            "dostavljati",
+            "El mensajero reparte los pedidos.",
+            "Kurir dostavlja porudžbine."
+        ],
+        [
+            "firmar",
+            "potpisivati",
+            "Firme aquí, por favor.",
+            "Potpišite ovde, molim."
+        ],
+        [
+            "el punto de recogida",
+            "mesto preuzimanja",
+            "Recoge el pedido en el punto de recogida.",
+            "Preuzmite porudžbinu na mestu preuzimanja."
+        ],
+        [
+            "el portal",
+            "ulaz (u zgradu)",
+            "El mensajero espera en el portal.",
+            "Kurir čeka kod ulaza."
+        ],
+        [
+            "el portero automático",
+            "interfon",
+            "Llama al portero automático.",
+            "Pozovite preko interfona."
+        ],
+        [
+            "el piso",
+            "stan",
+            "Mi piso está en el tercer piso.",
+            "Moj stan je na trećem spratu."
+        ],
+        [
+            "el correo electrónico",
+            "imejl",
+            "Escríbeme por correo electrónico.",
+            "Pišite mi na imejl."
+        ],
+        [
+            "el mensaje",
+            "poruka",
+            "He recibido un mensaje del mensajero.",
+            "Dobio sam poruku od kurira."
+        ],
+        [
+            "perder",
+            "izgubiti",
+            "Nadie quiere perder un paquete.",
+            "Ne želi se izgubiti paket."
+        ],
+        [
+            "la devolución",
+            "povraćaj",
+            "La devolución del paquete es gratuita.",
+            "Povraćaj paketa je besplatan."
+        ],
+        [
+            "pagar",
+            "plaćati",
+            "El comprador paga el envío.",
+            "Dostavu plaća kupac."
+        ],
+        [
+            "el país",
+            "zemlja",
+            "El paquete va a otro país.",
+            "Paket ide u drugu zemlju."
+        ],
+        [
+            "la ciudad",
+            "grad",
+            "Mi ciudad está lejos de Moscú.",
+            "Moj grad je daleko od Moskve."
+        ],
+        [
+            "la calle",
+            "ulica",
+            "Calle Lenin, número cinco.",
+            "Ulica Lenjina, broj pet."
+        ],
+        [
+            "el edificio",
+            "kuća, zgrada",
+            "Este es el edificio número siete.",
+            "Ovo je zgrada broj sedam."
+        ],
+        [
+            "esperar",
+            "očekivati",
+            "El paquete se espera para el miércoles.",
+            "Paket se očekuje u sredu."
+        ],
+        [
+            "llegar",
+            "stići, doći (pešice)",
+            "La carta llegará en una semana.",
+            "Pismo će stići za nedelju dana."
+        ],
+        [
+            "entregar",
+            "uručiti",
+            "El mensajero entregó el paquete en mano.",
+            "Kurir je lično uručio paket."
+        ]
+    ],
+    "story": {
+        "title_es": "Un paquete para la abuela",
+        "title_sr": "Paket za baku",
+        "text": "Mi{moja|mi} abuela{baka|abuela} cumple{puni|cumplir} ochenta{osamdeset|ochenta} años{godina|año}. Quiero{želim|querer} enviarle{da joj pošaljem|enviar} un{jedan|un} paquete{paket|paquete}. Voy{idem|ir} a{u|a} correos{poštu|correos} con{sa|con} una{jednom|un} caja{kutijom|caja}. Pongo{stavljam|poner} el{—|el} regalo{poklon|regalo} dentro{unutra|dentro} y{i|y} la{—|el} cierro{zatvaram|cerrar} con{sa|con} cinta{selotejpom|cinta} adhesiva{—|adhesivo}.\n\nEn{na|en} la{—|el} ventanilla{šalteru|ventanilla} relleno{popunjavam|rellenar} el{—|el} formulario{obrazac|formulario} con{sa|con} la{—|el} dirección{adresom|dirección} y{i|y} el{—|el} código{brojem|código} postal{poštanskim|postal}. Escribo{pišem|escribir} el{—|el} nombre{ime|nombre} del{—|de} destinatario{primaoca|destinatario} y{i|y} el{—|el} del{—|de} remitente{pošiljaoca|remitente}. Pago{plaćam|pagar} el{—|el} envío{slanje|envío} y{i|y} guardo{čuvam|guardar} el{—|el} recibo{priznanicu|recibo}.\n\nEl{—|el} empleado{službenik|empleado} me{mi|me} da{daje|dar} un{jedan|un} número{broj|número} de{za|de} seguimiento{praćenje|seguimiento}. Así{tako|así} puedo{mogu|poder} rastrear{pratiti|rastrear} el{—|el} paquete{paket|paquete}. ¡Mañana{sutra|mañana} lo{ga|lo} entrega{uručuje|entregar} el{—|el} cartero{poštar|cartero}!"
+    }
+}

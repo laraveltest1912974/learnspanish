@@ -1,0 +1,313 @@
+{
+    "slug": "orijentacija",
+    "name_es": "Orientación en la ciudad",
+    "name_sr": "Orijentacija i pravci",
+    "description": "Levo, desno, ravno i kako stići do cilja",
+    "words": [
+        [
+            "a la derecha",
+            "desno",
+            "Gira a la derecha en la farmacia.",
+            "Skrenite desno kod apoteke."
+        ],
+        [
+            "a la izquierda",
+            "levo",
+            "El museo está a la izquierda.",
+            "Muzej je levo."
+        ],
+        [
+            "todo recto",
+            "pravo",
+            "Sigue todo recto hasta el semáforo.",
+            "Idite pravo do semafora."
+        ],
+        [
+            "al lado",
+            "pored, blizu",
+            "El banco está al lado.",
+            "Banka je blizu."
+        ],
+        [
+            "lejos",
+            "daleko",
+            "Hasta la estación hay un buen trecho.",
+            "Do stanice je daleko."
+        ],
+        [
+            "cerca",
+            "blizu",
+            "Mi casa está cerca.",
+            "Moja kuća je blizu."
+        ],
+        [
+            "enfrente",
+            "nasuprot",
+            "La cafetería está enfrente de correos.",
+            "Kafić je preko puta pošte."
+        ],
+        [
+            "junto a",
+            "kraj, oko",
+            "Quedamos junto a la fuente.",
+            "Naći ćemo se kraj fontane."
+        ],
+        [
+            "entre",
+            "između",
+            "La farmacia está entre el banco y la tienda.",
+            "Apoteka je između banke i prodavnice."
+        ],
+        [
+            "delante de",
+            "ispred",
+            "El coche está delante de la casa.",
+            "Auto stoji ispred kuće."
+        ],
+        [
+            "detrás de",
+            "iza",
+            "El parque está detrás de la escuela.",
+            "Park je iza škole."
+        ],
+        [
+            "la esquina",
+            "ugao, ćošak",
+            "En la esquina hay un quiosco.",
+            "Na uglu je kiosk."
+        ],
+        [
+            "el cruce",
+            "raskrsnica",
+            "En el cruce gira a la izquierda.",
+            "Na raskrsnici skrenite levo."
+        ],
+        [
+            "el semáforo",
+            "semafor",
+            "El semáforo está en rojo.",
+            "Semafor pokazuje crveno."
+        ],
+        [
+            "la callejuela",
+            "sokak",
+            "Nuestra casa está en una callejuela tranquila.",
+            "Naša kuća je u mirnom sokaku."
+        ],
+        [
+            "la plaza",
+            "trg",
+            "Cruzamos la plaza.",
+            "Šetamo po trgu."
+        ],
+        [
+            "la calle",
+            "ulica",
+            "Esta calle es muy larga.",
+            "Ova ulica je veoma duga."
+        ],
+        [
+            "la avenida",
+            "bulevar",
+            "La avenida atraviesa toda la ciudad.",
+            "Bulevar prolazi kroz ceo grad."
+        ],
+        [
+            "el paso de peatones",
+            "pešački prelaz",
+            "Cruza por el paso de peatones.",
+            "Pređite preko pešačkog prelaza."
+        ],
+        [
+            "la acera",
+            "trotoar",
+            "Los niños van por la acera.",
+            "Deca idu po trotoaru."
+        ],
+        [
+            "el puente",
+            "most",
+            "Un puente cruza el río.",
+            "Preko reke vodi most."
+        ],
+        [
+            "el mapa",
+            "mapa",
+            "Mira el mapa de la ciudad.",
+            "Pogledajte mapu grada."
+        ],
+        [
+            "la señal",
+            "putokaz",
+            "La señal indica la estación.",
+            "Putokaz pokazuje ka stanici."
+        ],
+        [
+            "el navegador",
+            "navigacija",
+            "El navegador nos lleva a la casa.",
+            "Navigacija nas vodi do kuće."
+        ],
+        [
+            "la ruta",
+            "ruta",
+            "¿Cuál es la ruta más corta?",
+            "Koja je ruta najkraća?"
+        ],
+        [
+            "el norte",
+            "sever",
+            "El río fluye hacia el norte.",
+            "Reka teče na sever."
+        ],
+        [
+            "el sur",
+            "jug",
+            "En verano vamos al sur.",
+            "Leti idemo na jug."
+        ],
+        [
+            "el este",
+            "istok",
+            "El sol sale por el este.",
+            "Sunce izlazi na istoku."
+        ],
+        [
+            "el oeste",
+            "zapad",
+            "La puesta de sol se ve en el oeste.",
+            "Zalazak se vidi na zapadu."
+        ],
+        [
+            "el giro",
+            "skretanje",
+            "El próximo giro es el tuyo.",
+            "Sledeće skretanje je vaše."
+        ],
+        [
+            "la parada de autobús",
+            "stanica (autobuska)",
+            "La parada de autobús está a la vuelta de la esquina.",
+            "Stanica je iza ćoška."
+        ],
+        [
+            "la entrada",
+            "ulaz",
+            "La entrada del museo está por el patio.",
+            "Ulaz u muzej je sa dvorišta."
+        ],
+        [
+            "arriba",
+            "gore, uzbrdo",
+            "La carretera sube hacia arriba.",
+            "Put ide uzbrdo."
+        ],
+        [
+            "abajo",
+            "dole, nizbrdo",
+            "Baja las escaleras.",
+            "Spustite se niz stepenice."
+        ],
+        [
+            "aquí",
+            "ovde",
+            "Espere aquí, por favor.",
+            "Sačekajte ovde, molim."
+        ],
+        [
+            "allí",
+            "tamo",
+            "Correos está allí.",
+            "Tamo je pošta."
+        ],
+        [
+            "buscar",
+            "tražiti",
+            "Busco un hotel.",
+            "Tražim hotel."
+        ],
+        [
+            "estar situado",
+            "nalaziti se",
+            "¿Dónde está la farmacia?",
+            "Gde se nalazi apoteka?"
+        ],
+        [
+            "perderse",
+            "izgubiti se, zalutati",
+            "Me perdí en la ciudad.",
+            "Izgubio sam se u gradu."
+        ],
+        [
+            "girar",
+            "skrenuti",
+            "Gira en la próxima calle.",
+            "Skrenite u sledećoj ulici."
+        ],
+        [
+            "cruzar",
+            "preći",
+            "Cruzamos la carretera.",
+            "Prešli smo ulicu."
+        ],
+        [
+            "llegar a",
+            "stići (pešice)",
+            "¿Cómo llego a la estación?",
+            "Kako da stignem do stanice?"
+        ],
+        [
+            "ir a pie",
+            "ići pešice",
+            "Se puede ir a pie hasta el centro.",
+            "Do centra može da se ide pešice."
+        ],
+        [
+            "la distancia",
+            "rastojanje",
+            "La distancia es de quinientos metros.",
+            "Rastojanje je petsto metara."
+        ],
+        [
+            "el punto de referencia",
+            "orijentir",
+            "La torre alta es un buen punto de referencia.",
+            "Visoka kula je dobar orijentir."
+        ],
+        [
+            "el lado",
+            "strana",
+            "La farmacia está al otro lado de la calle.",
+            "Apoteka je na drugoj strani ulice."
+        ],
+        [
+            "el medio",
+            "sredina",
+            "La fuente está en el medio de la plaza.",
+            "Fontana je na sredini trga."
+        ],
+        [
+            "el final",
+            "kraj",
+            "Al final de la calle hay un parque.",
+            "Na kraju ulice je park."
+        ],
+        [
+            "primero",
+            "prvi",
+            "Coge la primera calle.",
+            "Skrenite u prvi sokak."
+        ],
+        [
+            "preguntar",
+            "pitati",
+            "Preguntemos a un transeúnte.",
+            "Hajde da pitamo prolaznika."
+        ]
+    ],
+    "story": {
+        "title_es": "¿Dónde está el museo?",
+        "title_sr": "Gde je muzej?",
+        "text": "Un{jedan|un} turista{turista|turista} me{me|me} pregunta{pita|preguntar}: «¿Dónde{gde|dónde} está{je|estar} el{—|el} museo{muzej|museo}?» Le{mu|le} explico{objašnjavam|explicar}: «Sigue{idi|seguir} todo{pravo|todo recto} recto{—|todo recto} hasta{do|hasta} el{—|el} semáforo{semafora|semáforo}.»\n\n«En{na|en} el{—|el} cruce{raskrsnici|cruce} gira{skreni|girar} a{—|a la izquierda} la{—|a la izquierda} izquierda{levo|a la izquierda}. Cruza{pređi|cruzar} la{—|el} plaza{trg|plaza} y{i|y} verás{videćeš|ver} el{—|el} museo{muzej|museo} enfrente{preko puta|enfrente} de{od|de} la{—|el} parada{stanice|parada} de{—|de} autobús{autobusa|autobús}.»\n\n«¿Está{je|estar} lejos{daleko|lejos}?» «No{ne|no}, está{je|estar} cerca{blizu|cerca}. Puedes{možeš|poder} ir{ići|ir} a{—|ir a pie} pie{pešice|ir a pie}. Mira{gledaj|mirar} el{—|el} mapa{mapu|mapa}: la{—|el} entrada{ulaz|entrada} está{je|estar} al{—|al lado} lado{pored|al lado}.» ¡Gracias{hvala|gracias}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "poezd-i-vokzal",
+    "name_es": "El tren y la estación",
+    "name_sr": "Voz i stanica",
+    "description": "Peron, vagon, vozna karta i putovanje vozom",
+    "words": [
+        [
+            "el tren",
+            "voz",
+            "El tren sale a las nueve de la noche.",
+            "Voz polazi u devet uveče."
+        ],
+        [
+            "la estación de tren",
+            "železnička stanica",
+            "Quedaremos en la estación.",
+            "Nalazimo se na stanici."
+        ],
+        [
+            "el andén",
+            "peron",
+            "Los pasajeros esperan en el andén.",
+            "Putnici čekaju na peronu."
+        ],
+        [
+            "la vía",
+            "kolosek (pruga)",
+            "El tren está en la vía dos.",
+            "Voz stoji na drugom koloseku."
+        ],
+        [
+            "el vagón",
+            "vagon",
+            "Mi vagón es el número cinco.",
+            "Moj vagon je peti."
+        ],
+        [
+            "el compartimento",
+            "kupe",
+            "En el compartimento hay cuatro literas.",
+            "U kupeu ima četiri mesta."
+        ],
+        [
+            "la litera",
+            "ležaj (u vozu)",
+            "Me gusta dormir en la litera de arriba.",
+            "Volim da spavam na gornjem ležaju."
+        ],
+        [
+            "la ropa de cama",
+            "posteljina",
+            "El revisor trae ropa de cama limpia.",
+            "Kondukter donosi čistu posteljinu."
+        ],
+        [
+            "el revisor",
+            "kondukter",
+            "El revisor comprueba los billetes.",
+            "Kondukter proverava karte."
+        ],
+        [
+            "el billete",
+            "vozna karta",
+            "Enseñe su billete, por favor.",
+            "Pokažite kartu, molim."
+        ],
+        [
+            "la taquilla",
+            "blagajna",
+            "La taquilla está abierta hasta las ocho.",
+            "Blagajna radi do osam."
+        ],
+        [
+            "el horario",
+            "red vožnje",
+            "Mira el horario de los trenes.",
+            "Pogledaj red vožnje vozova."
+        ],
+        [
+            "la salida",
+            "polazak",
+            "La salida es a las 21:15.",
+            "Polazak je u 21:15."
+        ],
+        [
+            "la llegada",
+            "dolazak",
+            "La llegada a Moscú es por la mañana.",
+            "Dolazak u Moskvu je ujutru."
+        ],
+        [
+            "el tren de cercanías",
+            "prigradski voz",
+            "Voy a la casa de campo en tren de cercanías.",
+            "Na vikendicu putujem prigradskim vozom."
+        ],
+        [
+            "el tren rápido",
+            "brzi voz",
+            "El tren rápido no hace paradas.",
+            "Brzi voz ide bez zaustavljanja."
+        ],
+        [
+            "la parada",
+            "zaustavljanje (stanica)",
+            "La próxima parada es Tver.",
+            "Sledeća stanica je Tver."
+        ],
+        [
+            "la estación",
+            "stanica (manja)",
+            "Bajamos en la próxima estación.",
+            "Izlazimo na sledećoj stanici."
+        ],
+        [
+            "el transbordo",
+            "presedanje",
+            "Hay que hacer transbordo en Kazán.",
+            "Potrebno je presedanje u Kazanju."
+        ],
+        [
+            "el retraso",
+            "kašnjenje",
+            "El tren lleva media hora de retraso.",
+            "Voz kasni pola sata."
+        ],
+        [
+            "el billete de ida y vuelta",
+            "povratna karta",
+            "Compra enseguida el billete de ida y vuelta.",
+            "Uzmite povratnu kartu odmah."
+        ],
+        [
+            "la litera superior",
+            "gornji ležaj",
+            "Tengo la litera superior.",
+            "Imam gornji ležaj."
+        ],
+        [
+            "la litera inferior",
+            "donji ležaj",
+            "La abuela necesita una litera inferior.",
+            "Baki je potreban donji ležaj."
+        ],
+        [
+            "la maleta",
+            "kofer",
+            "La maleta está debajo de la litera.",
+            "Kofer je ispod ležaja."
+        ],
+        [
+            "el bolso",
+            "torba",
+            "Pon el bolso allí arriba.",
+            "Stavi torbu gore."
+        ],
+        [
+            "el portaequipajes",
+            "polica za prtljag",
+            "La mochila está en el portaequipajes.",
+            "Ranac je na polici za prtljag."
+        ],
+        [
+            "el portavasos",
+            "držač za čašu (u vozu)",
+            "El té se sirve en un portavasos.",
+            "Čaj se služi u držaču za čašu."
+        ],
+        [
+            "el asiento",
+            "mesto, sedište",
+            "Tengo un asiento junto a la ventana.",
+            "Imam mesto pored prozora."
+        ],
+        [
+            "el vaso",
+            "čaša",
+            "El revisor trae un vaso de té.",
+            "Kondukter donosi čašu čaja."
+        ],
+        [
+            "la ventana",
+            "prozor",
+            "Por la ventana pasan los campos.",
+            "Iza prozora promiču polja."
+        ],
+        [
+            "la mesita",
+            "stočić",
+            "En la mesita hay té.",
+            "Na stočiću je čaj."
+        ],
+        [
+            "el vestíbulo",
+            "prostor između vagona",
+            "En el vestíbulo hace frío.",
+            "U prostoru između vagona je hladno."
+        ],
+        [
+            "el servicio",
+            "toalet",
+            "El servicio está al final del vagón.",
+            "Toalet je na kraju vagona."
+        ],
+        [
+            "el maquinista",
+            "mašinovođa",
+            "El maquinista conduce el tren.",
+            "Mašinovođa vozi voz."
+        ],
+        [
+            "el silbato",
+            "sirena (signal voza)",
+            "Oí el silbato del tren.",
+            "Čuo sam sirenu voza."
+        ],
+        [
+            "los raíles",
+            "šine",
+            "Los raíles brillan al sol.",
+            "Šine se sjaje na suncu."
+        ],
+        [
+            "el semáforo",
+            "semafor",
+            "El semáforo está en verde.",
+            "Na semaforu je zeleno svetlo."
+        ],
+        [
+            "el túnel",
+            "tunel",
+            "El tren entra en un túnel.",
+            "Voz ulazi u tunel."
+        ],
+        [
+            "el puente",
+            "most",
+            "Cruzamos un puente largo.",
+            "Prešli smo dugačak most."
+        ],
+        [
+            "el tren nocturno",
+            "noćni voz",
+            "El tren nocturno tarda ocho horas.",
+            "Noćni voz ide osam sati."
+        ],
+        [
+            "el coche cama",
+            "vagon za spavanje",
+            "En el coche cama hay silencio.",
+            "U vagonu za spavanje je tiho."
+        ],
+        [
+            "el trayecto",
+            "put",
+            "El trayecto fue largo.",
+            "Put je bio dug."
+        ],
+        [
+            "la distancia",
+            "rastojanje",
+            "La distancia es de mil kilómetros.",
+            "Rastojanje je hiljadu kilometara."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad del tren es de ciento cuarenta.",
+            "Brzina voza je sto četrdeset."
+        ],
+        [
+            "salir",
+            "polaziti",
+            "El tren sale de la vía uno.",
+            "Voz polazi sa prvog koloseka."
+        ],
+        [
+            "llegar",
+            "stizati",
+            "El tren llega puntual.",
+            "Voz stiže na vreme."
+        ],
+        [
+            "subir",
+            "ući, sesti (u voz)",
+            "Subo al tren en la estación.",
+            "Ulazim u voz na stanici."
+        ],
+        [
+            "bajar",
+            "izaći",
+            "Bajamos en la próxima parada.",
+            "Izlazimo na sledećoj stanici."
+        ],
+        [
+            "esperar",
+            "čekati",
+            "Llevo una hora esperando el tren.",
+            "Čekam voz već sat vremena."
+        ],
+        [
+            "viajar",
+            "voziti se, putovati",
+            "Viajamos a San Petersburgo.",
+            "Putujemo u Sankt Peterburg."
+        ]
+    ],
+    "story": {
+        "title_es": "El tren nocturno",
+        "title_sr": "Noćni voz",
+        "text": "Esta{ove|este} noche{noći|noche} viajo{putujem|viajar} en{u|en} un{jednom|un} tren{vozu|tren} nocturno{noćnom|nocturno} a{u|a} San{San|San} Petersburgo{Peterburg|Petersburgo}. Llego{stižem|llegar} a{na|a} la{—|el} estación{stanicu|estación} y{i|y} busco{tražim|buscar} mi{svoj|mi} andén{peron|andén}. Compro{kupujem|comprar} el{—|el} billete{kartu|billete} en{na|en} la{—|el} taquilla{blagajni|taquilla}.\n\nMi{moj|mi} vagón{vagon|vagón} es{je|ser} el{—|el} cinco{peti|cinco}. En{u|en} el{—|el} compartimento{kupeu|compartimento} hay{ima|haber} cuatro{četiri|cuatro} literas{ležaja|litera}. Mi{moj|mi} sitio{ležaj|sitio} es{je|ser} la{—|el} litera{gornji|litera} superior{—|superior}. El{—|el} revisor{kondukter|revisor} nos{nam|nos} trae{donosi|traer} ropa{posteljinu|ropa} de{—|de} cama{—|cama} y{i|y} un{čašu|un} vaso{čaj|vaso} de{—|de} té{—|té}.\n\nEl{—|el} tren{voz|tren} sale{polazi|salir} a{u|a} las{—|el} nueve{devet|nueve} y{i|y} pasa{prolazi|pasar} por{kroz|por} un{jedan|un} túnel{tunel|túnel} y{i|y} sobre{preko|sobre} un{jedan|un} puente{most|puente}. Por{kroz|por} la{—|el} ventana{prozor|ventana} veo{vidim|ver} los{—|el} campos{polja|campo}. ¡Mañana{sutra|mañana} llegamos{stižemo|llegar} a{u|a} San{—|San} Petersburgo{Peterburg|Petersburgo}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Airport and flight",
+    "description": "Check-in, luggage, boarding and the flight",
+    "words": [
+        [
+            "airport",
+            "The taxi is going to the airport."
+        ],
+        [
+            "plane",
+            "The plane takes off at seven in the morning."
+        ],
+        [
+            "flight",
+            "The flight is delayed by an hour."
+        ],
+        [
+            "flight (the journey)",
+            "The flight lasts three hours."
+        ],
+        [
+            "ticket",
+            "I bought a ticket online."
+        ],
+        [
+            "boarding pass",
+            "Show your boarding pass."
+        ],
+        [
+            "passport",
+            "Don't forget your passport."
+        ],
+        [
+            "visa",
+            "You need a visa for the trip."
+        ],
+        [
+            "luggage",
+            "My luggage is very heavy."
+        ],
+        [
+            "suitcase",
+            "He locked the suitcase."
+        ],
+        [
+            "backpack",
+            "I will take the backpack into the cabin."
+        ],
+        [
+            "hand luggage",
+            "Hand luggage is up to eight kilograms."
+        ],
+        [
+            "check-in",
+            "Check-in starts three hours before."
+        ],
+        [
+            "queue",
+            "There is a long queue at the desk."
+        ],
+        [
+            "excess weight",
+            "You have to pay extra for excess weight."
+        ],
+        [
+            "customs",
+            "They check things at customs."
+        ],
+        [
+            "security check",
+            "The security check takes ten minutes."
+        ],
+        [
+            "gate",
+            "Our gate is number twelve."
+        ],
+        [
+            "boarding",
+            "Boarding ends in five minutes."
+        ],
+        [
+            "take-off",
+            "During take-off I close my eyes."
+        ],
+        [
+            "landing",
+            "The landing was smooth."
+        ],
+        [
+            "pilot",
+            "The pilot announced the weather."
+        ],
+        [
+            "flight attendant",
+            "The flight attendant serves drinks."
+        ],
+        [
+            "passenger",
+            "The passengers take their seats."
+        ],
+        [
+            "seat",
+            "I have a window seat."
+        ],
+        [
+            "window (of a plane)",
+            "You can see clouds from the window."
+        ],
+        [
+            "aisle",
+            "Don't stand in the aisle."
+        ],
+        [
+            "seat belt",
+            "Fasten your seat belt."
+        ],
+        [
+            "cabin",
+            "It is very quiet in the cabin."
+        ],
+        [
+            "departures board",
+            "The gate number is on the board."
+        ],
+        [
+            "departure",
+            "Departure is at ten thirty."
+        ],
+        [
+            "arrival",
+            "The arrival is on schedule."
+        ],
+        [
+            "delay",
+            "The flight was delayed because of fog."
+        ],
+        [
+            "cancellation",
+            "A cancelled flight is unpleasant."
+        ],
+        [
+            "connection",
+            "We have a connection in Istanbul."
+        ],
+        [
+            "terminal",
+            "The terminal is far away."
+        ],
+        [
+            "runway",
+            "The plane is on the runway."
+        ],
+        [
+            "baggage belt",
+            "The suitcases travel along the belt."
+        ],
+        [
+            "trolley",
+            "Take a luggage trolley."
+        ],
+        [
+            "duty free",
+            "I bought perfume at duty free."
+        ],
+        [
+            "currency",
+            "What is the local currency here?"
+        ],
+        [
+            "insurance",
+            "The insurance covers lost luggage."
+        ],
+        [
+            "to fly",
+            "We are flying to Paris."
+        ],
+        [
+            "to be late",
+            "I am late for my flight!"
+        ],
+        [
+            "to meet (arrivals)",
+            "Dad meets us at the airport."
+        ],
+        [
+            "to see off",
+            "My friends see me off to the gate."
+        ],
+        [
+            "announcement",
+            "Listen to the announcement."
+        ],
+        [
+            "turbulence",
+            "Strong turbulence began."
+        ],
+        [
+            "altitude",
+            "We are flying at ten thousand metres."
+        ],
+        [
+            "border",
+            "They check passports at the border."
+        ]
+    ],
+    "story": {
+        "title": "At the airport",
+        "text": "Hoy{today} viajo{I travel} a{to} España{Spain}. Llego{I arrive} al{at the} aeropuerto{airport} dos{two} horas{hours} antes{before}. En{at} el{the} registro{check-in} hay{there is} una{a} cola{queue} larga{long}. Facturo{I check in} la{the} maleta{suitcase} y{and} me{me} dan{they give} la{the} tarjeta{card} de{for} embarque{boarding}.\n\nDespués{then} paso{I go through} el{the} control{check} de{of} seguridad{security} con{with} el{the} pasaporte{passport}. Miro{I look at} el{the} panel{board} y{and} busco{I look for} la{the} puerta{gate} de{for} embarque{boarding}. Mi{my} vuelo{flight} sale{leaves} a{at} las{the} diez{ten}.\n\nEn{in} el{the} avión{plane} tengo{I have} asiento{seat} de{by} ventanilla{window}. Me{me} abrocho{I fasten} el{the} cinturón{belt} de{—} seguridad{—}. La{the} azafata{flight attendant} sirve{serves} bebidas{drinks}. El{the} piloto{pilot} anuncia{announces} el{the} despegue{take-off}. ¡Buen{good} viaje{trip}!"
+    }
+}

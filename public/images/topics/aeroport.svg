@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#sky)"/>
+  <circle cx="268" cy="40" r="22" fill="#fde68a"/>
+  <ellipse cx="60" cy="48" rx="34" ry="10" fill="#fff" opacity=".9"/>
+  <ellipse cx="86" cy="42" rx="22" ry="9" fill="#fff" opacity=".9"/>
+  <ellipse cx="230" cy="92" rx="30" ry="8" fill="#fff" opacity=".8"/>
+  <!-- runway -->
+  <rect y="150" width="320" height="50" fill="#64748b"/>
+  <rect x="20" y="172" width="40" height="5" fill="#fff"/>
+  <rect x="100" y="172" width="40" height="5" fill="#fff"/>
+  <rect x="180" y="172" width="40" height="5" fill="#fff"/>
+  <rect x="260" y="172" width="40" height="5" fill="#fff"/>
+  <!-- tower -->
+  <rect x="24" y="92" width="14" height="58" fill="#94a3b8"/>
+  <rect x="14" y="76" width="34" height="18" rx="4" fill="#38bdf8"/>
+  <rect x="10" y="70" width="42" height="7" rx="3" fill="#475569"/>
+  <!-- plane -->
+  <g transform="rotate(-8 170 108)">
+    <ellipse cx="170" cy="108" rx="78" ry="17" fill="#fff"/>
+    <path d="M238 100 q18 -4 24 -16 q-22 2 -34 10z" fill="#ef4444"/>
+    <path d="M150 108 l-34 -44 l24 0 l42 44z" fill="#e2e8f0"/>
+    <path d="M150 112 l-30 40 l22 0 l40 -38z" fill="#cbd5e1"/>
+    <path d="M100 108 l-18 -26 l16 0 l24 26z" fill="#ef4444"/>
+    <circle cx="205" cy="105" r="4" fill="#38bdf8"/>
+    <circle cx="190" cy="105" r="4" fill="#38bdf8"/>
+    <circle cx="175" cy="105" r="4" fill="#38bdf8"/>
+    <circle cx="160" cy="105" r="4" fill="#38bdf8"/>
+    <path d="M236 104 q10 2 12 6" stroke="#38bdf8" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

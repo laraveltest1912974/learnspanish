@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fed7aa"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#dawn)"/>
+  <circle cx="60" cy="60" r="26" fill="#fb923c" opacity=".8"/>
+  <path d="M0 140 q60 -40 120 -10 t120 -6 t80 8 v68 h-320z" fill="#86efac"/>
+  <!-- rails -->
+  <rect y="156" width="320" height="6" fill="#78716c"/>
+  <rect y="178" width="320" height="6" fill="#78716c"/>
+  <g fill="#a8a29e">
+    <rect x="8" y="152" width="14" height="36"/>
+    <rect x="58" y="152" width="14" height="36"/>
+    <rect x="108" y="152" width="14" height="36"/>
+    <rect x="158" y="152" width="14" height="36"/>
+    <rect x="208" y="152" width="14" height="36"/>
+    <rect x="258" y="152" width="14" height="36"/>
+  </g>
+  <!-- locomotive -->
+  <rect x="190" y="84" width="96" height="70" rx="10" fill="#dc2626"/>
+  <rect x="270" y="98" width="26" height="56" rx="6" fill="#b91c1c"/>
+  <rect x="200" y="94" width="30" height="24" rx="4" fill="#bae6fd"/>
+  <rect x="240" y="94" width="20" height="24" rx="4" fill="#bae6fd"/>
+  <rect x="196" y="128" width="90" height="6" fill="#fde047"/>
+  <circle cx="294" cy="130" r="5" fill="#fde047"/>
+  <!-- carriage -->
+  <rect x="62" y="90" width="120" height="64" rx="8" fill="#2563eb"/>
+  <rect x="72" y="100" width="22" height="22" rx="4" fill="#dbeafe"/>
+  <rect x="104" y="100" width="22" height="22" rx="4" fill="#dbeafe"/>
+  <rect x="136" y="100" width="22" height="22" rx="4" fill="#dbeafe"/>
+  <rect x="62" y="132" width="120" height="5" fill="#fff"/>
+  <rect x="182" y="124" width="8" height="6" fill="#475569"/>
+  <g fill="#1e293b">
+    <circle cx="86" cy="156" r="9"/>
+    <circle cx="150" cy="156" r="9"/>
+    <circle cx="214" cy="156" r="9"/>
+    <circle cx="262" cy="156" r="9"/>
+  </g>
+  <!-- steam -->
+  <circle cx="290" cy="70" r="9" fill="#fff" opacity=".9"/>
+  <circle cx="300" cy="54" r="12" fill="#fff" opacity=".8"/>
+  <circle cx="310" cy="36" r="14" fill="#fff" opacity=".7"/>
+</svg>

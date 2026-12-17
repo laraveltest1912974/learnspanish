@@ -1,0 +1,210 @@
+{
+    "name": "Post office and delivery",
+    "description": "Letters, parcels, addresses and couriers",
+    "words": [
+        [
+            "post office, mail",
+            "The post office opens at nine."
+        ],
+        [
+            "letter",
+            "I wrote a letter to my grandmother."
+        ],
+        [
+            "postcard",
+            "I sent a postcard from my holiday."
+        ],
+        [
+            "envelope",
+            "Put the letter in an envelope."
+        ],
+        [
+            "stamp",
+            "I need a stamp for the letter."
+        ],
+        [
+            "parcel",
+            "The parcel takes two weeks."
+        ],
+        [
+            "small packet",
+            "I sent the books as a small packet."
+        ],
+        [
+            "address",
+            "Write the address clearly."
+        ],
+        [
+            "postcode",
+            "What is your postcode?"
+        ],
+        [
+            "recipient",
+            "The recipient is Ivan Petrov."
+        ],
+        [
+            "sender",
+            "The sender is written on the envelope."
+        ],
+        [
+            "postbox",
+            "The letter is in the postbox."
+        ],
+        [
+            "postman",
+            "The postman brings the newspapers."
+        ],
+        [
+            "courier",
+            "The courier rang the doorbell."
+        ],
+        [
+            "delivery",
+            "Delivery is free."
+        ],
+        [
+            "registered letter",
+            "A registered letter must be signed."
+        ],
+        [
+            "weight",
+            "The weight of the parcel is two kilograms."
+        ],
+        [
+            "box",
+            "The present is in a box."
+        ],
+        [
+            "packaging",
+            "Good packaging protects things."
+        ],
+        [
+            "tape",
+            "Seal the box with tape."
+        ],
+        [
+            "sticker",
+            "The box has a “Fragile” sticker."
+        ],
+        [
+            "fragile",
+            "Careful, fragile cargo!"
+        ],
+        [
+            "urgent",
+            "This is an urgent delivery."
+        ],
+        [
+            "international",
+            "An international parcel takes long."
+        ],
+        [
+            "airmail",
+            "The letter came by airmail."
+        ],
+        [
+            "counter",
+            "Go to counter number three."
+        ],
+        [
+            "form",
+            "Fill in the form."
+        ],
+        [
+            "receipt",
+            "Keep the receipt."
+        ],
+        [
+            "tracking number",
+            "Here is the parcel's tracking number."
+        ],
+        [
+            "to track",
+            "I track the parcel online."
+        ],
+        [
+            "to send",
+            "I am sending a present to Mum."
+        ],
+        [
+            "to receive",
+            "Yesterday I received a letter."
+        ],
+        [
+            "to deliver",
+            "The courier delivers the orders."
+        ],
+        [
+            "to sign",
+            "Please sign here."
+        ],
+        [
+            "pickup point",
+            "Collect the order at the pickup point."
+        ],
+        [
+            "entrance",
+            "The courier is waiting at the entrance."
+        ],
+        [
+            "intercom",
+            "Ring on the intercom."
+        ],
+        [
+            "flat",
+            "My flat is on the third floor."
+        ],
+        [
+            "email",
+            "Write to me by email."
+        ],
+        [
+            "message",
+            "I received a message from the courier."
+        ],
+        [
+            "to lose",
+            "Nobody wants to lose a parcel."
+        ],
+        [
+            "return",
+            "Returning the parcel is free."
+        ],
+        [
+            "to pay",
+            "The buyer pays for delivery."
+        ],
+        [
+            "country",
+            "The parcel goes to another country."
+        ],
+        [
+            "city",
+            "My city is far from Moscow."
+        ],
+        [
+            "street",
+            "Lenin Street, number five."
+        ],
+        [
+            "house, building",
+            "This is building number seven."
+        ],
+        [
+            "to expect",
+            "The parcel is expected on Wednesday."
+        ],
+        [
+            "to reach",
+            "The letter will arrive within a week."
+        ],
+        [
+            "to hand over",
+            "The courier handed over the parcel in person."
+        ]
+    ],
+    "story": {
+        "title": "A parcel for grandma",
+        "text": "Mi{my} abuela{grandmother} cumple{turns} ochenta{eighty} años{years}. Quiero{I want} enviarle{to send her} un{a} paquete{parcel}. Voy{I go} a{to} correos{the post office} con{with} una{a} caja{box}. Pongo{I put} el{the} regalo{present} dentro{inside} y{and} la{the} cierro{I close} con{with} cinta{tape} adhesiva{—}.\n\nEn{at} la{the} ventanilla{counter} relleno{I fill in} el{the} formulario{form} con{with} la{the} dirección{address} y{and} el{the} código{code} postal{postal}. Escribo{I write} el{the} nombre{name} del{of the} destinatario{recipient} y{and} el{the} del{of the} remitente{sender}. Pago{I pay} el{the} envío{postage} y{and} guardo{I keep} el{the} recibo{receipt}.\n\nEl{the} empleado{clerk} me{me} da{gives} un{a} número{number} de{for} seguimiento{tracking}. Así{so} puedo{I can} rastrear{to track} el{the} paquete{parcel}. ¡Mañana{tomorrow} lo{it} entrega{delivers} el{the} cartero{postman}!"
+    }
+}
