@@ -1,0 +1,210 @@
+{
+    "name": "Housework",
+    "description": "Cleaning, laundry and keeping the house tidy",
+    "words": [
+        [
+            "cleaning, tidying",
+            "We clean the flat on Saturday."
+        ],
+        [
+            "laundry, washing",
+            "I have a big load of washing today."
+        ],
+        [
+            "ironing",
+            "Ironing takes a whole hour."
+        ],
+        [
+            "cooking",
+            "Cooking is mum's favourite job."
+        ],
+        [
+            "washing-up",
+            "Washing-up is my job."
+        ],
+        [
+            "shopping",
+            "Dad goes shopping."
+        ],
+        [
+            "rubbish",
+            "There is a lot of rubbish in the bin."
+        ],
+        [
+            "dust",
+            "There is dust on the shelves."
+        ],
+        [
+            "dirt",
+            "There is dirt on the floor from shoes."
+        ],
+        [
+            "stain",
+            "There is a coffee stain on the shirt."
+        ],
+        [
+            "order, tidiness",
+            "The room should be tidy."
+        ],
+        [
+            "mess",
+            "My son's room is a mess."
+        ],
+        [
+            "broom",
+            "The broom is behind the door."
+        ],
+        [
+            "mop",
+            "Clean the floor with a mop."
+        ],
+        [
+            "cloth, rag",
+            "Wipe the table with a cloth."
+        ],
+        [
+            "bucket",
+            "Pour water into the bucket."
+        ],
+        [
+            "sponge",
+            "The dish sponge is old already."
+        ],
+        [
+            "vacuum cleaner",
+            "The vacuum cleaner is in the cupboard."
+        ],
+        [
+            "iron",
+            "Turn off the iron!"
+        ],
+        [
+            "ironing board",
+            "The ironing board is in the bedroom."
+        ],
+        [
+            "washing machine",
+            "The washing machine runs for an hour."
+        ],
+        [
+            "washing powder",
+            "Buy some washing powder."
+        ],
+        [
+            "detergent, cleaning product",
+            "The detergent has run out."
+        ],
+        [
+            "rubber gloves",
+            "I wash the dishes in rubber gloves."
+        ],
+        [
+            "laundry, linen",
+            "The washing is drying on the balcony."
+        ],
+        [
+            "washing line",
+            "Hang the washing on the line."
+        ],
+        [
+            "clothes peg",
+            "I do not have enough pegs."
+        ],
+        [
+            "basket",
+            "The dirty laundry is in the basket."
+        ],
+        [
+            "bin bag",
+            "The bin bags are under the sink."
+        ],
+        [
+            "duty, chore",
+            "Everyone in the family has their own chores."
+        ],
+        [
+            "to wash",
+            "I wash the windows in spring."
+        ],
+        [
+            "to do the laundry",
+            "She does the washing every Saturday."
+        ],
+        [
+            "to iron",
+            "Dad irons his shirts himself."
+        ],
+        [
+            "to tidy, to clean",
+            "The children tidy away their toys."
+        ],
+        [
+            "to sweep",
+            "Grandma sweeps the yard."
+        ],
+        [
+            "to vacuum",
+            "I vacuum twice a week."
+        ],
+        [
+            "to wipe, to dust",
+            "Dust with a damp cloth."
+        ],
+        [
+            "to hang",
+            "I hang the washing on the balcony."
+        ],
+        [
+            "to dry",
+            "In winter the washing is dried indoors."
+        ],
+        [
+            "to fold",
+            "Fold the clothes into the wardrobe."
+        ],
+        [
+            "to take out the rubbish",
+            "My son takes out the rubbish every evening."
+        ],
+        [
+            "to make the bed",
+            "I make the bed in the morning."
+        ],
+        [
+            "to air (a room)",
+            "The room needs airing."
+        ],
+        [
+            "to water the flowers",
+            "Do not forget to water the flowers."
+        ],
+        [
+            "to feed the cat",
+            "Who is feeding the cat today?"
+        ],
+        [
+            "to help",
+            "The children help mum."
+        ],
+        [
+            "clean",
+            "The floor is already clean."
+        ],
+        [
+            "dirty",
+            "The dirty dishes are in the sink."
+        ],
+        [
+            "to get tired",
+            "I am tired of cleaning."
+        ],
+        [
+            "in turns",
+            "We take turns washing the dishes."
+        ]
+    ],
+    "story": {
+        "title": "Saturday is cleaning day",
+        "text": "El{the} sábado{on Saturday} es{is} día{day} de{of} limpieza{cleaning}. Toda{the whole} la{the} familia{family} ayuda{helps}. Mamá{Mum} pone{puts} la{the} ropa{clothes} en{in} la{the} lavadora{washing machine} con{with} detergente{detergent}, y{and} después{then} la{it} tiende{hangs} en{on} el{the} balcón{balcony}.\n\nPapá{Dad} pasa{goes} la{the} aspiradora{vacuum cleaner} por{over} el{the} suelo{floor} y{and} friega{mops} con{with} la{the} fregona{mop}. Yo{I} quito{I remove} el{the} polvo{dust} con{with} un{a} trapo{cloth} y{and} saco{I take out} la{the} basura{rubbish}. Mi{my} hermana{sister} ordena{tidies} su{her} habitación{room} y{and} hace{makes} la{the} cama{bed}.\n\nCuando{when} terminamos{we finish}, la{the} casa{house} está{is} limpia{clean} y{and} hay{there is} orden{order}. ¡Estamos{we are} muy{very} cansados{tired}, pero{but} contentos{happy}!"
+    }
+}

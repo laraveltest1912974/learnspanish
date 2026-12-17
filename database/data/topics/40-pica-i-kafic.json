@@ -1,0 +1,313 @@
+{
+    "slug": "pica-i-kafic",
+    "name_es": "Bebidas y cafetería",
+    "name_sr": "Pića i kafić",
+    "description": "Kafa, čaj, sokovi i naručivanje",
+    "words": [
+        [
+            "la bebida",
+            "piće, napitak",
+            "¿Cuál es tu bebida favorita?",
+            "Koje ti je omiljeno piće?"
+        ],
+        [
+            "el agua",
+            "voda",
+            "Dame un vaso de agua.",
+            "Dajte čašu vode."
+        ],
+        [
+            "el agua con gas",
+            "kisela voda, mineralna voda",
+            "Para mí, agua sin gas.",
+            "Meni mineralnu vodu bez gasa."
+        ],
+        [
+            "el zumo",
+            "sok",
+            "Bebo zumo de naranja.",
+            "Pijem sok od pomorandže."
+        ],
+        [
+            "el té",
+            "čaj",
+            "Los rusos beben mucho té.",
+            "Rusi piju mnogo čaja."
+        ],
+        [
+            "el café",
+            "kafa",
+            "Por la mañana bebo café.",
+            "Ujutru pijem kafu."
+        ],
+        [
+            "la leche",
+            "mleko",
+            "Añade leche al café.",
+            "Dodajte mleko u kafu."
+        ],
+        [
+            "el cacao",
+            "kakao",
+            "Los niños beben cacao en el desayuno.",
+            "Deca piju kakao za doručak."
+        ],
+        [
+            "la compota",
+            "kompot",
+            "La abuela hace compota de manzana.",
+            "Baka kuva kompot od jabuka."
+        ],
+        [
+            "el kvas",
+            "kvas",
+            "En verano se vende kvas en la calle.",
+            "Leti se na ulici prodaje kvas."
+        ],
+        [
+            "la limonada",
+            "limunada",
+            "Con este calor sienta bien una limonada fría.",
+            "Hladna limunada prija na vrućini."
+        ],
+        [
+            "el refresco",
+            "gazirano piće",
+            "A los niños les encantan los refrescos dulces.",
+            "Deca vole slatka gazirana pića."
+        ],
+        [
+            "la cerveza",
+            "pivo",
+            "Bebe cerveza después del trabajo.",
+            "Posle posla pije pivo."
+        ],
+        [
+            "el vino",
+            "vino",
+            "El vino tinto se sirve con la carne.",
+            "Uz meso se služi crno vino."
+        ],
+        [
+            "el vodka",
+            "votka",
+            "El vodka se bebe frío.",
+            "Votka se pije hladna."
+        ],
+        [
+            "el coñac",
+            "konjak",
+            "Al abuelo le encanta el coñac armenio.",
+            "Deda voli jermenski konjak."
+        ],
+        [
+            "el champán",
+            "šampanjac",
+            "El champán se bebe en las bodas.",
+            "Na svadbi se pije šampanjac."
+        ],
+        [
+            "el cóctel",
+            "koktel",
+            "El barman prepara un cóctel.",
+            "Barmen sprema koktel."
+        ],
+        [
+            "el hielo",
+            "led",
+            "Pon hielo en el vaso.",
+            "Stavite led u čašu."
+        ],
+        [
+            "el azúcar",
+            "šećer",
+            "¿Con azúcar o sin azúcar?",
+            "Želite li sa šećerom ili bez?"
+        ],
+        [
+            "la miel",
+            "med",
+            "Bebo el té con miel.",
+            "Pijem čaj sa medom."
+        ],
+        [
+            "el limón",
+            "limun",
+            "Té con limón, por favor.",
+            "Čaj sa limunom, molim vas."
+        ],
+        [
+            "la nata",
+            "pavlaka za kafu, šlag",
+            "Café con nata, por favor.",
+            "Kafu sa šlagom, molim vas."
+        ],
+        [
+            "la canela",
+            "cimet",
+            "Al cacao se le echa canela.",
+            "U kakao se dodaje cimet."
+        ],
+        [
+            "la taza",
+            "šolja",
+            "Una taza de café cuesta cien rublos.",
+            "Šolja kafe košta sto rubalja."
+        ],
+        [
+            "el vaso",
+            "čaša",
+            "Sírveme un vaso de zumo.",
+            "Sipaj mi čašu soka."
+        ],
+        [
+            "la copa",
+            "čaša za vino",
+            "El camarero trajo dos copas.",
+            "Konobar je doneo dve čaše."
+        ],
+        [
+            "el chupito",
+            "čašica",
+            "Se bebió un chupito de coñac.",
+            "Popio je čašicu konjaka."
+        ],
+        [
+            "la jarra",
+            "krigla, velika šolja",
+            "Pidió una jarra de cerveza.",
+            "Naručio je kriglu piva."
+        ],
+        [
+            "la botella",
+            "flaša",
+            "Sobre la mesa hay una botella de vino.",
+            "Flaša vina je na stolu."
+        ],
+        [
+            "la lata",
+            "limenka",
+            "Compra una lata de limonada.",
+            "Kupi limenku limunade."
+        ],
+        [
+            "la pajita",
+            "slamčica",
+            "Los niños beben zumo con pajita.",
+            "Deca piju sok na slamčicu."
+        ],
+        [
+            "la tetera",
+            "čajnik",
+            "La tetera ya está caliente.",
+            "Čajnik je već vruć."
+        ],
+        [
+            "la cafetera",
+            "aparat za kafu",
+            "En la oficina hay una cafetera nueva.",
+            "U kancelariji je nov aparat za kafu."
+        ],
+        [
+            "la cafetería",
+            "kafić",
+            "Estamos en una cafetería junto a la ventana.",
+            "Sedimo u kafiću pored prozora."
+        ],
+        [
+            "el bar",
+            "bar",
+            "El bar está abierto hasta medianoche.",
+            "Bar je otvoren do ponoći."
+        ],
+        [
+            "el barman",
+            "barmen",
+            "El barman conoce a todos los clientes.",
+            "Barmen zna sve goste."
+        ],
+        [
+            "la barra",
+            "šank",
+            "Estamos sentados en la barra.",
+            "Sedimo za šankom."
+        ],
+        [
+            "la carta de bebidas",
+            "meni, karta pića",
+            "¿Puedo ver la carta de bebidas?",
+            "Mogu li da dobijem kartu pića?"
+        ],
+        [
+            "el pedido",
+            "porudžbina",
+            "Su pedido está listo.",
+            "Vaša porudžbina je gotova."
+        ],
+        [
+            "la cuenta",
+            "račun",
+            "La cuenta, por favor.",
+            "Račun, molim vas."
+        ],
+        [
+            "la propina",
+            "napojnica",
+            "Le dejamos una propina al barman.",
+            "Ostavili smo napojnicu barmenu."
+        ],
+        [
+            "la sed",
+            "žeđ",
+            "Con el calor la sed atormenta.",
+            "Na vrućini muči žeđ."
+        ],
+        [
+            "beber",
+            "piti",
+            "¿Qué va a beber?",
+            "Šta ćete piti?"
+        ],
+        [
+            "servir",
+            "sipati",
+            "La anfitriona sirve té a los invitados.",
+            "Domaćica sipa gostima čaj."
+        ],
+        [
+            "pedir",
+            "naručivati",
+            "Pido un café y un pastel.",
+            "Naručujem kafu i kolač."
+        ],
+        [
+            "caliente",
+            "vruć",
+            "Cuidado, el té está caliente.",
+            "Pazi, čaj je vruć."
+        ],
+        [
+            "frío",
+            "hladan",
+            "Me gusta el té frío.",
+            "Volim hladan čaj."
+        ],
+        [
+            "fuerte",
+            "jak (o piću)",
+            "Bebe un café muy fuerte.",
+            "On pije veoma jaku kafu."
+        ],
+        [
+            "dulce",
+            "sladak",
+            "Este zumo es demasiado dulce.",
+            "Ovaj sok je previše sladak."
+        ]
+    ],
+    "story": {
+        "title_es": "En una cafetería con amigos",
+        "title_sr": "U kafiću sa prijateljima",
+        "text": "Hoy{danas|hoy} quedo{nalazim se|quedar} con{sa|con} mis{mojim|mi} amigos{prijateljima|amigo} en{u|en} una{jednom|un} cafetería{kafiću|cafetería}. Nos{se|nos} sentamos{sedamo|sentarse} junto{pored|junto} a{—|a} la{—|el} ventana{prozora|ventana} y{i|y} el{—|el} camarero{konobar|camarero} nos{nam|nos} trae{donosi|traer} la{—|el} carta{jelovnik|carta} de{—|de} bebidas{pića|bebida}.\n\nYo{ja|yo} pido{naručujem|pedir} un{jedan|un} café{kafu|café} con{sa|con} leche{mlekom|leche} y{i|y} azúcar{šećerom|azúcar}. Mi{moja|mi} amiga{drugarica|amiga} bebe{pije|beber} té{čaj|té} con{sa|con} limón{limunom|limón} y{i|y} miel{medom|miel}. Otro{drugi|otro} amigo{prijatelj|amigo} pide{naručuje|pedir} un{jedan|un} zumo{sok|zumo} de{od|de} naranja{pomorandže|naranja} con{sa|con} hielo{ledom|hielo} y{i|y} una{jednu|un} pajita{slamčicu|pajita}.\n\nEl{—|el} café{kafa|café} está{je|estar} muy{veoma|muy} caliente{vruća|caliente} y{i|y} el{—|el} zumo{sok|zumo} está{je|estar} frío{hladan|frío}. Hablamos{razgovaramo|hablar} dos{dva|dos} horas{sata|hora}. Al{na|a} final{kraju|final} pedimos{tražimo|pedir} la{—|el} cuenta{račun|cuenta} y{i|y} dejamos{ostavljamo|dejar} una{jednu|un} propina{napojnicu|propina}."
+    }
+}

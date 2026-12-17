@@ -1,0 +1,210 @@
+{
+    "name": "Professions",
+    "description": "Who does what",
+    "words": [
+        [
+            "profession, occupation",
+            "What do you do for a living?"
+        ],
+        [
+            "doctor",
+            "The doctor works at a hospital."
+        ],
+        [
+            "nurse",
+            "The nurse gives injections."
+        ],
+        [
+            "teacher",
+            "The teacher teaches children to read."
+        ],
+        [
+            "engineer",
+            "The engineer builds bridges."
+        ],
+        [
+            "programmer",
+            "My brother is a programmer."
+        ],
+        [
+            "lawyer",
+            "A lawyer knows the law."
+        ],
+        [
+            "barrister, defence lawyer",
+            "The lawyer defends the client in court."
+        ],
+        [
+            "judge",
+            "The judge makes the decision."
+        ],
+        [
+            "police officer",
+            "The police officer stopped the car."
+        ],
+        [
+            "firefighter",
+            "The firefighters arrived quickly."
+        ],
+        [
+            "soldier",
+            "The soldier serves in the army."
+        ],
+        [
+            "pilot",
+            "The pilot flies the plane."
+        ],
+        [
+            "driver",
+            "The bus driver works at night."
+        ],
+        [
+            "train driver",
+            "The train driver drives the train."
+        ],
+        [
+            "builder, construction worker",
+            "The builders are working on the roof."
+        ],
+        [
+            "architect",
+            "The architect is drawing the plan of the house."
+        ],
+        [
+            "electrician",
+            "The electrician is repairing the wiring."
+        ],
+        [
+            "plumber",
+            "The plumber came to fix the tap."
+        ],
+        [
+            "mechanic",
+            "The mechanic works in a garage."
+        ],
+        [
+            "carpenter",
+            "The carpenter makes wooden furniture."
+        ],
+        [
+            "cook, chef",
+            "The chef cooks lunch for a hundred people."
+        ],
+        [
+            "baker",
+            "The baker gets up at four in the morning."
+        ],
+        [
+            "waiter",
+            "The waiter is bringing our order."
+        ],
+        [
+            "shop assistant",
+            "The shop assistant is weighing the fruit."
+        ],
+        [
+            "cashier",
+            "The cashier gives change."
+        ],
+        [
+            "hairdresser",
+            "The hairdresser is cutting a client's hair."
+        ],
+        [
+            "tailor",
+            "The tailor is sewing a suit."
+        ],
+        [
+            "artist, painter",
+            "The artist sells his paintings."
+        ],
+        [
+            "musician",
+            "A musician is playing in the street."
+        ],
+        [
+            "actor",
+            "The actor is learning his part."
+        ],
+        [
+            "writer",
+            "The writer is working on a new book."
+        ],
+        [
+            "journalist",
+            "The journalist is asking questions."
+        ],
+        [
+            "photographer",
+            "The photographer is shooting a wedding."
+        ],
+        [
+            "translator, interpreter",
+            "The translator knows five languages."
+        ],
+        [
+            "scientist",
+            "The scientist works in a laboratory."
+        ],
+        [
+            "farmer",
+            "The farmer grows vegetables."
+        ],
+        [
+            "vet",
+            "A vet treats animals."
+        ],
+        [
+            "pharmacist",
+            "The pharmacist recommended a medicine."
+        ],
+        [
+            "dentist",
+            "A dentist treats teeth."
+        ],
+        [
+            "accountant",
+            "The accountant calculates the taxes."
+        ],
+        [
+            "secretary",
+            "The secretary answers the phone."
+        ],
+        [
+            "manager",
+            "The manager runs the department."
+        ],
+        [
+            "director",
+            "The director signs the documents."
+        ],
+        [
+            "businessman",
+            "The businessman opened a new shop."
+        ],
+        [
+            "worker",
+            "The workers are building a factory."
+        ],
+        [
+            "pensioner",
+            "My grandfather is a pensioner."
+        ],
+        [
+            "student",
+            "The student is preparing for an exam."
+        ],
+        [
+            "unemployed",
+            "He was unemployed for half a year."
+        ],
+        [
+            "career",
+            "She has had a good career."
+        ]
+    ],
+    "story": {
+        "title": "What to be?",
+        "text": "Mi{my} hermana{sister} quiere{wants} ser{to be} médico{doctor}. Trabaja{she works} en{in} un{a} hospital{hospital} y{and} cura{treats} a{—} los{the} pacientes{patients}. Su{her} amiga{friend} es{is} enfermera{nurse} y{and} su{her} hermano{brother} es{is} programador{programmer}.\n\nMi{my} padre{father} es{is} ingeniero{engineer} y{and} construye{builds} puentes{bridges}. Mi{my} tío{uncle} es{is} cocinero{cook} en{in} un{a} restaurante{restaurant}, y{and} el{the} camarero{waiter} le{him} ayuda{helps}. Mi{my} vecino{neighbour} es{is} mecánico{mechanic}.\n\nYo{I} aún{still} no{do not} sé{know} qué{what} profesión{profession} elegir{to choose}. Me{me} gustan{I like} el{the} arquitecto{architect}, el{the} piloto{pilot} y{and} el{the} maestro{teacher}. ¡Tengo{I have} mucho{a lot of} tiempo{time} para{to} pensar{think}! El{the} juez{judge}, el{the} actor{actor} y{and} el{the} bombero{firefighter} también{also} tienen{have} una{a} carrera{career} bonita{nice}."
+    }
+}

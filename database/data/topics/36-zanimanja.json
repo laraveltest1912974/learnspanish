@@ -1,0 +1,313 @@
+{
+    "slug": "zanimanja",
+    "name_es": "Las profesiones",
+    "name_sr": "Zanimanja",
+    "description": "Ko šta radi",
+    "words": [
+        [
+            "la profesión",
+            "zanimanje, profesija",
+            "¿A qué te dedicas?",
+            "Šta ste po zanimanju?"
+        ],
+        [
+            "el médico",
+            "lekar",
+            "El médico trabaja en un hospital.",
+            "Lekar radi u bolnici."
+        ],
+        [
+            "la enfermera",
+            "medicinska sestra",
+            "La enfermera pone inyecciones.",
+            "Medicinska sestra daje injekcije."
+        ],
+        [
+            "el maestro",
+            "učitelj, nastavnik",
+            "El maestro enseña a leer a los niños.",
+            "Učitelj uči decu da čitaju."
+        ],
+        [
+            "el ingeniero",
+            "inženjer",
+            "El ingeniero construye puentes.",
+            "Inženjer gradi mostove."
+        ],
+        [
+            "el programador",
+            "programer",
+            "Mi hermano es programador.",
+            "Moj brat je programer."
+        ],
+        [
+            "el jurista",
+            "pravnik",
+            "Un jurista conoce las leyes.",
+            "Pravnik zna zakone."
+        ],
+        [
+            "el abogado",
+            "advokat",
+            "El abogado defiende al cliente en el juicio.",
+            "Advokat brani klijenta na sudu."
+        ],
+        [
+            "el juez",
+            "sudija",
+            "El juez toma la decisión.",
+            "Sudija donosi odluku."
+        ],
+        [
+            "el policía",
+            "policajac",
+            "El policía detuvo el coche.",
+            "Policajac je zaustavio auto."
+        ],
+        [
+            "el bombero",
+            "vatrogasac",
+            "Los bomberos llegaron rápido.",
+            "Vatrogasci su brzo stigli."
+        ],
+        [
+            "el soldado",
+            "vojnik",
+            "El soldado sirve en el ejército.",
+            "Vojnik služi u vojsci."
+        ],
+        [
+            "el piloto",
+            "pilot",
+            "El piloto conduce el avión.",
+            "Pilot upravlja avionom."
+        ],
+        [
+            "el conductor",
+            "vozač",
+            "El conductor del autobús trabaja de noche.",
+            "Vozač autobusa radi noću."
+        ],
+        [
+            "el maquinista",
+            "mašinovođa",
+            "El maquinista conduce el tren.",
+            "Mašinovođa vozi voz."
+        ],
+        [
+            "el obrero de la construcción",
+            "građevinski radnik",
+            "Los obreros trabajan en el tejado.",
+            "Građevinski radnici rade na krovu."
+        ],
+        [
+            "el arquitecto",
+            "arhitekta",
+            "El arquitecto dibuja el plano de la casa.",
+            "Arhitekta crta plan kuće."
+        ],
+        [
+            "el electricista",
+            "električar",
+            "El electricista repara la instalación eléctrica.",
+            "Električar popravlja instalacije."
+        ],
+        [
+            "el fontanero",
+            "vodoinstalater",
+            "El fontanero vino a arreglar el grifo.",
+            "Vodoinstalater je došao da popravi slavinu."
+        ],
+        [
+            "el mecánico",
+            "mehaničar",
+            "El mecánico trabaja en un taller.",
+            "Mehaničar radi u garaži."
+        ],
+        [
+            "el carpintero",
+            "stolar, tesar",
+            "El carpintero hace muebles de madera.",
+            "Stolar pravi nameštaj od drveta."
+        ],
+        [
+            "el cocinero",
+            "kuvar",
+            "El cocinero prepara la comida para cien personas.",
+            "Kuvar sprema ručak za sto ljudi."
+        ],
+        [
+            "el panadero",
+            "pekar",
+            "El panadero se levanta a las cuatro de la mañana.",
+            "Pekar ustaje u četiri ujutru."
+        ],
+        [
+            "el camarero",
+            "konobar",
+            "El camarero trae nuestro pedido.",
+            "Konobar nosi našu porudžbinu."
+        ],
+        [
+            "el dependiente",
+            "prodavac",
+            "El dependiente pesa la fruta.",
+            "Prodavac meri voće."
+        ],
+        [
+            "el cajero",
+            "kasir, blagajnik",
+            "El cajero da el cambio.",
+            "Kasir vraća kusur."
+        ],
+        [
+            "el peluquero",
+            "frizer",
+            "El peluquero corta el pelo a un cliente.",
+            "Frizer šiša mušteriju."
+        ],
+        [
+            "el sastre",
+            "krojač",
+            "El sastre cose un traje.",
+            "Krojač šije odelo."
+        ],
+        [
+            "el pintor",
+            "slikar",
+            "El pintor vende sus cuadros.",
+            "Slikar prodaje svoje slike."
+        ],
+        [
+            "el músico",
+            "muzičar",
+            "Un músico toca en la calle.",
+            "Muzičar svira na ulici."
+        ],
+        [
+            "el actor",
+            "glumac",
+            "El actor aprende su papel.",
+            "Glumac uči ulogu."
+        ],
+        [
+            "el escritor",
+            "pisac",
+            "El escritor trabaja en un libro nuevo.",
+            "Pisac radi na novoj knjizi."
+        ],
+        [
+            "el periodista",
+            "novinar",
+            "El periodista hace preguntas.",
+            "Novinar postavlja pitanja."
+        ],
+        [
+            "el fotógrafo",
+            "fotograf",
+            "El fotógrafo fotografía una boda.",
+            "Fotograf slika svadbu."
+        ],
+        [
+            "el traductor",
+            "prevodilac",
+            "El traductor sabe cinco idiomas.",
+            "Prevodilac zna pet jezika."
+        ],
+        [
+            "el científico",
+            "naučnik",
+            "El científico trabaja en un laboratorio.",
+            "Naučnik radi u laboratoriji."
+        ],
+        [
+            "el agricultor",
+            "farmer",
+            "El agricultor cultiva verduras.",
+            "Farmer gaji povrće."
+        ],
+        [
+            "el veterinario",
+            "veterinar",
+            "El veterinario cura animales.",
+            "Veterinar leči životinje."
+        ],
+        [
+            "el farmacéutico",
+            "apotekar",
+            "El farmacéutico recomendó un medicamento.",
+            "Apotekar je preporučio lek."
+        ],
+        [
+            "el dentista",
+            "stomatolog, zubar",
+            "El dentista trata los dientes.",
+            "Stomatolog leči zube."
+        ],
+        [
+            "el contable",
+            "knjigovođa",
+            "El contable calcula los impuestos.",
+            "Knjigovođa obračunava porez."
+        ],
+        [
+            "la secretaria",
+            "sekretar",
+            "La secretaria contesta al teléfono.",
+            "Sekretar odgovara na pozive."
+        ],
+        [
+            "el gerente",
+            "menadžer",
+            "El gerente dirige el departamento.",
+            "Menadžer vodi odeljenje."
+        ],
+        [
+            "el director",
+            "direktor",
+            "El director firma los documentos.",
+            "Direktor potpisuje dokumenta."
+        ],
+        [
+            "el empresario",
+            "biznismen",
+            "El empresario abrió una tienda nueva.",
+            "Biznismen je otvorio novu prodavnicu."
+        ],
+        [
+            "el obrero",
+            "radnik",
+            "Los obreros construyen una fábrica.",
+            "Radnici grade fabriku."
+        ],
+        [
+            "el jubilado",
+            "penzioner",
+            "Mi abuelo es jubilado.",
+            "Moj deda je penzioner."
+        ],
+        [
+            "el estudiante",
+            "student",
+            "El estudiante se prepara para un examen.",
+            "Student se sprema za ispit."
+        ],
+        [
+            "desempleado",
+            "nezaposlen",
+            "Estuvo desempleado medio año.",
+            "Pola godine je bio nezaposlen."
+        ],
+        [
+            "la carrera",
+            "karijera",
+            "Ella ha tenido una buena carrera.",
+            "Napravila je dobru karijeru."
+        ]
+    ],
+    "story": {
+        "title_es": "¿Qué quiero ser?",
+        "title_sr": "Šta biti?",
+        "text": "Mi{moj|mi} hermana{sestra|hermana} quiere{želi|querer} ser{da bude|ser} médico{lekar|médico}. Trabaja{radi|trabajar} en{u|en} un{jednoj|un} hospital{bolnici|hospital} y{i|y} cura{leči|curar} a{—|a} los{—|el} pacientes{pacijente|paciente}. Su{njena|su} amiga{drugarica|amiga} es{je|ser} enfermera{medicinska sestra|enfermera} y{i|y} su{njen|su} hermano{brat|hermano} es{je|ser} programador{programer|programador}.\n\nMi{moj|mi} padre{otac|padre} es{je|ser} ingeniero{inženjer|ingeniero} y{i|y} construye{gradi|construir} puentes{mostove|puente}. Mi{moj|mi} tío{ujak|tío} es{je|ser} cocinero{kuvar|cocinero} en{u|en} un{jednom|un} restaurante{restoranu|restaurante}, y{i|y} el{—|el} camarero{konobar|camarero} le{mu|le} ayuda{pomaže|ayudar}. Mi{moj|mi} vecino{komšija|vecino} es{je|ser} mecánico{mehaničar|mecánico}.\n\nYo{ja|yo} aún{još|aún} no{ne|no} sé{znam|saber} qué{šta|qué} profesión{zanimanje|profesión} elegir{da izaberem|elegir}. Me{mi|me} gustan{sviđaju|gustar} el{—|el} arquitecto{arhitekta|arquitecto}, el{—|el} piloto{pilot|piloto} y{i|y} el{—|el} maestro{učitelj|maestro}. ¡Tengo{imam|tener} mucho{mnogo|mucho} tiempo{vremena|tiempo} para{da|para} pensar{razmislim|pensar}! El{—|el} juez{sudija|juez}, el{—|el} actor{glumac|actor} y{i|y} el{—|el} bombero{vatrogasac|bombero} también{takođe|también} tienen{imaju|tener} una{jednu|un} carrera{karijeru|carrera} bonita{lepu|bonito}."
+    }
+}

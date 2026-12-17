@@ -1,0 +1,313 @@
+{
+    "slug": "kucni-poslovi",
+    "name_es": "Las tareas del hogar",
+    "name_sr": "Kućni poslovi",
+    "description": "Čišćenje, pranje i red u kući",
+    "words": [
+        [
+            "la limpieza",
+            "spremanje, čišćenje",
+            "El sábado limpiamos el piso.",
+            "U subotu spremamo stan."
+        ],
+        [
+            "la colada",
+            "pranje veša",
+            "Hoy tengo mucha colada.",
+            "Danas imam veliko pranje veša."
+        ],
+        [
+            "el planchado",
+            "peglanje",
+            "El planchado lleva una hora entera.",
+            "Peglanje traje ceo sat."
+        ],
+        [
+            "el cocinado",
+            "kuvanje",
+            "Cocinar es lo favorito de mamá.",
+            "Kuvanje je mamin omiljeni posao."
+        ],
+        [
+            "el fregado",
+            "pranje sudova",
+            "El fregado de los platos es cosa mía.",
+            "Pranje sudova je moja obaveza."
+        ],
+        [
+            "la compra",
+            "kupovina",
+            "Papá va a hacer la compra.",
+            "U kupovinu ide tata."
+        ],
+        [
+            "la basura",
+            "smeće",
+            "En el cubo hay mucha basura.",
+            "U kanti ima mnogo smeća."
+        ],
+        [
+            "el polvo",
+            "prašina",
+            "En los estantes hay polvo.",
+            "Na policama je prašina."
+        ],
+        [
+            "la suciedad",
+            "prljavština",
+            "En el suelo hay suciedad de los zapatos.",
+            "Na podu je prljavština od obuće."
+        ],
+        [
+            "la mancha",
+            "fleka",
+            "Hay una mancha de café en la camisa.",
+            "Na košulji je fleka od kafe."
+        ],
+        [
+            "el orden",
+            "red",
+            "En la habitación tiene que haber orden.",
+            "U sobi treba da bude red."
+        ],
+        [
+            "el desorden",
+            "nered",
+            "En la habitación de mi hijo hay desorden.",
+            "U sinovoj sobi je nered."
+        ],
+        [
+            "la escoba",
+            "metla",
+            "La escoba está detrás de la puerta.",
+            "Metla je iza vrata."
+        ],
+        [
+            "la fregona",
+            "džoger, zoger",
+            "Friega el suelo con la fregona.",
+            "Operi pod džogerom."
+        ],
+        [
+            "el trapo",
+            "krpa",
+            "Limpia la mesa con un trapo.",
+            "Obriši sto krpom."
+        ],
+        [
+            "el cubo",
+            "kofa",
+            "Echa agua en el cubo.",
+            "Sipaj vodu u kofu."
+        ],
+        [
+            "la esponja",
+            "sunđer",
+            "La esponja de los platos ya está vieja.",
+            "Sunđer za sudove je već star."
+        ],
+        [
+            "la aspiradora",
+            "usisivač",
+            "La aspiradora está en el armario.",
+            "Usisivač je u ormaru."
+        ],
+        [
+            "la plancha",
+            "pegla",
+            "¡Apaga la plancha!",
+            "Isključi peglu!"
+        ],
+        [
+            "la tabla de planchar",
+            "daska za peglanje",
+            "La tabla de planchar está en el dormitorio.",
+            "Daska za peglanje je u spavaćoj sobi."
+        ],
+        [
+            "la lavadora",
+            "veš-mašina",
+            "La lavadora funciona una hora.",
+            "Veš-mašina pere sat vremena."
+        ],
+        [
+            "el detergente en polvo",
+            "prašak za veš",
+            "Compra detergente en polvo.",
+            "Kupi prašak za veš."
+        ],
+        [
+            "el producto de limpieza",
+            "sredstvo za pranje, deterdžent",
+            "Se ha acabado el producto de limpieza.",
+            "Deterdžent se potrošio."
+        ],
+        [
+            "los guantes de goma",
+            "gumene rukavice",
+            "Friego los platos con guantes de goma.",
+            "Sudove perem u gumenim rukavicama."
+        ],
+        [
+            "la ropa lavada",
+            "veš",
+            "La ropa lavada se seca en el balcón.",
+            "Veš se suši na balkonu."
+        ],
+        [
+            "la cuerda de tender",
+            "konopac za veš",
+            "Cuelga la ropa en la cuerda de tender.",
+            "Okači veš na konopac."
+        ],
+        [
+            "la pinza",
+            "štipaljka",
+            "No tengo suficientes pinzas.",
+            "Nemam dovoljno štipaljki."
+        ],
+        [
+            "el cesto",
+            "korpa",
+            "La ropa sucia está en el cesto.",
+            "Prljav veš je u korpi."
+        ],
+        [
+            "la bolsa de basura",
+            "kesa za smeće",
+            "Las bolsas de basura están debajo del fregadero.",
+            "Kese za smeće su ispod sudopere."
+        ],
+        [
+            "la tarea",
+            "obaveza",
+            "Cada uno de la familia tiene sus tareas.",
+            "Svako u porodici ima svoje obaveze."
+        ],
+        [
+            "lavar",
+            "prati",
+            "En primavera lavo las ventanas.",
+            "Perem prozore u proleće."
+        ],
+        [
+            "lavar la ropa",
+            "prati veš",
+            "Ella lava la ropa todos los sábados.",
+            "Ona pere veš svake subote."
+        ],
+        [
+            "planchar",
+            "peglati",
+            "Papá se plancha las camisas él mismo.",
+            "Tata sam pegla košulje."
+        ],
+        [
+            "ordenar",
+            "spremati, čistiti",
+            "Los niños ordenan sus juguetes.",
+            "Deca sklanjaju igračke."
+        ],
+        [
+            "barrer",
+            "mesti",
+            "La abuela barre el patio.",
+            "Baka mete dvorište."
+        ],
+        [
+            "pasar la aspiradora",
+            "usisavati",
+            "Paso la aspiradora dos veces por semana.",
+            "Usisavam dva puta nedeljno."
+        ],
+        [
+            "quitar el polvo",
+            "brisati",
+            "Quita el polvo con un trapo húmedo.",
+            "Briši prašinu vlažnom krpom."
+        ],
+        [
+            "tender",
+            "kačiti",
+            "Tiendo la ropa en el balcón.",
+            "Kačim veš na balkonu."
+        ],
+        [
+            "secar",
+            "sušiti",
+            "En invierno la ropa se seca dentro de casa.",
+            "Zimi se veš suši u kući."
+        ],
+        [
+            "doblar",
+            "slagati",
+            "Dobla la ropa en el armario.",
+            "Složi odeću u ormar."
+        ],
+        [
+            "sacar la basura",
+            "iznositi smeće",
+            "Mi hijo saca la basura todas las noches.",
+            "Sin iznosi smeće svako veče."
+        ],
+        [
+            "hacer la cama",
+            "nameštati krevet",
+            "Hago la cama por la mañana.",
+            "Ujutru nameštam krevet."
+        ],
+        [
+            "ventilar",
+            "provetravati",
+            "Hay que ventilar la habitación.",
+            "Sobu treba provetravati."
+        ],
+        [
+            "regar las plantas",
+            "zalivati cveće",
+            "No olvides regar las plantas.",
+            "Ne zaboravi da zaliješ cveće."
+        ],
+        [
+            "dar de comer al gato",
+            "hraniti mačka",
+            "¿Quién da de comer al gato hoy?",
+            "Ko danas hrani mačka?"
+        ],
+        [
+            "ayudar",
+            "pomagati",
+            "Los niños ayudan a mamá.",
+            "Deca pomažu mami."
+        ],
+        [
+            "limpio",
+            "čist",
+            "El suelo ya está limpio.",
+            "Pod je već čist."
+        ],
+        [
+            "sucio",
+            "prljav",
+            "Los platos sucios están en el fregadero.",
+            "Prljavi sudovi su u sudoperi."
+        ],
+        [
+            "cansarse",
+            "umoriti se",
+            "Me he cansado de limpiar.",
+            "Umorio sam se od spremanja."
+        ],
+        [
+            "por turnos",
+            "naizmenično, redom",
+            "Fregamos los platos por turnos.",
+            "Sudove peremo naizmenično."
+        ]
+    ],
+    "story": {
+        "title_es": "El sábado toca limpieza",
+        "title_sr": "Subota je dan za spremanje",
+        "text": "El{—|el} sábado{u subotu|sábado} es{je|ser} día{dan|día} de{—|de} limpieza{čišćenja|limpieza}. Toda{cela|todo} la{—|el} familia{porodica|familia} ayuda{pomaže|ayudar}. Mamá{mama|mamá} pone{stavlja|poner} la{—|el} ropa{veš|ropa} en{u|en} la{—|el} lavadora{veš-mašinu|lavadora} con{sa|con} detergente{deterdžentom|detergente}, y{i|y} después{posle|después} la{je|la} tiende{prostire|tender} en{na|en} el{—|el} balcón{balkonu|balcón}.\n\nPapá{tata|papá} pasa{prelazi|pasar} la{—|el} aspiradora{usisivačem|aspiradora} por{po|por} el{—|el} suelo{podu|suelo} y{i|y} friega{briše|fregar} con{sa|con} la{—|el} fregona{džogerom|fregona}. Yo{ja|yo} quito{brišem|quitar} el{—|el} polvo{prašinu|polvo} con{sa|con} un{jednom|un} trapo{krpom|trapo} y{i|y} saco{iznosim|sacar} la{—|el} basura{smeće|basura}. Mi{moja|mi} hermana{sestra|hermana} ordena{sprema|ordenar} su{svoju|su} habitación{sobu|habitación} y{i|y} hace{nameštra|hacer} la{—|el} cama{krevet|cama}.\n\nCuando{kada|cuando} terminamos{završimo|terminar}, la{—|el} casa{kuća|casa} está{je|estar} limpia{čista|limpio} y{i|y} hay{vlada|haber} orden{red|orden}. ¡Estamos{smo|estar} muy{veoma|muy} cansados{umorni|cansado}, pero{ali|pero} contentos{zadovoljni|contento}!"
+    }
+}

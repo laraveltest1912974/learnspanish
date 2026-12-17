@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#e0e7ff"/>
+  <rect y="170" width="320" height="30" fill="#a5b4fc"/>
+  <!-- doctor -->
+  <circle cx="64" cy="70" r="22" fill="#fdba74"/>
+  <path d="M42 66 a22 22 0 0 1 44 0 q-22 -12 -44 0z" fill="#451a03"/>
+  <path d="M34 174 v-58 a30 22 0 0 1 60 0 v58z" fill="#fff"/>
+  <rect x="58" y="126" width="12" height="28" fill="#ef4444"/><rect x="50" y="134" width="28" height="12" fill="#ef4444"/>
+  <!-- builder -->
+  <circle cx="160" cy="74" r="22" fill="#fed7aa"/>
+  <path d="M134 68 a26 22 0 0 1 52 0z" fill="#facc15"/>
+  <rect x="130" y="66" width="60" height="7" rx="3" fill="#eab308"/>
+  <path d="M130 174 v-54 a30 22 0 0 1 60 0 v54z" fill="#f97316"/>
+  <rect x="140" y="124" width="8" height="50" fill="#fde047"/><rect x="172" y="124" width="8" height="50" fill="#fde047"/>
+  <!-- chef -->
+  <circle cx="256" cy="78" r="22" fill="#fdba74"/>
+  <rect x="238" y="44" width="36" height="18" fill="#fff"/>
+  <circle cx="240" cy="40" r="12" fill="#fff"/><circle cx="256" cy="34" r="14" fill="#fff"/><circle cx="272" cy="40" r="12" fill="#fff"/>
+  <path d="M226 174 v-50 a30 22 0 0 1 60 0 v50z" fill="#f8fafc"/>
+  <g fill="#1e293b"><circle cx="248" cy="134" r="3"/><circle cx="248" cy="150" r="3"/><circle cx="264" cy="134" r="3"/><circle cx="264" cy="150" r="3"/></g>
+  <g fill="#1c1917">
+    <circle cx="57" cy="72" r="2.5"/><circle cx="71" cy="72" r="2.5"/><circle cx="153" cy="80" r="2.5"/><circle cx="167" cy="80" r="2.5"/><circle cx="249" cy="80" r="2.5"/><circle cx="263" cy="80" r="2.5"/>
+  </g>
+  <g fill="none" stroke="#1c1917" stroke-width="2" stroke-linecap="round">
+    <path d="M58 80 q6 5 12 0"/><path d="M154 88 q6 5 12 0"/><path d="M250 88 q6 5 12 0"/>
+  </g>
+</svg>

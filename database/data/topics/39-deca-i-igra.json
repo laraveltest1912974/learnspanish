@@ -1,0 +1,313 @@
+{
+    "slug": "deca-i-igra",
+    "name_es": "Los niños y el juego",
+    "name_sr": "Deca i igra",
+    "description": "Detinjstvo, igračke i igralište",
+    "words": [
+        [
+            "el niño",
+            "dete",
+            "El niño juega en la alfombra.",
+            "Dete se igra na tepihu."
+        ],
+        [
+            "el pequeño",
+            "mališan",
+            "El pequeño está aprendiendo a andar.",
+            "Mališan uči da hoda."
+        ],
+        [
+            "el bebé",
+            "beba",
+            "El bebé duerme en la cuna.",
+            "Beba spava u krevecu."
+        ],
+        [
+            "la infancia",
+            "detinjstvo",
+            "Pasé la infancia en el campo.",
+            "Detinjstvo sam proveo na selu."
+        ],
+        [
+            "el juguete",
+            "igračka",
+            "Mi hija tiene muchos juguetes.",
+            "Ćerka ima mnogo igračaka."
+        ],
+        [
+            "la muñeca",
+            "lutka",
+            "La niña viste a su muñeca.",
+            "Devojčica oblači lutku."
+        ],
+        [
+            "el osito de peluche",
+            "meda, plišani medved",
+            "Mi hijo duerme con su osito de peluche.",
+            "Sin spava sa medom."
+        ],
+        [
+            "el cochecito de juguete",
+            "autić",
+            "El niño empuja su cochecito de juguete.",
+            "Dečak gura autić."
+        ],
+        [
+            "la pelota",
+            "lopta",
+            "Los niños juegan a la pelota en el patio.",
+            "Deca se igraju loptom u dvorištu."
+        ],
+        [
+            "los bloques",
+            "kocke",
+            "El pequeño construye una casa con bloques.",
+            "Mališan gradi kuću od kocaka."
+        ],
+        [
+            "el juego de construcción",
+            "konstruktor, lego kocke",
+            "Le regalamos un juego de construcción.",
+            "Poklonili smo mu konstruktor."
+        ],
+        [
+            "el rompecabezas",
+            "slagalica",
+            "Toda la familia hace un rompecabezas.",
+            "Slažemo slagalicu cela porodica."
+        ],
+        [
+            "el librito",
+            "knjižica",
+            "Le leo un librito a mi hijo antes de dormir.",
+            "Pred spavanje čitam sinu knjižicu."
+        ],
+        [
+            "el cuento de hadas",
+            "bajka",
+            "¡Cuéntame un cuento de hadas!",
+            "Ispričaj mi bajku!"
+        ],
+        [
+            "los dibujos animados",
+            "crtani film",
+            "Los niños ven dibujos animados.",
+            "Deca gledaju crtani film."
+        ],
+        [
+            "el columpio",
+            "ljuljaška",
+            "A mi hija le encanta el columpio.",
+            "Ćerka voli ljuljašku."
+        ],
+        [
+            "el tobogán",
+            "tobogan",
+            "Los niños se tiran por el tobogán.",
+            "Deca se spuštaju niz tobogan."
+        ],
+        [
+            "el cajón de arena",
+            "peskovnik",
+            "Los pequeños juegan en el cajón de arena.",
+            "Mališani se igraju u peskovniku."
+        ],
+        [
+            "el parque infantil",
+            "dečje igralište",
+            "Cerca de la casa hay un parque infantil.",
+            "Pored kuće je dečje igralište."
+        ],
+        [
+            "el patinete",
+            "trotinet",
+            "Mi hijo va en patinete.",
+            "Sin vozi trotinet."
+        ],
+        [
+            "el cochecito de bebé",
+            "dečja kolica",
+            "Mamá pasea con el cochecito de bebé.",
+            "Mama šeta sa kolicima."
+        ],
+        [
+            "la cuna",
+            "krevetac",
+            "La cuna está junto a la ventana.",
+            "Krevetac je pored prozora."
+        ],
+        [
+            "el chupete",
+            "cucla",
+            "El pequeño ha perdido el chupete.",
+            "Mališan je izgubio cuclu."
+        ],
+        [
+            "el biberón",
+            "flašica",
+            "Calienta la leche en el biberón.",
+            "Ugrej mleko u flašici."
+        ],
+        [
+            "el pañal",
+            "pelena",
+            "Hay que comprar pañales.",
+            "Treba kupiti pelene."
+        ],
+        [
+            "la guardería",
+            "vrtić",
+            "Mi hijo va a la guardería.",
+            "Sin ide u vrtić."
+        ],
+        [
+            "la educadora",
+            "vaspitač",
+            "La educadora lee un cuento a los niños.",
+            "Vaspitač čita deci bajku."
+        ],
+        [
+            "la niñera",
+            "dadilja",
+            "Por la noche una niñera cuida de los niños.",
+            "Uveče decu čuva dadilja."
+        ],
+        [
+            "el juego",
+            "igra",
+            "Es un juego divertido.",
+            "Ovo je vesela igra."
+        ],
+        [
+            "el escondite",
+            "žmurke",
+            "Los niños juegan al escondite.",
+            "Deca se igraju žmurke."
+        ],
+        [
+            "el pilla-pilla",
+            "šuge, jurke",
+            "En el patio juegan al pilla-pilla.",
+            "U dvorištu se igraju šuge."
+        ],
+        [
+            "el dibujo",
+            "crtež",
+            "Mi hija trajo un dibujo de la guardería.",
+            "Ćerka je donela crtež iz vrtića."
+        ],
+        [
+            "los lápices de colores",
+            "bojice",
+            "Compra lápices de colores.",
+            "Kupi bojice."
+        ],
+        [
+            "la plastilina",
+            "plastelin",
+            "Los niños modelan con plastilina.",
+            "Deca oblikuju plastelin."
+        ],
+        [
+            "el globo",
+            "balon",
+            "El niño tiene un globo.",
+            "Dete drži balon."
+        ],
+        [
+            "las pompas de jabón",
+            "baloni od sapunice",
+            "Los niños hacen pompas de jabón.",
+            "Deca duvaju balone od sapunice."
+        ],
+        [
+            "el caramelo",
+            "bombona",
+            "La abuela le dio un caramelo a su nieto.",
+            "Baka je dala unuku bombonu."
+        ],
+        [
+            "la nana",
+            "uspavanka",
+            "Mamá canta una nana.",
+            "Mama peva uspavanku."
+        ],
+        [
+            "jugar",
+            "igrati se",
+            "Los niños juegan todo el día.",
+            "Deca se igraju ceo dan."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Los chicos corren por el patio.",
+            "Dečaci trče po dvorištu."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "La niña salta a la pata coja.",
+            "Devojčica skače na jednoj nozi."
+        ],
+        [
+            "reír",
+            "smejati se",
+            "El pequeño ríe a carcajadas.",
+            "Mališan se glasno smeje."
+        ],
+        [
+            "llorar",
+            "plakati",
+            "¿Por qué lloras?",
+            "Zašto plačeš?"
+        ],
+        [
+            "ser caprichoso",
+            "biti mušičav, cmizdriti",
+            "El niño está cansado y caprichoso.",
+            "Dete je umorno i cmizdri."
+        ],
+        [
+            "obedecer",
+            "slušati, biti poslušan",
+            "Los niños deben obedecer a sus padres.",
+            "Deca treba da slušaju roditelje."
+        ],
+        [
+            "crecer",
+            "rasti",
+            "Los niños crecen muy rápido.",
+            "Deca rastu veoma brzo."
+        ],
+        [
+            "dormir",
+            "spavati",
+            "El pequeño duerme dos horas por el día.",
+            "Mališan spava danju dva sata."
+        ],
+        [
+            "acostar",
+            "stavljati na spavanje",
+            "Papá acuesta a los niños a las nueve.",
+            "Tata stavlja decu na spavanje u devet."
+        ],
+        [
+            "alegre",
+            "veseo",
+            "¡Qué niño tan alegre!",
+            "Kakvo veselo dete!"
+        ],
+        [
+            "obediente",
+            "poslušan",
+            "Hoy está muy obediente.",
+            "Danas je veoma poslušan."
+        ]
+    ],
+    "story": {
+        "title_es": "En el parque infantil",
+        "title_sr": "Na dečjem igralištu",
+        "text": "Los{—|el} sábados{subotom|sábado} llevo{vodim|llevar} a{—|a} mi{svog|mi} hermano{brata|hermano} pequeño{malog|pequeño} al{u|a} parque{park|parque} infantil{dečji|infantil}. Es{on je|ser} un{jedan|un} niño{dečak|niño} muy{veoma|muy} alegre{veseo|alegre}. Primero{prvo|primero} juega{igra se|jugar} en{u|en} el{—|el} cajón{peskovniku|cajón} de{—|de} arena{—|arena} con{sa|con} su{svojim|su} cochecito{autićem|cochecito} de{—|de} juguete{—|juguete}.\n\nDespués{posle|después} se{se|se} sube{penje|subir} al{na|a} columpio{ljuljašku|columpio} y{i|y} se{se|se} tira{spušta|tirarse} por{niz|por} el{—|el} tobogán{tobogan|tobogán}. Otros{drugi|otro} niños{dečaci|niño} corren{trče|correr} y{i|y} juegan{igraju se|jugar} al{—|a} escondite{žmurke|escondite}. Yo{ja|yo} hago{pravim|hacer} pompas{mehuriće|pompa} de{—|de} jabón{sapunice|jabón} y{i|y} él{on|él} ríe{se smeje|reír}.\n\nCuando{kada|cuando} está{je|estar} cansado{umoran|cansado}, bebe{pije|beber} leche{mleko|leche} del{iz|de} biberón{flašice|biberón} y{i|y} duerme{spava|dormir} en{u|en} el{—|el} cochecito{kolicima|cochecito}. ¡La{—|el} infancia{detinjstvo|infancia} es{je|ser} una{jedno|un} etapa{doba|etapa} preciosa{prelepo|precioso}!"
+    }
+}

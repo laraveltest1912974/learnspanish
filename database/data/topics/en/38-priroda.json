@@ -1,0 +1,210 @@
+{
+    "name": "Nature and geography",
+    "description": "Landscape, points of the compass and natural events",
+    "words": [
+        [
+            "nature",
+            "We must take care of nature."
+        ],
+        [
+            "world",
+            "I want to see the whole world."
+        ],
+        [
+            "the Earth; earth, ground",
+            "The Earth goes round the Sun."
+        ],
+        [
+            "continent",
+            "Europe is a small continent."
+        ],
+        [
+            "ocean",
+            "The Pacific is the largest ocean."
+        ],
+        [
+            "sea",
+            "The Black Sea is warm in summer."
+        ],
+        [
+            "river",
+            "The Volga is the longest river in Europe."
+        ],
+        [
+            "lake",
+            "Baikal is the deepest lake in the world."
+        ],
+        [
+            "stream, brook",
+            "A stream runs through the forest."
+        ],
+        [
+            "waterfall",
+            "The sound of the waterfall can be heard from afar."
+        ],
+        [
+            "swamp, bog",
+            "Cranberries grow in the bog."
+        ],
+        [
+            "mountain",
+            "Elbrus is the highest mountain in Russia."
+        ],
+        [
+            "hill",
+            "The village stands on a hill."
+        ],
+        [
+            "valley",
+            "A river flows through the valley."
+        ],
+        [
+            "plain",
+            "Vojvodina is a plain."
+        ],
+        [
+            "forest",
+            "Russia has a great many forests."
+        ],
+        [
+            "desert",
+            "In the desert it is hot by day and cold at night."
+        ],
+        [
+            "steppe",
+            "There are no trees in the steppe."
+        ],
+        [
+            "taiga",
+            "Bears and wolves live in the taiga."
+        ],
+        [
+            "tundra",
+            "Summer is short in the tundra."
+        ],
+        [
+            "island",
+            "Sakhalin is a large island."
+        ],
+        [
+            "peninsula",
+            "Kamchatka is a peninsula."
+        ],
+        [
+            "shore, bank",
+            "There is a house on the bank of the river."
+        ],
+        [
+            "cave",
+            "It is dark and cold in the cave."
+        ],
+        [
+            "volcano",
+            "There are many volcanoes in Kamchatka."
+        ],
+        [
+            "glacier",
+            "The glacier is slowly melting."
+        ],
+        [
+            "north",
+            "It is cold in the north of Russia."
+        ],
+        [
+            "south",
+            "The birds are flying south."
+        ],
+        [
+            "east",
+            "The sun rises in the east."
+        ],
+        [
+            "west",
+            "The sun sets in the west."
+        ],
+        [
+            "map",
+            "Find Serbia on the map."
+        ],
+        [
+            "globe",
+            "There is a globe on the desk."
+        ],
+        [
+            "border",
+            "The border runs along the river."
+        ],
+        [
+            "capital city",
+            "Belgrade is the capital of Serbia."
+        ],
+        [
+            "country",
+            "Russia is the largest country in the world."
+        ],
+        [
+            "population",
+            "The population of the city is growing."
+        ],
+        [
+            "climate",
+            "The climate is warm in the south."
+        ],
+        [
+            "sky",
+            "At night there are many stars in the sky."
+        ],
+        [
+            "sun",
+            "The Sun is a star."
+        ],
+        [
+            "moon",
+            "The Moon goes round the Earth."
+        ],
+        [
+            "star",
+            "The Pole Star points north."
+        ],
+        [
+            "planet",
+            "The Earth is our planet."
+        ],
+        [
+            "space, the cosmos",
+            "Gagarin was the first to fly into space."
+        ],
+        [
+            "earthquake",
+            "The earthquake destroyed houses."
+        ],
+        [
+            "flood",
+            "There was a flood on the river in spring."
+        ],
+        [
+            "fire, wildfire",
+            "A fire broke out in the forest."
+        ],
+        [
+            "ecology",
+            "Ecology is an important science."
+        ],
+        [
+            "air",
+            "The air is clean in the mountains."
+        ],
+        [
+            "to protect, to guard",
+            "This forest is protected by the state."
+        ],
+        [
+            "to flow",
+            "The river flows south."
+        ]
+    ],
+    "story": {
+        "title": "A big country",
+        "text": "Rusia{Russia} es{is} el{the} país{country} más{most} grande{big} del{of the} mundo{world}. Tiene{it has} bosques{forests} enormes{enormous}, la{the} taiga{taiga} y{and} la{the} tundra{tundra} en{in} el{the} norte{north}, y{and} la{the} estepa{steppe} en{in} el{the} sur{south}.\n\nHay{there are} ríos{rivers} muy{very} largos{long} y{and} lagos{lakes} profundos{deep}, como{like} el{the} Baikal{Baikal}. En{in} el{the} este{east} hay{there are} volcanes{volcanoes} y{and} glaciares{glaciers}, y{and} en{on} la{the} península{peninsula} de{of} Kamchatka{Kamchatka} hay{there are} mucha{a lot of} naturaleza{nature}.\n\nEn{in} el{the} mapa{map} la{the} frontera{border} es{is} larguísima{very long}. La{the} capital{capital} es{is} Moscú{Moscow}. ¡El{the} clima{climate} cambia{changes} mucho{a lot}! Debemos{we must} proteger{to protect} la{the} naturaleza{nature}."
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Children and play",
+    "description": "Childhood, toys and the playground",
+    "words": [
+        [
+            "child",
+            "The child is playing on the carpet."
+        ],
+        [
+            "little one, toddler",
+            "The little one is learning to walk."
+        ],
+        [
+            "baby, infant",
+            "The baby is sleeping in the cot."
+        ],
+        [
+            "childhood",
+            "I spent my childhood in the countryside."
+        ],
+        [
+            "toy",
+            "My daughter has a lot of toys."
+        ],
+        [
+            "doll",
+            "The girl is dressing her doll."
+        ],
+        [
+            "teddy bear",
+            "My son sleeps with his teddy bear."
+        ],
+        [
+            "toy car",
+            "The boy is pushing his toy car."
+        ],
+        [
+            "ball",
+            "The children are playing ball in the yard."
+        ],
+        [
+            "building blocks",
+            "The little one is building a house from blocks."
+        ],
+        [
+            "construction set",
+            "We gave him a construction set."
+        ],
+        [
+            "jigsaw puzzle",
+            "The whole family is doing a jigsaw."
+        ],
+        [
+            "little book",
+            "I read my son a book before bed."
+        ],
+        [
+            "fairy tale",
+            "Tell me a fairy tale!"
+        ],
+        [
+            "cartoon",
+            "The children are watching a cartoon."
+        ],
+        [
+            "swing",
+            "My daughter loves the swing."
+        ],
+        [
+            "slide",
+            "The children are going down the slide."
+        ],
+        [
+            "sandpit",
+            "The little ones are playing in the sandpit."
+        ],
+        [
+            "children's playground",
+            "There is a playground near the house."
+        ],
+        [
+            "scooter",
+            "My son is riding his scooter."
+        ],
+        [
+            "pram, pushchair",
+            "Mum is out walking with the pram."
+        ],
+        [
+            "cot",
+            "The cot stands by the window."
+        ],
+        [
+            "dummy, pacifier",
+            "The little one has lost his dummy."
+        ],
+        [
+            "baby bottle",
+            "Warm the milk in the bottle."
+        ],
+        [
+            "nappy, diaper",
+            "We need to buy nappies."
+        ],
+        [
+            "kindergarten",
+            "My son goes to kindergarten."
+        ],
+        [
+            "nursery teacher",
+            "The nursery teacher is reading the children a story."
+        ],
+        [
+            "nanny, babysitter",
+            "A babysitter looks after the children in the evening."
+        ],
+        [
+            "game",
+            "This is a fun game."
+        ],
+        [
+            "hide-and-seek",
+            "The children are playing hide-and-seek."
+        ],
+        [
+            "tag, chase",
+            "They are playing tag in the yard."
+        ],
+        [
+            "drawing",
+            "My daughter brought a drawing from kindergarten."
+        ],
+        [
+            "coloured pencils, crayons",
+            "Buy some coloured pencils."
+        ],
+        [
+            "plasticine, modelling clay",
+            "The children are modelling with plasticine."
+        ],
+        [
+            "balloon",
+            "The child is holding a balloon."
+        ],
+        [
+            "soap bubbles",
+            "The children are blowing soap bubbles."
+        ],
+        [
+            "sweet, candy",
+            "Grandma gave her grandson a sweet."
+        ],
+        [
+            "lullaby",
+            "Mum is singing a lullaby."
+        ],
+        [
+            "to play",
+            "The children play all day."
+        ],
+        [
+            "to run",
+            "The boys are running around the yard."
+        ],
+        [
+            "to jump",
+            "The girl is hopping on one leg."
+        ],
+        [
+            "to laugh",
+            "The little one is laughing loudly."
+        ],
+        [
+            "to cry",
+            "Why are you crying?"
+        ],
+        [
+            "to be naughty, to whine",
+            "The child is tired and whiny."
+        ],
+        [
+            "to obey, to listen",
+            "Children should listen to their parents."
+        ],
+        [
+            "to grow",
+            "Children grow very fast."
+        ],
+        [
+            "to sleep",
+            "The little one sleeps two hours during the day."
+        ],
+        [
+            "to put to bed",
+            "Dad puts the children to bed at nine."
+        ],
+        [
+            "cheerful, merry",
+            "What a cheerful child!"
+        ],
+        [
+            "obedient, well-behaved",
+            "He is very well-behaved today."
+        ]
+    ],
+    "story": {
+        "title": "At the playground",
+        "text": "Los{the} sábados{on Saturdays} llevo{I take} a{—} mi{my} hermano{brother} pequeño{small} al{to the} parque{park} infantil{children's}. Es{he is} un{a} niño{boy} muy{very} alegre{cheerful}. Primero{first} juega{he plays} en{in} el{the} cajón{sandpit} de{—} arena{—} con{with} su{his} cochecito{toy car} de{—} juguete{—}.\n\nDespués{then} se{—} sube{he goes} al{on the} columpio{swing} y{and} se{—} tira{he goes down} por{down} el{the} tobogán{slide}. Otros{other} niños{children} corren{run} y{and} juegan{play} al{—} escondite{hide-and-seek}. Yo{I} hago{I make} pompas{bubbles} de{of} jabón{soap} y{and} él{he} ríe{laughs}.\n\nCuando{when} está{is} cansado{tired}, bebe{he drinks} leche{milk} del{from the} biberón{bottle} y{and} duerme{sleeps} en{in} el{the} cochecito{pram}. ¡La{the} infancia{childhood} es{is} una{a} etapa{time} preciosa{lovely}!"
+    }
+}

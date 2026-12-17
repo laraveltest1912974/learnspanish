@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="nat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93c5fd"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#nat)"/>
+  <circle cx="60" cy="40" r="20" fill="#fde047"/>
+  <polygon points="60,150 150,36 240,150" fill="#64748b"/>
+  <polygon points="150,36 126,66 142,60 152,72 164,58 176,68" fill="#f8fafc"/>
+  <polygon points="170,150 250,64 330,150" fill="#475569"/>
+  <polygon points="250,64 232,84 246,80 254,90 266,80" fill="#f8fafc"/>
+  <path d="M0 150 q80 -24 160 -4 t160 -6 v60 h-320z" fill="#4ade80"/>
+  <!-- river -->
+  <path d="M150 108 q-20 30 10 46 q30 16 -10 46 h60 q40 -30 -6 -50 q-26 -14 -30 -42z" fill="#38bdf8"/>
+  <!-- pines -->
+  <g fill="#166534">
+    <polygon points="30,160 46,118 62,160"/><polygon points="34,136 46,104 58,136"/>
+    <polygon points="70,170 84,134 98,170"/><polygon points="74,150 84,122 94,150"/>
+    <polygon points="262,168 278,128 294,168"/><polygon points="266,146 278,114 290,146"/>
+  </g>
+  <g fill="#fff" opacity=".9">
+    <ellipse cx="240" cy="34" rx="28" ry="10"/><ellipse cx="258" cy="26" rx="18" ry="9"/>
+  </g>
+</svg>

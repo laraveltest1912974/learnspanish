@@ -1,0 +1,210 @@
+{
+    "name": "Drinks and café",
+    "description": "Coffee, tea, juices and ordering",
+    "words": [
+        [
+            "drink, beverage",
+            "What is your favourite drink?"
+        ],
+        [
+            "water",
+            "Give me a glass of water."
+        ],
+        [
+            "mineral water",
+            "Still mineral water for me."
+        ],
+        [
+            "juice",
+            "I drink orange juice."
+        ],
+        [
+            "tea",
+            "Russians drink a lot of tea."
+        ],
+        [
+            "coffee",
+            "I drink coffee in the morning."
+        ],
+        [
+            "milk",
+            "Add milk to the coffee."
+        ],
+        [
+            "cocoa, hot chocolate",
+            "The children drink cocoa for breakfast."
+        ],
+        [
+            "kompot (fruit drink)",
+            "Grandma makes apple kompot."
+        ],
+        [
+            "kvass",
+            "In summer kvass is sold in the street."
+        ],
+        [
+            "lemonade",
+            "Cold lemonade is nice in the heat."
+        ],
+        [
+            "fizzy drink, soda",
+            "Children love sweet fizzy drinks."
+        ],
+        [
+            "beer",
+            "He drinks beer after work."
+        ],
+        [
+            "wine",
+            "Red wine is served with meat."
+        ],
+        [
+            "vodka",
+            "Vodka is drunk cold."
+        ],
+        [
+            "brandy, cognac",
+            "Grandpa loves Armenian brandy."
+        ],
+        [
+            "champagne",
+            "Champagne is drunk at weddings."
+        ],
+        [
+            "cocktail",
+            "The barman is making a cocktail."
+        ],
+        [
+            "ice",
+            "Put ice in the glass."
+        ],
+        [
+            "sugar",
+            "With sugar or without?"
+        ],
+        [
+            "honey",
+            "I drink tea with honey."
+        ],
+        [
+            "lemon",
+            "Tea with lemon, please."
+        ],
+        [
+            "cream",
+            "Coffee with cream, please."
+        ],
+        [
+            "cinnamon",
+            "Cinnamon is added to cocoa."
+        ],
+        [
+            "cup",
+            "A cup of coffee costs a hundred roubles."
+        ],
+        [
+            "glass, tumbler",
+            "Pour me a glass of juice."
+        ],
+        [
+            "wine glass",
+            "The waiter brought two glasses."
+        ],
+        [
+            "shot glass",
+            "He drank a small glass of brandy."
+        ],
+        [
+            "mug; tankard",
+            "He ordered a mug of beer."
+        ],
+        [
+            "bottle",
+            "A bottle of wine is on the table."
+        ],
+        [
+            "can, tin",
+            "Buy a can of lemonade."
+        ],
+        [
+            "straw",
+            "The children drink juice through a straw."
+        ],
+        [
+            "kettle",
+            "The kettle is already hot."
+        ],
+        [
+            "coffee maker",
+            "There is a new coffee maker in the office."
+        ],
+        [
+            "café",
+            "We are sitting in a café by the window."
+        ],
+        [
+            "bar",
+            "The bar is open until midnight."
+        ],
+        [
+            "barman, bartender",
+            "The barman knows all the guests."
+        ],
+        [
+            "bar counter",
+            "We are sitting at the bar."
+        ],
+        [
+            "menu",
+            "May I see the drinks menu?"
+        ],
+        [
+            "order",
+            "Your order is ready."
+        ],
+        [
+            "bill",
+            "The bill, please."
+        ],
+        [
+            "tip",
+            "We left the barman a tip."
+        ],
+        [
+            "thirst",
+            "Thirst is tormenting in the heat."
+        ],
+        [
+            "to drink",
+            "What will you have to drink?"
+        ],
+        [
+            "to pour",
+            "The hostess pours tea for the guests."
+        ],
+        [
+            "to order",
+            "I order a coffee and a pastry."
+        ],
+        [
+            "hot",
+            "Careful, the tea is hot."
+        ],
+        [
+            "cold",
+            "I like cold tea."
+        ],
+        [
+            "strong (of a drink)",
+            "He drinks very strong coffee."
+        ],
+        [
+            "sweet",
+            "This juice is too sweet."
+        ]
+    ],
+    "story": {
+        "title": "At a café with friends",
+        "text": "Hoy{today} quedo{I meet} con{with} mis{my} amigos{friends} en{in} una{a} cafetería{café}. Nos{—} sentamos{we sit} junto{next} a{to} la{the} ventana{window} y{and} el{the} camarero{waiter} nos{us} trae{brings} la{the} carta{menu} de{of} bebidas{drinks}.\n\nYo{I} pido{I order} un{a} café{coffee} con{with} leche{milk} y{and} azúcar{sugar}. Mi{my} amiga{friend} bebe{drinks} té{tea} con{with} limón{lemon} y{and} miel{honey}. Otro{another} amigo{friend} pide{orders} un{a} zumo{juice} de{of} naranja{orange} con{with} hielo{ice} y{and} una{a} pajita{straw}.\n\nEl{the} café{coffee} está{is} muy{very} caliente{hot} y{and} el{the} zumo{juice} está{is} frío{cold}. Hablamos{we talk} dos{two} horas{hours}. Al{at the} final{end} pedimos{we ask for} la{the} cuenta{bill} y{and} dejamos{we leave} una{a} propina{tip}."
+    }
+}

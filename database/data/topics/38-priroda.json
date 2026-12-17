@@ -1,0 +1,313 @@
+{
+    "slug": "priroda",
+    "name_es": "La naturaleza y la geografía",
+    "name_sr": "Priroda i geografija",
+    "description": "Reljef, strane sveta i pojave u prirodi",
+    "words": [
+        [
+            "la naturaleza",
+            "priroda",
+            "Debemos cuidar la naturaleza.",
+            "Prirodu treba čuvati."
+        ],
+        [
+            "el mundo",
+            "svet",
+            "Quiero ver el mundo entero.",
+            "Želim da vidim ceo svet."
+        ],
+        [
+            "la Tierra",
+            "Zemlja; zemlja, tlo",
+            "La Tierra gira alrededor del Sol.",
+            "Zemlja se okreće oko Sunca."
+        ],
+        [
+            "el continente",
+            "kontinent",
+            "Europa es un continente pequeño.",
+            "Evropa je mali kontinent."
+        ],
+        [
+            "el océano",
+            "okean",
+            "El Pacífico es el océano más grande.",
+            "Tihi okean je najveći."
+        ],
+        [
+            "el mar",
+            "more",
+            "El mar Negro es cálido en verano.",
+            "Crno more je toplo leti."
+        ],
+        [
+            "el río",
+            "reka",
+            "El Volga es el río más largo de Europa.",
+            "Volga je najduža reka Evrope."
+        ],
+        [
+            "el lago",
+            "jezero",
+            "El Baikal es el lago más profundo del mundo.",
+            "Bajkal je najdublje jezero na svetu."
+        ],
+        [
+            "el arroyo",
+            "potok",
+            "Por el bosque corre un arroyo.",
+            "U šumi teče potok."
+        ],
+        [
+            "la cascada",
+            "vodopad",
+            "El ruido de la cascada se oye desde lejos.",
+            "Šum vodopada se čuje izdaleka."
+        ],
+        [
+            "el pantano",
+            "močvara",
+            "En el pantano crecen arándanos rojos.",
+            "U močvari raste brusnica."
+        ],
+        [
+            "la montaña",
+            "planina",
+            "El Elbrús es la montaña más alta de Rusia.",
+            "Elbrus je najviša planina Rusije."
+        ],
+        [
+            "la colina",
+            "brdo",
+            "El pueblo está en una colina.",
+            "Selo je na brdu."
+        ],
+        [
+            "el valle",
+            "dolina",
+            "Por el valle corre un río.",
+            "U dolini teče reka."
+        ],
+        [
+            "la llanura",
+            "ravnica",
+            "Voivodina es una llanura.",
+            "Vojvodina je ravnica."
+        ],
+        [
+            "el bosque",
+            "šuma",
+            "Rusia tiene muchísimos bosques.",
+            "U Rusiji ima veoma mnogo šuma."
+        ],
+        [
+            "el desierto",
+            "pustinja",
+            "En el desierto hace calor de día y frío de noche.",
+            "U pustinji je danju vruće, a noću hladno."
+        ],
+        [
+            "la estepa",
+            "stepa",
+            "En la estepa no hay árboles.",
+            "U stepi nema drveća."
+        ],
+        [
+            "la taiga",
+            "tajga",
+            "En la taiga viven osos y lobos.",
+            "U tajgi žive medvedi i vukovi."
+        ],
+        [
+            "la tundra",
+            "tundra",
+            "En la tundra el verano es corto.",
+            "U tundri je leto kratko."
+        ],
+        [
+            "la isla",
+            "ostrvo",
+            "Sajalín es una isla grande.",
+            "Sahalin je veliko ostrvo."
+        ],
+        [
+            "la península",
+            "poluostrvo",
+            "Kamchatka es una península.",
+            "Kamčatka je poluostrvo."
+        ],
+        [
+            "la orilla",
+            "obala",
+            "En la orilla del río hay una casa.",
+            "Na obali reke je kuća."
+        ],
+        [
+            "la cueva",
+            "pećina",
+            "En la cueva hace frío y está oscuro.",
+            "U pećini je mračno i hladno."
+        ],
+        [
+            "el volcán",
+            "vulkan",
+            "En Kamchatka hay muchos volcanes.",
+            "Na Kamčatki ima mnogo vulkana."
+        ],
+        [
+            "el glaciar",
+            "glečer, lednik",
+            "El glaciar se derrite poco a poco.",
+            "Glečer se polako topi."
+        ],
+        [
+            "el norte",
+            "sever",
+            "En el norte de Rusia hace frío.",
+            "Na severu Rusije je hladno."
+        ],
+        [
+            "el sur",
+            "jug",
+            "Los pájaros vuelan hacia el sur.",
+            "Ptice lete na jug."
+        ],
+        [
+            "el este",
+            "istok",
+            "El sol sale por el este.",
+            "Sunce izlazi na istoku."
+        ],
+        [
+            "el oeste",
+            "zapad",
+            "El sol se pone por el oeste.",
+            "Sunce zalazi na zapadu."
+        ],
+        [
+            "el mapa",
+            "mapa, karta",
+            "Busca Serbia en el mapa.",
+            "Pronađi Srbiju na mapi."
+        ],
+        [
+            "el globo terráqueo",
+            "globus",
+            "En la mesa hay un globo terráqueo.",
+            "Na stolu je globus."
+        ],
+        [
+            "la frontera",
+            "granica",
+            "La frontera pasa por el río.",
+            "Granica ide rekom."
+        ],
+        [
+            "la capital",
+            "glavni grad",
+            "Belgrado es la capital de Serbia.",
+            "Beograd je glavni grad Srbije."
+        ],
+        [
+            "el país",
+            "zemlja, država",
+            "Rusia es el país más grande del mundo.",
+            "Rusija je najveća zemlja na svetu."
+        ],
+        [
+            "la población",
+            "stanovništvo",
+            "La población de la ciudad crece.",
+            "Stanovništvo grada raste."
+        ],
+        [
+            "el clima",
+            "klima",
+            "En el sur el clima es cálido.",
+            "Na jugu je topla klima."
+        ],
+        [
+            "el cielo",
+            "nebo",
+            "Por la noche hay muchas estrellas en el cielo.",
+            "Noću je na nebu mnogo zvezda."
+        ],
+        [
+            "el sol",
+            "sunce",
+            "El Sol es una estrella.",
+            "Sunce je zvezda."
+        ],
+        [
+            "la luna",
+            "mesec",
+            "La Luna gira alrededor de la Tierra.",
+            "Mesec se okreće oko Zemlje."
+        ],
+        [
+            "la estrella",
+            "zvezda",
+            "La estrella Polar indica el norte.",
+            "Zvezda Severnjača pokazuje sever."
+        ],
+        [
+            "el planeta",
+            "planeta",
+            "La Tierra es nuestro planeta.",
+            "Zemlja je naša planeta."
+        ],
+        [
+            "el espacio",
+            "svemir, kosmos",
+            "Gagarin fue el primero en volar al espacio.",
+            "Gagarin je prvi poleteo u svemir."
+        ],
+        [
+            "el terremoto",
+            "zemljotres",
+            "El terremoto destruyó casas.",
+            "Zemljotres je srušio kuće."
+        ],
+        [
+            "la inundación",
+            "poplava",
+            "En primavera hubo una inundación en el río.",
+            "U proleće je na reci bila poplava."
+        ],
+        [
+            "el incendio",
+            "požar",
+            "En el bosque hubo un incendio.",
+            "U šumi je izbio požar."
+        ],
+        [
+            "la ecología",
+            "ekologija",
+            "La ecología es una ciencia importante.",
+            "Ekologija je važna nauka."
+        ],
+        [
+            "el aire",
+            "vazduh",
+            "En la montaña el aire es limpio.",
+            "U planinama je čist vazduh."
+        ],
+        [
+            "proteger",
+            "štititi, čuvati",
+            "El Estado protege este bosque.",
+            "Ovu šumu štiti država."
+        ],
+        [
+            "fluir",
+            "teći",
+            "El río fluye hacia el sur.",
+            "Reka teče na jug."
+        ]
+    ],
+    "story": {
+        "title_es": "Un país enorme",
+        "title_sr": "Velika zemlja",
+        "text": "Rusia{Rusija|Rusia} es{je|ser} el{—|el} país{zemlja|país} más{najveća|más} grande{—|grande} del{na|de} mundo{svetu|mundo}. Tiene{ima|tener} bosques{šume|bosque} enormes{ogromne|enorme}, la{—|el} taiga{tajgu|taiga} y{i|y} la{—|el} tundra{tundru|tundra} en{na|en} el{—|el} norte{severu|norte}, y{i|y} la{—|el} estepa{stepu|estepa} en{na|en} el{—|el} sur{jugu|sur}.\n\nHay{ima|haber} ríos{reka|río} muy{veoma|muy} largos{dugačkih|largo} y{i|y} lagos{jezera|lago} profundos{dubokih|profundo}, como{kao|como} el{—|el} Baikal{Bajkal|Baikal}. En{u|en} el{—|el} este{istoku|este} hay{ima|haber} volcanes{vulkana|volcán} y{i|y} glaciares{glečera|glaciar}, y{i|y} en{na|en} la{—|el} península{poluostrvu|península} de{—|de} Kamchatka{Kamčatke|Kamchatka} hay{ima|haber} mucha{mnogo|mucho} naturaleza{prirode|naturaleza}.\n\nEn{u|en} el{—|el} mapa{mapi|mapa} la{—|el} frontera{granica|frontera} es{je|ser} larguísima{veoma duga|largo}. La{—|el} capital{glavni grad|capital} es{je|ser} Moscú{Moskva|Moscú}. ¡El{—|el} clima{klima|clima} cambia{menja se|cambiar} mucho{mnogo|mucho}! Debemos{moramo|deber} proteger{da čuvamo|proteger} la{—|el} naturaleza{prirodu|naturaleza}."
+    }
+}
