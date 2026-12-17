@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fed7aa"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="250" cy="40" r="28" fill="#fb923c"/>
+  <!-- dunes -->
+  <path d="M0 150 q60 -50 120 -10 q60 30 120 -20 q50 -30 80 -4 V200 H0z" fill="#fbbf24"/>
+  <path d="M0 176 q80 -30 160 -6 t160 -10 V200 H0z" fill="#f59e0b"/>
+  <!-- camel -->
+  <g transform="translate(120 156)" fill="#b45309">
+    <ellipse cx="0" cy="-26" rx="34" ry="16"/>
+    <path d="M-12 -38 q4 -22 12 -4 q4 -20 14 0z"/>
+    <path d="M26 -30 q14 -4 18 -26 q4 -8 12 -6 l4 8 l-8 4 q-4 20 -20 30z"/>
+    <path d="M-24 -14 v30 M-10 -12 v30 M14 -12 v30 M28 -14 v30" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="56" cy="-52" r="2" fill="#1e293b"/>
+  </g>
+  <!-- palm and oasis -->
+  <g transform="translate(260 164)">
+    <ellipse cx="0" cy="10" rx="34" ry="8" fill="#38bdf8"/>
+    <path d="M0 8 q-6 -50 6 -80" stroke="#78350f" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <g fill="#16a34a"><path d="M6 -72 q-34 -4 -44 20 q22 -16 44 -20z"/><path d="M6 -72 q34 -4 44 20 q-22 -16 -44 -20z"/><path d="M6 -72 q-6 -26 -28 -30 q16 14 28 30z"/><path d="M6 -72 q6 -26 28 -30 q-16 14 -28 30z"/></g>
+    <g fill="#78350f"><circle cx="2" cy="-68" r="4"/><circle cx="10" cy="-66" r="4"/></g>
+  </g>
+  <!-- cactus -->
+  <g transform="translate(44 168)" fill="#15803d">
+    <rect x="-8" y="-60" width="16" height="64" rx="8"/><rect x="-26" y="-40" width="10" height="26" rx="5"/><rect x="-26" y="-22" width="22" height="9" rx="4"/>
+    <rect x="16" y="-48" width="10" height="26" rx="5"/><rect x="4" y="-30" width="22" height="9" rx="4"/>
+  </g>
+</svg>

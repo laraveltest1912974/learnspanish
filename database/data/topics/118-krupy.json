@@ -1,0 +1,313 @@
+{
+    "slug": "krupy",
+    "name_es": "Cereales y pasta",
+    "name_sr": "Žitarice i testenina",
+    "description": "Kaše, žitarice, testenina i spremanje priloga",
+    "words": [
+        [
+            "el cereal",
+            "žitarica",
+            "El cereal está en un frasco.",
+            "Žitarica je u tegli."
+        ],
+        [
+            "el trigo sarraceno",
+            "heljda",
+            "El trigo sarraceno es un cereal sano.",
+            "Heljda je zdrava žitarica."
+        ],
+        [
+            "el arroz",
+            "pirinač",
+            "El arroz es blanco y redondo.",
+            "Pirinač je beo i okrugao."
+        ],
+        [
+            "la avena",
+            "ovsena kaša",
+            "La avena con leche es un desayuno.",
+            "Ovsena kaša sa mlekom je doručak."
+        ],
+        [
+            "la sémola",
+            "griz",
+            "Las gachas de sémola son delicadas.",
+            "Grizna kaša je nežna."
+        ],
+        [
+            "el mijo",
+            "proso",
+            "El mijo es amarillo.",
+            "Proso je žuto."
+        ],
+        [
+            "la cebada perlada",
+            "ječam",
+            "La cebada perlada tarda mucho en cocerse.",
+            "Ječam se dugo kuva."
+        ],
+        [
+            "la cebada",
+            "ječam (žito)",
+            "La cebada crece en el campo.",
+            "Ječam raste u polju."
+        ],
+        [
+            "el trigo",
+            "pšenica",
+            "La harina se hace de trigo.",
+            "Od pšenice se pravi brašno."
+        ],
+        [
+            "el centeno",
+            "raž",
+            "El pan de centeno es oscuro.",
+            "Raženi hleb je taman."
+        ],
+        [
+            "el maíz",
+            "kukuruz",
+            "El maíz es dorado.",
+            "Kukuruz je zlatan."
+        ],
+        [
+            "los guisantes",
+            "grašak",
+            "Los guisantes son verdes.",
+            "Grašak je zelen."
+        ],
+        [
+            "las alubias",
+            "pasulj",
+            "Las alubias se cuecen mucho tiempo.",
+            "Pasulj se dugo kuva."
+        ],
+        [
+            "las lentejas",
+            "sočivo",
+            "Las lentejas se cuecen rápido.",
+            "Sočivo se brzo kuva."
+        ],
+        [
+            "los garbanzos",
+            "leblebija",
+            "Los garbanzos son sanos.",
+            "Leblebija je zdrava."
+        ],
+        [
+            "la pasta",
+            "makarone",
+            "La pasta con queso es un plato rico.",
+            "Makarone sa sirom su ukusno jelo."
+        ],
+        [
+            "los espaguetis",
+            "špagete",
+            "Los espaguetis se cuecen diez minutos.",
+            "Špagete se kuvaju deset minuta."
+        ],
+        [
+            "los fideos",
+            "rezanci",
+            "Fideos en caldo de pollo.",
+            "Rezanci u pilećoj supi."
+        ],
+        [
+            "los fideos finos",
+            "tanki rezanci",
+            "Los fideos finos son delgados.",
+            "Tanki rezanci su tanki."
+        ],
+        [
+            "la harina",
+            "brašno",
+            "La harina es blanca.",
+            "Brašno je belo."
+        ],
+        [
+            "los copos",
+            "pahuljice",
+            "Los copos de avena se cubren con leche.",
+            "Ovsene pahuljice se prelivaju mlekom."
+        ],
+        [
+            "el muesli",
+            "musli",
+            "El muesli con yogur es un desayuno ligero.",
+            "Musli sa jogurtom je lagan doručak."
+        ],
+        [
+            "las gachas",
+            "kaša",
+            "Las gachas están calientes.",
+            "Kaša je vruća."
+        ],
+        [
+            "la sopa",
+            "supa",
+            "A la sopa se le añade arroz.",
+            "U supu se dodaje pirinač."
+        ],
+        [
+            "la guarnición",
+            "prilog",
+            "La guarnición es trigo sarraceno.",
+            "Za prilog je heljda."
+        ],
+        [
+            "la leche",
+            "mleko",
+            "Las gachas se hacen con leche.",
+            "Kaša se kuva na mleku."
+        ],
+        [
+            "la mantequilla",
+            "puter",
+            "A las gachas se les pone mantequilla.",
+            "U kašu se stavlja puter."
+        ],
+        [
+            "la sal",
+            "so",
+            "Añade sal.",
+            "Dodaj so."
+        ],
+        [
+            "el azúcar",
+            "šećer",
+            "A las gachas se les puede echar azúcar.",
+            "U kašu se može dodati šećer."
+        ],
+        [
+            "el agua",
+            "voda",
+            "El cereal se cubre con agua.",
+            "Žitarica se preliva vodom."
+        ],
+        [
+            "el cazo",
+            "šerpa",
+            "El cazo está en la cocina.",
+            "Šerpa stoji na šporetu."
+        ],
+        [
+            "cocer",
+            "kuvati",
+            "Estoy cociendo gachas.",
+            "Kuvam kašu."
+        ],
+        [
+            "hervir",
+            "ključati",
+            "El agua hierve.",
+            "Voda ključa."
+        ],
+        [
+            "lavar",
+            "prati",
+            "Los cereales hay que lavarlos.",
+            "Žitarice treba prati."
+        ],
+        [
+            "aclarar",
+            "ispirati",
+            "El arroz hay que aclararlo.",
+            "Pirinač treba ispirati."
+        ],
+        [
+            "remojar",
+            "potopiti",
+            "Las alubias hay que remojarlas.",
+            "Pasulj treba potopiti."
+        ],
+        [
+            "remover",
+            "mešati",
+            "Las gachas hay que removerlas.",
+            "Kašu treba mešati."
+        ],
+        [
+            "salar",
+            "soliti",
+            "El agua hay que salarla.",
+            "Vodu treba posoliti."
+        ],
+        [
+            "preparar",
+            "spremati",
+            "Mamá prepara la guarnición.",
+            "Mama sprema prilog."
+        ],
+        [
+            "hincharse",
+            "bubriti",
+            "El cereal se hincha en el agua.",
+            "Žitarica bubri u vodi."
+        ],
+        [
+            "sano",
+            "koristan",
+            "La avena es muy sana.",
+            "Ovsena kaša je veoma korisna."
+        ],
+        [
+            "sabroso",
+            "ukusan",
+            "Las gachas están sabrosas.",
+            "Kaša je ukusna."
+        ],
+        [
+            "sustancioso",
+            "sitan",
+            "El trigo sarraceno es una guarnición sustanciosa.",
+            "Heljda je sitan prilog."
+        ],
+        [
+            "suelto",
+            "rastresit",
+            "El arroz salió suelto.",
+            "Pirinač je ispao rastresit."
+        ],
+        [
+            "espeso",
+            "gust",
+            "La avena está espesa.",
+            "Ovsena kaša je gusta."
+        ],
+        [
+            "crudo",
+            "sirov",
+            "El cereal está crudo.",
+            "Žitarica je sirova."
+        ],
+        [
+            "listo",
+            "gotov",
+            "Las gachas están listas.",
+            "Kaša je gotova."
+        ],
+        [
+            "el plato",
+            "tanjir",
+            "Echa las gachas en el plato.",
+            "Sipaj kašu u tanjir."
+        ],
+        [
+            "la cuchara",
+            "kašika",
+            "Las gachas se comen con cuchara.",
+            "Kaša se jede kašikom."
+        ],
+        [
+            "el desayuno",
+            "doručak",
+            "Para el desayuno tomamos gachas.",
+            "Za doručak imamo kašu."
+        ]
+    ],
+    "story": {
+        "title_es": "Gachas para el desayuno",
+        "title_sr": "Kaša za doručak",
+        "text": "Por{ujutru|por} la{—|el} mañana{jutro|mañana} mamá{mama|mamá} prepara{priprema|preparar} el{—|el} desayuno{doručak|desayuno}. Pone{stavlja|poner} leche{mleko|leche} en{u|en} un{jedan|un} cazo{šerpu|cazo} y{i|y} espera{čeka|esperar} a{da|a} que{—|que} hierva{provri|hervir}. Echa{sipa|echar} avena{ovsenu kašu|avena} y{i|y} remueve{meša|remover} las{—|el} gachas{kašu|gacha}.\n\nTambién{takođe|también} cuece{kuva|cocer} trigo{heljdu|trigo} sarraceno{—|sarraceno} para{za|para} la{—|el} guarnición{prilog|guarnición} del{—|de} almuerzo{ručka|almuerzo}. Antes{pre|antes} de{—|de} cocerlo{kuvanja|cocer} lo{ga|lo} lava{pere|lavar} y{i|y} aclara{ispira|aclarar} bien{dobro|bien}. El{—|el} arroz{pirinač|arroz} sale{ispada|salir} suelto{rastresit|suelto}, y{i|y} las{—|el} alubias{pasulj|alubia} hay{treba|haber} que{—|que} remojarlas{potopiti|remojar} la{—|el} víspera{veče pre|víspera}.\n\nLas{—|el} gachas{kaša|gacha} están{su|estar} listas{gotove|listo}. Las{—|el} echo{sipam|echar} en{u|en} un{jedan|un} plato{tanjir|plato} y{i|y} añado{dodajem|añadir} mantequilla{puter|mantequilla} y{i|y} un{malo|un} poco{—|poco} de{—|de} azúcar{šećera|azúcar}. Las{—|el} gachas{kaša|gacha} están{je|estar} sabrosas{ukusna|sabroso}. ¡Son{je|ser} un{jedan|un} desayuno{doručak|desayuno} muy{veoma|muy} sano{zdrav|sano}!"
+    }
+}

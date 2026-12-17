@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <path d="M0 20 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 V0 H0z" fill="#e0f2fe"/>
+  <rect y="174" width="320" height="26" fill="#fde68a"/>
+  <!-- whale -->
+  <g transform="translate(150 98)">
+    <path d="M-70 0 q0 -44 56 -44 q60 0 90 30 q16 10 38 -4 q-4 24 -26 28 q-24 22 -70 20 q-88 4 -88 -30z" fill="#1d4ed8"/>
+    <path d="M-60 6 q60 22 120 -4 q-26 28 -76 26 q-40 -2 -44 -22z" fill="#bfdbfe"/>
+    <circle cx="-44" cy="-14" r="3.5" fill="#fff"/><circle cx="-43" cy="-14" r="1.5" fill="#0f172a"/>
+    <path d="M-20 -44 q-6 -22 -2 -30 M-20 -44 q8 -18 20 -22" stroke="#bae6fd" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- fish school -->
+  <g fill="#f97316">
+    <g transform="translate(40 140)"><ellipse rx="12" ry="6"/><path d="M10 0 l10 -6 v12z"/></g>
+    <g transform="translate(70 156)"><ellipse rx="12" ry="6"/><path d="M10 0 l10 -6 v12z"/></g>
+    <g transform="translate(260 52)"><ellipse rx="12" ry="6" fill="#facc15"/><path d="M-10 0 l-10 -6 v12z" fill="#facc15"/></g>
+  </g>
+  <!-- jellyfish -->
+  <g transform="translate(268 110)">
+    <path d="M-16 0 a16 16 0 0 1 32 0z" fill="#f9a8d4" opacity=".9"/>
+    <path d="M-10 0 q-4 14 0 22 M0 0 q4 16 0 26 M10 0 q-4 14 2 22" stroke="#f9a8d4" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- crab, star, shell -->
+  <g transform="translate(60 176)"><ellipse rx="16" ry="9" fill="#ef4444"/><path d="M-16 -2 l-10 -8 M16 -2 l10 -8 M-12 6 l-8 8 M12 6 l8 8" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/><circle cx="-6" cy="-8" r="2" fill="#0f172a"/><circle cx="6" cy="-8" r="2" fill="#0f172a"/></g>
+  <path d="M170 186 l5 -12 l5 12 l12 -2 l-9 8 l5 10 l-13 -6 l-13 6 l5 -10 l-9 -8z" fill="#f97316"/>
+  <g transform="translate(250 184)"><path d="M-14 0 a14 14 0 0 1 28 0z" fill="#fbcfe8" stroke="#f472b6" stroke-width="2"/><path d="M0 0 v-14 M-7 0 l-3 -12 M7 0 l3 -12" stroke="#f472b6" stroke-width="2"/></g>
+  <!-- seaweed -->
+  <g stroke="#16a34a" stroke-width="5" fill="none" stroke-linecap="round"><path d="M20 190 q-8 -16 0 -30 q8 -14 0 -26 M34 190 q8 -14 0 -26"/></g>
+</svg>

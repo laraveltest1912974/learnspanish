@@ -1,0 +1,313 @@
+{
+    "slug": "morskie-zhivotnye",
+    "name_es": "Animales marinos",
+    "name_sr": "Morske životinje",
+    "description": "Kitovi, ribe, školjke i život ispod vode",
+    "words": [
+        [
+            "la ballena",
+            "kit",
+            "La ballena es el animal más grande.",
+            "Kit je najveća životinja."
+        ],
+        [
+            "el delfín",
+            "delfin",
+            "El delfín salta fuera del agua.",
+            "Delfin skače iz vode."
+        ],
+        [
+            "el tiburón",
+            "ajkula",
+            "El tiburón es un pez depredador.",
+            "Ajkula je grabljiva riba."
+        ],
+        [
+            "la raya",
+            "raža",
+            "La raya nada sobre el fondo.",
+            "Raža pliva iznad dna."
+        ],
+        [
+            "la foca",
+            "foka",
+            "La foca está sobre un témpano.",
+            "Foka leži na santi."
+        ],
+        [
+            "la morsa",
+            "morž",
+            "La morsa tiene grandes colmillos.",
+            "Morž ima velike kljove."
+        ],
+        [
+            "el pingüino",
+            "pingvin",
+            "El pingüino camina sobre el hielo.",
+            "Pingvin hoda po ledu."
+        ],
+        [
+            "la medusa",
+            "meduza",
+            "La medusa es transparente.",
+            "Meduza je providna."
+        ],
+        [
+            "el pulpo",
+            "hobotnica",
+            "Un pulpo tiene ocho brazos.",
+            "Hobotnica ima osam krakova."
+        ],
+        [
+            "el calamar",
+            "lignja",
+            "El calamar nada rápido.",
+            "Lignja brzo pliva."
+        ],
+        [
+            "el cangrejo",
+            "rak",
+            "El cangrejo anda de lado por la arena.",
+            "Rak puzi bočno po pesku."
+        ],
+        [
+            "la gamba",
+            "škamp",
+            "La gamba es pequeña.",
+            "Škamp je mali."
+        ],
+        [
+            "la langosta",
+            "jastog",
+            "La langosta es roja.",
+            "Jastog je crven."
+        ],
+        [
+            "la estrella de mar",
+            "morska zvezda",
+            "Una estrella de mar está sobre una piedra.",
+            "Morska zvezda leži na kamenu."
+        ],
+        [
+            "la concha",
+            "školjka",
+            "Una concha está en la arena.",
+            "Školjka leži na pesku."
+        ],
+        [
+            "el mejillón",
+            "dagnja",
+            "Los mejillones crecen en las rocas.",
+            "Dagnje rastu na kamenju."
+        ],
+        [
+            "la ostra",
+            "kamenica",
+            "Una ostra puede tener una perla.",
+            "U kamenici može biti biser."
+        ],
+        [
+            "la perla",
+            "biser",
+            "La perla es blanca y brillante.",
+            "Biser je beo i sjajan."
+        ],
+        [
+            "el coral",
+            "koral",
+            "El coral es rojo.",
+            "Koral je crven."
+        ],
+        [
+            "el arrecife",
+            "greben",
+            "En el arrecife viven peces de colores.",
+            "Na grebenu žive jarke ribe."
+        ],
+        [
+            "las algas",
+            "alge",
+            "Las algas se mecen en el agua.",
+            "Alge se njišu u vodi."
+        ],
+        [
+            "el pez",
+            "riba",
+            "El pez nada en un banco.",
+            "Riba pliva u jatu."
+        ],
+        [
+            "el banco de peces",
+            "jato",
+            "Un banco de peces nada junto a la orilla.",
+            "Jato riba pliva duž obale."
+        ],
+        [
+            "la aleta",
+            "peraja",
+            "El tiburón tiene una aleta afilada.",
+            "Ajkula ima oštru peraju."
+        ],
+        [
+            "las escamas",
+            "krljušt",
+            "Las escamas brillan al sol.",
+            "Krljušt sija na suncu."
+        ],
+        [
+            "las branquias",
+            "škrge",
+            "Los peces respiran por las branquias.",
+            "Riba diše škrgama."
+        ],
+        [
+            "la cola",
+            "rep",
+            "La ballena golpea con la cola.",
+            "Kit udara repom."
+        ],
+        [
+            "el tentáculo",
+            "pipak",
+            "Una medusa tiene tentáculos largos.",
+            "Meduza ima duge pipke."
+        ],
+        [
+            "el caparazón",
+            "oklop",
+            "El caparazón del cangrejo es duro.",
+            "Oklop raka je tvrd."
+        ],
+        [
+            "la pinza",
+            "klešta",
+            "El cangrejo levantó la pinza.",
+            "Rak je podigao klešta."
+        ],
+        [
+            "el colmillo",
+            "kljova",
+            "El colmillo de la morsa es largo.",
+            "Kljova morža je dugačka."
+        ],
+        [
+            "el chorro",
+            "vodoskok",
+            "La ballena lanza un chorro.",
+            "Kit pušta vodoskok."
+        ],
+        [
+            "la ola",
+            "talas",
+            "La ola arrastró una concha.",
+            "Talas je izbacio školjku."
+        ],
+        [
+            "la profundidad",
+            "dubina",
+            "En la profundidad está oscuro.",
+            "Na dubini je mrak."
+        ],
+        [
+            "el fondo marino",
+            "dno",
+            "El cangrejo anda por el fondo marino.",
+            "Rak hoda po dnu."
+        ],
+        [
+            "el océano",
+            "okean",
+            "El océano es muy profundo.",
+            "Okean je veoma dubok."
+        ],
+        [
+            "el mar",
+            "more",
+            "En el mar viven muchos peces.",
+            "U moru živi mnogo riba."
+        ],
+        [
+            "submarino",
+            "podvodni",
+            "El mundo submarino es asombroso.",
+            "Podvodni svet je zadivljujući."
+        ],
+        [
+            "bucear",
+            "ronjenje",
+            "Al delfín le encanta bucear.",
+            "Delfin voli da roni."
+        ],
+        [
+            "nadar",
+            "plivati",
+            "Los peces nadan en bancos.",
+            "Ribe plivaju u jatima."
+        ],
+        [
+            "cazar",
+            "loviti",
+            "El tiburón caza de noche.",
+            "Ajkula lovi noću."
+        ],
+        [
+            "alimentarse",
+            "hraniti se",
+            "La ballena se alimenta de plancton.",
+            "Kit se hrani planktonom."
+        ],
+        [
+            "respirar",
+            "disati",
+            "El delfín respira aire.",
+            "Delfin diše vazduh."
+        ],
+        [
+            "brillar",
+            "svetleti",
+            "Algunos peces brillan.",
+            "Neke ribe svetle."
+        ],
+        [
+            "esconderse",
+            "kriti se",
+            "El cangrejo se esconde bajo una piedra.",
+            "Rak se krije ispod kamena."
+        ],
+        [
+            "enorme",
+            "ogroman",
+            "La ballena es enorme.",
+            "Kit je ogroman."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "El tiburón es peligroso.",
+            "Ajkula je opasna."
+        ],
+        [
+            "venenoso",
+            "otrovan",
+            "Algunas medusas son venenosas.",
+            "Neke meduze su otrovne."
+        ],
+        [
+            "transparente",
+            "providan",
+            "El agua es transparente.",
+            "Voda je providna."
+        ],
+        [
+            "resbaladizo",
+            "klizav",
+            "Las algas son resbaladizas.",
+            "Alge su klizave."
+        ]
+    ],
+    "story": {
+        "title_es": "Junto al mar",
+        "title_sr": "Kraj mora",
+        "text": "Hoy{danas|hoy} estamos{smo|estar} junto{pored|junto} al{—|a} mar{mora|mar}. El{—|el} agua{voda|agua} es{je|ser} transparente{providna|transparente} y{i|y} en{u|en} el{—|el} fondo{dnu|fondo} se{se|se} ven{vide|ver} peces{ribe|pez} de{—|de} colores{šarene|color}. Un{jedan|un} banco{jato|banco} de{—|de} peces{riba|pez} nada{pliva|nadar} cerca{blizu|cerca} de{—|de} la{—|el} orilla{obale|orilla}.\n\nUn{jedan|un} cangrejo{rak|cangrejo} anda{hoda|andar} de{—|de} lado{bočno|lado} por{po|por} la{—|el} arena{pesku|arena} y{i|y} una{jedna|un} estrella{morska zvezda|estrella} de{—|de} mar{—|mar} está{leži|estar} sobre{na|sobre} una{jednom|un} piedra{kamenu|piedra}. Encuentro{nalazim|encontrar} una{jednu|un} concha{školjku|concha} bonita{lepu|bonito}. Una{jedna|un} medusa{meduza|medusa} flota{pluta|flotar} en{u|en} el{—|el} agua{vodi|agua}, pero{ali|pero} algunas{neke|alguno} son{su|ser} venenosas{otrovne|venenoso}.\n\nA{u|a} lo{—|lo} lejos{daljini|lejos} salta{skače|saltar} un{jedan|un} delfín{delfin|delfín} y{i|y} una{jedan|un} ballena{kit|ballena} lanza{izbacuje|lanzar} un{mlaz|un} chorro{—|chorro}. La{—|el} ballena{kit|ballena} es{je|ser} enorme{ogroman|enorme}. ¡Qué{kakav|qué} mundo{svet|mundo} submarino{podvodni|submarino} tan{tako|tan} hermoso{lep|hermoso}!"
+    }
+}

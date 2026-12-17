@@ -1,0 +1,210 @@
+{
+    "name": "River and lake",
+    "description": "Rivers, lakes, fishing and life by the water",
+    "words": [
+        [
+            "river",
+            "The river is wide and calm."
+        ],
+        [
+            "lake",
+            "The lake is deep."
+        ],
+        [
+            "stream",
+            "The stream flows into the river."
+        ],
+        [
+            "pond",
+            "Ducks swim in the pond."
+        ],
+        [
+            "marsh",
+            "Cranberries grow in the marsh."
+        ],
+        [
+            "waterfall",
+            "The waterfall is very noisy."
+        ],
+        [
+            "source",
+            "The source of the river is in the mountains."
+        ],
+        [
+            "mouth",
+            "There is a city at the mouth of the river."
+        ],
+        [
+            "bank",
+            "We sit on the bank."
+        ],
+        [
+            "bed",
+            "The bed is sandy."
+        ],
+        [
+            "current",
+            "The current is fast."
+        ],
+        [
+            "wave",
+            "A wave spreads from the boat."
+        ],
+        [
+            "water",
+            "The water is clean and cold."
+        ],
+        [
+            "ice",
+            "In winter the river is covered with ice."
+        ],
+        [
+            "bridge",
+            "A bridge was built across the river."
+        ],
+        [
+            "boat",
+            "The boat sails on the lake."
+        ],
+        [
+            "oar",
+            "The oar lies in the boat."
+        ],
+        [
+            "sail",
+            "A white sail is visible in the distance."
+        ],
+        [
+            "ferry",
+            "The ferry crosses the river."
+        ],
+        [
+            "jetty",
+            "Boats stand by the jetty."
+        ],
+        [
+            "fish",
+            "There are many fish in the river."
+        ],
+        [
+            "fisherman",
+            "The fisherman sits with a rod."
+        ],
+        [
+            "fishing rod",
+            "The fishing rod is long."
+        ],
+        [
+            "net",
+            "The fisherman sets a net."
+        ],
+        [
+            "worm",
+            "A worm is good bait."
+        ],
+        [
+            "pike",
+            "Pike live in the lake."
+        ],
+        [
+            "carp",
+            "The carp grew up in the pond."
+        ],
+        [
+            "perch",
+            "Perch bite on a worm."
+        ],
+        [
+            "frog",
+            "The frog jumped into the water."
+        ],
+        [
+            "reed",
+            "Reeds grow by the bank."
+        ],
+        [
+            "water lily",
+            "Water lilies bloom on the pond."
+        ],
+        [
+            "algae",
+            "There is a lot of algae in the water."
+        ],
+        [
+            "silt",
+            "Silt lies on the bed."
+        ],
+        [
+            "sand",
+            "The sand on the bank is warm."
+        ],
+        [
+            "stone",
+            "A stone lies by the water."
+        ],
+        [
+            "island",
+            "There is an island on the lake."
+        ],
+        [
+            "shallows",
+            "Children bathe in the shallows."
+        ],
+        [
+            "depth",
+            "The depth is five metres."
+        ],
+        [
+            "beach",
+            "There are many people on the river beach."
+        ],
+        [
+            "to swim",
+            "In summer we swim in the lake."
+        ],
+        [
+            "to float",
+            "The boat floats downstream."
+        ],
+        [
+            "to flow",
+            "The river flows south."
+        ],
+        [
+            "to flow into",
+            "The river flows into the sea."
+        ],
+        [
+            "to overflow",
+            "In spring the river floods."
+        ],
+        [
+            "to freeze",
+            "The lake freezes in winter."
+        ],
+        [
+            "to catch",
+            "We catch fish."
+        ],
+        [
+            "to row",
+            "I can row."
+        ],
+        [
+            "to sink",
+            "A stone sinks in water."
+        ],
+        [
+            "wide",
+            "The river is wide here."
+        ],
+        [
+            "narrow",
+            "The stream is narrow."
+        ]
+    ],
+    "story": {
+        "title": "On the river bank",
+        "text": "Hoy{today} vamos{we go} a{to} la{the} orilla{bank} del{of the} río{river}. El{the} agua{water} es{is} limpia{clean} y{and} la{the} corriente{current} es{is} tranquila{calm}. Un{a} pescador{fisherman} está{sits} sentado{—} con{with} una{a} caña{rod} de{—} pescar{—}.\n\nYo{I} tengo{have} un{a} bote{boat} y{and} un{a} remo{oar}. Remo{I row} hasta{to} una{a} isla{island} del{of the} lago{lake}. En{in} el{the} agua{water} hay{there are} peces{fish}: lucios{pike}, carpas{carp} y{and} percas{perch}. Una{a} rana{frog} salta{jumps} entre{among} los{the} juncos{reeds}.\n\nEn{in} el{the} bajío{shallows} los{the} niños{children} se{—} bañan{bathe}. En{in} verano{summer} nos{ourselves} bañamos{we swim} en{in} el{the} lago{lake}, y{and} en{in} invierno{winter} el{the} lago{lake} se{—} hiela{freezes}. ¡Qué{what a} paisaje{place} tan{so} bonito{beautiful}!"
+    }
+}

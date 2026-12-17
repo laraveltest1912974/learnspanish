@@ -1,0 +1,313 @@
+{
+    "slug": "tehnika",
+    "name_es": "Los electrodomésticos",
+    "name_sr": "Kućni aparati",
+    "description": "Aparati u kuhinji i kući i njihova upotreba",
+    "words": [
+        [
+            "los electrodomésticos",
+            "aparati",
+            "En casa hay muchos electrodomésticos.",
+            "U kući ima mnogo aparata."
+        ],
+        [
+            "el frigorífico",
+            "frižider",
+            "El frigorífico está en la cocina.",
+            "Frižider stoji u kuhinji."
+        ],
+        [
+            "el congelador",
+            "zamrzivač",
+            "Los pelmeni están en el congelador.",
+            "U zamrzivaču su pelmeni."
+        ],
+        [
+            "la cocina",
+            "šporet",
+            "La cocina es de gas.",
+            "Šporet je na gas."
+        ],
+        [
+            "el horno",
+            "rerna",
+            "En el horno se hornea un pastel.",
+            "U rerni se peče pita."
+        ],
+        [
+            "el microondas",
+            "mikrotalasna",
+            "Calienta la sopa en el microondas.",
+            "Podgrej supu u mikrotalasnoj."
+        ],
+        [
+            "el hervidor",
+            "kuvalo",
+            "El hervidor ya ha hervido.",
+            "Kuvalo je već proključalo."
+        ],
+        [
+            "la tostadora",
+            "toster",
+            "La tostadora hace pan crujiente.",
+            "Toster pravi hrskav hleb."
+        ],
+        [
+            "la batidora de vaso",
+            "blender",
+            "La batidora de vaso mezcla la fruta.",
+            "Blender meša voće."
+        ],
+        [
+            "la batidora",
+            "mikser",
+            "La batidora bate los huevos.",
+            "Mikser muti jaja."
+        ],
+        [
+            "la picadora de carne",
+            "mašina za mlevenje mesa",
+            "La picadora de carne hace carne picada.",
+            "Mašina za mlevenje pravi mleveno meso."
+        ],
+        [
+            "la cafetera",
+            "aparat za kafu",
+            "La cafetera prepara el café.",
+            "Aparat za kafu kuva kafu."
+        ],
+        [
+            "el molinillo de café",
+            "mlin za kafu",
+            "El molinillo de café hace mucho ruido.",
+            "Mlin za kafu je veoma bučan."
+        ],
+        [
+            "el lavavajillas",
+            "mašina za sudove",
+            "El lavavajillas ahorra tiempo.",
+            "Mašina za sudove štedi vreme."
+        ],
+        [
+            "la aspiradora",
+            "usisivač",
+            "La aspiradora quita el polvo.",
+            "Usisivač uklanja prašinu."
+        ],
+        [
+            "la plancha",
+            "pegla",
+            "La plancha está caliente.",
+            "Pegla je vruća."
+        ],
+        [
+            "el secador",
+            "fen",
+            "El secador seca el pelo.",
+            "Fen suši kosu."
+        ],
+        [
+            "el aire acondicionado",
+            "klima uređaj",
+            "El aire acondicionado enfría la habitación.",
+            "Klima uređaj hladi sobu."
+        ],
+        [
+            "el ventilador",
+            "ventilator",
+            "El ventilador sopla aire.",
+            "Ventilator tera vazduh."
+        ],
+        [
+            "el calefactor",
+            "grejalica",
+            "El calefactor calienta la habitación.",
+            "Grejalica greje sobu."
+        ],
+        [
+            "el televisor",
+            "televizor",
+            "El televisor cuelga de la pared.",
+            "Televizor visi na zidu."
+        ],
+        [
+            "la radio",
+            "radio",
+            "La radio suena bajito.",
+            "Radio svira tiho."
+        ],
+        [
+            "el casete",
+            "kasetofon",
+            "El viejo casete aún funciona.",
+            "Stari kasetofon još radi."
+        ],
+        [
+            "el altavoz",
+            "zvučnik",
+            "El altavoz reproduce música.",
+            "Zvučnik pušta muziku."
+        ],
+        [
+            "los auriculares",
+            "slušalice",
+            "Los auriculares están sobre la mesa.",
+            "Slušalice su na stolu."
+        ],
+        [
+            "el ordenador",
+            "računar",
+            "El ordenador está encendido.",
+            "Računar je uključen."
+        ],
+        [
+            "el portátil",
+            "laptop",
+            "El portátil es ligero.",
+            "Laptop je lak."
+        ],
+        [
+            "la tableta",
+            "tablet",
+            "Los niños juegan en la tableta.",
+            "Deca se igraju na tabletu."
+        ],
+        [
+            "la impresora",
+            "štampač",
+            "La impresora imprime el documento.",
+            "Štampač štampa dokument."
+        ],
+        [
+            "la lámpara",
+            "lampa",
+            "La lámpara brilla con fuerza.",
+            "Lampa jako svetli."
+        ],
+        [
+            "la toma de corriente",
+            "utičnica",
+            "La toma de corriente está junto al sofá.",
+            "Utičnica je pored kauča."
+        ],
+        [
+            "el enchufe",
+            "utikač",
+            "El enchufe hay que ponerlo en la toma.",
+            "Utikač treba uključiti u utičnicu."
+        ],
+        [
+            "el cable",
+            "kabl",
+            "El cable es demasiado corto.",
+            "Kabl je prekratak."
+        ],
+        [
+            "el botón",
+            "dugme",
+            "Pulsa el botón.",
+            "Pritisni dugme."
+        ],
+        [
+            "el mando a distancia",
+            "daljinski upravljač",
+            "¿Dónde está el mando del televisor?",
+            "Gde je daljinski od televizora?"
+        ],
+        [
+            "la pantalla",
+            "ekran",
+            "La pantalla es grande.",
+            "Ekran je veliki."
+        ],
+        [
+            "el temporizador",
+            "tajmer",
+            "Suena el temporizador.",
+            "Tajmer zvoni."
+        ],
+        [
+            "encender",
+            "uključivati",
+            "Enciendo el hervidor.",
+            "Uključujem kuvalo."
+        ],
+        [
+            "apagar",
+            "isključivati",
+            "No olvides apagar la plancha.",
+            "Ne zaboravi da isključiš peglu."
+        ],
+        [
+            "funcionar",
+            "raditi",
+            "El frigorífico funciona en silencio.",
+            "Frižider radi tiho."
+        ],
+        [
+            "estropearse",
+            "kvariti se",
+            "A veces los aparatos se estropean.",
+            "Aparati se ponekad kvare."
+        ],
+        [
+            "reparar",
+            "popravljati",
+            "El técnico repara la lavadora.",
+            "Majstor popravlja veš mašinu."
+        ],
+        [
+            "la garantía",
+            "garancija",
+            "La garantía es de dos años.",
+            "Garancija je dve godine."
+        ],
+        [
+            "las instrucciones",
+            "uputstvo",
+            "Lee las instrucciones.",
+            "Pročitaj uputstvo."
+        ],
+        [
+            "potente",
+            "snažan",
+            "La aspiradora es muy potente.",
+            "Usisivač je veoma snažan."
+        ],
+        [
+            "silencioso",
+            "tih",
+            "El frigorífico es silencioso.",
+            "Frižider je tih."
+        ],
+        [
+            "ruidoso",
+            "bučan",
+            "La batidora es ruidosa.",
+            "Blender je bučan."
+        ],
+        [
+            "eléctrico",
+            "električni",
+            "Es un hervidor eléctrico.",
+            "Ovo je električno kuvalo."
+        ],
+        [
+            "nuevo",
+            "nov",
+            "Tenemos un televisor nuevo.",
+            "Imamo nov televizor."
+        ],
+        [
+            "caro",
+            "skup",
+            "Esta tableta es cara.",
+            "Ovaj tablet je skup."
+        ]
+    ],
+    "story": {
+        "title_es": "Una cocina nueva",
+        "title_sr": "Nova kuhinja",
+        "text": "Hemos{smo|haber} comprado{kupili|comprar} una{jednu|un} cocina{kuhinju|cocina} nueva{novu|nuevo} y{i|y} muchos{mnogo|mucho} electrodomésticos{aparata|electrodoméstico}. El{—|el} frigorífico{frižider|frigorífico} es{je|ser} grande{veliki|grande} y{i|y} silencioso{tih|silencioso}, y{i|y} el{—|el} congelador{zamrzivač|congelador} está{je|estar} abajo{dole|abajo}. La{—|el} cocina{šporet|cocina} es{je|ser} de{na|de} gas{gas|gas}, y{i|y} el{—|el} horno{rerna|horno} es{je|ser} eléctrico{električna|eléctrico}.\n\nMamá{mama|mamá} enciende{uključuje|encender} el{—|el} hervidor{kuvalo|hervidor} y{i|y} prepara{priprema|preparar} café{kafu|café} en{u|en} la{—|el} cafetera{aparatu|cafetera}. Yo{ja|yo} pongo{stavljam|poner} pan{hleb|pan} en{u|en} la{—|el} tostadora{toster|tostadora}. La{—|el} batidora{mikser|batidora} bate{muti|batir} los{—|el} huevos{jaja|huevo}, pero{ali|pero} es{je|ser} muy{veoma|muy} ruidosa{bučna|ruidoso}.\n\nPapá{tata|papá} lee{čita|leer} las{—|el} instrucciones{uputstvo|instrucción} del{—|de} lavavajillas{mašine za sudove|lavavajillas}. Hay{ima|haber} una{dvogodišnja|un} garantía{garancija|garantía} de{—|de} dos{—|dos} años{—|año}. Cuando{kad|cuando} algo{nešto|algo} se{se|se} estropea{kvari|estropearse}, el{—|el} técnico{majstor|técnico} lo{ga|lo} repara{popravlja|reparar}. ¡Nos{nam|nos} gusta{sviđa se|gustar} mucho{mnogo|mucho} la{—|el} cocina{kuhinja|cocina} nueva{nova|nuevo}!"
+    }
+}

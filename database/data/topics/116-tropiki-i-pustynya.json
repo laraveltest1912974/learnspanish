@@ -1,0 +1,313 @@
+{
+    "slug": "tropiki-i-pustynya",
+    "name_es": "Los trópicos y el desierto",
+    "name_sr": "Tropi i pustinja",
+    "description": "Pustinja, džungla, egzotične životinje i putovanje",
+    "words": [
+        [
+            "el desierto",
+            "pustinja",
+            "En el desierto casi no hay agua.",
+            "U pustinji skoro nema vode."
+        ],
+        [
+            "el oasis",
+            "oaza",
+            "En el oasis crecen palmeras.",
+            "U oazi rastu palme."
+        ],
+        [
+            "la duna",
+            "dina",
+            "La duna se mueve despacio.",
+            "Dina se polako kreće."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "La arena está caliente.",
+            "Pesak je vruć."
+        ],
+        [
+            "el calor",
+            "vrućina",
+            "De día hace calor.",
+            "Danju je vrućina."
+        ],
+        [
+            "la sequía",
+            "suša",
+            "La sequía dura un año.",
+            "Suša traje godinu dana."
+        ],
+        [
+            "el cactus",
+            "kaktus",
+            "El cactus pincha.",
+            "Kaktus bode."
+        ],
+        [
+            "el camello",
+            "kamila",
+            "El camello camina por el desierto.",
+            "Kamila ide kroz pustinju."
+        ],
+        [
+            "el escorpión",
+            "škorpion",
+            "El escorpión se esconde bajo una piedra.",
+            "Škorpion se krije ispod kamena."
+        ],
+        [
+            "la serpiente",
+            "zmija",
+            "Una serpiente se arrastra por la arena.",
+            "Zmija puzi po pesku."
+        ],
+        [
+            "la lagartija",
+            "gušter",
+            "La lagartija toma el sol sobre una piedra.",
+            "Gušter se greje na kamenu."
+        ],
+        [
+            "los trópicos",
+            "tropi",
+            "En los trópicos siempre hace calor.",
+            "U tropima je uvek toplo."
+        ],
+        [
+            "la selva",
+            "džungla",
+            "En la selva hay mucha humedad.",
+            "U džungli je veoma vlažno."
+        ],
+        [
+            "la liana",
+            "lijana",
+            "De un árbol cuelga una liana.",
+            "Lijana visi na drvetu."
+        ],
+        [
+            "la palmera",
+            "palma",
+            "La palmera es alta.",
+            "Palma je visoka."
+        ],
+        [
+            "el plátano",
+            "banana",
+            "El plátano es amarillo.",
+            "Banana je žuta."
+        ],
+        [
+            "el coco",
+            "kokos",
+            "Un coco cayó de la palmera.",
+            "Kokos je pao sa palme."
+        ],
+        [
+            "la piña",
+            "ananas",
+            "La piña es dulce y jugosa.",
+            "Ananas je sladak i sočan."
+        ],
+        [
+            "el mango",
+            "mango",
+            "Los mangos crecen en los trópicos.",
+            "Mango raste u tropima."
+        ],
+        [
+            "el mono",
+            "majmun",
+            "El mono salta por las ramas.",
+            "Majmun skače po granama."
+        ],
+        [
+            "el loro",
+            "papagaj",
+            "El loro es de colores vivos.",
+            "Papagaj je jarkih boja."
+        ],
+        [
+            "el cocodrilo",
+            "krokodil",
+            "El cocodrilo está en el río.",
+            "Krokodil leži u reci."
+        ],
+        [
+            "el tigre",
+            "tigar",
+            "El tigre vive en la selva.",
+            "Tigar živi u džungli."
+        ],
+        [
+            "el elefante",
+            "slon",
+            "El elefante va al agua.",
+            "Slon ide ka vodi."
+        ],
+        [
+            "el leopardo",
+            "leopard",
+            "El leopardo caza de noche.",
+            "Leopard lovi noću."
+        ],
+        [
+            "la boa",
+            "udav",
+            "La boa cuelga de un árbol.",
+            "Udav visi na drvetu."
+        ],
+        [
+            "el tucán",
+            "tukan",
+            "El tucán tiene un pico grande.",
+            "Tukan ima veliki kljun."
+        ],
+        [
+            "la hormiga",
+            "mrav",
+            "Una hormiga lleva una hoja.",
+            "Mrav nosi listić."
+        ],
+        [
+            "el mosquito",
+            "komarac",
+            "El mosquito pica por la tarde.",
+            "Komarac ujeda uveče."
+        ],
+        [
+            "la lluvia",
+            "kiša",
+            "En los trópicos llueve.",
+            "U tropima pada kiša."
+        ],
+        [
+            "el aguacero",
+            "pljusak",
+            "El aguacero terminó rápido.",
+            "Pljusak je brzo prestao."
+        ],
+        [
+            "la humedad",
+            "vlažnost",
+            "La humedad es muy alta.",
+            "Vlažnost je veoma visoka."
+        ],
+        [
+            "el clima",
+            "klima",
+            "El clima aquí es cálido.",
+            "Klima je ovde vruća."
+        ],
+        [
+            "el ecuador",
+            "ekvator",
+            "El ecuador pasa por África.",
+            "Ekvator prolazi kroz Afriku."
+        ],
+        [
+            "el safari",
+            "safari",
+            "Vamos de safari.",
+            "Idemo na safari."
+        ],
+        [
+            "la sabana",
+            "savana",
+            "En la sabana viven leones.",
+            "U savani žive lavovi."
+        ],
+        [
+            "la cebra",
+            "zebra",
+            "La cebra tiene rayas.",
+            "Zebra je prugasta."
+        ],
+        [
+            "la jirafa",
+            "žirafa",
+            "La jirafa come hojas.",
+            "Žirafa jede lišće."
+        ],
+        [
+            "el hipopótamo",
+            "nilski konj",
+            "El hipopótamo está en el agua.",
+            "Nilski konj sedi u vodi."
+        ],
+        [
+            "el rinoceronte",
+            "nosorog",
+            "El rinoceronte es pesado.",
+            "Nosorog je težak."
+        ],
+        [
+            "el viajero",
+            "putnik",
+            "El viajero va a pie.",
+            "Putnik ide peške."
+        ],
+        [
+            "el guía",
+            "vodič",
+            "El guía conoce el camino.",
+            "Vodič zna put."
+        ],
+        [
+            "la tienda de campaña",
+            "šator",
+            "La tienda de campaña está sobre la arena.",
+            "Šator stoji na pesku."
+        ],
+        [
+            "la caravana",
+            "karavan",
+            "La caravana va al oasis.",
+            "Karavan ide ka oazi."
+        ],
+        [
+            "el viento",
+            "vetar",
+            "El viento levanta la arena.",
+            "Vetar podiže pesak."
+        ],
+        [
+            "la tormenta",
+            "oluja",
+            "Una tormenta de arena es peligrosa.",
+            "Peščana oluja je opasna."
+        ],
+        [
+            "el espejismo",
+            "fatamorgana",
+            "A lo lejos se ve un espejismo.",
+            "U daljini se vidi fatamorgana."
+        ],
+        [
+            "caliente",
+            "vruć",
+            "El aire está caliente.",
+            "Vazduh je vruć."
+        ],
+        [
+            "seco",
+            "suv",
+            "El clima es seco.",
+            "Klima je suva."
+        ],
+        [
+            "húmedo",
+            "vlažan",
+            "El aire de la selva es húmedo.",
+            "U džungli je vlažan vazduh."
+        ]
+    ],
+    "story": {
+        "title_es": "Un viaje al desierto",
+        "title_sr": "Putovanje u pustinju",
+        "text": "Mi{moj|mi} tío{ujak|tío} viaja{putuje|viajar} mucho{mnogo|mucho}. Hoy{danas|hoy} cuenta{priča|contar} su{svoje|su} viaje{putovanje|viaje} al{u|a} desierto{pustinju|desierto}. Allí{tamo|allí} hace{je|hacer} mucho{veoma|mucho} calor{vruće|calor} y{i|y} hay{ima|haber} dunas{dina|duna} de{od|de} arena{peska|arena} caliente{vrelog|caliente}. La{—|el} caravana{karavan|caravana} va{ide|ir} al{do|a} oasis{oaze|oasis} con{sa|con} camellos{kamilama|camello}.\n\nEl{—|el} guía{vodič|guía} conoce{poznaje|conocer} el{—|el} camino{put|camino}. En{u|en} la{—|el} tienda{šatoru|tienda} de{—|de} campaña{—|campaña} duermen{spavaju|dormir}. Ven{vide|ver} un{jednog|un} escorpión{škorpiona|escorpión}, una{jednu|un} serpiente{zmiju|serpiente} y{i|y} una{jednog|un} lagartija{guštera|lagartija}. A{u|a} lo{—|lo} lejos{daljini|lejos} se{se|se} ve{vidi|ver} un{jedna|un} espejismo{fatamorgana|espejismo}.\n\nDespués{posle|después} viaja{putuje|viajar} a{u|a} la{—|el} selva{džunglu|selva}. Allí{tamo|allí} el{—|el} aire{vazduh|aire} es{je|ser} húmedo{vlažan|húmedo} y{i|y} llueve{pada kiša|llover} mucho{mnogo|mucho}. Ve{vidi|ver} monos{majmune|mono}, loros{papagaje|loro} y{i|y} un{jednog|un} tigre{tigra|tigre}. ¡Qué{kakvo|qué} aventura{iskustvo|aventura}!"
+    }
+}

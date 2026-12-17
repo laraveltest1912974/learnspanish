@@ -1,0 +1,313 @@
+{
+    "slug": "reka-i-ozero",
+    "name_es": "El río y el lago",
+    "name_sr": "Reka i jezero",
+    "description": "Reke, jezera, ribolov i život pored vode",
+    "words": [
+        [
+            "el río",
+            "reka",
+            "El río es ancho y tranquilo.",
+            "Reka je široka i mirna."
+        ],
+        [
+            "el lago",
+            "jezero",
+            "El lago es profundo.",
+            "Jezero je duboko."
+        ],
+        [
+            "el arroyo",
+            "potok",
+            "El arroyo desemboca en el río.",
+            "Potok se uliva u reku."
+        ],
+        [
+            "el estanque",
+            "bara",
+            "Los patos nadan en el estanque.",
+            "U bari plivaju patke."
+        ],
+        [
+            "el pantano",
+            "močvara",
+            "En el pantano crecen arándanos agrios.",
+            "Na močvari raste žuravina."
+        ],
+        [
+            "la cascada",
+            "vodopad",
+            "La cascada hace mucho ruido.",
+            "Vodopad je veoma bučan."
+        ],
+        [
+            "la fuente",
+            "izvor",
+            "La fuente del río está en las montañas.",
+            "Izvor reke je u planinama."
+        ],
+        [
+            "la desembocadura",
+            "ušće",
+            "En la desembocadura del río hay una ciudad.",
+            "U ušću reke je grad."
+        ],
+        [
+            "la orilla",
+            "obala",
+            "Nos sentamos en la orilla.",
+            "Sedimo na obali."
+        ],
+        [
+            "el lecho",
+            "dno",
+            "El lecho es de arena.",
+            "Dno je peskovito."
+        ],
+        [
+            "la corriente",
+            "tok",
+            "La corriente es rápida.",
+            "Tok je brz."
+        ],
+        [
+            "la ola",
+            "talas",
+            "Una ola se extiende desde el bote.",
+            "Od čamca ide talas."
+        ],
+        [
+            "el agua",
+            "voda",
+            "El agua es limpia y fría.",
+            "Voda je čista i hladna."
+        ],
+        [
+            "el hielo",
+            "led",
+            "En invierno el río está cubierto de hielo.",
+            "Zimi je reka pokrivena ledom."
+        ],
+        [
+            "el puente",
+            "most",
+            "Se construyó un puente sobre el río.",
+            "Preko reke je sagrađen most."
+        ],
+        [
+            "el bote",
+            "čamac",
+            "El bote navega por el lago.",
+            "Čamac pliva po jezeru."
+        ],
+        [
+            "el remo",
+            "veslo",
+            "El remo está en el bote.",
+            "Veslo leži u čamcu."
+        ],
+        [
+            "la vela",
+            "jedro",
+            "A lo lejos se ve una vela blanca.",
+            "Belo jedro se vidi u daljini."
+        ],
+        [
+            "el ferri",
+            "trajekt",
+            "El ferri cruza el río.",
+            "Trajekt ide preko reke."
+        ],
+        [
+            "el embarcadero",
+            "dok",
+            "Los botes están junto al embarcadero.",
+            "Kraj doka stoje čamci."
+        ],
+        [
+            "el pez",
+            "riba",
+            "En el río hay muchos peces.",
+            "U reci ima mnogo ribe."
+        ],
+        [
+            "el pescador",
+            "ribar",
+            "El pescador está sentado con una caña.",
+            "Ribar sedi sa štapom."
+        ],
+        [
+            "la caña de pescar",
+            "štap za pecanje",
+            "La caña de pescar es larga.",
+            "Štap za pecanje je dugačak."
+        ],
+        [
+            "la red",
+            "mreža",
+            "El pescador echa una red.",
+            "Ribar postavlja mrežu."
+        ],
+        [
+            "la lombriz",
+            "crv",
+            "Una lombriz es un buen cebo.",
+            "Crv je dobar mamac."
+        ],
+        [
+            "el lucio",
+            "štuka",
+            "Los lucios viven en el lago.",
+            "Štuka živi u jezeru."
+        ],
+        [
+            "la carpa",
+            "šaran",
+            "La carpa creció en el estanque.",
+            "Šaran je odrastao u bari."
+        ],
+        [
+            "la perca",
+            "grgeč",
+            "Las percas pican en una lombriz.",
+            "Grgeč se hvata na crva."
+        ],
+        [
+            "la rana",
+            "žaba",
+            "La rana saltó al agua.",
+            "Žaba je skočila u vodu."
+        ],
+        [
+            "el junco",
+            "trska",
+            "En la orilla crecen juncos.",
+            "Kraj obale raste trska."
+        ],
+        [
+            "el nenúfar",
+            "lokvanj",
+            "Los nenúfares florecen en el estanque.",
+            "Na bari cvetaju lokvanji."
+        ],
+        [
+            "las algas",
+            "alge",
+            "En el agua hay muchas algas.",
+            "U vodi ima mnogo algi."
+        ],
+        [
+            "el limo",
+            "mulj",
+            "En el lecho hay limo.",
+            "Na dnu leži mulj."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "La arena de la orilla está caliente.",
+            "Pesak na obali je topao."
+        ],
+        [
+            "la piedra",
+            "kamen",
+            "Junto al agua hay una piedra.",
+            "Kamen leži kraj vode."
+        ],
+        [
+            "la isla",
+            "ostrvo",
+            "En el lago hay una isla.",
+            "Na jezeru ima ostrvo."
+        ],
+        [
+            "el bajío",
+            "plićak",
+            "Los niños se bañan en el bajío.",
+            "U plićaku se kupaju deca."
+        ],
+        [
+            "la profundidad",
+            "dubina",
+            "La profundidad es de cinco metros.",
+            "Dubina je pet metara."
+        ],
+        [
+            "la playa",
+            "plaža",
+            "En la playa del río hay mucha gente.",
+            "Na plaži kraj reke ima mnogo ljudi."
+        ],
+        [
+            "bañarse",
+            "kupati se",
+            "En verano nos bañamos en el lago.",
+            "Leti se kupamo u jezeru."
+        ],
+        [
+            "flotar",
+            "ploviti",
+            "El bote flota río abajo.",
+            "Čamac plovi niz tok."
+        ],
+        [
+            "fluir",
+            "teći",
+            "El río fluye hacia el sur.",
+            "Reka teče na jug."
+        ],
+        [
+            "desembocar",
+            "uvirati",
+            "El río desemboca en el mar.",
+            "Reka uvire u more."
+        ],
+        [
+            "desbordarse",
+            "izlivati se",
+            "En primavera el río se desborda.",
+            "U proleće se reka izliva."
+        ],
+        [
+            "helarse",
+            "smrzavati se",
+            "El lago se hiela en invierno.",
+            "Jezero se smrzava zimi."
+        ],
+        [
+            "pescar",
+            "loviti",
+            "Pescamos peces.",
+            "Pecamo ribu."
+        ],
+        [
+            "remar",
+            "veslati",
+            "Sé remar.",
+            "Ja umem da veslam."
+        ],
+        [
+            "hundirse",
+            "tonuti",
+            "Una piedra se hunde en el agua.",
+            "Kamen tone u vodi."
+        ],
+        [
+            "ancho",
+            "širok",
+            "Aquí el río es ancho.",
+            "Reka je ovde široka."
+        ],
+        [
+            "estrecho",
+            "uzak",
+            "El arroyo es estrecho.",
+            "Potok je uzak."
+        ]
+    ],
+    "story": {
+        "title_es": "En la orilla del río",
+        "title_sr": "Na obali reke",
+        "text": "Hoy{danas|hoy} vamos{idemo|ir} a{na|a} la{—|el} orilla{obalu|orilla} del{—|de} río{reke|río}. El{—|el} agua{voda|agua} es{je|ser} limpia{čista|limpio} y{i|y} la{—|el} corriente{struja|corriente} es{je|ser} tranquila{mirna|tranquilo}. Un{jedan|un} pescador{ribar|pescador} está{sedi|estar} sentado{—|sentado} con{sa|con} una{jednim|un} caña{štapom|caña} de{—|de} pescar{za pecanje|pescar}.\n\nYo{ja|yo} tengo{imam|tener} un{jednog|un} bote{čamac|bote} y{i|y} un{jedno|un} remo{veslo|remo}. Remo{veslam|remar} hasta{do|hasta} una{jednog|un} isla{ostrva|isla} del{—|de} lago{jezera|lago}. En{u|en} el{—|el} agua{vodi|agua} hay{ima|haber} peces{riba|pez}: lucios{štuka|lucio}, carpas{šarana|carpa} y{i|y} percas{grgeča|perca}. Una{jedna|un} rana{žaba|rana} salta{skače|saltar} entre{među|entre} los{—|el} juncos{trskama|junco}.\n\nEn{u|en} el{—|el} bajío{plićaku|bajío} los{—|el} niños{deca|niño} se{se|se} bañan{kupaju|bañarse}. En{u|en} verano{leto|verano} nos{se|nos} bañamos{kupamo|bañarse} en{u|en} el{—|el} lago{jezeru|lago}, y{i|y} en{u|en} invierno{zimu|invierno} el{—|el} lago{jezero|lago} se{se|se} hiela{smrzava|helarse}. ¡Qué{kakvo|qué} paisaje{mesto|paisaje} tan{tako|tan} bonito{lepo|bonito}!"
+    }
+}

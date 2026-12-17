@@ -1,0 +1,210 @@
+{
+    "name": "Sea creatures",
+    "description": "Whales, fish, shells and life under the sea",
+    "words": [
+        [
+            "whale",
+            "The whale is the biggest animal."
+        ],
+        [
+            "dolphin",
+            "The dolphin leaps out of the water."
+        ],
+        [
+            "shark",
+            "The shark is a predatory fish."
+        ],
+        [
+            "ray",
+            "The ray swims above the bottom."
+        ],
+        [
+            "seal",
+            "The seal lies on an ice floe."
+        ],
+        [
+            "walrus",
+            "The walrus has big tusks."
+        ],
+        [
+            "penguin",
+            "The penguin walks on the ice."
+        ],
+        [
+            "jellyfish",
+            "The jellyfish is transparent."
+        ],
+        [
+            "octopus",
+            "An octopus has eight arms."
+        ],
+        [
+            "squid",
+            "The squid swims fast."
+        ],
+        [
+            "crab",
+            "The crab crawls sideways across the sand."
+        ],
+        [
+            "shrimp",
+            "The shrimp is small."
+        ],
+        [
+            "lobster",
+            "The lobster is red."
+        ],
+        [
+            "starfish",
+            "A starfish lies on a stone."
+        ],
+        [
+            "shell",
+            "A shell lies on the sand."
+        ],
+        [
+            "mussel",
+            "Mussels grow on rocks."
+        ],
+        [
+            "oyster",
+            "An oyster may hold a pearl."
+        ],
+        [
+            "pearl",
+            "A pearl is white and shiny."
+        ],
+        [
+            "coral",
+            "The coral is red."
+        ],
+        [
+            "reef",
+            "Bright fish live on the reef."
+        ],
+        [
+            "seaweed",
+            "Seaweed sways in the water."
+        ],
+        [
+            "fish",
+            "The fish swims in a shoal."
+        ],
+        [
+            "shoal",
+            "A shoal of fish swims along the shore."
+        ],
+        [
+            "fin",
+            "The shark has a sharp fin."
+        ],
+        [
+            "scales",
+            "The scales glisten in the sun."
+        ],
+        [
+            "gills",
+            "Fish breathe through gills."
+        ],
+        [
+            "tail",
+            "The whale slaps its tail."
+        ],
+        [
+            "tentacle",
+            "A jellyfish has long tentacles."
+        ],
+        [
+            "shell",
+            "The crab's shell is hard."
+        ],
+        [
+            "claw",
+            "The crab raised its claw."
+        ],
+        [
+            "tusk",
+            "The walrus's tusk is long."
+        ],
+        [
+            "spout",
+            "The whale blows a spout."
+        ],
+        [
+            "wave",
+            "The wave washed up a shell."
+        ],
+        [
+            "depth",
+            "It is dark at depth."
+        ],
+        [
+            "sea bed",
+            "The crab walks on the sea bed."
+        ],
+        [
+            "ocean",
+            "The ocean is very deep."
+        ],
+        [
+            "sea",
+            "Many fish live in the sea."
+        ],
+        [
+            "underwater",
+            "The underwater world is amazing."
+        ],
+        [
+            "to dive",
+            "The dolphin loves diving."
+        ],
+        [
+            "to swim",
+            "Fish swim in shoals."
+        ],
+        [
+            "to hunt",
+            "The shark hunts at night."
+        ],
+        [
+            "to feed",
+            "The whale feeds on plankton."
+        ],
+        [
+            "to breathe",
+            "The dolphin breathes air."
+        ],
+        [
+            "to glow",
+            "Some fish glow."
+        ],
+        [
+            "to hide",
+            "The crab hides under a stone."
+        ],
+        [
+            "huge",
+            "The whale is huge."
+        ],
+        [
+            "dangerous",
+            "The shark is dangerous."
+        ],
+        [
+            "poisonous",
+            "Some jellyfish are poisonous."
+        ],
+        [
+            "transparent",
+            "The water is transparent."
+        ],
+        [
+            "slippery",
+            "Seaweed is slippery."
+        ]
+    ],
+    "story": {
+        "title": "By the sea",
+        "text": "Hoy{today} estamos{we are} junto{by} al{the} mar{sea}. El{the} agua{water} es{is} transparente{transparent} y{and} en{in} el{the} fondo{bottom} se{—} ven{can be seen} peces{fish} de{—} colores{colourful}. Un{a} banco{shoal} de{of} peces{fish} nada{swims} cerca{nearby} de{of} la{the} orilla{shore}.\n\nUn{a} cangrejo{crab} anda{walks} de{—} lado{sideways} por{across} la{the} arena{sand} y{and} una{a} estrella{starfish} de{—} mar{—} está{lies} sobre{on} una{a} piedra{stone}. Encuentro{I find} una{a} concha{shell} bonita{beautiful}. Una{a} medusa{jellyfish} flota{floats} en{in} el{the} agua{water}, pero{but} algunas{some} son{are} venenosas{poisonous}.\n\nA{in} lo{—} lejos{distance} salta{jumps} un{a} delfín{dolphin} y{and} una{a} ballena{whale} lanza{shoots} un{a} chorro{spout}. La{the} ballena{whale} es{is} enorme{huge}. ¡Qué{what a} mundo{world} submarino{underwater} tan{so} hermoso{beautiful}!"
+    }
+}

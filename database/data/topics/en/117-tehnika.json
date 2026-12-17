@@ -1,0 +1,210 @@
+{
+    "name": "Home appliances",
+    "description": "Kitchen and household appliances and how to use them",
+    "words": [
+        [
+            "appliances",
+            "There are many appliances in the house."
+        ],
+        [
+            "fridge",
+            "The fridge is in the kitchen."
+        ],
+        [
+            "freezer",
+            "Dumplings are in the freezer."
+        ],
+        [
+            "cooker",
+            "The cooker is gas."
+        ],
+        [
+            "oven",
+            "A pie is baking in the oven."
+        ],
+        [
+            "microwave",
+            "Heat the soup in the microwave."
+        ],
+        [
+            "kettle",
+            "The kettle has already boiled."
+        ],
+        [
+            "toaster",
+            "The toaster makes crispy bread."
+        ],
+        [
+            "blender",
+            "The blender mixes fruit."
+        ],
+        [
+            "mixer",
+            "The mixer whisks eggs."
+        ],
+        [
+            "mincer",
+            "The mincer makes mince."
+        ],
+        [
+            "coffee maker",
+            "The coffee maker brews coffee."
+        ],
+        [
+            "coffee grinder",
+            "The coffee grinder is very noisy."
+        ],
+        [
+            "dishwasher",
+            "The dishwasher saves time."
+        ],
+        [
+            "vacuum cleaner",
+            "The vacuum cleaner removes dust."
+        ],
+        [
+            "iron",
+            "The iron is hot."
+        ],
+        [
+            "hairdryer",
+            "The hairdryer dries hair."
+        ],
+        [
+            "air conditioner",
+            "The air conditioner cools the room."
+        ],
+        [
+            "fan",
+            "The fan blows air."
+        ],
+        [
+            "heater",
+            "The heater warms the room."
+        ],
+        [
+            "television",
+            "The television hangs on the wall."
+        ],
+        [
+            "radio",
+            "The radio plays quietly."
+        ],
+        [
+            "tape recorder",
+            "The old tape recorder still works."
+        ],
+        [
+            "speaker",
+            "The speaker plays music."
+        ],
+        [
+            "headphones",
+            "The headphones are on the table."
+        ],
+        [
+            "computer",
+            "The computer is on."
+        ],
+        [
+            "laptop",
+            "The laptop is light."
+        ],
+        [
+            "tablet",
+            "The children play on the tablet."
+        ],
+        [
+            "printer",
+            "The printer prints the document."
+        ],
+        [
+            "lamp",
+            "The lamp shines brightly."
+        ],
+        [
+            "socket",
+            "The socket is next to the sofa."
+        ],
+        [
+            "plug",
+            "The plug must be put in the socket."
+        ],
+        [
+            "cable",
+            "The cable is too short."
+        ],
+        [
+            "button",
+            "Press the button."
+        ],
+        [
+            "remote",
+            "Where is the TV remote?"
+        ],
+        [
+            "screen",
+            "The screen is big."
+        ],
+        [
+            "timer",
+            "The timer rings."
+        ],
+        [
+            "to switch on",
+            "I switch on the kettle."
+        ],
+        [
+            "to switch off",
+            "Don't forget to switch off the iron."
+        ],
+        [
+            "to work",
+            "The fridge runs quietly."
+        ],
+        [
+            "to break down",
+            "Appliances sometimes break down."
+        ],
+        [
+            "to repair",
+            "The repairman repairs the washing machine."
+        ],
+        [
+            "warranty",
+            "The warranty is for two years."
+        ],
+        [
+            "instructions",
+            "Read the instructions."
+        ],
+        [
+            "powerful",
+            "The vacuum cleaner is very powerful."
+        ],
+        [
+            "quiet",
+            "The fridge is quiet."
+        ],
+        [
+            "noisy",
+            "The blender is noisy."
+        ],
+        [
+            "electric",
+            "This is an electric kettle."
+        ],
+        [
+            "new",
+            "We have a new television."
+        ],
+        [
+            "expensive",
+            "This tablet is expensive."
+        ]
+    ],
+    "story": {
+        "title": "A new kitchen",
+        "text": "Hemos{we have} comprado{bought} una{a} cocina{kitchen} nueva{new} y{and} muchos{many} electrodomésticos{appliances}. El{the} frigorífico{fridge} es{is} grande{big} y{and} silencioso{quiet}, y{and} el{the} congelador{freezer} está{is} abajo{below}. La{the} cocina{cooker} es{is} de{—} gas{gas}, y{and} el{the} horno{oven} es{is} eléctrico{electric}.\n\nMamá{Mum} enciende{switches on} el{the} hervidor{kettle} y{and} prepara{prepares} café{coffee} en{in} la{the} cafetera{coffee maker}. Yo{I} pongo{I put} pan{bread} en{in} la{the} tostadora{toaster}. La{the} batidora{mixer} bate{whisks} los{the} huevos{eggs}, pero{but} es{is} muy{very} ruidosa{noisy}.\n\nPapá{Dad} lee{reads} las{the} instrucciones{instructions} del{of the} lavavajillas{dishwasher}. Hay{there is} una{a} garantía{warranty} de{—} dos{—} años{—}. Cuando{when} algo{something} se{—} estropea{breaks}, el{the} técnico{repairman} lo{it} repara{repairs}. ¡Nos{us} gusta{we like} mucho{a lot} la{the} cocina{kitchen} nueva{new}!"
+    }
+}

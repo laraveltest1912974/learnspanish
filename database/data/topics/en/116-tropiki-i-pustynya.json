@@ -1,0 +1,210 @@
+{
+    "name": "Tropics and desert",
+    "description": "The desert, the jungle, exotic animals and travel",
+    "words": [
+        [
+            "desert",
+            "There is almost no water in the desert."
+        ],
+        [
+            "oasis",
+            "Palms grow in the oasis."
+        ],
+        [
+            "dune",
+            "The dune moves slowly."
+        ],
+        [
+            "sand",
+            "The sand is hot."
+        ],
+        [
+            "heat",
+            "It is hot during the day."
+        ],
+        [
+            "drought",
+            "The drought lasts a year."
+        ],
+        [
+            "cactus",
+            "The cactus is prickly."
+        ],
+        [
+            "camel",
+            "The camel walks through the desert."
+        ],
+        [
+            "scorpion",
+            "The scorpion hides under a stone."
+        ],
+        [
+            "snake",
+            "A snake crawls across the sand."
+        ],
+        [
+            "lizard",
+            "The lizard basks on a stone."
+        ],
+        [
+            "tropics",
+            "It is always warm in the tropics."
+        ],
+        [
+            "jungle",
+            "It is very humid in the jungle."
+        ],
+        [
+            "liana",
+            "A liana hangs from the tree."
+        ],
+        [
+            "palm",
+            "The palm is tall."
+        ],
+        [
+            "banana",
+            "The banana is yellow."
+        ],
+        [
+            "coconut",
+            "A coconut fell from the palm."
+        ],
+        [
+            "pineapple",
+            "The pineapple is sweet and juicy."
+        ],
+        [
+            "mango",
+            "Mangoes grow in the tropics."
+        ],
+        [
+            "monkey",
+            "The monkey jumps along the branches."
+        ],
+        [
+            "parrot",
+            "The parrot is brightly coloured."
+        ],
+        [
+            "crocodile",
+            "The crocodile lies in the river."
+        ],
+        [
+            "tiger",
+            "The tiger lives in the jungle."
+        ],
+        [
+            "elephant",
+            "The elephant goes to the water."
+        ],
+        [
+            "leopard",
+            "The leopard hunts at night."
+        ],
+        [
+            "boa",
+            "The boa hangs from the tree."
+        ],
+        [
+            "toucan",
+            "The toucan has a big beak."
+        ],
+        [
+            "ant",
+            "An ant carries a leaf."
+        ],
+        [
+            "mosquito",
+            "The mosquito bites in the evening."
+        ],
+        [
+            "rain",
+            "It rains in the tropics."
+        ],
+        [
+            "downpour",
+            "The downpour ended quickly."
+        ],
+        [
+            "humidity",
+            "The humidity is very high."
+        ],
+        [
+            "climate",
+            "The climate here is hot."
+        ],
+        [
+            "equator",
+            "The equator passes through Africa."
+        ],
+        [
+            "safari",
+            "We are going on safari."
+        ],
+        [
+            "savanna",
+            "Lions live on the savanna."
+        ],
+        [
+            "zebra",
+            "The zebra is striped."
+        ],
+        [
+            "giraffe",
+            "The giraffe eats leaves."
+        ],
+        [
+            "hippo",
+            "The hippo sits in the water."
+        ],
+        [
+            "rhinoceros",
+            "The rhinoceros is heavy."
+        ],
+        [
+            "traveller",
+            "The traveller goes on foot."
+        ],
+        [
+            "guide",
+            "The guide knows the way."
+        ],
+        [
+            "tent",
+            "The tent stands on the sand."
+        ],
+        [
+            "caravan",
+            "The caravan goes to the oasis."
+        ],
+        [
+            "wind",
+            "The wind lifts the sand."
+        ],
+        [
+            "storm",
+            "A sandstorm is dangerous."
+        ],
+        [
+            "mirage",
+            "A mirage is visible in the distance."
+        ],
+        [
+            "hot",
+            "The air is hot."
+        ],
+        [
+            "dry",
+            "The climate is dry."
+        ],
+        [
+            "humid",
+            "The jungle air is humid."
+        ]
+    ],
+    "story": {
+        "title": "A journey into the desert",
+        "text": "Mi{my} tío{uncle} viaja{travels} mucho{a lot}. Hoy{today} cuenta{tells} su{his} viaje{journey} al{to the} desierto{desert}. Allí{there} hace{it is} mucho{very} calor{hot} y{and} hay{there are} dunas{dunes} de{of} arena{sand} caliente{hot}. La{the} caravana{caravan} va{goes} al{to the} oasis{oasis} con{with} camellos{camels}.\n\nEl{the} guía{guide} conoce{knows} el{the} camino{way}. En{in} la{the} tienda{tent} de{—} campaña{—} duermen{they sleep}. Ven{they see} un{a} escorpión{scorpion}, una{a} serpiente{snake} y{and} una{a} lagartija{lizard}. A{in} lo{—} lejos{distance} se{—} ve{appears} un{a} espejismo{mirage}.\n\nDespués{then} viaja{he travels} a{to} la{the} selva{jungle}. Allí{there} el{the} aire{air} es{is} húmedo{humid} y{and} llueve{it rains} mucho{a lot}. Ve{he sees} monos{monkeys}, loros{parrots} y{and} un{a} tigre{tiger}. ¡Qué{what an} aventura{adventure}!"
+    }
+}
