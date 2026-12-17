@@ -1,0 +1,210 @@
+{
+    "name": "Times of day",
+    "description": "Morning, day, evening, night and words for time and frequency",
+    "words": [
+        [
+            "morning",
+            "The morning begins early."
+        ],
+        [
+            "day",
+            "It is light in the daytime."
+        ],
+        [
+            "evening",
+            "The evening is warm."
+        ],
+        [
+            "night",
+            "The night is dark."
+        ],
+        [
+            "dawn",
+            "Birds sing at dawn."
+        ],
+        [
+            "sunset",
+            "The sunset is red."
+        ],
+        [
+            "noon",
+            "It is hot at noon."
+        ],
+        [
+            "midnight",
+            "At midnight everyone sleeps."
+        ],
+        [
+            "dusk",
+            "Lights are switched on at dusk."
+        ],
+        [
+            "breakfast",
+            "Breakfast is at eight."
+        ],
+        [
+            "lunch",
+            "Lunch is at one."
+        ],
+        [
+            "dinner",
+            "Dinner is at seven in the evening."
+        ],
+        [
+            "sleep",
+            "You need sleep at night."
+        ],
+        [
+            "alarm clock",
+            "The alarm clock rings at seven."
+        ],
+        [
+            "hour",
+            "There are twenty-four hours in a day."
+        ],
+        [
+            "minute",
+            "Wait one minute."
+        ],
+        [
+            "second",
+            "A second passed."
+        ],
+        [
+            "time",
+            "What time is it now?"
+        ],
+        [
+            "today",
+            "Today is Monday."
+        ],
+        [
+            "yesterday",
+            "Yesterday it rained."
+        ],
+        [
+            "tomorrow",
+            "Tomorrow it will be sunny."
+        ],
+        [
+            "now",
+            "Now I am at home."
+        ],
+        [
+            "soon",
+            "Mom will come soon."
+        ],
+        [
+            "early",
+            "I get up early."
+        ],
+        [
+            "late",
+            "It is already late."
+        ],
+        [
+            "long ago",
+            "That was long ago."
+        ],
+        [
+            "recently",
+            "We arrived recently."
+        ],
+        [
+            "always",
+            "I always drink tea in the morning."
+        ],
+        [
+            "sometimes",
+            "Sometimes I walk in the evening."
+        ],
+        [
+            "never",
+            "I am never late."
+        ],
+        [
+            "often",
+            "We often have dinner together."
+        ],
+        [
+            "rarely",
+            "I rarely watch television."
+        ],
+        [
+            "then",
+            "Then I go to school."
+        ],
+        [
+            "first",
+            "First we have breakfast."
+        ],
+        [
+            "at last",
+            "At last evening came."
+        ],
+        [
+            "to get up",
+            "It is hard for me to get up early."
+        ],
+        [
+            "to wake up",
+            "I wake up at seven."
+        ],
+        [
+            "to go to bed",
+            "Children go to bed at nine."
+        ],
+        [
+            "to fall asleep",
+            "I fall asleep quickly."
+        ],
+        [
+            "to begin",
+            "The day begins with breakfast."
+        ],
+        [
+            "to end",
+            "The evening ends late."
+        ],
+        [
+            "light",
+            "Summer nights are light."
+        ],
+        [
+            "dark",
+            "In winter it gets dark early."
+        ],
+        [
+            "week",
+            "There are seven days in a week."
+        ],
+        [
+            "month",
+            "A month is thirty days."
+        ],
+        [
+            "year",
+            "There are twelve months in a year."
+        ],
+        [
+            "twenty-four hours",
+            "A day and night is twenty-four hours."
+        ],
+        [
+            "earlier",
+            "Earlier I lived in a village."
+        ],
+        [
+            "after",
+            "After lunch I rest."
+        ],
+        [
+            "before",
+            "Before sleeping I read."
+        ]
+    ],
+    "story": {
+        "title": "One day",
+        "text": "Mi{my} día{day} empieza{starts} temprano{early}. Por{in the morning} la{the} mañana{—} me{myself} despierto{I wake up} a{at} las{the} siete{seven} con{with} el{the} despertador{alarm clock}. Me{myself} cuesta{it is hard} levantarme{to get up}, pero{but} luego{then} desayuno{I have breakfast} con{with} mamá{Mum}.\n\nAl{at} mediodía{noon} almorzamos{we have lunch}. Por{in the afternoon} la{the} tarde{—} hago{I do} los{the} deberes{homework} y{and} a{—} veces{—} paseo{I walk} con{with} mis{my} amigos{friends}. Siempre{always} ceno{I have dinner} a{at} las{the} siete{seven}.\n\nAl{at} anochecer{dusk} se{—} encienden{are switched on} las{the} luces{lights}. Antes{before} de{—} dormir{sleeping} leo{I read} un{a} libro{book}. A{at} las{the} nueve{nine} me{myself} acuesto{I go to bed} y{and} me{—} duermo{fall asleep} rápido{quickly}. ¡Ha{has} terminado{ended} un{a} buen{good} día{day}!"
+    }
+}

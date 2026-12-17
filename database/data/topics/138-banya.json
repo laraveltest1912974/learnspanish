@@ -1,0 +1,313 @@
+{
+    "slug": "banya",
+    "name_es": "La banya rusa",
+    "name_sr": "Banja",
+    "description": "Ruska banja, para, venici i odmor posle kupanja",
+    "words": [
+        [
+            "la banya",
+            "banja",
+            "El sábado vamos a la banya.",
+            "U subotu idemo u banju."
+        ],
+        [
+            "la sala de vapor",
+            "parna soba",
+            "En la sala de vapor hace mucho calor.",
+            "U parnoj sobi je veoma vruće."
+        ],
+        [
+            "el vapor",
+            "para",
+            "El vapor sube hasta el techo.",
+            "Para se diže ka plafonu."
+        ],
+        [
+            "la estufa",
+            "peć",
+            "La estufa se calienta con leña.",
+            "Peć se loži drvima."
+        ],
+        [
+            "las piedras",
+            "kamenje",
+            "Las piedras están sobre la estufa.",
+            "Na peći je kamenje."
+        ],
+        [
+            "el banco alto",
+            "klupa u banji",
+            "La gente se sienta arriba, en el banco alto.",
+            "Na klupi u banji se sedi visoko."
+        ],
+        [
+            "el banco",
+            "klupa",
+            "El banco es de madera.",
+            "Klupa je od drveta."
+        ],
+        [
+            "el manojo de abedul",
+            "venik od grančica",
+            "El manojo se hace de abedul.",
+            "Venik se pravi od breze."
+        ],
+        [
+            "el cucharón",
+            "kutlača",
+            "El agua se echa con un cucharón.",
+            "Kutlačom se sipa voda."
+        ],
+        [
+            "la palangana",
+            "lavor",
+            "La palangana está sobre el banco.",
+            "Lavor stoji na klupi."
+        ],
+        [
+            "el cubo",
+            "kofa",
+            "En el cubo hay agua fría.",
+            "U kofi je hladna voda."
+        ],
+        [
+            "el agua",
+            "voda",
+            "El agua está caliente.",
+            "Voda je vruća."
+        ],
+        [
+            "el barril",
+            "bure",
+            "En el barril hay agua fría.",
+            "U buretu je hladna voda."
+        ],
+        [
+            "la ducha",
+            "tuš",
+            "Después de la sala de vapor se toma una ducha.",
+            "Posle parne sobe se ide pod tuš."
+        ],
+        [
+            "la sábana",
+            "čaršav",
+            "Se lleva una sábana.",
+            "Čaršav se nosi sa sobom."
+        ],
+        [
+            "la toalla",
+            "peškir",
+            "La toalla es blanca.",
+            "Peškir je beo."
+        ],
+        [
+            "el gorro",
+            "kapa",
+            "En la banya se lleva gorro.",
+            "U banji se nosi kapa."
+        ],
+        [
+            "las zapatillas",
+            "papuče",
+            "Las zapatillas son de fieltro.",
+            "Papuče su od filca."
+        ],
+        [
+            "el albornoz",
+            "ogrtač",
+            "Después del baño se pone un albornoz.",
+            "Posle banje se oblači ogrtač."
+        ],
+        [
+            "el jabón",
+            "sapun",
+            "El jabón huele a menta.",
+            "Sapun miriše na nanu."
+        ],
+        [
+            "el champú",
+            "šampon",
+            "El champú está en el estante.",
+            "Šampon leži na polici."
+        ],
+        [
+            "la esponja",
+            "sunđer",
+            "La esponja es áspera.",
+            "Sunđer je tvrd."
+        ],
+        [
+            "el aceite",
+            "ulje",
+            "El aceite corporal huele a flores.",
+            "Ulje za telo miriše na cveće."
+        ],
+        [
+            "la miel",
+            "med",
+            "A la miel se le añade té.",
+            "Med se dodaje u čaj."
+        ],
+        [
+            "el té",
+            "čaj",
+            "Después del baño se bebe té.",
+            "Posle banje se pije čaj."
+        ],
+        [
+            "el kvas",
+            "kvas",
+            "El kvas frío refresca.",
+            "Hladan kvas osvežava."
+        ],
+        [
+            "el descanso",
+            "odmor",
+            "Después del baño hace falta descanso.",
+            "Posle banje treba odmor."
+        ],
+        [
+            "la salud",
+            "zdravlje",
+            "La banya es buena para la salud.",
+            "Banja je zdrava."
+        ],
+        [
+            "el calor",
+            "vrućina",
+            "El calor en la sala de vapor es fuerte.",
+            "U parnoj sobi je jaka vrućina."
+        ],
+        [
+            "la temperatura",
+            "temperatura",
+            "La temperatura es de noventa grados.",
+            "Temperatura je devedeset stepeni."
+        ],
+        [
+            "la humedad",
+            "vlažnost",
+            "La humedad es alta.",
+            "Vlažnost je visoka."
+        ],
+        [
+            "el humo",
+            "dim",
+            "Sale humo de la chimenea.",
+            "Dim izlazi iz dimnjaka."
+        ],
+        [
+            "la leña",
+            "drva",
+            "La leña está en el patio.",
+            "Drva leže u dvorištu."
+        ],
+        [
+            "calentar",
+            "ložiti",
+            "La banya se calienta dos horas.",
+            "Banja se loži dva sata."
+        ],
+        [
+            "tomar el vapor",
+            "znojiti se u banji",
+            "Nos encanta tomar el vapor.",
+            "Volimo da se znojimo u banji."
+        ],
+        [
+            "lavarse",
+            "prati se",
+            "Primero hay que lavarse.",
+            "Prvo se treba oprati."
+        ],
+        [
+            "echarse agua",
+            "polivati se",
+            "Después del vapor la gente se echa agua fría.",
+            "Posle pare se polivaju hladnom vodom."
+        ],
+        [
+            "sudar",
+            "znojiti se",
+            "En la sala de vapor se suda mucho.",
+            "U parnoj sobi se jako znoje."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Luego descansamos en la habitación.",
+            "Posle se odmaramo u sobi."
+        ],
+        [
+            "relajarse",
+            "opuštati se",
+            "En la banya es fácil relajarse.",
+            "U banji je lako opustiti se."
+        ],
+        [
+            "sumergirse",
+            "zaroniti",
+            "En invierno la gente se sumerge en la nieve.",
+            "Zimi se zaranja u sneg."
+        ],
+        [
+            "frotar",
+            "trljati",
+            "El cuerpo se frota con una toalla.",
+            "Telo se trlja peškirom."
+        ],
+        [
+            "beber",
+            "piti",
+            "Después del baño hay que beber mucho.",
+            "Posle banje treba mnogo piti."
+        ],
+        [
+            "caliente",
+            "vruć",
+            "El vapor está caliente.",
+            "Para je vruća."
+        ],
+        [
+            "frío",
+            "hladan",
+            "La ducha está fría.",
+            "Tuš je hladan."
+        ],
+        [
+            "húmedo",
+            "vlažan",
+            "El aire está húmedo.",
+            "Vazduh je vlažan."
+        ],
+        [
+            "seco",
+            "suv",
+            "El vapor seco es áspero.",
+            "Suva para je oštra."
+        ],
+        [
+            "beneficioso",
+            "koristan",
+            "La banya es muy beneficiosa.",
+            "Banja je veoma korisna."
+        ],
+        [
+            "agradable",
+            "prijatan",
+            "El olor a abedul es agradable.",
+            "Miris breze je prijatan."
+        ],
+        [
+            "de madera",
+            "drven",
+            "La banya es de madera.",
+            "Banja je drvena."
+        ]
+    ],
+    "story": {
+        "title_es": "En la banya",
+        "title_sr": "U banji",
+        "text": "Los{—|el} sábados{subotom|sábado} vamos{idemo|ir} a{u|a} la{—|el} banya{banju|banya}. Papá{tata|papá} calienta{loži|calentar} la{—|el} estufa{peć|estufa} con{sa|con} leña{drvima|leña}, y{i|y} el{—|el} humo{dim|humo} sale{izlazi|salir} por{kroz|por} la{—|el} chimenea{dimnjak|chimenea}. En{u|en} la{—|el} sala{parnoj|sala} de{—|de} vapor{sobi|vapor} hace{je|hacer} mucho{veoma|mucho} calor{vruće|calor}.\n\nEchamos{sipamo|echar} agua{vodu|agua} sobre{na|sobre} las{—|el} piedras{kamenje|piedra} con{sa|con} un{jednom|un} cucharón{kutlačom|cucharón}, y{i|y} el{—|el} vapor{para|vapor} sube{se diže|subir}. Nos{se|nos} sentamos{sedamo|sentarse} en{na|en} el{—|el} banco{klupu|banco} y{i|y} sudamos{znojimo se|sudar}. Papá{tata|papá} nos{nas|nos} frota{trlja|frotar} con{sa|con} un{jednim|un} manojo{venikom|manojo} de{—|de} abedul{breze|abedul}.\n\nDespués{posle|después} nos{se|nos} damos{tuširamo|dar} una{jedan|un} ducha{tuš|ducha} fría{hladan|frío} y{i|y} nos{se|nos} ponemos{stavljamo|poner} un{jedan|un} albornoz{ogrtač|albornoz}. Bebemos{pijemo|beber} té{čaj|té} con{sa|con} miel{medom|miel} y{i|y} descansamos{odmaramo se|descansar}. ¡La{—|el} banya{banja|banya} es{je|ser} buena{dobra|bueno} para{za|para} la{—|el} salud{zdravlje|salud}!"
+    }
+}

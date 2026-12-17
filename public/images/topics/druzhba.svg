@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#fbcfe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="270" cy="38" r="22" fill="#fde047"/>
+  <rect y="164" width="320" height="36" fill="#86efac"/>
+  <!-- two kids holding hands -->
+  <g transform="translate(120 164)">
+    <circle cx="0" cy="-92" r="18" fill="#fcd9a8"/><path d="M-18 -96 q18 -24 36 0 q-18 -8 -36 0z" fill="#7c2d12"/>
+    <path d="M-16 -74 h32 l8 44 h-48z" fill="#ef4444"/>
+    <path d="M-10 -30 v30 M10 -30 v30" stroke="#1e3a8a" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="-5" cy="-92" r="2" fill="#1e293b"/><circle cx="5" cy="-92" r="2" fill="#1e293b"/><path d="M-5 -84 q5 5 10 0" stroke="#1e293b" stroke-width="2" fill="none"/>
+    <path d="M16 -64 L50 -50" stroke="#fcd9a8" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(200 164)">
+    <circle cx="0" cy="-86" r="16" fill="#fcd9a8"/><path d="M-16 -88 q16 -22 32 0 q0 12 -4 18 q-12 -8 -24 0 q-4 -6 -4 -18z" fill="#1e293b"/>
+    <path d="M-14 -70 h28 l8 40 h-44z" fill="#38bdf8"/>
+    <path d="M-8 -30 v30 M8 -30 v30" stroke="#a16207" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="-5" cy="-86" r="2" fill="#1e293b"/><circle cx="5" cy="-86" r="2" fill="#1e293b"/><path d="M-5 -79 q5 5 10 0" stroke="#1e293b" stroke-width="2" fill="none"/>
+    <path d="M-14 -60 L-48 -50" stroke="#fcd9a8" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <circle cx="164" cy="114" r="6" fill="#fcd9a8"/>
+  <!-- hearts -->
+  <g fill="#ef4444"><path d="M160 60 q-14 -10 -10 -20 q6 -6 10 2 q4 -8 10 -2 q4 10 -10 20z"/><path d="M104 40 q-8 -6 -6 -12 q4 -4 6 1 q2 -5 6 -1 q2 6 -6 12z" opacity=".7"/><path d="M216 44 q-8 -6 -6 -12 q4 -4 6 1 q2 -5 6 -1 q2 6 -6 12z" opacity=".7"/></g>
+  <!-- flowers -->
+  <g stroke="#16a34a" stroke-width="3"><path d="M30 164 v-22 M56 164 v-28 M270 164 v-24 M296 164 v-20"/></g>
+  <g fill="#f472b6"><circle cx="30" cy="138" r="7"/><circle cx="270" cy="136" r="7"/></g><g fill="#facc15"><circle cx="56" cy="132" r="7"/><circle cx="296" cy="132" r="7"/></g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="morning" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fed7aa"/><stop offset="1" stop-color="#fef3c7"/></linearGradient>
+    <linearGradient id="day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient>
+    <linearGradient id="evening" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+  </defs>
+  <rect x="0" y="0" width="160" height="100" fill="url(#morning)"/>
+  <rect x="160" y="0" width="160" height="100" fill="url(#day)"/>
+  <rect x="0" y="100" width="160" height="100" fill="url(#evening)"/>
+  <rect x="160" y="100" width="160" height="100" fill="url(#night)"/>
+  <!-- morning: rising sun -->
+  <path d="M0 100 q40 -50 80 -6 q40 -44 80 6z" fill="#86efac"/>
+  <circle cx="80" cy="80" r="26" fill="#fbbf24"/><path d="M80 44 v-10 M48 56 l-8 -8 M112 56 l8 -8" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <rect y="86" width="160" height="14" fill="#4ade80"/>
+  <!-- day: sun and cloud -->
+  <circle cx="240" cy="40" r="22" fill="#fde047"/><g stroke="#facc15" stroke-width="4" stroke-linecap="round"><path d="M240 8 v-6 M240 78 v6 M206 40 h-6 M274 40 h6 M214 14 l-4 -4 M266 14 l4 -4 M214 66 l-4 4 M266 66 l4 4"/></g>
+  <g fill="#fff"><ellipse cx="200" cy="76" rx="24" ry="10"/><ellipse cx="220" cy="70" rx="16" ry="9"/></g>
+  <!-- evening: setting sun and hills -->
+  <circle cx="80" cy="152" r="26" fill="#fde047"/>
+  <path d="M0 200 V156 q40 -26 80 -4 q40 -22 80 6 V200z" fill="#4c1d95"/>
+  <path d="M0 200 V176 q50 -14 100 4 q40 -10 60 0 V200z" fill="#1e1b4b"/>
+  <!-- night: moon and stars -->
+  <path d="M250 132 a24 24 0 1 0 16 44 a20 20 0 1 1 -16 -44z" fill="#fef9c3"/>
+  <g fill="#fde68a"><circle cx="184" cy="120" r="2.5"/><circle cx="296" cy="124" r="2.5"/><circle cx="196" cy="170" r="2.5"/><circle cx="296" cy="178" r="2.5"/><circle cx="220" cy="140" r="2"/></g>
+  <path d="M160 0 V200 M0 100 H320" stroke="#fff" stroke-width="3" opacity=".8"/>
+</svg>

@@ -1,0 +1,313 @@
+{
+    "slug": "plavanie-i-basseyn",
+    "name_es": "La natación y la piscina",
+    "name_sr": "Plivanje i bazen",
+    "description": "Bazen, stilovi plivanja, oprema i učenje plivanja",
+    "words": [
+        [
+            "la natación",
+            "plivanje",
+            "La natación es buena para la salud.",
+            "Plivanje je zdravo."
+        ],
+        [
+            "la piscina",
+            "bazen",
+            "La piscina abre desde la mañana.",
+            "Bazen radi od jutra."
+        ],
+        [
+            "el agua",
+            "voda",
+            "El agua está templada.",
+            "Voda je topla."
+        ],
+        [
+            "la calle",
+            "staza",
+            "Nado en la tercera calle.",
+            "Plivam po trećoj stazi."
+        ],
+        [
+            "el borde",
+            "ivica bazena",
+            "Agárrate al borde.",
+            "Drži se za ivicu bazena."
+        ],
+        [
+            "el trampolín",
+            "skakaonica",
+            "Desde el trampolín la gente salta al agua.",
+            "Sa skakaonice se skače u vodu."
+        ],
+        [
+            "la escalera",
+            "merdevine",
+            "La escalera lleva fuera del agua.",
+            "Merdevine vode iz vode."
+        ],
+        [
+            "el vestuario",
+            "svlačionica",
+            "En el vestuario hay muchas taquillas.",
+            "U svlačionici ima mnogo ormarića."
+        ],
+        [
+            "la taquilla",
+            "ormarić",
+            "Mi taquilla es la número siete.",
+            "Moj ormarić je broj sedam."
+        ],
+        [
+            "la ducha",
+            "tuš",
+            "Antes de la piscina hay que ducharse.",
+            "Pre bazena treba se istuširati."
+        ],
+        [
+            "la toalla",
+            "peškir",
+            "La toalla está mojada.",
+            "Peškir je mokar."
+        ],
+        [
+            "el traje de baño",
+            "kupaći kostim",
+            "El traje de baño es azul.",
+            "Kupaći kostim je plav."
+        ],
+        [
+            "el bañador",
+            "kupaće gaćice",
+            "El bañador está en la bolsa.",
+            "Kupaće gaćice su u torbi."
+        ],
+        [
+            "el gorro de natación",
+            "kapa za plivanje",
+            "El gorro de natación es obligatorio.",
+            "Kapa za plivanje je obavezna."
+        ],
+        [
+            "las gafas de natación",
+            "naočare za plivanje",
+            "Las gafas de natación protegen los ojos.",
+            "Naočare štite oči."
+        ],
+        [
+            "las aletas",
+            "peraje",
+            "Las aletas ayudan a nadar más rápido.",
+            "Peraje pomažu da se pliva brže."
+        ],
+        [
+            "la tabla",
+            "daska",
+            "El pequeño se agarra a una tabla.",
+            "Mališan se drži za dasku."
+        ],
+        [
+            "el flotador",
+            "kolut",
+            "El niño nada con un flotador.",
+            "Dete pliva sa kolutom."
+        ],
+        [
+            "los manguitos",
+            "rukavci za plivanje",
+            "Los manguitos mantienen a flote al pequeño.",
+            "Rukavci drže mališana."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador nos enseña a nadar.",
+            "Trener nas uči da plivamo."
+        ],
+        [
+            "el instructor",
+            "instruktor",
+            "El instructor muestra los movimientos.",
+            "Instruktor pokazuje pokrete."
+        ],
+        [
+            "el socorrista",
+            "spasilac",
+            "El socorrista está junto a la piscina.",
+            "Spasilac sedi kraj bazena."
+        ],
+        [
+            "el silbato",
+            "zvižduk",
+            "Sonó un silbato.",
+            "Začuo se zvižduk."
+        ],
+        [
+            "el estilo",
+            "stil",
+            "¿Qué estilo te gusta?",
+            "Koji stil voliš?"
+        ],
+        [
+            "el crol",
+            "kraul",
+            "El crol es el estilo más rápido.",
+            "Kraul je najbrži stil."
+        ],
+        [
+            "la braza",
+            "prsno",
+            "La braza es un estilo tranquilo.",
+            "Prsno je miran stil."
+        ],
+        [
+            "la mariposa",
+            "leptir",
+            "La mariposa es muy difícil.",
+            "Leptir je veoma težak."
+        ],
+        [
+            "la espalda",
+            "leđno",
+            "Nado de espalda.",
+            "Plivam na leđima."
+        ],
+        [
+            "la inspiración",
+            "udah",
+            "Haz una inspiración antes de sumergirte.",
+            "Udahni pre zarona."
+        ],
+        [
+            "la espiración",
+            "izdah",
+            "La espiración se hace en el agua.",
+            "Izdah se pravi u vodu."
+        ],
+        [
+            "la ola",
+            "talas",
+            "El salto formó una ola.",
+            "Od skoka je krenuo talas."
+        ],
+        [
+            "las salpicaduras",
+            "prskanje",
+            "Hay salpicaduras por todas partes.",
+            "Svuda je prskanje."
+        ],
+        [
+            "la profundidad",
+            "dubina",
+            "Aquí la profundidad es de dos metros.",
+            "Ovde je dubina dva metra."
+        ],
+        [
+            "la parte poco profunda",
+            "plićak",
+            "Los niños juegan en la parte poco profunda.",
+            "Deca se igraju u plićaku."
+        ],
+        [
+            "el cloro",
+            "hlor",
+            "El cloro escuece en los ojos.",
+            "Od hlora peckaju oči."
+        ],
+        [
+            "la temperatura",
+            "temperatura",
+            "La temperatura del agua es de veintiocho grados.",
+            "Temperatura vode je dvadeset osam."
+        ],
+        [
+            "la carrera",
+            "plivačka trka",
+            "Mañana hay una carrera.",
+            "Sutra je plivačka trka."
+        ],
+        [
+            "el récord",
+            "rekord",
+            "Estableció un récord.",
+            "Postavio je rekord."
+        ],
+        [
+            "nadar",
+            "plivati",
+            "Sé nadar.",
+            "Ja umem da plivam."
+        ],
+        [
+            "bucear",
+            "ronjenje",
+            "A los niños les encanta bucear.",
+            "Deca vole da roni."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "No se debe saltar desde el borde.",
+            "Sa ivice se ne sme skakati."
+        ],
+        [
+            "respirar",
+            "disati",
+            "Hay que respirar correctamente.",
+            "Treba pravilno disati."
+        ],
+        [
+            "remar",
+            "veslati (zaveslati)",
+            "Hay que remar con los brazos.",
+            "Rukama treba zaveslati."
+        ],
+        [
+            "hundirse",
+            "tonuti",
+            "No tengas miedo de hundirte.",
+            "Ne boj se tonuća."
+        ],
+        [
+            "rescatar",
+            "spasavati",
+            "El socorrista rescata a las personas.",
+            "Spasilac spasava ljude."
+        ],
+        [
+            "aprender",
+            "učiti",
+            "Estoy aprendiendo a nadar.",
+            "Učim da plivam."
+        ],
+        [
+            "entrenar",
+            "trenirati",
+            "Entrenamos tres veces por semana.",
+            "Treniramo tri puta nedeljno."
+        ],
+        [
+            "mojado",
+            "mokar",
+            "El pelo está mojado.",
+            "Kosa je mokra."
+        ],
+        [
+            "frío",
+            "hladan",
+            "El agua está fría.",
+            "Voda je hladna."
+        ],
+        [
+            "templado",
+            "topao",
+            "La piscina está templada.",
+            "Bazen je topao."
+        ]
+    ],
+    "story": {
+        "title_es": "En la piscina",
+        "title_sr": "U bazenu",
+        "text": "Hoy{danas|hoy} voy{idem|ir} a{u|a} la{—|el} piscina{bazen|piscina}. En{u|en} el{—|el} vestuario{svlačionici|vestuario} dejo{ostavljam|dejar} mis{svoje|mi} cosas{stvari|cosa} en{u|en} la{—|el} taquilla{ormarić|taquilla}. Me{mi|me} pongo{stavljam|poner} el{—|el} traje{kupaći|traje} de{—|de} baño{kostim|baño}, el{—|el} gorro{kapu|gorro} de{—|de} natación{za plivanje|natación} y{i|y} las{—|el} gafas{naočare|gafa}. Antes{pre|antes} de{—|de} entrar{ulaska|entrar} hay{treba|haber} que{—|que} ducharse{da se istušira|ducharse}.\n\nEl{—|el} instructor{instruktor|instructor} nos{nam|nos} enseña{pokazuje|enseñar} los{—|el} estilos{stilove|estilo}: el{—|el} crol{kraul|crol}, la{—|el} braza{prsno|braza} y{i|y} la{—|el} mariposa{leptir|mariposa}. Nado{plivam|nadar} en{u|en} la{—|el} calle{stazi|calle} tres{tri|tres}. Respiro{dišem|respirar} bien{dobro|bien} y{i|y} muevo{pokrećem|mover} los{—|el} brazos{ruke|brazo}.\n\nLos{—|el} niños{deca|niño} juegan{igraju se|jugar} en{u|en} la{—|el} parte{plićaku|parte} poco{—|poco} profunda{—|profundo}. El{—|el} socorrista{spasilac|socorrista} está{sedi|estar} junto{pored|junto} a{—|a} la{—|el} piscina{bazena|piscina}. Después{posle|después} me{se|me} seco{brišem|secar} con{sa|con} la{—|el} toalla{peškirom|toalla}. ¡Nadar{plivanje|nadar} es{je|ser} muy{veoma|muy} sano{zdravo|sano}!"
+    }
+}

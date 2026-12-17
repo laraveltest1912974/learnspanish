@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#fed7aa"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- wooden wall -->
+  <g stroke="#92400e" stroke-width="3"><path d="M0 30 H320 M0 56 H320 M0 82 H320 M0 108 H320 M0 134 H320 M0 160 H320 M0 186 H320"/></g>
+  <rect width="320" height="200" fill="#d97706" opacity=".25"/>
+  <!-- benches -->
+  <rect x="150" y="124" width="170" height="14" fill="#b45309"/><rect x="190" y="96" width="130" height="14" fill="#a16207"/>
+  <path d="M160 138 v40 M300 138 v40 M200 110 v14 M300 110 v14" stroke="#78350f" stroke-width="6"/>
+  <!-- stove with stones -->
+  <g transform="translate(64 176)">
+    <rect x="-40" y="-76" width="80" height="76" rx="6" fill="#475569"/>
+    <rect x="-28" y="-30" width="56" height="30" rx="4" fill="#1e293b"/><path d="M-18 -4 q6 -22 12 -6 q4 -12 12 0 q4 -10 10 6z" fill="#f97316"/>
+    <g fill="#94a3b8" stroke="#64748b" stroke-width="2"><circle cx="-22" cy="-82" r="12"/><circle cx="2" cy="-86" r="13"/><circle cx="24" cy="-80" r="11"/><circle cx="-8" cy="-96" r="10"/></g>
+  </g>
+  <!-- steam -->
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"><path d="M40 70 q-10 -14 0 -28 q10 -14 0 -28"/><path d="M70 66 q-10 -14 0 -28 q10 -14 0 -28"/><path d="M98 72 q-10 -14 0 -28 q10 -14 0 -28"/></g>
+  <!-- birch broom -->
+  <g transform="translate(250 66) rotate(20)"><rect x="-4" y="0" width="8" height="30" fill="#92400e"/><path d="M-4 0 q-30 -10 -22 -40 q10 6 14 20 q2 -22 12 -34 q10 12 12 34 q4 -14 14 -20 q8 30 -22 40z" fill="#16a34a"/></g>
+  <!-- ladle and bucket -->
+  <g transform="translate(180 168)"><path d="M-18 -26 h36 l-4 26 h-28z" fill="#a16207" stroke="#78350f" stroke-width="2"/><path d="M-18 -22 q18 -22 36 0" fill="none" stroke="#78350f" stroke-width="3"/><ellipse cx="0" cy="-26" rx="18" ry="4" fill="#38bdf8"/></g>
+  <!-- felt hat -->
+  <g transform="translate(120 56)"><path d="M-14 0 q0 -24 14 -24 q14 0 14 24z" fill="#fef3c7" stroke="#a16207" stroke-width="2"/><rect x="-18" y="0" width="36" height="6" rx="3" fill="#fde68a" stroke="#a16207" stroke-width="2"/></g>
+</svg>

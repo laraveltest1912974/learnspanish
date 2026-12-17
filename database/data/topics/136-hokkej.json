@@ -1,0 +1,313 @@
+{
+    "slug": "hokkej",
+    "name_es": "El hockey y los deportes de invierno",
+    "name_sr": "Hokej i zimski sportovi",
+    "description": "Hokej na ledu, skijanje, klizanje i zimska takmičenja",
+    "words": [
+        [
+            "el hockey",
+            "hokej",
+            "El hockey es un juego de invierno favorito.",
+            "Hokej je omiljena igra zimi."
+        ],
+        [
+            "el disco",
+            "pak",
+            "El disco vuela a la portería.",
+            "Pak leti ka golu."
+        ],
+        [
+            "el palo",
+            "hokejaški štap",
+            "Su palo es nuevo.",
+            "Njegov hokejaški štap je nov."
+        ],
+        [
+            "la pista de hielo",
+            "klizalište",
+            "La pista de hielo está abierta todo el invierno.",
+            "Klizalište radi celu zimu."
+        ],
+        [
+            "el hielo",
+            "led",
+            "El hielo es liso.",
+            "Led je gladak."
+        ],
+        [
+            "los patines",
+            "klizaljke",
+            "Los patines están afilados.",
+            "Klizaljke su oštre."
+        ],
+        [
+            "el casco",
+            "kaciga",
+            "Los jugadores se ponen cascos.",
+            "Igrači stavljaju kacige."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Los guantes de hockey son gruesos.",
+            "Hokejaške rukavice su debele."
+        ],
+        [
+            "la camiseta",
+            "dres",
+            "La camiseta del equipo es roja.",
+            "Dres tima je crven."
+        ],
+        [
+            "la portería",
+            "gol",
+            "La portería es pequeña.",
+            "Gol je mali."
+        ],
+        [
+            "el portero",
+            "golman",
+            "El portero paró el disco.",
+            "Golman je odbio pak."
+        ],
+        [
+            "el defensa",
+            "odbrambeni igrač",
+            "El defensa está junto a la portería.",
+            "Odbrambeni igrač stoji kod gola."
+        ],
+        [
+            "el delantero",
+            "napadač",
+            "El delantero marcó un gol.",
+            "Napadač je dao gol."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador da indicaciones.",
+            "Trener daje uputstva."
+        ],
+        [
+            "el árbitro",
+            "sudija",
+            "El árbitro toca el silbato.",
+            "Sudija zviždi."
+        ],
+        [
+            "el partido",
+            "utakmica",
+            "El partido empieza a las siete.",
+            "Utakmica počinje u sedam."
+        ],
+        [
+            "el periodo",
+            "period",
+            "El partido tiene tres periodos.",
+            "U utakmici su tri perioda."
+        ],
+        [
+            "el gol",
+            "gol",
+            "¡Gol! Nuestro equipo va ganando.",
+            "Gol! Naš tim vodi."
+        ],
+        [
+            "el resultado",
+            "rezultat",
+            "El resultado es tres a dos.",
+            "Rezultat je tri—dva."
+        ],
+        [
+            "la victoria",
+            "pobeda",
+            "La victoria fue para nosotros.",
+            "Pobeda je pripala nama."
+        ],
+        [
+            "el equipo",
+            "tim",
+            "Nuestro equipo es fuerte.",
+            "Naš tim je jak."
+        ],
+        [
+            "el aficionado",
+            "navijač",
+            "Los aficionados gritan.",
+            "Navijači viču."
+        ],
+        [
+            "los esquís",
+            "skije",
+            "Los esquís están en el pasillo.",
+            "Skije stoje u hodniku."
+        ],
+        [
+            "el esquiador",
+            "skijaš",
+            "El esquiador corre rápido.",
+            "Skijaš trči brzo."
+        ],
+        [
+            "la pista",
+            "staza",
+            "La pista es muy larga.",
+            "Staza je veoma duga."
+        ],
+        [
+            "la ladera",
+            "padina",
+            "La ladera es empinada.",
+            "Padina je strma."
+        ],
+        [
+            "el snowboard",
+            "snoubord",
+            "Él baja en snowboard.",
+            "On se vozi na snoubordu."
+        ],
+        [
+            "el trineo",
+            "sanke",
+            "Los niños bajan en trineo.",
+            "Deca se sankaju."
+        ],
+        [
+            "el patinador artístico",
+            "klizač",
+            "El patinador artístico hace un salto.",
+            "Klizač pravi skok."
+        ],
+        [
+            "el salto",
+            "skok",
+            "El salto fue precioso.",
+            "Skok je bio lep."
+        ],
+        [
+            "el giro",
+            "okret",
+            "El giro es muy rápido.",
+            "Okret je veoma brz."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad en la bajada es alta.",
+            "Brzina na spustu je velika."
+        ],
+        [
+            "la helada",
+            "mraz",
+            "Fuera hay helada.",
+            "Napolju je mraz."
+        ],
+        [
+            "la nieve",
+            "sneg",
+            "Está nevando.",
+            "Pada sneg."
+        ],
+        [
+            "el frío",
+            "hladnoća",
+            "El frío no detiene el deporte.",
+            "Hladnoća ne smeta sportu."
+        ],
+        [
+            "patinar",
+            "voziti se",
+            "Vamos a patinar.",
+            "Klizamo se."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Los esquiadores corren por la pista.",
+            "Skijaši trče po stazi."
+        ],
+        [
+            "lanzar",
+            "bacati",
+            "El jugador lanza el disco.",
+            "Igrač baca pak."
+        ],
+        [
+            "golpear",
+            "udariti",
+            "Golpea el disco con el palo.",
+            "On udara štapom po paku."
+        ],
+        [
+            "marcar",
+            "davati gol",
+            "El delantero marca goles.",
+            "Napadač daje golove."
+        ],
+        [
+            "defender",
+            "braniti",
+            "El portero defiende la portería.",
+            "Golman brani gol."
+        ],
+        [
+            "caer",
+            "padati",
+            "En el hielo es fácil caer.",
+            "Na ledu je lako pasti."
+        ],
+        [
+            "deslizarse",
+            "klizati",
+            "Los patines se deslizan por el hielo.",
+            "Klizaljke klize po ledu."
+        ],
+        [
+            "entrenar",
+            "trenirati",
+            "Entrenamos todos los días.",
+            "Treniramo svaki dan."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "Queremos ganar.",
+            "Želimo da pobeđujemo."
+        ],
+        [
+            "rápido",
+            "brz",
+            "El hockey es un juego rápido.",
+            "Hokej je brza igra."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "La bajada es peligrosa.",
+            "Spust je opasan."
+        ],
+        [
+            "resbaladizo",
+            "klizav",
+            "El hielo es resbaladizo.",
+            "Led je klizav."
+        ],
+        [
+            "fuerte",
+            "jak",
+            "Un jugador fuerte gana.",
+            "Jak igrač pobeđuje."
+        ],
+        [
+            "ágil",
+            "spretan",
+            "El portero ágil atrapó el disco.",
+            "Spretan golman je uhvatio pak."
+        ]
+    ],
+    "story": {
+        "title_es": "Un partido sobre hielo",
+        "title_sr": "Utakmica na ledu",
+        "text": "Hoy{danas|hoy} voy{idem|ir} con{sa|con} papá{tatom|papá} a{na|a} un{jednu|un} partido{utakmicu|partido} de{—|de} hockey{hokeja|hockey}. Los{—|el} aficionados{navijači|aficionado} gritan{viču|gritar} y{i|y} los{—|el} jugadores{igrači|jugador} salen{izlaze|salir} al{na|a} hielo{led|hielo} con{sa|con} patines{klizaljkama|patín}, cascos{kacigama|casco} y{i|y} palos{štapovima|palo}.\n\nEl{—|el} árbitro{sudija|árbitro} toca{zviždi|tocar} el{—|el} silbato{zvižduk|silbato}. El{—|el} disco{pak|disco} vuela{leti|volar} por{po|por} el{—|el} hielo{ledu|hielo}. El{—|el} delantero{napadač|delantero} golpea{udara|golpear} el{—|el} disco{pak|disco}, pero{ali|pero} el{—|el} portero{golman|portero} lo{ga|lo} para{brani|parar}. Luego{zatim|luego} nuestro{naš|nuestro} equipo{tim|equipo} marca{daje|marcar} un{jedan|un} gol{gol|gol}.\n\nEl{—|el} resultado{rezultat|resultado} es{je|ser} tres{tri|tres} a{prema|a} dos{dva|dos}. Al{na|a} final{kraju|final} la{—|el} victoria{pobeda|victoria} es{je|ser} nuestra{naša|nuestro}. El{—|el} hockey{hokej|hockey} es{je|ser} un{jedna|un} juego{igra|juego} rápido{brza|rápido} y{i|y} emocionante{uzbudljiva|emocionante}. ¡Me{mi|me} encanta{sviđa se|encantar} el{—|el} deporte{sport|deporte} de{—|de} invierno{zimski|invierno}!"
+    }
+}

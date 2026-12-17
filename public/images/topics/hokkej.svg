@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#eff6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- rink -->
+  <rect x="10" y="108" width="300" height="84" rx="26" fill="#e0f2fe" stroke="#60a5fa" stroke-width="4"/>
+  <path d="M160 108 V192" stroke="#ef4444" stroke-width="3"/><circle cx="160" cy="150" r="16" fill="none" stroke="#3b82f6" stroke-width="3"/>
+  <!-- goal -->
+  <g transform="translate(262 150)"><rect x="-22" y="-26" width="44" height="40" fill="none" stroke="#ef4444" stroke-width="4"/><path d="M-22 -14 h44 M-22 0 h44 M-8 -26 v40 M8 -26 v40" stroke="#fca5a5" stroke-width="1.5"/></g>
+  <!-- player -->
+  <g transform="translate(100 170)">
+    <circle cx="0" cy="-66" r="13" fill="#fcd9a8"/><path d="M-14 -68 a14 14 0 0 1 28 0z" fill="#dc2626"/>
+    <path d="M-14 -54 h28 l6 30 h-40z" fill="#dc2626"/><path d="M-6 -28 l-10 24 M8 -28 l14 18" stroke="#1e3a8a" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-16 -4 h-12 M22 -8 h12" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M18 -50 L58 -10" stroke="#92400e" stroke-width="6" stroke-linecap="round"/><path d="M58 -10 h16" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- puck -->
+  <ellipse cx="190" cy="168" rx="9" ry="4" fill="#1e293b"/>
+  <g stroke="#94a3b8" stroke-width="3" stroke-linecap="round"><path d="M150 176 h24 M142 184 h20"/></g>
+  <!-- skates and stick above -->
+  <g transform="translate(60 52)"><path d="M0 0 v-20 h22 v20 l14 6 v10 h-48 v-10z" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"/><path d="M-14 22 h50" stroke="#64748b" stroke-width="4" stroke-linecap="round"/></g>
+  <!-- snowflakes -->
+  <g fill="#93c5fd"><circle cx="150" cy="36" r="4"/><circle cx="210" cy="60" r="3"/><circle cx="280" cy="40" r="4"/><circle cx="20" cy="90" r="3"/></g>
+</svg>

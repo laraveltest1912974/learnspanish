@@ -1,0 +1,210 @@
+{
+    "name": "The bathhouse",
+    "description": "The Russian bathhouse, steam, birch twigs and rest after bathing",
+    "words": [
+        [
+            "bathhouse",
+            "On Saturday we go to the bathhouse."
+        ],
+        [
+            "steam room",
+            "It is very hot in the steam room."
+        ],
+        [
+            "steam",
+            "Steam rises to the ceiling."
+        ],
+        [
+            "stove",
+            "The stove is heated with logs."
+        ],
+        [
+            "stones",
+            "Stones lie on the stove."
+        ],
+        [
+            "bench",
+            "People sit high up on the bench."
+        ],
+        [
+            "bench",
+            "The bench is made of wood."
+        ],
+        [
+            "birch broom",
+            "A bundle of twigs is made of birch."
+        ],
+        [
+            "ladle",
+            "Water is poured with a ladle."
+        ],
+        [
+            "basin",
+            "The basin stands on the bench."
+        ],
+        [
+            "bucket",
+            "There is cold water in the bucket."
+        ],
+        [
+            "water",
+            "The water is hot."
+        ],
+        [
+            "barrel",
+            "The barrel holds cold water."
+        ],
+        [
+            "shower",
+            "After the steam room people take a shower."
+        ],
+        [
+            "sheet",
+            "You bring a sheet with you."
+        ],
+        [
+            "towel",
+            "The towel is white."
+        ],
+        [
+            "hat",
+            "People wear a hat in the bathhouse."
+        ],
+        [
+            "slippers",
+            "The slippers are made of felt."
+        ],
+        [
+            "dressing gown",
+            "After the bath people put on a dressing gown."
+        ],
+        [
+            "soap",
+            "The soap smells of mint."
+        ],
+        [
+            "shampoo",
+            "The shampoo lies on the shelf."
+        ],
+        [
+            "loofah",
+            "The loofah is rough."
+        ],
+        [
+            "oil",
+            "The body oil smells of flowers."
+        ],
+        [
+            "honey",
+            "Honey is added to tea."
+        ],
+        [
+            "tea",
+            "After the bath people drink tea."
+        ],
+        [
+            "kvass",
+            "Cold kvass refreshes."
+        ],
+        [
+            "rest",
+            "You need rest after the bath."
+        ],
+        [
+            "health",
+            "The bathhouse is good for health."
+        ],
+        [
+            "heat",
+            "The heat in the steam room is strong."
+        ],
+        [
+            "temperature",
+            "The temperature is ninety degrees."
+        ],
+        [
+            "humidity",
+            "The humidity is high."
+        ],
+        [
+            "smoke",
+            "Smoke comes out of the chimney."
+        ],
+        [
+            "firewood",
+            "The firewood lies in the yard."
+        ],
+        [
+            "to heat",
+            "The bathhouse is heated for two hours."
+        ],
+        [
+            "to steam",
+            "We love steaming."
+        ],
+        [
+            "to wash",
+            "First you must wash."
+        ],
+        [
+            "to douse",
+            "After the steam people douse themselves with cold water."
+        ],
+        [
+            "to sweat",
+            "You sweat a lot in the steam room."
+        ],
+        [
+            "to rest",
+            "Then we rest in the room."
+        ],
+        [
+            "to relax",
+            "It is easy to relax in the bathhouse."
+        ],
+        [
+            "to plunge",
+            "In winter people plunge into the snow."
+        ],
+        [
+            "to rub",
+            "The body is rubbed with a towel."
+        ],
+        [
+            "to drink",
+            "You need to drink a lot after the bath."
+        ],
+        [
+            "hot",
+            "The steam is hot."
+        ],
+        [
+            "cold",
+            "The shower is cold."
+        ],
+        [
+            "damp",
+            "The air is damp."
+        ],
+        [
+            "dry",
+            "Dry steam is harsh."
+        ],
+        [
+            "beneficial",
+            "The bathhouse is very beneficial."
+        ],
+        [
+            "pleasant",
+            "The smell of birch is pleasant."
+        ],
+        [
+            "wooden",
+            "The bathhouse is wooden."
+        ]
+    ],
+    "story": {
+        "title": "At the bathhouse",
+        "text": "Los{the} sábados{on Saturdays} vamos{we go} a{to} la{the} banya{bathhouse}. Papá{Dad} calienta{heats} la{the} estufa{stove} con{with} leña{firewood}, y{and} el{the} humo{smoke} sale{comes out} por{through} la{the} chimenea{chimney}. En{in} la{the} sala{room} de{—} vapor{—} hace{it is} mucho{very} calor{hot}.\n\nEchamos{we pour} agua{water} sobre{on} las{the} piedras{stones} con{with} un{a} cucharón{ladle}, y{and} el{the} vapor{steam} sube{rises}. Nos{ourselves} sentamos{we sit} en{on} el{the} banco{bench} y{and} sudamos{we sweat}. Papá{Dad} nos{us} frota{rubs} con{with} un{a} manojo{bundle} de{of} abedul{birch}.\n\nDespués{then} nos{ourselves} damos{we take} una{a} ducha{shower} fría{cold} y{and} nos{ourselves} ponemos{we put on} un{a} albornoz{dressing gown}. Bebemos{we drink} té{tea} con{with} miel{honey} y{and} descansamos{we rest}. ¡La{the} banya{bathhouse} es{is} buena{good} para{for} la{the} salud{health}!"
+    }
+}

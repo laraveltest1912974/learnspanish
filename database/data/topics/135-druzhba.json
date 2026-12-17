@@ -1,0 +1,313 @@
+{
+    "slug": "druzhba",
+    "name_es": "La amistad",
+    "name_sr": "Prijateljstvo",
+    "description": "Prijatelji, poverenje, svađe i pomirenja",
+    "words": [
+        [
+            "la amistad",
+            "prijateljstvo",
+            "La amistad es importante.",
+            "Prijateljstvo je važno."
+        ],
+        [
+            "el amigo",
+            "prijatelj",
+            "Mi amigo vive cerca.",
+            "Moj prijatelj živi blizu."
+        ],
+        [
+            "la amiga",
+            "drugarica",
+            "Mi amiga vino de visita.",
+            "Drugarica je došla u goste."
+        ],
+        [
+            "el compañero",
+            "drugar",
+            "Este es mi compañero de colegio.",
+            "Ovo je moj školski drugar."
+        ],
+        [
+            "el camarada",
+            "drug",
+            "Un camarada me ayudó.",
+            "Drug mi je pomogao."
+        ],
+        [
+            "el compañero de clase",
+            "školski drug",
+            "Un compañero de clase llamó por la noche.",
+            "Školski drug je zvao uveče."
+        ],
+        [
+            "el vecino",
+            "komšija",
+            "El vecino se hizo mi amigo.",
+            "Komšija je postao moj prijatelj."
+        ],
+        [
+            "el conocido",
+            "poznanik",
+            "Es un conocido mío.",
+            "On je moj poznanik."
+        ],
+        [
+            "la pandilla",
+            "društvo",
+            "Tenemos una buena pandilla.",
+            "Imamo dobro društvo."
+        ],
+        [
+            "el encuentro",
+            "susret",
+            "El encuentro fue alegre.",
+            "Susret je bio radostan."
+        ],
+        [
+            "la conversación",
+            "razgovor",
+            "Nos gusta una conversación larga.",
+            "Volimo dug razgovor."
+        ],
+        [
+            "el secreto",
+            "tajna",
+            "Un amigo guarda mi secreto.",
+            "Prijatelj čuva moju tajnu."
+        ],
+        [
+            "la confianza",
+            "poverenje",
+            "La amistad se basa en la confianza.",
+            "Prijateljstvo se drži na poverenju."
+        ],
+        [
+            "la ayuda",
+            "pomoć",
+            "Un amigo siempre viene a ayudar.",
+            "Prijatelj će uvek priteći u pomoć."
+        ],
+        [
+            "el apoyo",
+            "podrška",
+            "Necesito tu apoyo.",
+            "Treba mi tvoja podrška."
+        ],
+        [
+            "el consejo",
+            "savet",
+            "Gracias por el consejo.",
+            "Hvala na savetu."
+        ],
+        [
+            "la discusión",
+            "svađa",
+            "Hubo una discusión entre nosotros.",
+            "Među nama je bila svađa."
+        ],
+        [
+            "el resentimiento",
+            "uvreda",
+            "El resentimiento pasó pronto.",
+            "Uvreda je brzo prošla."
+        ],
+        [
+            "el perdón",
+            "oproštaj",
+            "Pido perdón.",
+            "Molim za oproštaj."
+        ],
+        [
+            "la alegría",
+            "radost",
+            "El encuentro trajo alegría.",
+            "Susret je doneo radost."
+        ],
+        [
+            "la pena",
+            "žalost",
+            "En la pena un amigo está a tu lado.",
+            "U žalosti je prijatelj pored."
+        ],
+        [
+            "la broma",
+            "šala",
+            "Es solo una broma.",
+            "Ovo je samo šala."
+        ],
+        [
+            "el juego",
+            "igra",
+            "Jugamos juntos.",
+            "Zajedno igramo igru."
+        ],
+        [
+            "el paseo",
+            "šetnja",
+            "Nos gusta pasear por el parque.",
+            "Volimo šetnju po parku."
+        ],
+        [
+            "la fiesta",
+            "žurka",
+            "Mi amigo tiene una fiesta.",
+            "Prijatelj ima žurku."
+        ],
+        [
+            "la carta",
+            "pismo",
+            "Recibí una carta de un amigo.",
+            "Dobio sam pismo od prijatelja."
+        ],
+        [
+            "la llamada",
+            "poziv",
+            "Por la noche hubo una llamada de un amigo.",
+            "Uveče je bio poziv od drugarice."
+        ],
+        [
+            "el mensaje",
+            "poruka",
+            "Me envió un mensaje.",
+            "Poslao mi je poruku."
+        ],
+        [
+            "la foto",
+            "fotografija",
+            "Estamos juntos en la foto.",
+            "Na fotografiji smo zajedno."
+        ],
+        [
+            "el recuerdo",
+            "sećanje",
+            "Tenemos muchos recuerdos compartidos.",
+            "Imamo mnogo zajedničkih sećanja."
+        ],
+        [
+            "la lealtad",
+            "vernost",
+            "La lealtad es la base de la amistad.",
+            "Vernost je osnova prijateljstva."
+        ],
+        [
+            "la honradez",
+            "poštenje",
+            "La honradez entre amigos importa.",
+            "Poštenje među prijateljima je važno."
+        ],
+        [
+            "ser amigos",
+            "družiti se",
+            "Somos amigos desde la infancia.",
+            "Družimo se od detinjstva."
+        ],
+        [
+            "verse",
+            "viđati se",
+            "Nos vemos los sábados.",
+            "Viđamo se subotom."
+        ],
+        [
+            "charlar",
+            "družiti se (komunicirati)",
+            "Charlamos a menudo por teléfono.",
+            "Često razgovaramo telefonom."
+        ],
+        [
+            "compartir",
+            "deliti",
+            "Los amigos comparten noticias.",
+            "Prijatelji dele vesti."
+        ],
+        [
+            "confiar",
+            "verovati",
+            "Confío en mi amigo.",
+            "Verujem svom prijatelju."
+        ],
+        [
+            "ayudar",
+            "pomagati",
+            "Los amigos se ayudan.",
+            "Prijatelji pomažu jedni drugima."
+        ],
+        [
+            "apoyar",
+            "podržavati",
+            "Mi amigo me apoya.",
+            "Drugarica me podržava."
+        ],
+        [
+            "discutir",
+            "svađati se",
+            "No vale la pena discutir por tonterías.",
+            "Ne vredi se svađati zbog sitnica."
+        ],
+        [
+            "hacer las paces",
+            "miriti se",
+            "Hacemos las paces pronto.",
+            "Brzo se mirimo."
+        ],
+        [
+            "perdonar",
+            "opraštati",
+            "Un amigo sabe perdonar.",
+            "Prijatelj ume da oprašta."
+        ],
+        [
+            "echar de menos",
+            "nedostajati",
+            "Echo de menos a mi amigo.",
+            "Nedostaje mi prijatelj."
+        ],
+        [
+            "reír",
+            "smejati se",
+            "Nos encanta reír juntos.",
+            "Volimo da se smejemo zajedno."
+        ],
+        [
+            "fiel",
+            "veran",
+            "Es un amigo fiel.",
+            "On je veran prijatelj."
+        ],
+        [
+            "verdadero",
+            "pravi",
+            "Un amigo verdadero está contigo en los problemas.",
+            "Pravi prijatelj je pored u nevolji."
+        ],
+        [
+            "viejo",
+            "stari",
+            "Es mi viejo amigo.",
+            "Ovo je moj stari prijatelj."
+        ],
+        [
+            "cercano",
+            "blizak",
+            "Somos amigos muy cercanos.",
+            "Veoma smo bliski prijatelji."
+        ],
+        [
+            "fiable",
+            "pouzdan",
+            "Un amigo tiene que ser fiable.",
+            "Prijatelj treba da bude pouzdan."
+        ],
+        [
+            "alegre",
+            "veseo",
+            "Con él siempre es divertido.",
+            "S njim je uvek veselo."
+        ]
+    ],
+    "story": {
+        "title_es": "Mejores amigos",
+        "title_sr": "Najbolji prijatelji",
+        "text": "Tengo{imam|tener} un{jednog|un} mejor{najboljeg|mejor} amigo{prijatelja|amigo}. Somos{smo|ser} amigos{prijatelji|amigo} desde{od|desde} la{—|el} infancia{detinjstva|infancia}. Nos{se|nos} vemos{viđamo|verse} los{—|el} sábados{subotom|sábado} y{i|y} charlamos{razgovaramo|charlar} durante{tokom|durante} horas{sati|hora}. Nos{se|nos} encanta{voli|encantar} reír{da se smejemo|reír} juntos{zajedno|junto}.\n\nMi{moj|mi} amigo{prijatelj|amigo} guarda{čuva|guardar} mis{moje|mi} secretos{tajne|secreto} y{i|y} yo{ja|yo} confío{verujem|confiar} en{u|en} él{njega|él}. Siempre{uvek|siempre} me{mi|me} da{daje|dar} un{jedan|un} consejo{savet|consejo} y{i|y} me{me|me} apoya{podržava|apoyar}. Es{je|ser} fiel{veran|fiel} y{i|y} fiable{pouzdan|fiable}.\n\nA{ponekad|a} veces{—|vez} tenemos{imamo|tener} una{jednu|un} discusión{svađu|discusión}, pero{ali|pero} hacemos{mirimo se|hacer} las{—|el} paces{—|paz}. Cuando{kad|cuando} no{ne|no} nos{se|nos} vemos{vidimo|ver}, echo{nedostaje|echar} de{—|de} menos{—|menos} a{—|a} mi{moj|mi} amigo{prijatelj|amigo}. ¡La{—|el} amistad{prijateljstvo|amistad} es{je|ser} lo{ono|lo} más{najvažnije|más} importante{—|importante}!"
+    }
+}

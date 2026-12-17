@@ -1,0 +1,313 @@
+{
+    "slug": "vremya-sutok",
+    "name_es": "Las partes del día",
+    "name_sr": "Doba dana",
+    "description": "Jutro, dan, veče, noć i reči za vreme i učestalost",
+    "words": [
+        [
+            "por la mañana",
+            "jutro",
+            "Por la mañana empiezo temprano.",
+            "Jutro počinje rano."
+        ],
+        [
+            "el día",
+            "dan",
+            "De día hay luz.",
+            "Danju je svetlo."
+        ],
+        [
+            "por la tarde",
+            "veče",
+            "Por la tarde hace calor.",
+            "Veče je toplo."
+        ],
+        [
+            "la noche",
+            "noć",
+            "La noche es oscura.",
+            "Noć je tamna."
+        ],
+        [
+            "el alba",
+            "zora",
+            "Al alba cantan los pájaros.",
+            "U zoru pevaju ptice."
+        ],
+        [
+            "la puesta de sol",
+            "zalazak",
+            "La puesta de sol es roja.",
+            "Zalazak je crven."
+        ],
+        [
+            "el mediodía",
+            "podne",
+            "Al mediodía hace calor.",
+            "U podne je vruće."
+        ],
+        [
+            "la medianoche",
+            "ponoć",
+            "A medianoche todos duermen.",
+            "U ponoć svi spavaju."
+        ],
+        [
+            "el anochecer",
+            "sumrak",
+            "Al anochecer se encienden las luces.",
+            "U sumrak se pali svetlo."
+        ],
+        [
+            "el desayuno",
+            "doručak",
+            "El desayuno es a las ocho.",
+            "Doručak je u osam."
+        ],
+        [
+            "el almuerzo",
+            "ručak",
+            "El almuerzo es a la una.",
+            "Ručak je u jedan."
+        ],
+        [
+            "la cena",
+            "večera",
+            "La cena es a las siete de la tarde.",
+            "Večera je u sedam uveče."
+        ],
+        [
+            "el sueño",
+            "san",
+            "De noche hace falta sueño.",
+            "Noću je potreban san."
+        ],
+        [
+            "el despertador",
+            "budilica",
+            "El despertador suena a las siete.",
+            "Budilica zvoni u sedam."
+        ],
+        [
+            "la hora",
+            "sat",
+            "El día tiene veinticuatro horas.",
+            "U danu ima dvadeset četiri sata."
+        ],
+        [
+            "el minuto",
+            "minut",
+            "Espera un minuto.",
+            "Sačekaj jedan minut."
+        ],
+        [
+            "el segundo",
+            "sekunda",
+            "Pasó un segundo.",
+            "Prošla je sekunda."
+        ],
+        [
+            "el tiempo",
+            "vreme",
+            "¿Qué hora es ahora?",
+            "Koliko je sada sati?"
+        ],
+        [
+            "hoy",
+            "danas",
+            "Hoy es lunes.",
+            "Danas je ponedeljak."
+        ],
+        [
+            "ayer",
+            "juče",
+            "Ayer llovió.",
+            "Juče je padala kiša."
+        ],
+        [
+            "mañana",
+            "sutra",
+            "Mañana hará sol.",
+            "Sutra će biti sunčano."
+        ],
+        [
+            "ahora",
+            "sada",
+            "Ahora estoy en casa.",
+            "Sada sam kod kuće."
+        ],
+        [
+            "pronto",
+            "uskoro",
+            "Mamá vendrá pronto.",
+            "Uskoro će doći mama."
+        ],
+        [
+            "temprano",
+            "rano",
+            "Me levanto temprano.",
+            "Ustajem rano."
+        ],
+        [
+            "tarde",
+            "kasno",
+            "Ya es tarde.",
+            "Već je kasno."
+        ],
+        [
+            "hace mucho",
+            "davno",
+            "Eso fue hace mucho.",
+            "To je bilo davno."
+        ],
+        [
+            "hace poco",
+            "nedavno",
+            "Hemos llegado hace poco.",
+            "Nedavno smo stigli."
+        ],
+        [
+            "siempre",
+            "uvek",
+            "Siempre bebo té por la mañana.",
+            "Uvek pijem čaj ujutru."
+        ],
+        [
+            "a veces",
+            "ponekad",
+            "A veces paseo por la tarde.",
+            "Ponekad šetam uveče."
+        ],
+        [
+            "nunca",
+            "nikad",
+            "Nunca llego tarde.",
+            "Nikad ne kasnim."
+        ],
+        [
+            "a menudo",
+            "često",
+            "A menudo cenamos juntos.",
+            "Često večeramo zajedno."
+        ],
+        [
+            "raramente",
+            "retko",
+            "Raramente veo la televisión.",
+            "Retko gledam televiziju."
+        ],
+        [
+            "luego",
+            "posle",
+            "Luego voy al colegio.",
+            "Posle idem u školu."
+        ],
+        [
+            "primero",
+            "prvo",
+            "Primero desayunamos.",
+            "Prvo doručkujemo."
+        ],
+        [
+            "por fin",
+            "konačno",
+            "Por fin llegó la noche.",
+            "Konačno je došlo veče."
+        ],
+        [
+            "levantarse",
+            "ustajati",
+            "Me cuesta levantarme temprano.",
+            "Teško mi je rano ustajati."
+        ],
+        [
+            "despertarse",
+            "buditi se",
+            "Me despierto a las siete.",
+            "Budim se u sedam."
+        ],
+        [
+            "acostarse",
+            "leći",
+            "Los niños se acuestan a las nueve.",
+            "Deca liježu u devet."
+        ],
+        [
+            "dormirse",
+            "zaspati",
+            "Me duermo rápido.",
+            "Brzo zaspim."
+        ],
+        [
+            "empezar",
+            "počinjati",
+            "El día empieza con el desayuno.",
+            "Dan počinje doručkom."
+        ],
+        [
+            "terminar",
+            "završavati se",
+            "La tarde termina tarde.",
+            "Veče se završava kasno."
+        ],
+        [
+            "claro",
+            "svetao",
+            "Las noches de verano son claras.",
+            "Leti su noći svetle."
+        ],
+        [
+            "oscuro",
+            "taman",
+            "En invierno oscurece pronto.",
+            "Zimi rano pada mrak."
+        ],
+        [
+            "la semana",
+            "nedelja (sedmica)",
+            "Una semana tiene siete días.",
+            "Nedelja ima sedam dana."
+        ],
+        [
+            "el mes",
+            "mesec",
+            "Un mes tiene treinta días.",
+            "Mesec ima trideset dana."
+        ],
+        [
+            "el año",
+            "godina",
+            "Un año tiene doce meses.",
+            "U godini ima dvanaest meseci."
+        ],
+        [
+            "el día y la noche",
+            "dan i noć",
+            "El día y la noche son veinticuatro horas.",
+            "Dan i noć imaju dvadeset četiri sata."
+        ],
+        [
+            "antes",
+            "ranije",
+            "Antes vivía en un pueblo.",
+            "Ranije sam živeo u selu."
+        ],
+        [
+            "después de",
+            "posle",
+            "Después de comer descanso.",
+            "Posle ručka se odmaram."
+        ],
+        [
+            "antes de",
+            "pre",
+            "Antes de dormir leo.",
+            "Pre spavanja čitam."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día",
+        "title_sr": "Jedan dan",
+        "text": "Mi{moj|mi} día{dan|día} empieza{počinje|empezar} temprano{rano|temprano}. Por{ujutru|por la mañana} la{—|el} mañana{—|mañana} me{se|me} despierto{budim|despertarse} a{u|a} las{—|el} siete{sedam|siete} con{uz|con} el{—|el} despertador{budilicu|despertador}. Me{se|me} cuesta{teško mi je|costar} levantarme{da ustanem|levantarse}, pero{ali|pero} luego{zatim|luego} desayuno{doručkujem|desayunar} con{sa|con} mamá{mamom|mamá}.\n\nAl{u|a} mediodía{podne|mediodía} almorzamos{ručamo|almorzar}. Por{popodne|por la tarde} la{—|el} tarde{—|tarde} hago{radim|hacer} los{—|el} deberes{domaći|deber} y{i|y} a{ponekad|a} veces{—|vez} paseo{šetam|pasear} con{sa|con} mis{svojim|mi} amigos{prijateljima|amigo}. Siempre{uvek|siempre} ceno{večeravam|cenar} a{u|a} las{—|el} siete{sedam|siete}.\n\nAl{u|a} anochecer{sumrak|anochecer} se{se|se} encienden{pale|encenderse} las{—|el} luces{svetla|luz}. Antes{pre|antes} de{—|de} dormir{spavanja|dormir} leo{čitam|leer} un{jednu|un} libro{knjigu|libro}. A{u|a} las{—|el} nueve{devet|nueve} me{se|me} acuesto{ležem|acostarse} y{i|y} me{—|me} duermo{zaspim|dormirse} rápido{brzo|rápido}. ¡Ha{je|haber} terminado{završen|terminar} un{jedan|un} buen{dobar|bueno} día{dan|día}!"
+    }
+}
