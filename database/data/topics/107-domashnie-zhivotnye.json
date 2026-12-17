@@ -1,0 +1,313 @@
+{
+    "slug": "domashnie-zhivotnye",
+    "name_es": "Las mascotas",
+    "name_sr": "Kućni ljubimci",
+    "description": "Psi, mačke, hrčci i briga o ljubimcima",
+    "words": [
+        [
+            "doméstico",
+            "kućni",
+            "Los animales domésticos viven con las personas.",
+            "Kućne životinje žive sa ljudima."
+        ],
+        [
+            "el animal",
+            "životinja",
+            "Es un animal favorito.",
+            "Ovo je omiljena životinja."
+        ],
+        [
+            "el perro",
+            "pas",
+            "Un perro es un amigo fiel.",
+            "Pas je veran prijatelj."
+        ],
+        [
+            "el gato",
+            "mačka",
+            "El gato duerme en el sofá.",
+            "Mačka spava na kauču."
+        ],
+        [
+            "el cachorro",
+            "štene",
+            "El cachorro es pequeño y alegre.",
+            "Štene je malo i veselo."
+        ],
+        [
+            "el gatito",
+            "mače",
+            "El gatito juega con un ovillo de lana.",
+            "Mače se igra klupkom."
+        ],
+        [
+            "el hámster",
+            "hrčak",
+            "El hámster vive en una jaula.",
+            "Hrčak živi u kavezu."
+        ],
+        [
+            "el conejo",
+            "zec",
+            "El conejo come una zanahoria.",
+            "Zec jede šargarepu."
+        ],
+        [
+            "el loro",
+            "papagaj",
+            "El loro sabe hablar.",
+            "Papagaj ume da govori."
+        ],
+        [
+            "el pez",
+            "ribica",
+            "Un pez nada en el acuario.",
+            "U akvarijumu pliva ribica."
+        ],
+        [
+            "el acuario",
+            "akvarijum",
+            "El acuario está en la mesilla de noche.",
+            "Akvarijum stoji na noćnom stočiću."
+        ],
+        [
+            "la tortuga",
+            "kornjača",
+            "La tortuga anda despacio.",
+            "Kornjača hoda sporo."
+        ],
+        [
+            "la rata",
+            "pacov",
+            "Una rata decorativa es inteligente.",
+            "Dekorativni pacov je pametan."
+        ],
+        [
+            "el caballo",
+            "konj",
+            "El caballo vive en una cuadra.",
+            "Konj živi u konjušnici."
+        ],
+        [
+            "el cerdito",
+            "prase",
+            "El cerdito es rosa.",
+            "Prase je roze."
+        ],
+        [
+            "el pelo",
+            "dlaka",
+            "El pelo del gato es suave.",
+            "Dlaka mačke je meka."
+        ],
+        [
+            "la pata",
+            "šapa",
+            "Un perro tiene cuatro patas.",
+            "Pas ima četiri šape."
+        ],
+        [
+            "la cola",
+            "rep",
+            "El perro mueve la cola.",
+            "Pas maše repom."
+        ],
+        [
+            "los bigotes",
+            "brkovi",
+            "Un gato tiene bigotes largos.",
+            "Mačka ima duge brkove."
+        ],
+        [
+            "las garras",
+            "kandže",
+            "Un gato tiene garras afiladas.",
+            "Mačka ima oštre kandže."
+        ],
+        [
+            "la nariz",
+            "nos",
+            "La nariz del perro está húmeda.",
+            "Pas ima mokar nos."
+        ],
+        [
+            "la oreja",
+            "uho",
+            "Un conejo tiene orejas largas.",
+            "Zec ima duge uši."
+        ],
+        [
+            "la jaula",
+            "kavez",
+            "El hámster está en la jaula.",
+            "Hrčak sedi u kavezu."
+        ],
+        [
+            "la correa",
+            "povodac",
+            "La correa está junto a la puerta.",
+            "Povodac je kod vrata."
+        ],
+        [
+            "el collar",
+            "ogrlica",
+            "El perro lleva un collar rojo.",
+            "Pas ima crvenu ogrlicu."
+        ],
+        [
+            "el cuenco",
+            "činija",
+            "En el suelo hay un cuenco de agua.",
+            "Činija sa vodom je na podu."
+        ],
+        [
+            "la comida",
+            "hrana",
+            "La comida del gato está en el armario.",
+            "Hrana za mačku je u ormanu."
+        ],
+        [
+            "el juguete",
+            "igračka",
+            "El cachorro mordisquea un juguete.",
+            "Štene grize igračku."
+        ],
+        [
+            "la caseta",
+            "kućica",
+            "El perro duerme en la caseta.",
+            "Pas spava u kućici."
+        ],
+        [
+            "el arenero",
+            "kutija za mačke",
+            "El arenero está en el baño.",
+            "Kutija za mačke je u kupatilu."
+        ],
+        [
+            "el veterinario",
+            "veterinar",
+            "El veterinario examina al gatito.",
+            "Veterinar pregleda mače."
+        ],
+        [
+            "la vacuna",
+            "vakcina",
+            "Al cachorro le pusieron la vacuna.",
+            "Štene je dobilo vakcinu."
+        ],
+        [
+            "el paseo",
+            "šetnja",
+            "El paseo con el perro es cada día.",
+            "Šetnja sa psom je svakog dana."
+        ],
+        [
+            "el adiestramiento",
+            "dresura",
+            "El adiestramiento requiere paciencia.",
+            "Dresura zahteva strpljenje."
+        ],
+        [
+            "el amigo",
+            "prijatelj",
+            "El perro es el amigo del hombre.",
+            "Pas je čovekov prijatelj."
+        ],
+        [
+            "ladrar",
+            "lajati",
+            "El perro ladra a los transeúntes.",
+            "Pas laje na prolaznike."
+        ],
+        [
+            "maullar",
+            "mjaukati",
+            "El gatito maúlla.",
+            "Mače mjauče."
+        ],
+        [
+            "ronronear",
+            "presti",
+            "El gato ronronea en mi regazo.",
+            "Mačka prede u krilu."
+        ],
+        [
+            "morder",
+            "gristi",
+            "No molestes al perro, puede morder.",
+            "Ne draži psa — može da ujede."
+        ],
+        [
+            "arañar",
+            "grepsti",
+            "El gato araña el sofá.",
+            "Mačka grebe kauč."
+        ],
+        [
+            "pasear",
+            "šetati",
+            "Paseo al perro por la mañana.",
+            "Šetam sa psom ujutru."
+        ],
+        [
+            "dar de comer",
+            "hraniti",
+            "Damos de comer al gato dos veces al día.",
+            "Hranimo mačku dva puta dnevno."
+        ],
+        [
+            "jugar",
+            "igrati se",
+            "Al cachorro le gusta jugar.",
+            "Štene voli da se igra."
+        ],
+        [
+            "acariciar",
+            "maziti",
+            "Me gusta acariciar al gato.",
+            "Volim da mazim mačka."
+        ],
+        [
+            "fiel",
+            "veran",
+            "Un perro es muy fiel.",
+            "Pas je veoma veran."
+        ],
+        [
+            "cariñoso",
+            "umiljat",
+            "El gato es cariñoso.",
+            "Mačka je umiljata."
+        ],
+        [
+            "esponjoso",
+            "paperjast",
+            "El gatito es esponjoso.",
+            "Mače je paperjasto."
+        ],
+        [
+            "perezoso",
+            "lenj",
+            "El gato perezoso duerme todo el día.",
+            "Lenj mačak spava ceo dan."
+        ],
+        [
+            "juguetón",
+            "razigran",
+            "El cachorro es juguetón.",
+            "Štene je razigrano."
+        ],
+        [
+            "el dueño",
+            "vlasnik",
+            "El dueño quiere al perro.",
+            "Vlasnik voli psa."
+        ]
+    ],
+    "story": {
+        "title_es": "Nuestro cachorro",
+        "title_sr": "Naše štene",
+        "text": "En{u|en} nuestra{našoj|nuestro} casa{kući|casa} vive{živi|vivir} un{jedan|un} cachorro{štene|cachorro} pequeño{mali|pequeño} y{i|y} juguetón{razigran|juguetón}. Es{je|ser} nuestro{naš|nuestro} animal{ljubimac|animal} favorito{omiljeni|favorito}. Tiene{ima|tener} el{—|el} pelo{dlaku|pelo} suave{mekanu|suave}, la{—|el} cola{rep|cola} larga{dugačak|largo} y{i|y} una{vlažan|un} nariz{nos|nariz} húmeda{—|húmedo}.\n\nPor{ujutru|por} la{—|el} mañana{jutro|mañana} lo{ga|lo} paseo{šetam|pasear} con{sa|con} la{—|el} correa{povocem|correa}. Le{mu|le} damos{dajemo|dar} comida{hranu|comida} y{i|y} agua{vodu|agua} en{u|en} un{jednu|un} cuenco{činiju|cuenco}. A{voli|a} él{—|él} le{da|le} gusta{se igra|gustar} jugar{—|jugar} con{sa|con} su{svojom|su} juguete{igračkom|juguete}.\n\nEl{—|el} veterinario{veterinar|veterinario} le{mu|le} puso{dao je|poner} una{jednu|un} vacuna{vakcinu|vacuna}. El{—|el} perro{pas|perro} ladra{laje|ladrar} a{na|a} los{—|el} transeúntes{prolaznike|transeúnte}, pero{ali|pero} es{je|ser} muy{veoma|muy} cariñoso{umiljat|cariñoso} y{i|y} fiel{veran|fiel}. ¡Un{jedan|un} perro{pas|perro} es{je|ser} un{jedan|un} amigo{prijatelj|amigo} de{—|de} verdad{pravi|verdad}!"
+    }
+}

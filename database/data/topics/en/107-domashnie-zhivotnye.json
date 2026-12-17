@@ -1,0 +1,210 @@
+{
+    "name": "Pets",
+    "description": "Dogs, cats, hamsters and caring for pets",
+    "words": [
+        [
+            "domestic",
+            "Pets live with people."
+        ],
+        [
+            "animal",
+            "This is a favourite animal."
+        ],
+        [
+            "dog",
+            "A dog is a loyal friend."
+        ],
+        [
+            "cat",
+            "The cat sleeps on the sofa."
+        ],
+        [
+            "puppy",
+            "The puppy is small and cheerful."
+        ],
+        [
+            "kitten",
+            "The kitten plays with a ball of wool."
+        ],
+        [
+            "hamster",
+            "The hamster lives in a cage."
+        ],
+        [
+            "rabbit",
+            "The rabbit eats a carrot."
+        ],
+        [
+            "parrot",
+            "The parrot can talk."
+        ],
+        [
+            "fish",
+            "A fish swims in the aquarium."
+        ],
+        [
+            "aquarium",
+            "The aquarium is on the bedside table."
+        ],
+        [
+            "tortoise",
+            "The tortoise walks slowly."
+        ],
+        [
+            "rat",
+            "A decorative rat is clever."
+        ],
+        [
+            "horse",
+            "The horse lives in a stable."
+        ],
+        [
+            "piglet",
+            "The piglet is pink."
+        ],
+        [
+            "fur",
+            "The cat's fur is soft."
+        ],
+        [
+            "paw",
+            "A dog has four paws."
+        ],
+        [
+            "tail",
+            "The dog wags its tail."
+        ],
+        [
+            "whiskers",
+            "A cat has long whiskers."
+        ],
+        [
+            "claws",
+            "A cat has sharp claws."
+        ],
+        [
+            "nose",
+            "A dog's nose is wet."
+        ],
+        [
+            "ear",
+            "A rabbit has long ears."
+        ],
+        [
+            "cage",
+            "The hamster sits in the cage."
+        ],
+        [
+            "lead",
+            "The lead is by the door."
+        ],
+        [
+            "collar",
+            "The dog wears a red collar."
+        ],
+        [
+            "bowl",
+            "A bowl of water stands on the floor."
+        ],
+        [
+            "food",
+            "The cat food is in the cupboard."
+        ],
+        [
+            "toy",
+            "The puppy chews a toy."
+        ],
+        [
+            "kennel",
+            "The dog sleeps in the kennel."
+        ],
+        [
+            "litter tray",
+            "The litter tray is in the bathroom."
+        ],
+        [
+            "vet",
+            "The vet examines the kitten."
+        ],
+        [
+            "vaccination",
+            "The puppy was vaccinated."
+        ],
+        [
+            "walk",
+            "A walk with the dog is every day."
+        ],
+        [
+            "training",
+            "Training takes patience."
+        ],
+        [
+            "friend",
+            "A dog is man's friend."
+        ],
+        [
+            "to bark",
+            "The dog barks at passers-by."
+        ],
+        [
+            "to meow",
+            "The kitten meows."
+        ],
+        [
+            "to purr",
+            "The cat purrs on my lap."
+        ],
+        [
+            "to bite",
+            "Don't tease the dog — it may bite."
+        ],
+        [
+            "to scratch",
+            "The cat scratches the sofa."
+        ],
+        [
+            "to walk",
+            "I walk the dog in the morning."
+        ],
+        [
+            "to feed",
+            "We feed the cat twice a day."
+        ],
+        [
+            "to play",
+            "The puppy likes to play."
+        ],
+        [
+            "to stroke",
+            "I like stroking the cat."
+        ],
+        [
+            "loyal",
+            "A dog is very loyal."
+        ],
+        [
+            "affectionate",
+            "The cat is affectionate."
+        ],
+        [
+            "fluffy",
+            "The kitten is fluffy."
+        ],
+        [
+            "lazy",
+            "The lazy cat sleeps all day."
+        ],
+        [
+            "playful",
+            "The puppy is playful."
+        ],
+        [
+            "owner",
+            "The owner loves the dog."
+        ]
+    ],
+    "story": {
+        "title": "Our puppy",
+        "text": "En{in} nuestra{our} casa{house} vive{lives} un{a} cachorro{puppy} pequeño{small} y{and} juguetón{playful}. Es{is} nuestro{our} animal{pet} favorito{favourite}. Tiene{it has} el{the} pelo{fur} suave{soft}, la{the} cola{tail} larga{long} y{and} una{a} nariz{nose} húmeda{—}.\n\nPor{in} la{the} mañana{morning} lo{him} paseo{I walk} con{with} la{the} correa{lead}. Le{him} damos{we give} comida{food} y{and} agua{water} en{in} un{a} cuenco{bowl}. A{—} él{—} le{—} gusta{likes} jugar{—} con{with} su{his} juguete{toy}.\n\nEl{the} veterinario{vet} le{him} puso{gave} una{a} vacuna{vaccination}. El{the} perro{dog} ladra{barks} a{at} los{the} transeúntes{passers-by}, pero{but} es{is} muy{very} cariñoso{affectionate} y{and} fiel{loyal}. ¡Un{a} perro{dog} es{is} un{a} amigo{friend} de{—} verdad{real}!"
+    }
+}

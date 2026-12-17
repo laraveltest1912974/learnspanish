@@ -1,0 +1,313 @@
+{
+    "slug": "zubnoj-vrach",
+    "name_es": "En el dentista",
+    "name_sr": "Kod zubara",
+    "description": "Zubi, pregled, plombe i nega zuba",
+    "words": [
+        [
+            "dental",
+            "zubni",
+            "El dentista recibe desde las nueve.",
+            "Zubar prima od devet."
+        ],
+        [
+            "el dentista",
+            "stomatolog",
+            "El dentista mira mis dientes.",
+            "Stomatolog gleda moje zube."
+        ],
+        [
+            "el diente",
+            "zub",
+            "Me duele un diente.",
+            "Boli me zub."
+        ],
+        [
+            "la pasta de dientes",
+            "pasta",
+            "La pasta de dientes es de menta.",
+            "Pasta za zube je mentol."
+        ],
+        [
+            "el hilo dental",
+            "konac",
+            "El hilo dental limpia entre los dientes.",
+            "Zubni konac čisti između zuba."
+        ],
+        [
+            "la encía",
+            "desni",
+            "La encía está roja.",
+            "Desni su crvene."
+        ],
+        [
+            "la lengua",
+            "jezik",
+            "La lengua siente dolor.",
+            "Jezik oseća bol."
+        ],
+        [
+            "la boca",
+            "usta",
+            "Abre la boca, por favor.",
+            "Otvorite usta, molim."
+        ],
+        [
+            "la mandíbula",
+            "vilica",
+            "Me duele la mandíbula.",
+            "Vilica boli."
+        ],
+        [
+            "la muela",
+            "kutnjak",
+            "La muela necesita tratamiento.",
+            "Kutnjak treba lečiti."
+        ],
+        [
+            "el colmillo",
+            "očnjak",
+            "El colmillo es afilado.",
+            "Očnjak je oštar."
+        ],
+        [
+            "el incisivo",
+            "sekutić",
+            "Los incisivos cortan la comida.",
+            "Sekutići seku hranu."
+        ],
+        [
+            "de leche",
+            "mlečni",
+            "El pequeño tiene dientes de leche.",
+            "Mališan ima mlečne zube."
+        ],
+        [
+            "la caries",
+            "karijes",
+            "La caries hay que tratarla.",
+            "Karijes treba lečiti."
+        ],
+        [
+            "el empaste",
+            "plomba",
+            "Se ha caído el empaste.",
+            "Plomba je ispala."
+        ],
+        [
+            "la corona",
+            "krunica",
+            "La corona es de metal.",
+            "Krunica je od metala."
+        ],
+        [
+            "el aparato",
+            "aparatić",
+            "El adolescente lleva aparato.",
+            "Tinejdžer nosi aparatić."
+        ],
+        [
+            "la prótesis",
+            "proteza",
+            "Al abuelo le pusieron una prótesis.",
+            "Dedi su napravili protezu."
+        ],
+        [
+            "el sarro",
+            "kamenac",
+            "El sarro se elimina.",
+            "Zubni kamenac se uklanja."
+        ],
+        [
+            "el dolor",
+            "bol",
+            "El dolor es fuerte.",
+            "Bol je jak."
+        ],
+        [
+            "la anestesia",
+            "anestezija",
+            "El médico pone anestesia.",
+            "Lekar daje anesteziju."
+        ],
+        [
+            "la lámpara",
+            "lampa",
+            "Una lámpara brillante da en la cara.",
+            "Jaka lampa sija u lice."
+        ],
+        [
+            "la cita",
+            "prijem",
+            "La cita dura media hora.",
+            "Prijem traje pola sata."
+        ],
+        [
+            "la revisión",
+            "pregled",
+            "La revisión es cada seis meses.",
+            "Pregled je jednom u pola godine."
+        ],
+        [
+            "el tratamiento",
+            "lečenje",
+            "Tratar un diente es rápido.",
+            "Lečenje zuba je kratko."
+        ],
+        [
+            "la extracción",
+            "vađenje",
+            "La extracción de un diente es rápida.",
+            "Vađenje zuba je brzo."
+        ],
+        [
+            "la limpieza",
+            "čišćenje",
+            "La limpieza profesional es útil.",
+            "Profesionalno čišćenje je korisno."
+        ],
+        [
+            "el blanqueamiento",
+            "izbeljivanje",
+            "El blanqueamiento deja los dientes blancos.",
+            "Izbeljivanje čini zube belim."
+        ],
+        [
+            "el enjuague",
+            "ispiranje",
+            "Después de comer, un enjuague.",
+            "Posle jela sledi ispiranje."
+        ],
+        [
+            "la sonrisa",
+            "osmeh",
+            "Ella tiene una sonrisa preciosa.",
+            "Ona ima lep osmeh."
+        ],
+        [
+            "cepillar",
+            "čistiti",
+            "Hay que cepillarse los dientes dos veces al día.",
+            "Zube treba prati dva puta dnevno."
+        ],
+        [
+            "enjuagar",
+            "ispirati",
+            "Enjuágate la boca con agua.",
+            "Usta treba ispirati vodom."
+        ],
+        [
+            "tratar",
+            "lečiti",
+            "El médico trata el diente.",
+            "Lekar leči zub."
+        ],
+        [
+            "taladrar",
+            "bušiti",
+            "El médico taladra el diente.",
+            "Lekar buši zub."
+        ],
+        [
+            "extraer",
+            "vaditi",
+            "Hay que extraer un diente malo.",
+            "Bolesni zub se mora izvaditi."
+        ],
+        [
+            "abrir",
+            "otvarati",
+            "Abre bien la boca.",
+            "Otvorite usta široko."
+        ],
+        [
+            "cerrar",
+            "zatvarati",
+            "Ahora cierra la boca.",
+            "Sada zatvorite usta."
+        ],
+        [
+            "morder",
+            "gristi",
+            "No muerdas el lápiz.",
+            "Ne grizi olovku."
+        ],
+        [
+            "masticar",
+            "žvakati",
+            "Me duele al masticar.",
+            "Boli kad se žvaće."
+        ],
+        [
+            "doler",
+            "boleti",
+            "El diente duele por la noche.",
+            "Zub boli noću."
+        ],
+        [
+            "tener miedo",
+            "bojati se",
+            "Los niños tienen miedo del dentista.",
+            "Deca se boje stomatologa."
+        ],
+        [
+            "sano",
+            "zdrav",
+            "Tiene los dientes sanos.",
+            "On ima zdrave zube."
+        ],
+        [
+            "blanco",
+            "beo",
+            "Los dientes son blancos.",
+            "Zubi su beli."
+        ],
+        [
+            "enfermo",
+            "bolestan",
+            "Un diente enfermo hay que tratarlo.",
+            "Bolestan zub treba lečiti."
+        ],
+        [
+            "doloroso",
+            "boli",
+            "Es doloroso para mí.",
+            "Boli me."
+        ],
+        [
+            "sensible",
+            "osetljiv",
+            "Tengo los dientes sensibles.",
+            "Imam osetljive zube."
+        ],
+        [
+            "ácido",
+            "kiseo",
+            "Lo ácido hace doler los dientes.",
+            "Od kiselog bole zubi."
+        ],
+        [
+            "dulce",
+            "sladak",
+            "Demasiado dulce es perjudicial.",
+            "Mnogo slatkog je štetno."
+        ],
+        [
+            "el cepillo de dientes",
+            "četkica",
+            "El cepillo de dientes está en el vaso.",
+            "Četkica za zube je u čaši."
+        ],
+        [
+            "el doctor",
+            "lekar",
+            "El doctor es muy atento.",
+            "Lekar je veoma pažljiv."
+        ]
+    ],
+    "story": {
+        "title_es": "Una visita al dentista",
+        "title_sr": "Poseta stomatologu",
+        "text": "Tengo{imam|tener} dolor{bol|dolor} de{u|de} muelas{zubu|muela} y{i|y} voy{idem|ir} al{kod|a} dentista{zubara|dentista}. Tengo{imam|tener} miedo{strah|miedo}, pero{ali|pero} mamá{mama|mamá} me{me|me} acompaña{prati|acompañar}. En{u|en} la{—|el} consulta{ordinaciji|consulta} hay{ima|haber} una{jedna|un} lámpara{lampa|lámpara} brillante{jaka|brillante}.\n\nEl{—|el} doctor{doktor|doctor} dice{kaže|decir}: «Abre{otvori|abrir} la{—|el} boca{usta|boca}». Mira{gleda|mirar} mis{moje|mi} dientes{zube|diente} y{i|y} encuentra{nalazi|encontrar} una{jedan|un} caries{karijes|caries}. Pone{stavlja|poner} anestesia{anesteziju|anestesia}, taladra{buši|taladrar} el{—|el} diente{zub|diente} y{i|y} pone{stavlja|poner} un{jednu|un} empaste{plombu|empaste}. ¡No{ne|no} duele{boli|doler}!\n\nLuego{zatim|luego} me{mi|me} enseña{pokazuje|enseñar} cómo{kako|cómo} se{se|se} usa{koristi|usar} el{—|el} hilo{konac|hilo} dental{—|dental}. Hay{treba|haber} que{—|que} cepillar{da čistim|cepillar} los{—|el} dientes{zube|diente} dos{dva|dos} veces{puta|vez} al{na|a} día{dan|día}. ¡Salgo{izlazim|salir} con{sa|con} una{jednim|un} sonrisa{osmehom|sonrisa} sana{zdravim|sano}!"
+    }
+}

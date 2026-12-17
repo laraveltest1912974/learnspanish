@@ -1,0 +1,210 @@
+{
+    "name": "The summer cottage",
+    "description": "The summer cottage, the garden, barbecues and a country break",
+    "words": [
+        [
+            "dacha",
+            "We are going to the dacha."
+        ],
+        [
+            "plot",
+            "The plot is big."
+        ],
+        [
+            "orchard",
+            "Apple trees grow in the orchard."
+        ],
+        [
+            "vegetable garden",
+            "Vegetables grow in the vegetable garden."
+        ],
+        [
+            "bed",
+            "A bed of carrots."
+        ],
+        [
+            "greenhouse",
+            "Tomatoes grow in the greenhouse."
+        ],
+        [
+            "fence",
+            "The fence around the plot is green."
+        ],
+        [
+            "gate",
+            "The gate creaks."
+        ],
+        [
+            "porch",
+            "Boots stand on the porch."
+        ],
+        [
+            "veranda",
+            "We drink tea on the veranda."
+        ],
+        [
+            "stove",
+            "The stove warms the house."
+        ],
+        [
+            "sauna",
+            "The sauna is heated on Saturdays."
+        ],
+        [
+            "well",
+            "The well water is cold."
+        ],
+        [
+            "bucket",
+            "The bucket is full of water."
+        ],
+        [
+            "watering can",
+            "The watering can is by the bed."
+        ],
+        [
+            "spade",
+            "The soil is dug with a spade."
+        ],
+        [
+            "rake",
+            "Leaves are gathered with a rake."
+        ],
+        [
+            "wheelbarrow",
+            "I carry soil in a wheelbarrow."
+        ],
+        [
+            "hose",
+            "The hose lies on the grass."
+        ],
+        [
+            "axe",
+            "Firewood is chopped with an axe."
+        ],
+        [
+            "saw",
+            "The saw is sharp."
+        ],
+        [
+            "firewood",
+            "The firewood is under the shed."
+        ],
+        [
+            "bonfire",
+            "In the evening we light a bonfire."
+        ],
+        [
+            "barbecue",
+            "Meat is grilled on the barbecue."
+        ],
+        [
+            "kebab",
+            "Kebab is a favourite dish."
+        ],
+        [
+            "hammock",
+            "The children lie in a hammock."
+        ],
+        [
+            "apple tree",
+            "The apple tree blooms in spring."
+        ],
+        [
+            "berry",
+            "Berries grow on bushes."
+        ],
+        [
+            "potatoes",
+            "Potatoes are dug up in autumn."
+        ],
+        [
+            "harvest",
+            "The harvest is good this year."
+        ],
+        [
+            "weed",
+            "Weeds must be pulled up."
+        ],
+        [
+            "fertiliser",
+            "Fertiliser is put in the soil."
+        ],
+        [
+            "seeds",
+            "The seeds are in a packet."
+        ],
+        [
+            "seedlings",
+            "Seedlings are planted in spring."
+        ],
+        [
+            "to dig",
+            "We dig the beds."
+        ],
+        [
+            "to plant",
+            "Mom plants flowers."
+        ],
+        [
+            "to water",
+            "I water the cucumbers."
+        ],
+        [
+            "to weed",
+            "The beds need weeding."
+        ],
+        [
+            "to pick",
+            "We pick berries."
+        ],
+        [
+            "to rest",
+            "It is good to rest at the dacha."
+        ],
+        [
+            "to sunbathe",
+            "In summer we sunbathe."
+        ],
+        [
+            "to grill",
+            "We grill kebabs."
+        ],
+        [
+            "to welcome",
+            "We welcome guests."
+        ],
+        [
+            "weekend",
+            "At weekends we are at the dacha."
+        ],
+        [
+            "neighbours",
+            "The neighbours came to visit."
+        ],
+        [
+            "silence",
+            "It is quiet at the dacha."
+        ],
+        [
+            "fresh",
+            "The air here is fresh."
+        ],
+        [
+            "air",
+            "The air smells of grass."
+        ],
+        [
+            "mosquito",
+            "Mosquitoes bite in the evening."
+        ],
+        [
+            "road",
+            "The road to the dacha takes an hour."
+        ]
+    ],
+    "story": {
+        "title": "A weekend at the dacha",
+        "text": "Los{the} fines{at weekends} de{—} semana{—} estamos{we are} en{at} nuestra{our} casa{house} de{—} campo{—}. El{the} camino{road} dura{takes} una{a} hora{hour}. Allí{there} hay{there is} silencio{silence} y{and} el{the} aire{air} es{is} fresco{fresh}.\n\nPapá{Dad} cava{digs} los{the} bancales{beds}, mamá{Mum} planta{plants} flores{flowers} y{and} yo{I} riego{water} los{the} pepinos{cucumbers}. En{in} el{the} invernadero{greenhouse} crecen{grow} tomates{tomatoes}. El{the} manzano{apple tree} florece{blooms} en{in} el{the} huerto{orchard}.\n\nPor{in} la{the} tarde{evening} encendemos{we light} una{a} hoguera{bonfire} y{and} asamos{we grill} brochetas{kebabs} en{on} la{the} barbacoa{barbecue}. Los{the} niños{children} se{—} tumban{lie} en{in} la{the} hamaca{hammock}. Nos{us} visitan{visit} los{the} vecinos{neighbours}. ¡Es{is} un{a} fin{end} de{—} semana{weekend} estupendo{great}!"
+    }
+}

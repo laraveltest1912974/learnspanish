@@ -1,0 +1,210 @@
+{
+    "name": "At the dentist's",
+    "description": "Teeth, check-ups, fillings and dental care",
+    "words": [
+        [
+            "dental",
+            "The dentist sees patients from nine."
+        ],
+        [
+            "dentist",
+            "The dentist looks at my teeth."
+        ],
+        [
+            "tooth",
+            "I have a toothache."
+        ],
+        [
+            "toothpaste",
+            "The toothpaste is minty."
+        ],
+        [
+            "floss",
+            "Dental floss cleans between the teeth."
+        ],
+        [
+            "gum",
+            "The gum is red."
+        ],
+        [
+            "tongue",
+            "The tongue feels pain."
+        ],
+        [
+            "mouth",
+            "Open your mouth, please."
+        ],
+        [
+            "jaw",
+            "The jaw hurts."
+        ],
+        [
+            "molar",
+            "The molar needs treatment."
+        ],
+        [
+            "canine",
+            "The canine is sharp."
+        ],
+        [
+            "incisor",
+            "Incisors cut food."
+        ],
+        [
+            "milk",
+            "The little one has milk teeth."
+        ],
+        [
+            "decay",
+            "Decay needs treating."
+        ],
+        [
+            "filling",
+            "The filling fell out."
+        ],
+        [
+            "crown",
+            "The crown is made of metal."
+        ],
+        [
+            "braces",
+            "The teenager wears braces."
+        ],
+        [
+            "denture",
+            "Grandpa was given a denture."
+        ],
+        [
+            "tartar",
+            "Tartar is removed."
+        ],
+        [
+            "pain",
+            "The pain is strong."
+        ],
+        [
+            "anaesthesia",
+            "The doctor gives anaesthesia."
+        ],
+        [
+            "lamp",
+            "A bright lamp shines in the face."
+        ],
+        [
+            "appointment",
+            "The appointment lasts half an hour."
+        ],
+        [
+            "check-up",
+            "A check-up is every six months."
+        ],
+        [
+            "treatment",
+            "Treating a tooth is quick."
+        ],
+        [
+            "extraction",
+            "Tooth extraction is quick."
+        ],
+        [
+            "cleaning",
+            "Professional cleaning is useful."
+        ],
+        [
+            "whitening",
+            "Whitening makes teeth white."
+        ],
+        [
+            "rinsing",
+            "After eating, rinse."
+        ],
+        [
+            "smile",
+            "She has a beautiful smile."
+        ],
+        [
+            "to brush",
+            "You need to brush your teeth twice a day."
+        ],
+        [
+            "to rinse",
+            "Rinse your mouth with water."
+        ],
+        [
+            "to treat",
+            "The doctor treats the tooth."
+        ],
+        [
+            "to drill",
+            "The doctor drills the tooth."
+        ],
+        [
+            "to remove",
+            "A bad tooth has to be removed."
+        ],
+        [
+            "to open",
+            "Open your mouth wide."
+        ],
+        [
+            "to close",
+            "Now close your mouth."
+        ],
+        [
+            "to bite",
+            "Don't bite the pencil."
+        ],
+        [
+            "to chew",
+            "It hurts to chew."
+        ],
+        [
+            "to ache",
+            "The tooth aches at night."
+        ],
+        [
+            "to be afraid",
+            "Children are afraid of the dentist."
+        ],
+        [
+            "healthy",
+            "He has healthy teeth."
+        ],
+        [
+            "white",
+            "The teeth are white."
+        ],
+        [
+            "sick",
+            "A sick tooth must be treated."
+        ],
+        [
+            "painful",
+            "It hurts me."
+        ],
+        [
+            "sensitive",
+            "I have sensitive teeth."
+        ],
+        [
+            "sour",
+            "Sour things make teeth ache."
+        ],
+        [
+            "sweet",
+            "Too much sweet food is harmful."
+        ],
+        [
+            "brush",
+            "The toothbrush is in the glass."
+        ],
+        [
+            "doctor",
+            "The doctor is very attentive."
+        ]
+    ],
+    "story": {
+        "title": "A visit to the dentist",
+        "text": "Tengo{I have} dolor{a pain} de{in} muelas{tooth} y{and} voy{I go} al{to the} dentista{dentist}. Tengo{I have} miedo{fear}, pero{but} mamá{Mum} me{me} acompaña{accompanies}. En{in} la{the} consulta{surgery} hay{there is} una{a} lámpara{lamp} brillante{bright}.\n\nEl{the} doctor{doctor} dice{says}: «Abre{open} la{the} boca{mouth}». Mira{he looks at} mis{my} dientes{teeth} y{and} encuentra{finds} una{a} caries{decay}. Pone{he gives} anestesia{anaesthesia}, taladra{drills} el{the} diente{tooth} y{and} pone{puts} un{a} empaste{filling}. ¡No{not} duele{hurts}!\n\nLuego{then} me{me} enseña{shows} cómo{how} se{—} usa{use} el{the} hilo{floss} dental{—}. Hay{one must} que{—} cepillar{brush} los{the} dientes{teeth} dos{two} veces{times} al{a} día{day}. ¡Salgo{I leave} con{with} una{a} sonrisa{smile} sana{healthy}!"
+    }
+}

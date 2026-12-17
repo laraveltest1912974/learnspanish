@@ -1,0 +1,210 @@
+{
+    "name": "Fairy tales",
+    "description": "Fairy-tale heroes, magic, dragons and happy endings",
+    "words": [
+        [
+            "fairy tale",
+            "Grandma reads a fairy tale."
+        ],
+        [
+            "hero",
+            "The hero of the tale is brave."
+        ],
+        [
+            "tsar",
+            "The tsar lived in a palace."
+        ],
+        [
+            "princess",
+            "The princess was a beauty."
+        ],
+        [
+            "prince",
+            "The prince came on a horse."
+        ],
+        [
+            "queen",
+            "The queen wore a crown."
+        ],
+        [
+            "king",
+            "The king ruled the country."
+        ],
+        [
+            "sorcerer",
+            "The sorcerer lived in a dark forest."
+        ],
+        [
+            "witch",
+            "The witch brewed a potion."
+        ],
+        [
+            "dragon",
+            "The dragon guarded the treasure."
+        ],
+        [
+            "wizard",
+            "The wizard granted a wish."
+        ],
+        [
+            "fairy",
+            "The fairy waved her wand."
+        ],
+        [
+            "giant",
+            "The giant was very strong."
+        ],
+        [
+            "gnome",
+            "The gnome found gold."
+        ],
+        [
+            "mermaid",
+            "The mermaid sat on the shore."
+        ],
+        [
+            "forest spirit",
+            "The forest spirit led travellers astray."
+        ],
+        [
+            "bear",
+            "The bear helped the hero."
+        ],
+        [
+            "wolf",
+            "The grey wolf ran through the forest."
+        ],
+        [
+            "fox",
+            "The fox was cunning."
+        ],
+        [
+            "hare",
+            "The hare ran away from the wolf."
+        ],
+        [
+            "fish",
+            "The golden fish granted wishes."
+        ],
+        [
+            "steed",
+            "The steed was faster than the wind."
+        ],
+        [
+            "sword",
+            "The hero took a sword."
+        ],
+        [
+            "castle",
+            "The castle stood on a mountain."
+        ],
+        [
+            "tower",
+            "The princess sat in a tower."
+        ],
+        [
+            "forest",
+            "The dark forest was frightening."
+        ],
+        [
+            "hut",
+            "The hut stood on chicken legs."
+        ],
+        [
+            "treasure",
+            "The treasure is buried under the oak."
+        ],
+        [
+            "magic",
+            "This is real magic."
+        ],
+        [
+            "miracle",
+            "A miracle happened."
+        ],
+        [
+            "spell",
+            "The sorcerer recited a spell."
+        ],
+        [
+            "wish",
+            "Make a wish."
+        ],
+        [
+            "feat",
+            "The hero performed a feat."
+        ],
+        [
+            "battle",
+            "The battle with the dragon was long."
+        ],
+        [
+            "victory",
+            "The victory went to the hero."
+        ],
+        [
+            "good",
+            "Good defeats evil."
+        ],
+        [
+            "evil",
+            "Evil is always punished."
+        ],
+        [
+            "ending",
+            "The tale has a happy ending."
+        ],
+        [
+            "beginning",
+            "Everyone knows the beginning of the tale."
+        ],
+        [
+            "to tell",
+            "Grandpa tells fairy tales."
+        ],
+        [
+            "to live",
+            "Once upon a time lived a tsar and a tsarina."
+        ],
+        [
+            "to rescue",
+            "The hero rescues the princess."
+        ],
+        [
+            "to defeat",
+            "Good always wins."
+        ],
+        [
+            "to cast spells",
+            "The witch likes casting spells."
+        ],
+        [
+            "to turn into",
+            "The frog turns into a princess."
+        ],
+        [
+            "brave",
+            "The brave hero is not afraid."
+        ],
+        [
+            "kind",
+            "The kind fairy helped."
+        ],
+        [
+            "wicked",
+            "The wicked sorcerer frightened everyone."
+        ],
+        [
+            "wise",
+            "The wise tsar knew everything."
+        ],
+        [
+            "beautiful",
+            "The beautiful princess smiled."
+        ]
+    ],
+    "story": {
+        "title": "The tale of the brave prince",
+        "text": "Había{there was} una{a} vez{—} un{a} príncipe{prince} valiente{brave}. Vivía{he lived} en{in} un{a} castillo{castle} sobre{on} una{a} montaña{mountain}. Su{his} corcel{steed} era{was} más{faster} rápido{—} que{than} el{the} viento{wind}.\n\nUn{a} día{day} un{a} dragón{dragon} atacó{attacked} el{the} reino{kingdom}, y{and} la{the} princesa{princess} quedó{stayed} en{in} una{a} torre{tower}. El{the} príncipe{prince} cogió{took} su{his} espada{sword} y{and} entró{went} en{into} el{the} bosque{forest} oscuro{dark}.\n\nUn{a} hada{fairy} bondadosa{kind} le{him} ayudó{helped} con{with} un{a} hechizo{spell}. Después{after} una{a} batalla{battle} larga{long} el{the} héroe{hero} venció{defeated} al{the} dragón{dragon} y{and} rescató{rescued} a{—} la{the} princesa{princess}. El{the} bien{good} venció{won} al{over} mal{evil}. ¡Y{and} el{the} cuento{tale} tiene{has} un{a} final{ending} feliz{—}!"
+    }
+}

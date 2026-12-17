@@ -1,0 +1,313 @@
+{
+    "slug": "skazki",
+    "name_es": "Los cuentos de hadas",
+    "name_sr": "Bajke",
+    "description": "Junaci bajki, čarolije, zmajevi i srećan kraj",
+    "words": [
+        [
+            "el cuento",
+            "bajka",
+            "La abuela lee un cuento.",
+            "Baka čita bajku."
+        ],
+        [
+            "el héroe",
+            "junak",
+            "El héroe del cuento es valiente.",
+            "Junak bajke je hrabar."
+        ],
+        [
+            "el zar",
+            "car",
+            "El zar vivía en un palacio.",
+            "Car je živeo u palati."
+        ],
+        [
+            "la princesa",
+            "carevna",
+            "La princesa era una belleza.",
+            "Carevna je bila lepotica."
+        ],
+        [
+            "el príncipe",
+            "princ",
+            "El príncipe llegó a caballo.",
+            "Princ je došao na konju."
+        ],
+        [
+            "la reina",
+            "kraljica",
+            "La reina llevaba una corona.",
+            "Kraljica je nosila krunu."
+        ],
+        [
+            "el rey",
+            "kralj",
+            "El rey gobernaba el país.",
+            "Kralj je vladao zemljom."
+        ],
+        [
+            "el hechicero",
+            "čarobnjak",
+            "El hechicero vivía en un bosque oscuro.",
+            "Čarobnjak je živeo u mračnoj šumi."
+        ],
+        [
+            "la bruja",
+            "veštica",
+            "La bruja preparó una poción.",
+            "Veštica je kuvala napitak."
+        ],
+        [
+            "el dragón",
+            "zmaj",
+            "El dragón vigilaba el tesoro.",
+            "Zmaj je čuvao blago."
+        ],
+        [
+            "el mago",
+            "čarobnjak",
+            "El mago concedió un deseo.",
+            "Čarobnjak je ispunio želju."
+        ],
+        [
+            "el hada",
+            "vila",
+            "El hada agitó su varita.",
+            "Vila je mahnula štapićem."
+        ],
+        [
+            "el gigante",
+            "div",
+            "El gigante era muy fuerte.",
+            "Div je bio veoma jak."
+        ],
+        [
+            "el gnomo",
+            "patuljak",
+            "El gnomo encontró oro.",
+            "Patuljak je našao zlato."
+        ],
+        [
+            "la sirena",
+            "sirena",
+            "La sirena estaba sentada en la orilla.",
+            "Sirena je sedela na obali."
+        ],
+        [
+            "el duende del bosque",
+            "šumski duh",
+            "El duende del bosque despistaba a los viajeros.",
+            "Šumski duh je vodio putnike kroz šumu."
+        ],
+        [
+            "el oso",
+            "medved",
+            "El oso ayudó al héroe.",
+            "Medved je pomogao junaku."
+        ],
+        [
+            "el lobo",
+            "vuk",
+            "El lobo gris corría por el bosque.",
+            "Sivi vuk je trčao kroz šumu."
+        ],
+        [
+            "la zorra",
+            "lisica",
+            "La zorra era astuta.",
+            "Lisica je bila lukava."
+        ],
+        [
+            "la liebre",
+            "zec",
+            "La liebre huyó del lobo.",
+            "Zec je pobegao od vuka."
+        ],
+        [
+            "el pez",
+            "ribica",
+            "El pez dorado concedía deseos.",
+            "Zlatna ribica je ispunjavala želje."
+        ],
+        [
+            "el corcel",
+            "konj",
+            "El corcel era más rápido que el viento.",
+            "Konj je brži od vetra."
+        ],
+        [
+            "la espada",
+            "mač",
+            "El héroe cogió una espada.",
+            "Junak je uzeo mač."
+        ],
+        [
+            "el castillo",
+            "dvorac",
+            "El castillo estaba en una montaña.",
+            "Dvorac je stajao na gori."
+        ],
+        [
+            "la torre",
+            "kula",
+            "La princesa estaba en una torre.",
+            "Carevna je sedela u kuli."
+        ],
+        [
+            "el bosque",
+            "šuma",
+            "El bosque oscuro daba miedo.",
+            "Mračna šuma je bila strašna."
+        ],
+        [
+            "la cabaña",
+            "kućica",
+            "La cabaña estaba sobre patas de gallina.",
+            "Kućica je stajala na kokošjim nožicama."
+        ],
+        [
+            "el tesoro",
+            "blago",
+            "El tesoro está enterrado bajo el roble.",
+            "Blago je zakopano ispod hrasta."
+        ],
+        [
+            "la magia",
+            "magija",
+            "Es magia de verdad.",
+            "Ovo je prava magija."
+        ],
+        [
+            "el milagro",
+            "čudo",
+            "Ocurrió un milagro.",
+            "Dogodilo se čudo."
+        ],
+        [
+            "el hechizo",
+            "čarolija",
+            "El hechicero pronunció un hechizo.",
+            "Čarobnjak je izgovorio čaroliju."
+        ],
+        [
+            "el deseo",
+            "želja",
+            "Pide un deseo.",
+            "Zaželi želju."
+        ],
+        [
+            "la hazaña",
+            "podvig",
+            "El héroe realizó una hazaña.",
+            "Junak je izvršio podvig."
+        ],
+        [
+            "la batalla",
+            "bitka",
+            "La batalla con el dragón fue larga.",
+            "Bitka sa zmajem je bila duga."
+        ],
+        [
+            "la victoria",
+            "pobeda",
+            "La victoria fue para el héroe.",
+            "Pobeda je pripala junaku."
+        ],
+        [
+            "el bien",
+            "dobro",
+            "El bien vence al mal.",
+            "Dobro pobeđuje zlo."
+        ],
+        [
+            "el mal",
+            "zlo",
+            "El mal siempre es castigado.",
+            "Zlo je uvek kažnjeno."
+        ],
+        [
+            "el final",
+            "kraj",
+            "El cuento tiene un final feliz.",
+            "Bajka ima srećan kraj."
+        ],
+        [
+            "el comienzo",
+            "početak",
+            "Todos conocen el comienzo del cuento.",
+            "Početak bajke zna svako."
+        ],
+        [
+            "contar",
+            "pričati",
+            "El abuelo cuenta cuentos.",
+            "Deda priča bajke."
+        ],
+        [
+            "vivir",
+            "živeti",
+            "Érase una vez un zar y una zarina.",
+            "Živeli su car i carica."
+        ],
+        [
+            "rescatar",
+            "spasavati",
+            "El héroe rescata a la princesa.",
+            "Junak spasava carevnu."
+        ],
+        [
+            "vencer",
+            "pobeđivati",
+            "El bien siempre vence.",
+            "Dobro uvek pobeđuje."
+        ],
+        [
+            "hechizar",
+            "čarati",
+            "A la bruja le gusta hechizar.",
+            "Veštica voli da čara."
+        ],
+        [
+            "convertirse",
+            "pretvarati se",
+            "La rana se convierte en princesa.",
+            "Žaba se pretvara u carevnu."
+        ],
+        [
+            "valiente",
+            "hrabar",
+            "El héroe valiente no tiene miedo.",
+            "Hrabar junak se ne boji."
+        ],
+        [
+            "bondadoso",
+            "dobar",
+            "El hada bondadosa ayudó.",
+            "Dobra vila je pomogla."
+        ],
+        [
+            "malvado",
+            "zao",
+            "El hechicero malvado asustó a todos.",
+            "Zli čarobnjak je sve plašio."
+        ],
+        [
+            "sabio",
+            "mudar",
+            "El zar sabio lo sabía todo.",
+            "Mudri car je sve znao."
+        ],
+        [
+            "hermoso",
+            "divan",
+            "La hermosa princesa sonrió.",
+            "Divna carevna se osmehnula."
+        ]
+    ],
+    "story": {
+        "title_es": "El cuento del príncipe valiente",
+        "title_sr": "Bajka o hrabrom careviću",
+        "text": "Había{había|haber} una{jednom|un} vez{—|vez} un{jedan|un} príncipe{princ|príncipe} valiente{hrabar|valiente}. Vivía{živeo je|vivir} en{u|en} un{jednom|un} castillo{dvorcu|castillo} sobre{na|sobre} una{jednoj|un} montaña{planini|montaña}. Su{njegov|su} corcel{konj|corcel} era{bio je|ser} más{brži|más} rápido{—|rápido} que{od|que} el{—|el} viento{vetra|viento}.\n\nUn{jedan|un} día{dan|día} un{jedan|un} dragón{zmaj|dragón} atacó{napao je|atacar} el{—|el} reino{kraljevstvo|reino}, y{i|y} la{—|el} princesa{princeza|princesa} quedó{ostala je|quedar} en{u|en} una{jednoj|un} torre{kuli|torre}. El{—|el} príncipe{princ|príncipe} cogió{uzeo je|coger} su{svoj|su} espada{mač|espada} y{i|y} entró{ušao je|entrar} en{u|en} el{—|el} bosque{šumu|bosque} oscuro{mračnu|oscuro}.\n\nUn{jedan|un} hada{vila|hada} bondadosa{dobra|bondadoso} le{mu|le} ayudó{pomogla je|ayudar} con{sa|con} un{jednom|un} hechizo{čarolijom|hechizo}. Después{posle|después} una{jedne|un} batalla{bitke|batalla} larga{duge|largo} el{—|el} héroe{junak|héroe} venció{pobedio je|vencer} al{—|a} dragón{zmaja|dragón} y{i|y} rescató{spasao je|rescatar} a{—|a} la{—|el} princesa{princezu|princesa}. El{—|el} bien{dobro|bien} venció{pobedilo je|vencer} al{—|a} mal{zlo|mal}. ¡Y{i|y} el{—|el} cuento{bajka|cuento} tiene{ima|tener} un{srećan|un} final{kraj|final} feliz{—|feliz}!"
+    }
+}

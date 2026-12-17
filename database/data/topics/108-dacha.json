@@ -1,0 +1,313 @@
+{
+    "slug": "dacha",
+    "name_es": "La casa de campo",
+    "name_sr": "Vikendica",
+    "description": "Vikendica, bašta, roštilj i odmor na selu",
+    "words": [
+        [
+            "la casa de campo",
+            "vikendica",
+            "Vamos a la casa de campo.",
+            "Idemo u vikendicu."
+        ],
+        [
+            "la parcela",
+            "parcela",
+            "La parcela es grande.",
+            "Parcela je velika."
+        ],
+        [
+            "el huerto",
+            "bašta",
+            "En el huerto crecen manzanos.",
+            "U bašti rastu jabuke."
+        ],
+        [
+            "el huerto de hortalizas",
+            "povrtnjak",
+            "En el huerto de hortalizas crecen verduras.",
+            "U povrtnjaku raste povrće."
+        ],
+        [
+            "el bancal",
+            "leja",
+            "Un bancal de zanahorias.",
+            "Leja sa šargarepom."
+        ],
+        [
+            "el invernadero",
+            "staklenik",
+            "En el invernadero crecen tomates.",
+            "U staklenik rastu paradajzi."
+        ],
+        [
+            "la valla",
+            "ograda",
+            "La valla de la parcela es verde.",
+            "Ograda oko parcele je zelena."
+        ],
+        [
+            "la verja",
+            "kapija",
+            "La verja chirría.",
+            "Kapija škripi."
+        ],
+        [
+            "el porche",
+            "tremi",
+            "En el porche hay botas.",
+            "Na tremu stoje čizme."
+        ],
+        [
+            "la terraza",
+            "veranda",
+            "Tomamos té en la terraza.",
+            "Pijemo čaj na verandi."
+        ],
+        [
+            "la estufa",
+            "peć",
+            "La estufa calienta la casa.",
+            "Peć greje kuću."
+        ],
+        [
+            "la sauna",
+            "banja",
+            "La sauna se calienta los sábados.",
+            "Banja se loži subotom."
+        ],
+        [
+            "el pozo",
+            "bunar",
+            "El agua del pozo está fría.",
+            "Voda u bunaru je hladna."
+        ],
+        [
+            "el cubo",
+            "kofa",
+            "El cubo está lleno de agua.",
+            "Kofa je puna vode."
+        ],
+        [
+            "la regadera",
+            "kanta za zalivanje",
+            "La regadera está junto al bancal.",
+            "Kanta za zalivanje stoji kod leje."
+        ],
+        [
+            "la pala",
+            "lopata",
+            "La tierra se cava con una pala.",
+            "Lopatom se kopa zemlja."
+        ],
+        [
+            "el rastrillo",
+            "grabulje",
+            "Las hojas se recogen con un rastrillo.",
+            "Grabuljama se skuplja lišće."
+        ],
+        [
+            "la carretilla",
+            "kolica",
+            "Llevo la tierra en una carretilla.",
+            "Vozim zemlju u kolicima."
+        ],
+        [
+            "la manguera",
+            "crevo",
+            "La manguera está en la hierba.",
+            "Crevo leži na travi."
+        ],
+        [
+            "el hacha",
+            "sekira",
+            "La leña se corta con un hacha.",
+            "Sekirom se seku drva."
+        ],
+        [
+            "la sierra",
+            "testera",
+            "La sierra está afilada.",
+            "Testera je oštra."
+        ],
+        [
+            "la leña",
+            "drva",
+            "La leña está bajo el cobertizo.",
+            "Drva su pod nadstrešnicom."
+        ],
+        [
+            "la hoguera",
+            "logorska vatra",
+            "Por la noche encendemos una hoguera.",
+            "Uveče palimo logorsku vatru."
+        ],
+        [
+            "la barbacoa",
+            "roštilj",
+            "La carne se asa en la barbacoa.",
+            "Na roštilju se peče meso."
+        ],
+        [
+            "las brochetas",
+            "ražnjići",
+            "Las brochetas son un plato favorito.",
+            "Ražnjići su omiljeno jelo."
+        ],
+        [
+            "la hamaca",
+            "mreža za ležanje",
+            "Los niños están tumbados en una hamaca.",
+            "Deca leže u mreži."
+        ],
+        [
+            "el manzano",
+            "jabuka",
+            "El manzano florece en primavera.",
+            "Jabuka cveta u proleće."
+        ],
+        [
+            "la baya",
+            "bobica",
+            "Las bayas crecen en los arbustos.",
+            "Bobice rastu na žbunju."
+        ],
+        [
+            "las patatas",
+            "krompir",
+            "Las patatas se sacan en otoño.",
+            "Krompir se vadi u jesen."
+        ],
+        [
+            "la cosecha",
+            "žetva",
+            "La cosecha es buena este año.",
+            "Žetva je ove godine dobra."
+        ],
+        [
+            "la maleza",
+            "korov",
+            "La maleza hay que arrancarla.",
+            "Korov treba plevi."
+        ],
+        [
+            "el abono",
+            "đubrivo",
+            "Se echa abono a la tierra.",
+            "Đubrivo se stavlja u zemlju."
+        ],
+        [
+            "las semillas",
+            "seme",
+            "Las semillas están en un sobre.",
+            "Seme je u kesi."
+        ],
+        [
+            "las plántulas",
+            "rasad",
+            "Las plántulas se plantan en primavera.",
+            "Rasad se sadi u proleće."
+        ],
+        [
+            "cavar",
+            "kopati",
+            "Cavamos los bancales.",
+            "Kopamo leje."
+        ],
+        [
+            "plantar",
+            "saditi",
+            "Mamá planta flores.",
+            "Mama sadi cveće."
+        ],
+        [
+            "regar",
+            "zalivati",
+            "Riego los pepinos.",
+            "Zalivam krastavce."
+        ],
+        [
+            "escardar",
+            "plevit",
+            "Hay que escardar los bancales.",
+            "Treba plevi leje."
+        ],
+        [
+            "recoger",
+            "brati",
+            "Recogemos bayas.",
+            "Beremo bobice."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Es agradable descansar en la casa de campo.",
+            "Na selu je dobro odmarati se."
+        ],
+        [
+            "tomar el sol",
+            "sunčati se",
+            "En verano tomamos el sol.",
+            "Leti se sunčamo."
+        ],
+        [
+            "asar",
+            "peći",
+            "Asamos brochetas.",
+            "Pečemo ražnjiće."
+        ],
+        [
+            "recibir",
+            "dočekivati",
+            "Recibimos a los invitados.",
+            "Dočekujemo goste."
+        ],
+        [
+            "el fin de semana",
+            "vikend",
+            "Los fines de semana estamos en la casa de campo.",
+            "Vikendom smo u vikendici."
+        ],
+        [
+            "los vecinos",
+            "komšije",
+            "Los vecinos vinieron de visita.",
+            "Komšije su došle u goste."
+        ],
+        [
+            "el silencio",
+            "tišina",
+            "En la casa de campo hay silencio.",
+            "U vikendici je tišina."
+        ],
+        [
+            "fresco",
+            "svež",
+            "Aquí el aire es fresco.",
+            "Vazduh je ovde svež."
+        ],
+        [
+            "el aire",
+            "vazduh",
+            "El aire huele a hierba.",
+            "Vazduh miriše na travu."
+        ],
+        [
+            "el mosquito",
+            "komarac",
+            "Por la noche pican los mosquitos.",
+            "Uveče ujedaju komarci."
+        ],
+        [
+            "el camino",
+            "put",
+            "El camino a la casa de campo dura una hora.",
+            "Put do vikendice traje sat vremena."
+        ]
+    ],
+    "story": {
+        "title_es": "Un fin de semana en la casa de campo",
+        "title_sr": "Vikend u vikendici",
+        "text": "Los{—|el} fines{vikende|fin} de{—|de} semana{—|semana} estamos{smo|estar} en{u|en} nuestra{našoj|nuestro} casa{kući|casa} de{—|de} campo{—|campo}. El{—|el} camino{put|camino} dura{traje|durar} una{jedan|un} hora{sat|hora}. Allí{tamo|allí} hay{ima|haber} silencio{tišina|silencio} y{i|y} el{—|el} aire{vazduh|aire} es{je|ser} fresco{svež|fresco}.\n\nPapá{tata|papá} cava{kopa|cavar} los{—|el} bancales{leje|bancal}, mamá{mama|mamá} planta{sadi|plantar} flores{cveće|flor} y{i|y} yo{ja|yo} riego{zalivam|regar} los{—|el} pepinos{krastavce|pepino}. En{u|en} el{—|el} invernadero{stakleniku|invernadero} crecen{rastu|crecer} tomates{paradajz|tomate}. El{—|el} manzano{jabuka|manzano} florece{cveta|florecer} en{u|en} el{—|el} huerto{bašti|huerto}.\n\nPor{uveče|por} la{—|el} tarde{veče|tarde} encendemos{palimo|encender} una{jednu|un} hoguera{logorsku vatru|hoguera} y{i|y} asamos{pečemo|asar} brochetas{ražnjiće|brocheta} en{na|en} la{—|el} barbacoa{roštilju|barbacoa}. Los{—|el} niños{deca|niño} se{se|se} tumban{leže|tumbarse} en{u|en} la{—|el} hamaca{mreži|hamaca}. Nos{nas|nos} visitan{posećuju|visitar} los{—|el} vecinos{komšije|vecino}. ¡Es{je|ser} un{jedan|un} fin{kraj|fin} de{—|de} semana{nedelje|semana} estupendo{odličan|estupendo}!"
+    }
+}

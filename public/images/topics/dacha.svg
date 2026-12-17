@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#fef9c3"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="276" cy="34" r="22" fill="#fde047"/>
+  <rect y="150" width="320" height="50" fill="#4ade80"/>
+  <!-- house -->
+  <rect x="90" y="84" width="120" height="76" fill="#d97706"/>
+  <path d="M80 88 L150 36 L220 88z" fill="#b91c1c"/>
+  <g stroke="#92400e" stroke-width="2"><path d="M90 100 H210 M90 116 H210 M90 132 H210 M90 148 H210"/></g>
+  <rect x="136" y="116" width="28" height="44" fill="#78350f"/>
+  <rect x="102" y="102" width="24" height="22" fill="#bae6fd" stroke="#fef3c7" stroke-width="3"/>
+  <rect x="174" y="102" width="24" height="22" fill="#bae6fd" stroke="#fef3c7" stroke-width="3"/>
+  <rect x="174" y="40" width="14" height="30" fill="#78350f"/>
+  <!-- fence -->
+  <g fill="#fde68a" stroke="#a16207" stroke-width="2">
+    <path d="M10 168 v-30 l5 -6 l5 6 v30z M30 168 v-30 l5 -6 l5 6 v30z M50 168 v-30 l5 -6 l5 6 v30z M250 168 v-30 l5 -6 l5 6 v30z M270 168 v-30 l5 -6 l5 6 v30z M290 168 v-30 l5 -6 l5 6 v30z"/>
+  </g>
+  <path d="M8 150 H66 M246 150 H312" stroke="#a16207" stroke-width="4"/>
+  <!-- vegetable beds -->
+  <g>
+    <path d="M70 186 H240" stroke="#78350f" stroke-width="8" stroke-linecap="round"/>
+    <g fill="#f97316"><path d="M90 182 l4 -14 l4 14z M112 182 l4 -14 l4 14z M134 182 l4 -14 l4 14z"/></g>
+    <g fill="#16a34a"><path d="M90 168 l4 -10 l4 10z M112 168 l4 -10 l4 10z M134 168 l4 -10 l4 10z"/></g>
+    <g fill="#ef4444"><circle cx="176" cy="178" r="7"/><circle cx="198" cy="178" r="7"/><circle cx="220" cy="178" r="7"/></g>
+  </g>
+  <!-- apple tree -->
+  <rect x="24" y="96" width="10" height="46" fill="#78350f"/>
+  <circle cx="30" cy="84" r="28" fill="#22c55e"/><circle cx="14" cy="96" r="16" fill="#16a34a"/>
+  <g fill="#ef4444"><circle cx="24" cy="80" r="5"/><circle cx="40" cy="92" r="5"/><circle cx="18" cy="100" r="5"/></g>
+  <!-- barbecue smoke -->
+  <g fill="none" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" opacity=".6"><path d="M270 120 q-8 -10 0 -20 q8 -10 0 -20"/></g>
+  <rect x="256" y="128" width="30" height="14" rx="4" fill="#475569"/>
+</svg>

@@ -1,0 +1,313 @@
+{
+    "slug": "bolnitsa",
+    "name_es": "El hospital",
+    "name_sr": "Bolnica",
+    "description": "Lekari, pregledi, lečenje i boravak u bolnici",
+    "words": [
+        [
+            "el hospital",
+            "bolnica",
+            "El hospital está cerca.",
+            "Bolnica je blizu."
+        ],
+        [
+            "el médico",
+            "lekar",
+            "El médico examina al paciente.",
+            "Lekar pregleda bolesnika."
+        ],
+        [
+            "la enfermera",
+            "medicinska sestra",
+            "La enfermera pone una inyección.",
+            "Medicinska sestra daje injekciju."
+        ],
+        [
+            "el cirujano",
+            "hirurg",
+            "El cirujano hace una operación.",
+            "Hirurg izvodi operaciju."
+        ],
+        [
+            "el paciente",
+            "pacijent",
+            "El paciente espera en el pasillo.",
+            "Pacijent čeka u hodniku."
+        ],
+        [
+            "la habitación",
+            "bolnička soba",
+            "La habitación tiene cuatro camas.",
+            "U sobi su četiri kreveta."
+        ],
+        [
+            "la consulta",
+            "prijem",
+            "Las consultas empiezan a las nueve.",
+            "Prijem počinje u devet."
+        ],
+        [
+            "el consultorio",
+            "ordinacija",
+            "El consultorio del médico está en la segunda planta.",
+            "Ordinacija je na drugom spratu."
+        ],
+        [
+            "la recepción",
+            "prijavnica",
+            "Primero ve a la recepción.",
+            "Prvo idite na prijavnicu."
+        ],
+        [
+            "el volante",
+            "uputnica",
+            "Tengo un volante para el médico.",
+            "Imam uputnicu za lekara."
+        ],
+        [
+            "el diagnóstico",
+            "dijagnoza",
+            "El médico hace el diagnóstico.",
+            "Lekar postavlja dijagnozu."
+        ],
+        [
+            "el análisis",
+            "analiza",
+            "El análisis de sangre se hace por la mañana.",
+            "Analiza krvi se daje ujutru."
+        ],
+        [
+            "la radiografía",
+            "rendgen",
+            "Hazte una radiografía.",
+            "Uradite rendgen."
+        ],
+        [
+            "la ecografía",
+            "ultrazvuk",
+            "La ecografía muestra el corazón.",
+            "Ultrazvuk prikazuje srce."
+        ],
+        [
+            "el cardiograma",
+            "kardiogram",
+            "El cardiograma es normal.",
+            "Kardiogram je normalan."
+        ],
+        [
+            "la operación",
+            "operacija",
+            "La operación fue un éxito.",
+            "Operacija je prošla uspešno."
+        ],
+        [
+            "la anestesia",
+            "anestezija",
+            "Con anestesia no hay dolor.",
+            "Pod anestezijom ne boli."
+        ],
+        [
+            "la inyección",
+            "injekcija",
+            "La inyección no da miedo en absoluto.",
+            "Injekcija uopšte nije strašna."
+        ],
+        [
+            "el gotero",
+            "infuzija",
+            "Al paciente le pusieron un gotero.",
+            "Bolesniku su stavili infuziju."
+        ],
+        [
+            "el vendaje",
+            "zavoj",
+            "La herida se cubrió con un vendaje.",
+            "Ranu su pokrili zavojem."
+        ],
+        [
+            "la escayola",
+            "gips",
+            "En el brazo lleva una escayola.",
+            "Na ruci je gips."
+        ],
+        [
+            "la muleta",
+            "štaka",
+            "Anda con muletas.",
+            "On hoda na štakama."
+        ],
+        [
+            "la camilla",
+            "nosila",
+            "Llevan al paciente en una camilla.",
+            "Bolesnika nose na nosilima."
+        ],
+        [
+            "la temperatura",
+            "temperatura",
+            "El paciente tiene la temperatura alta.",
+            "Bolesnik ima visoku temperaturu."
+        ],
+        [
+            "la tensión arterial",
+            "pritisak",
+            "La tensión arterial es normal.",
+            "Pritisak je normalan."
+        ],
+        [
+            "el pulso",
+            "puls",
+            "El médico comprueba el pulso.",
+            "Lekar proverava puls."
+        ],
+        [
+            "el dolor",
+            "bol",
+            "El dolor ha pasado.",
+            "Bol je već prošao."
+        ],
+        [
+            "la herida",
+            "rana",
+            "La herida cicatriza.",
+            "Rana zarasta."
+        ],
+        [
+            "la fractura",
+            "prelom",
+            "Tiene una fractura en la pierna.",
+            "On ima prelom noge."
+        ],
+        [
+            "la quemadura",
+            "opekotina",
+            "La quemadura duele mucho.",
+            "Opekotina je veoma bolna."
+        ],
+        [
+            "la inflamación",
+            "zapaljenje",
+            "Ella tiene una inflamación de pulmón.",
+            "Ona ima zapaljenje pluća."
+        ],
+        [
+            "la infección",
+            "infekcija",
+            "La infección se propaga rápido.",
+            "Infekcija se brzo širi."
+        ],
+        [
+            "el virus",
+            "virus",
+            "Un virus causa la enfermedad.",
+            "Virus izaziva bolest."
+        ],
+        [
+            "el tratamiento",
+            "lečenje",
+            "El tratamiento dura un mes.",
+            "Lečenje traje mesec dana."
+        ],
+        [
+            "la recuperación",
+            "oporavak",
+            "La recuperación es rápida.",
+            "Oporavak ide brzo."
+        ],
+        [
+            "la exploración",
+            "pregled",
+            "La exploración dura diez minutos.",
+            "Pregled traje deset minuta."
+        ],
+        [
+            "el chequeo",
+            "ispitivanje",
+            "Hay que pasar un chequeo.",
+            "Ispitivanje treba obaviti."
+        ],
+        [
+            "tratar",
+            "lečiti",
+            "El médico trata a los pacientes.",
+            "Lekar leči bolesnike."
+        ],
+        [
+            "examinar",
+            "pregledati",
+            "El médico examina al niño.",
+            "Lekar pregleda dete."
+        ],
+        [
+            "medir",
+            "meriti",
+            "La enfermera mide la temperatura.",
+            "Medicinska sestra meri temperaturu."
+        ],
+        [
+            "recetar",
+            "propisivati",
+            "El médico receta medicamentos.",
+            "Lekar propisuje lekove."
+        ],
+        [
+            "dar el alta",
+            "otpuštati",
+            "Al paciente le dan el alta.",
+            "Bolesnika otpuštaju kući."
+        ],
+        [
+            "doler",
+            "boleti",
+            "Me duele la cabeza.",
+            "Boli me glava."
+        ],
+        [
+            "recuperarse",
+            "oporavljati se",
+            "El paciente se recupera.",
+            "Bolesnik se oporavlja."
+        ],
+        [
+            "grave",
+            "težak",
+            "Está en estado grave.",
+            "On je u teškom stanju."
+        ],
+        [
+            "leve",
+            "lak",
+            "Es una enfermedad leve.",
+            "Ovo je laka bolest."
+        ],
+        [
+            "la salud",
+            "zdravlje",
+            "La salud es lo más importante.",
+            "Zdravlje je najvažnije."
+        ],
+        [
+            "el enfermo",
+            "bolesnik",
+            "El enfermo está en la habitación.",
+            "Bolesnik leži u sobi."
+        ],
+        [
+            "el medicamento",
+            "lek",
+            "El medicamento hay que tomarlo a tiempo.",
+            "Lek treba uzimati na vreme."
+        ],
+        [
+            "la receta",
+            "recept",
+            "El médico escribió una receta.",
+            "Lekar je napisao recept."
+        ]
+    ],
+    "story": {
+        "title_es": "En el hospital",
+        "title_sr": "U bolnici",
+        "text": "Mi{moj|mi} abuelo{deda|abuelo} está{je|estar} en{u|en} el{—|el} hospital{bolnici|hospital}. Hoy{danas|hoy} lo{ga|lo} visitamos{posećujemo|visitar}. Está{leži|estar} en{u|en} una{jednoj|un} habitación{sobi|habitación} con{sa|con} otros{drugim|otro} pacientes{pacijentima|paciente}. Ayer{juče|ayer} el{—|el} cirujano{hirurg|cirujano} le{mu|le} hizo{uradio je|hacer} una{jednu|un} operación{operaciju|operación}.\n\nLa{—|el} enfermera{medicinska sestra|enfermera} mide{meri|medir} la{—|el} temperatura{temperaturu|temperatura} y{i|y} el{—|el} pulso{puls|pulso}. El{—|el} médico{lekar|médico} examina{pregleda|examinar} la{—|el} herida{ranu|herida} y{i|y} dice{kaže|decir}: «La{—|el} operación{operacija|operación} fue{je bila|ser} un{—|un} éxito{uspešna|éxito}». Le{mu|le} ponen{stavljaju|poner} un{jedan|un} gotero{infuziju|gotero}.\n\nEl{—|el} tratamiento{lečenje|tratamiento} dura{traje|durar} una{jednu|un} semana{nedelju|semana}. La{—|el} recuperación{oporavak|recuperación} es{je|ser} rápida{brz|rápido}. El{—|el} médico{lekar|médico} le{mu|le} receta{propisuje|recetar} un{jedan|un} medicamento{lek|medicamento}. ¡Pronto{uskoro|pronto} le{mu|le} darán{daće|dar} el{—|el} alta{otpust|alta}! La{—|el} salud{zdravlje|salud} es{je|ser} lo{ono|lo} más{najvažnije|más} importante{—|importante}."
+    }
+}

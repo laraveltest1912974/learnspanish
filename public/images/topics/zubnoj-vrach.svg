@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- big tooth -->
+  <g transform="translate(110 100)">
+    <path d="M-52 -50 q-4 -28 28 -30 q16 0 24 8 q8 -8 24 -8 q32 2 28 30 q-2 22 -8 38 q-8 38 -18 64 q-6 12 -14 -8 q-8 -26 -12 -40 q-4 14 -12 40 q-8 20 -14 8 q-10 -26 -18 -64 q-6 -16 -8 -38z" fill="#fff" stroke="#94a3b8" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-38 -56 q8 -14 22 -12" stroke="#e0f2fe" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- sparkle -->
+  <path d="M168 38 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z" fill="#38bdf8"/>
+  <path d="M50 40 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3z" fill="#7dd3fc"/>
+  <!-- toothbrush -->
+  <g transform="translate(236 110) rotate(-25)">
+    <rect x="-8" y="-70" width="16" height="110" rx="8" fill="#2563eb"/>
+    <rect x="-12" y="-96" width="24" height="30" rx="4" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+    <g stroke="#38bdf8" stroke-width="3" stroke-linecap="round"><path d="M-7 -94 v-8 M0 -94 v-8 M7 -94 v-8"/></g>
+    <rect x="-4" y="-30" width="8" height="40" rx="3" fill="#60a5fa"/>
+  </g>
+  <!-- paste -->
+  <g transform="translate(284 164) rotate(18)">
+    <rect x="-14" y="-34" width="28" height="56" rx="6" fill="#ef4444"/>
+    <rect x="-8" y="-44" width="16" height="12" rx="3" fill="#fff"/>
+    <path d="M-8 -12 h16 M-8 -2 h16" stroke="#fff" stroke-width="4"/>
+  </g>
+  <!-- mirror -->
+  <circle cx="50" cy="156" r="22" fill="#bae6fd" stroke="#64748b" stroke-width="4"/>
+  <path d="M50 178 v22" stroke="#64748b" stroke-width="5"/>
+</svg>

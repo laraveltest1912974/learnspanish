@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#fce7f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="164" width="320" height="36" fill="#d6a56a" opacity=".5"/>
+  <!-- dog -->
+  <g transform="translate(96 168)">
+    <ellipse cx="0" cy="-36" rx="44" ry="30" fill="#d97706"/>
+    <circle cx="36" cy="-62" r="24" fill="#d97706"/>
+    <ellipse cx="22" cy="-68" rx="9" ry="16" fill="#92400e" transform="rotate(20 22 -68)"/>
+    <ellipse cx="54" cy="-52" rx="12" ry="9" fill="#fde68a"/>
+    <circle cx="58" cy="-56" r="4" fill="#1e293b"/>
+    <circle cx="36" cy="-66" r="3.5" fill="#1e293b"/>
+    <path d="M-44 -42 q-20 -14 -12 -30 q8 8 14 22z" fill="#d97706"/>
+    <rect x="-28" y="-14" width="12" height="16" rx="5" fill="#b45309"/><rect x="14" y="-14" width="12" height="16" rx="5" fill="#b45309"/>
+    <path d="M18 -42 h36" stroke="#dc2626" stroke-width="5"/>
+  </g>
+  <!-- cat -->
+  <g transform="translate(236 168)">
+    <ellipse cx="0" cy="-26" rx="30" ry="22" fill="#94a3b8"/>
+    <circle cx="-14" cy="-54" r="20" fill="#94a3b8"/>
+    <path d="M-30 -66 l4 -18 l12 10z M2 -66 l-4 -18 l-12 10z" fill="#94a3b8"/>
+    <circle cx="-21" cy="-56" r="3" fill="#1e293b"/><circle cx="-7" cy="-56" r="3" fill="#1e293b"/>
+    <path d="M-17 -49 l3 3 l3 -3" stroke="#f472b6" stroke-width="2" fill="none"/>
+    <path d="M-30 -50 h-14 M-30 -46 h-12 M2 -50 h14 M2 -46 h12" stroke="#475569" stroke-width="1.5"/>
+    <path d="M28 -26 q24 -4 20 -30" stroke="#94a3b8" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <rect x="-20" y="-8" width="10" height="12" rx="4" fill="#64748b"/><rect x="10" y="-8" width="10" height="12" rx="4" fill="#64748b"/>
+  </g>
+  <!-- fish bowl -->
+  <g transform="translate(166 60)">
+    <circle r="26" fill="#bae6fd" opacity=".7" stroke="#7dd3fc" stroke-width="3"/>
+    <path d="M-12 4 q8 -10 18 0 q-10 10 -18 0z M6 4 l8 -6 v12z" fill="#f97316"/>
+    <circle cx="-8" cy="-2" r="2" fill="#fff"/>
+  </g>
+  <!-- bowl and bone -->
+  <ellipse cx="46" cy="186" rx="20" ry="7" fill="#ef4444"/>
+  <path d="M286 178 h30 M284 174 a5 5 0 1 0 0 8 M318 174 a5 5 0 1 1 0 8" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>

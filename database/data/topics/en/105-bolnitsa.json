@@ -1,0 +1,210 @@
+{
+    "name": "The hospital",
+    "description": "Doctors, examinations, treatment and a stay in hospital",
+    "words": [
+        [
+            "hospital",
+            "The hospital is nearby."
+        ],
+        [
+            "doctor",
+            "The doctor examines the patient."
+        ],
+        [
+            "nurse",
+            "The nurse gives an injection."
+        ],
+        [
+            "surgeon",
+            "The surgeon performs an operation."
+        ],
+        [
+            "patient",
+            "The patient waits in the corridor."
+        ],
+        [
+            "ward",
+            "The ward has four beds."
+        ],
+        [
+            "appointment",
+            "The appointments start at nine."
+        ],
+        [
+            "surgery",
+            "The doctor's surgery is on the second floor."
+        ],
+        [
+            "reception",
+            "First go to reception."
+        ],
+        [
+            "referral",
+            "I have a referral to a doctor."
+        ],
+        [
+            "diagnosis",
+            "The doctor makes a diagnosis."
+        ],
+        [
+            "test",
+            "A blood test is taken in the morning."
+        ],
+        [
+            "X-ray",
+            "Have an X-ray taken."
+        ],
+        [
+            "ultrasound",
+            "The ultrasound shows the heart."
+        ],
+        [
+            "cardiogram",
+            "The cardiogram is normal."
+        ],
+        [
+            "operation",
+            "The operation was successful."
+        ],
+        [
+            "anaesthesia",
+            "Under anaesthesia there is no pain."
+        ],
+        [
+            "injection",
+            "The injection is not scary at all."
+        ],
+        [
+            "drip",
+            "The patient was put on a drip."
+        ],
+        [
+            "bandage",
+            "The wound was covered with a bandage."
+        ],
+        [
+            "plaster cast",
+            "There is a cast on the arm."
+        ],
+        [
+            "crutch",
+            "He walks on crutches."
+        ],
+        [
+            "stretcher",
+            "The patient is carried on a stretcher."
+        ],
+        [
+            "temperature",
+            "The patient has a high temperature."
+        ],
+        [
+            "blood pressure",
+            "The blood pressure is normal."
+        ],
+        [
+            "pulse",
+            "The doctor checks the pulse."
+        ],
+        [
+            "pain",
+            "The pain has gone."
+        ],
+        [
+            "wound",
+            "The wound is healing."
+        ],
+        [
+            "fracture",
+            "He has a broken leg."
+        ],
+        [
+            "burn",
+            "The burn is very painful."
+        ],
+        [
+            "inflammation",
+            "She has pneumonia."
+        ],
+        [
+            "infection",
+            "The infection spreads quickly."
+        ],
+        [
+            "virus",
+            "A virus causes the illness."
+        ],
+        [
+            "treatment",
+            "The treatment lasts a month."
+        ],
+        [
+            "recovery",
+            "Recovery is quick."
+        ],
+        [
+            "examination",
+            "The examination takes ten minutes."
+        ],
+        [
+            "check-up",
+            "You need to go through a check-up."
+        ],
+        [
+            "to treat",
+            "The doctor treats patients."
+        ],
+        [
+            "to examine",
+            "The doctor examines the child."
+        ],
+        [
+            "to measure",
+            "The nurse takes the temperature."
+        ],
+        [
+            "to prescribe",
+            "The doctor prescribes medicines."
+        ],
+        [
+            "to discharge",
+            "The patient is discharged home."
+        ],
+        [
+            "to hurt",
+            "I have a headache."
+        ],
+        [
+            "to recover",
+            "The patient is recovering."
+        ],
+        [
+            "serious",
+            "He is in a serious condition."
+        ],
+        [
+            "mild",
+            "This is a mild illness."
+        ],
+        [
+            "health",
+            "Health is the most important thing."
+        ],
+        [
+            "patient",
+            "The patient lies in the ward."
+        ],
+        [
+            "medicine",
+            "The medicine must be taken on time."
+        ],
+        [
+            "prescription",
+            "The doctor wrote a prescription."
+        ]
+    ],
+    "story": {
+        "title": "In the hospital",
+        "text": "Mi{my} abuelo{grandfather} está{is} en{in} el{the} hospital{hospital}. Hoy{today} lo{him} visitamos{we visit}. Está{he is} en{in} una{a} habitación{ward} con{with} otros{other} pacientes{patients}. Ayer{yesterday} el{the} cirujano{surgeon} le{him} hizo{performed} una{a} operación{operation}.\n\nLa{the} enfermera{nurse} mide{measures} la{the} temperatura{temperature} y{and} el{the} pulso{pulse}. El{the} médico{doctor} examina{examines} la{the} herida{wound} y{and} dice{says}: «La{the} operación{operation} fue{was} un{a} éxito{success}». Le{him} ponen{they put} un{a} gotero{drip}.\n\nEl{the} tratamiento{treatment} dura{lasts} una{a} semana{week}. La{the} recuperación{recovery} es{is} rápida{quick}. El{the} médico{doctor} le{him} receta{prescribes} un{a} medicamento{medicine}. ¡Pronto{soon} le{him} darán{will give} el{the} alta{discharge}! La{the} salud{health} es{is} lo{what} más{most} importante{—}."
+    }
+}
