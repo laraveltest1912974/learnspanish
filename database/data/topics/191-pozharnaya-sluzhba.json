@@ -1,0 +1,313 @@
+{
+    "slug": "pozharnaya-sluzhba",
+    "name_es": "Los bomberos",
+    "name_sr": "Vatrogasna služba",
+    "description": "Vatrogasci, požar, vatrogasno vozilo, spašavanje i bezbednost od vatre",
+    "words": [
+        [
+            "el bombero",
+            "vatrogasac",
+            "El bombero llega rápido.",
+            "Vatrogasac brzo stiže."
+        ],
+        [
+            "el incendio",
+            "požar",
+            "Se declaró un incendio en la casa.",
+            "U kući je izbio požar."
+        ],
+        [
+            "el fuego",
+            "vatra",
+            "El fuego se propaga rápido.",
+            "Vatra se brzo širi."
+        ],
+        [
+            "la llama",
+            "plamen",
+            "La llama es muy alta.",
+            "Plamen je veoma visok."
+        ],
+        [
+            "el humo",
+            "dim",
+            "De la ventana sale humo negro.",
+            "Crni dim izlazi kroz prozor."
+        ],
+        [
+            "la chispa",
+            "iskra",
+            "Una chispa puede causar un incendio.",
+            "Jedna iskra može izazvati požar."
+        ],
+        [
+            "la cerilla",
+            "šibica",
+            "Las cerillas no son un juguete para niños.",
+            "Šibice nisu igračka za decu."
+        ],
+        [
+            "el camión de bomberos",
+            "vatrogasno vozilo",
+            "El camión de bomberos va con la sirena.",
+            "Vatrogasno vozilo ide sa sirenom."
+        ],
+        [
+            "la sirena",
+            "sirena",
+            "La sirena suena fuerte.",
+            "Sirena zavija glasno."
+        ],
+        [
+            "el parque de bomberos",
+            "vatrogasna stanica",
+            "El parque de bomberos está cerca.",
+            "Vatrogasna stanica je blizu."
+        ],
+        [
+            "el número",
+            "broj",
+            "El número de los bomberos es el cero uno.",
+            "Broj vatrogasaca je nula jedan."
+        ],
+        [
+            "la llamada",
+            "poziv",
+            "Llegó una llamada.",
+            "Stigao je poziv."
+        ],
+        [
+            "la dirección",
+            "adresa",
+            "Di la dirección.",
+            "Recite adresu."
+        ],
+        [
+            "la manguera",
+            "crevo",
+            "El bombero tira de la manguera.",
+            "Vatrogasac vuče crevo."
+        ],
+        [
+            "el hidrante",
+            "hidrant",
+            "El hidrante está en la calle.",
+            "Hidrant stoji na ulici."
+        ],
+        [
+            "el agua",
+            "voda",
+            "Se echa agua al fuego.",
+            "Voda se sipa na vatru."
+        ],
+        [
+            "la espuma",
+            "pena",
+            "Los incendios de aceite se apagan con espuma.",
+            "Penom se gasi ulje."
+        ],
+        [
+            "el extintor",
+            "aparat za gašenje",
+            "El extintor cuelga de la pared.",
+            "Aparat za gašenje visi na zidu."
+        ],
+        [
+            "el hacha",
+            "sekira",
+            "Hace falta un hacha para abrir la puerta.",
+            "Sekira je potrebna da se otvore vrata."
+        ],
+        [
+            "la escalera de mano",
+            "merdevine",
+            "La escalera de mano llega a la tercera planta.",
+            "Merdevine se dižu do trećeg sprata."
+        ],
+        [
+            "el casco",
+            "kaciga",
+            "El casco protege la cabeza.",
+            "Kaciga štiti glavu."
+        ],
+        [
+            "el traje",
+            "odelo",
+            "Un traje ignífugo no arde.",
+            "Vatrostalno odelo ne gori."
+        ],
+        [
+            "la máscara",
+            "maska",
+            "La máscara ayuda a respirar en el humo.",
+            "Maska pomaže da se diše u dimu."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Los guantes protegen las manos del fuego.",
+            "Rukavice štite ruke od vatre."
+        ],
+        [
+            "el rescatador",
+            "spasilac",
+            "El rescatador saca a un niño.",
+            "Spasilac iznosi dete."
+        ],
+        [
+            "la persona",
+            "čovek",
+            "Una persona se quedó en la casa.",
+            "U kući je ostao čovek."
+        ],
+        [
+            "la víctima",
+            "žrtva",
+            "No hay víctimas.",
+            "Nema žrtava."
+        ],
+        [
+            "la quemadura",
+            "opekotina",
+            "La quemadura duele mucho.",
+            "Opekotina je veoma bolna."
+        ],
+        [
+            "la ambulancia",
+            "hitna pomoć",
+            "La ambulancia ya va de camino.",
+            "Hitna pomoć je već na putu."
+        ],
+        [
+            "el edificio",
+            "zgrada",
+            "El edificio está en llamas.",
+            "Zgrada gori."
+        ],
+        [
+            "la planta",
+            "sprat",
+            "El fuego está en la quinta planta.",
+            "Požar je na petom spratu."
+        ],
+        [
+            "el hueco de la escalera",
+            "stepenište",
+            "El hueco de la escalera está lleno de humo.",
+            "Stepenište je puno dima."
+        ],
+        [
+            "la salida de emergencia",
+            "izlaz za slučaj opasnosti",
+            "La salida de emergencia está abierta.",
+            "Izlaz za slučaj opasnosti je otvoren."
+        ],
+        [
+            "la alarma",
+            "alarm",
+            "Saltó la alarma.",
+            "Alarm se oglasio."
+        ],
+        [
+            "la evacuación",
+            "evakuacija",
+            "La evacuación ha empezado.",
+            "Evakuacija je počela."
+        ],
+        [
+            "el pánico",
+            "panika",
+            "El pánico no ayuda.",
+            "Panika neće pomoći."
+        ],
+        [
+            "la calma",
+            "mirnoća",
+            "Lo principal es mantener la calma.",
+            "Najvažnije je očuvati mirnoću."
+        ],
+        [
+            "apagar",
+            "gasiti",
+            "Los bomberos apagan el fuego.",
+            "Vatrogasci gase vatru."
+        ],
+        [
+            "arder",
+            "goreti",
+            "La casa arde.",
+            "Kuća gori."
+        ],
+        [
+            "rescatar",
+            "spasavati",
+            "Rescatan a las personas.",
+            "Oni spasavaju ljude."
+        ],
+        [
+            "llamar",
+            "zvati",
+            "Llama al cero uno.",
+            "Zovite broj nula jedan."
+        ],
+        [
+            "salir corriendo",
+            "istrčavati",
+            "La gente sale corriendo de la casa.",
+            "Ljudi istrčavaju iz kuće."
+        ],
+        [
+            "respirar",
+            "disati",
+            "En el humo cuesta respirar.",
+            "U dimu je teško disati."
+        ],
+        [
+            "arrastrarse",
+            "puzati",
+            "En el humo hay que arrastrarse.",
+            "U dimu treba puzati."
+        ],
+        [
+            "abrir",
+            "otvarati",
+            "La puerta se abre con cuidado.",
+            "Vrata se otvaraju oprezno."
+        ],
+        [
+            "advertir",
+            "upozoravati",
+            "La sirena advierte a la gente.",
+            "Sirena upozorava ljude."
+        ],
+        [
+            "valiente",
+            "hrabar",
+            "Los bomberos son muy valientes.",
+            "Vatrogasci su veoma hrabri."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "El fuego es peligroso.",
+            "Vatra je opasna."
+        ],
+        [
+            "caliente",
+            "vruć",
+            "La pared está caliente.",
+            "Zid je vruć."
+        ],
+        [
+            "rápido",
+            "brz",
+            "Hace falta una ayuda rápida.",
+            "Potrebna je brza pomoć."
+        ]
+    ],
+    "story": {
+        "title_es": "Bomberos en una llamada",
+        "title_sr": "Vatrogasci na intervenciji",
+        "text": "Anoche{sinoć|anoche} se{se|se} declaró{izbio je|declararse} un{jedan|un} incendio{požar|incendio} en{u|en} nuestro{našoj|nuestro} edificio{zgradi|edificio}. De{iz|de} la{—|el} ventana{prozora|ventana} salía{izlazio je|salir} humo{dim|humo} negro{crni|negro}. Un{jedan|un} vecino{komšija|vecino} llamó{pozvao je|llamar} al{na|a} número{broj|número} de{—|de} los{—|el} bomberos{vatrogasaca|bombero} y{i|y} dijo{rekao je|decir} la{—|el} dirección{adresu|dirección}.\n\nPronto{uskoro|pronto} llegó{stiglo je|llegar} el{—|el} camión{vatrogasno|camión} de{—|de} bomberos{vozilo|bombero} con{sa|con} la{—|el} sirena{sirenom|sirena}. Los{—|el} bomberos{vatrogasci|bombero} llevaban{nosili su|llevar} casco{kacigu|casco}, un{odelo|un} traje{—|traje} ignífugo{—|ignífugo} y{i|y} una{masku|un} máscara{—|máscara}. Sacaron{izvukli su|sacar} la{—|el} manguera{crevo|manguera} del{iz|de} hidrante{hidranta|hidrante} y{i|y} apagaron{ugasili su|apagar} el{—|el} fuego{vatru|fuego}.\n\nUna{jedan|un} rescatador{spasilac|rescatador} entró{ušao je|entrar} por{kroz|por} la{—|el} escalera{merdevine|escalera} de{—|de} mano{—|mano} y{i|y} sacó{izneo je|sacar} a{—|a} una{jedno|un} persona{osobu|persona}. No{nije|no} hubo{bilo|haber} víctimas{žrtava|víctima}. La{—|el} evacuación{evakuacija|evacuación} fue{je bila|ser} tranquila{mirna|tranquilo}. ¡Los{—|el} bomberos{vatrogasci|bombero} son{su|ser} muy{veoma|muy} valientes{hrabri|valiente}!"
+    }
+}

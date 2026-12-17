@@ -1,0 +1,210 @@
+{
+    "name": "The police and public order",
+    "description": "The police officer, the patrol, a report, traffic violations and public safety",
+    "words": [
+        [
+            "police",
+            "The police maintain order."
+        ],
+        [
+            "police officer",
+            "The police officer stands at the crossroads."
+        ],
+        [
+            "local officer",
+            "The local officer knows all residents."
+        ],
+        [
+            "inspector",
+            "The inspector checks documents."
+        ],
+        [
+            "patrol",
+            "The patrol walks the streets."
+        ],
+        [
+            "police station",
+            "The police station is nearby."
+        ],
+        [
+            "uniform",
+            "The police officer wears a blue uniform."
+        ],
+        [
+            "radio",
+            "The radio crackles."
+        ],
+        [
+            "police car",
+            "The police car stands by the house."
+        ],
+        [
+            "flashing light",
+            "The flashing light is blue."
+        ],
+        [
+            "law",
+            "The law is the same for everyone."
+        ],
+        [
+            "rule",
+            "Rules must not be broken."
+        ],
+        [
+            "violation",
+            "This is a violation of the rules."
+        ],
+        [
+            "fine",
+            "The fine must be paid."
+        ],
+        [
+            "report",
+            "The officer writes a report."
+        ],
+        [
+            "statement",
+            "I wrote a statement."
+        ],
+        [
+            "witness",
+            "The witness saw everything."
+        ],
+        [
+            "victim",
+            "The victim came to the station."
+        ],
+        [
+            "theft",
+            "The theft happened at night."
+        ],
+        [
+            "thief",
+            "The thief ran away."
+        ],
+        [
+            "wallet",
+            "The wallet is lost."
+        ],
+        [
+            "found item",
+            "The found item was taken to the police."
+        ],
+        [
+            "loss",
+            "Loss of documents is an unpleasantness."
+        ],
+        [
+            "document",
+            "Show your documents."
+        ],
+        [
+            "passport",
+            "The passport is in the bag."
+        ],
+        [
+            "driving licence",
+            "You must carry your driving licence."
+        ],
+        [
+            "number",
+            "The car's number was remembered."
+        ],
+        [
+            "road",
+            "The road was empty."
+        ],
+        [
+            "crossroads",
+            "There is an accident at the crossroads."
+        ],
+        [
+            "traffic light",
+            "A red traffic light means stop."
+        ],
+        [
+            "pedestrian",
+            "The pedestrian crosses the road."
+        ],
+        [
+            "driver",
+            "The driver exceeded the speed."
+        ],
+        [
+            "speed",
+            "The speed is too high."
+        ],
+        [
+            "accident",
+            "The accident happened in the morning."
+        ],
+        [
+            "order",
+            "There is order on the street."
+        ],
+        [
+            "safety",
+            "Safety is important for everyone."
+        ],
+        [
+            "help",
+            "Police help is needed."
+        ],
+        [
+            "call",
+            "The call came in at two o'clock."
+        ],
+        [
+            "to guard",
+            "The police guard the city."
+        ],
+        [
+            "to check",
+            "The inspector checks documents."
+        ],
+        [
+            "to stop",
+            "The officer stops the car."
+        ],
+        [
+            "to detain",
+            "The thief is detained."
+        ],
+        [
+            "to search",
+            "The police are looking for a witness."
+        ],
+        [
+            "to write",
+            "He writes a report."
+        ],
+        [
+            "to help",
+            "The police help people."
+        ],
+        [
+            "to violate",
+            "You must not break the law."
+        ],
+        [
+            "to pay",
+            "One must pay a fine."
+        ],
+        [
+            "honest",
+            "He is an honest man."
+        ],
+        [
+            "polite",
+            "The officer is polite."
+        ],
+        [
+            "strict",
+            "The law is strict."
+        ]
+    ],
+    "story": {
+        "title": "A lost wallet",
+        "text": "Ayer{yesterday} perdí{I lost} mi{my} cartera{wallet}. Dentro{inside} estaban{were} mis{my} documentos{documents}: el{the} pasaporte{passport} y{and} el{the} carné{driving} de{—} conducir{licence}. Fui{I went} a{to} la{the} comisaría{police station}.\n\nEl{the} policía{police officer} escribió{wrote} una{a} denuncia{statement} y{and} me{me} hizo{asked} preguntas{questions}. Me{me} dijo{said}: «La{the} patrulla{patrol} buscará{will look for} un{a} testigo{witness}». Dos{two} días{days} después{later} recibí{I got} una{a} llamada{call}: alguien{someone} encontró{found} la{the} cartera{wallet}.\n\nUn{a} objeto{item} encontrado{found} se{—} lleva{is taken} a{to} la{the} policía{police}. Fui{I went} a{to} recogerla{collect it}. ¡Qué{how} alegría{joy}! La{the} policía{police} ayuda{helps} a{—} la{the} gente{people} y{and} mantiene{keeps} el{the} orden{order} en{on} la{the} calle{street}. ¡Los{the} agentes{officers} son{are} educados{polite}!"
+    }
+}

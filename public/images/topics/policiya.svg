@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="164" width="320" height="36" fill="#475569"/>
+  <path d="M0 182 H320" stroke="#fef9c3" stroke-width="3" stroke-dasharray="18 12"/>
+  <!-- police car -->
+  <path d="M170 150 q4 -34 40 -38 h40 q28 4 38 38z" fill="#fff" stroke="#1e3a8a" stroke-width="3"/>
+  <rect x="164" y="146" width="144" height="22" rx="8" fill="#fff" stroke="#1e3a8a" stroke-width="3"/>
+  <rect x="164" y="156" width="144" height="8" fill="#2563eb"/>
+  <path d="M214 114 h26 v26 h-38z M246 114 h20 q10 6 14 26 h-34z" fill="#bae6fd" stroke="#1e3a8a" stroke-width="2"/>
+  <rect x="222" y="104" width="30" height="8" rx="3" fill="#ef4444"/><rect x="240" y="104" width="12" height="8" rx="3" fill="#3b82f6"/>
+  <circle cx="196" cy="168" r="14" fill="#1e293b"/><circle cx="196" cy="168" r="5" fill="#94a3b8"/>
+  <circle cx="278" cy="168" r="14" fill="#1e293b"/><circle cx="278" cy="168" r="5" fill="#94a3b8"/>
+  <!-- officer -->
+  <g transform="translate(80 0)">
+    <circle cx="0" cy="62" r="13" fill="#fcd9b6" stroke="#92400e" stroke-width="2"/>
+    <path d="M-16 56 q0 -22 16 -22 q16 0 16 22z" fill="#1e3a8a"/><rect x="-18" y="54" width="36" height="6" rx="2" fill="#1e3a8a"/>
+    <rect x="-18" y="76" width="36" height="52" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="3"/>
+    <path d="M-18 82 L-34 108 M18 82 L40 66" stroke="#2563eb" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="6" cy="92" r="4" fill="#facc15"/>
+    <path d="M-8 128 v34 M8 128 v34" stroke="#1e3a8a" stroke-width="11" stroke-linecap="round"/>
+  </g>
+</svg>

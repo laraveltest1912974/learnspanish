@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- aurora -->
+  <path d="M0 70 q60 -50 120 -10 t120 -10 t80 20 v-40 H0z" fill="#34d399" opacity=".35"/>
+  <path d="M0 90 q70 -40 130 -4 t110 -8 t80 14 v-20 q-60 -40 -130 -6 t-190 -2z" fill="#a78bfa" opacity=".3"/>
+  <g fill="#fff"><circle cx="40" cy="30" r="2"/><circle cx="110" cy="20" r="1.5"/><circle cx="200" cy="34" r="2"/><circle cx="280" cy="22" r="1.5"/><circle cx="250" cy="60" r="1.5"/></g>
+  <!-- ice -->
+  <path d="M0 200 V150 q60 -14 120 0 t120 0 t80 -6 V200z" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="3"/>
+  <path d="M230 152 l22 -52 l16 28 l16 -20 l18 44z" fill="#bae6fd" stroke="#38bdf8" stroke-width="3"/>
+  <!-- polar bear -->
+  <g transform="translate(110 150)">
+    <ellipse cx="0" cy="0" rx="40" ry="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/>
+    <circle cx="42" cy="-12" r="16" fill="#fff" stroke="#94a3b8" stroke-width="3"/>
+    <circle cx="36" cy="-26" r="5" fill="#fff" stroke="#94a3b8" stroke-width="2.5"/><circle cx="52" cy="-26" r="5" fill="#fff" stroke="#94a3b8" stroke-width="2.5"/>
+    <circle cx="48" cy="-14" r="2.5" fill="#1c1917"/><ellipse cx="56" cy="-8" rx="4" ry="3" fill="#1c1917"/>
+    <path d="M-20 18 v14 M-4 20 v14 M16 20 v14 M30 16 v14" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

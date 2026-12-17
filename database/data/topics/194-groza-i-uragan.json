@@ -1,0 +1,313 @@
+{
+    "slug": "groza-i-uragan",
+    "name_es": "Tormentas y huracanes",
+    "name_sr": "Grmljavina i uragan",
+    "description": "Grmljavina, munje, kiša, vetar, uragan, poplava i priprema za nevreme",
+    "words": [
+        [
+            "la tormenta eléctrica",
+            "grmljavina",
+            "Por la tarde empezó una tormenta eléctrica.",
+            "Uveče je počela grmljavina."
+        ],
+        [
+            "el trueno",
+            "grom",
+            "El trueno retumba sobre la ciudad.",
+            "Grom tutnji nad gradom."
+        ],
+        [
+            "el relámpago",
+            "munja",
+            "Un relámpago iluminó el cielo.",
+            "Munja je osvetlila nebo."
+        ],
+        [
+            "el nubarrón",
+            "oblak",
+            "Sobre el bosque hay un nubarrón oscuro.",
+            "Nad šumom je tamni oblak."
+        ],
+        [
+            "el cielo",
+            "nebo",
+            "El cielo se puso gris.",
+            "Nebo je postalo sivo."
+        ],
+        [
+            "la lluvia",
+            "kiša",
+            "Llueve toda la noche.",
+            "Kiša pada celu noć."
+        ],
+        [
+            "el chaparrón",
+            "pljusak",
+            "El chaparrón dura una hora.",
+            "Pljusak traje sat vremena."
+        ],
+        [
+            "la gota",
+            "kap",
+            "La primera gota cayó al suelo.",
+            "Prva kap je pala na zemlju."
+        ],
+        [
+            "el granizo",
+            "grad",
+            "El granizo destrozó las flores.",
+            "Grad je pobio cveće."
+        ],
+        [
+            "el viento",
+            "vetar",
+            "El viento arranca las hojas.",
+            "Vetar kida lišće."
+        ],
+        [
+            "la ráfaga",
+            "nalet",
+            "Una ráfaga de viento cerró la ventana.",
+            "Nalet vetra je zatvorio prozor."
+        ],
+        [
+            "el temporal",
+            "bura",
+            "El temporal arrecia tres horas.",
+            "Bura besni tri sata."
+        ],
+        [
+            "el huracán",
+            "uragan",
+            "El huracán se acerca a la costa.",
+            "Uragan se približava obali."
+        ],
+        [
+            "el tornado",
+            "tornado",
+            "El tornado levanta polvo.",
+            "Tornado diže prašinu."
+        ],
+        [
+            "la inundación",
+            "poplava",
+            "La inundación anegó las calles.",
+            "Poplava je potopila ulice."
+        ],
+        [
+            "el charco",
+            "bara",
+            "En la carretera hay un gran charco.",
+            "Na putu je velika bara."
+        ],
+        [
+            "el arroyo",
+            "potok",
+            "Un arroyo corre por la calle.",
+            "Ulicom teče potok."
+        ],
+        [
+            "el arcoíris",
+            "duga",
+            "Tras la tormenta apareció un arcoíris.",
+            "Posle grmljavine se pojavila duga."
+        ],
+        [
+            "el pronóstico",
+            "prognoza",
+            "El pronóstico anuncia una tormenta.",
+            "Prognoza obećava grmljavinu."
+        ],
+        [
+            "el aviso",
+            "upozorenje",
+            "Llegó un aviso de tormenta.",
+            "Stiglo je upozorenje o buri."
+        ],
+        [
+            "la sirena",
+            "sirena",
+            "La sirena avisa de la tormenta.",
+            "Sirena upozorava na oluju."
+        ],
+        [
+            "el refugio",
+            "sklonište",
+            "La gente se esconde en un refugio.",
+            "Ljudi se kriju u skloništu."
+        ],
+        [
+            "el sótano",
+            "podrum",
+            "En el sótano se está seguro.",
+            "U podrumu je bezbedno."
+        ],
+        [
+            "el paraguas",
+            "kišobran",
+            "Coge un paraguas.",
+            "Uzmi kišobran."
+        ],
+        [
+            "el impermeable",
+            "kabanica",
+            "El impermeable es resistente al agua.",
+            "Kabanica ne propušta vodu."
+        ],
+        [
+            "las botas de goma",
+            "gumene čizme",
+            "Las botas de goma están en el pasillo.",
+            "Gumene čizme stoje u hodniku."
+        ],
+        [
+            "la ventana",
+            "prozor",
+            "Hay que cerrar la ventana.",
+            "Prozor treba zatvoriti."
+        ],
+        [
+            "el árbol",
+            "drvo",
+            "Un árbol cayó a la carretera.",
+            "Drvo je palo na put."
+        ],
+        [
+            "la electricidad",
+            "struja",
+            "Se cortó la electricidad.",
+            "Struja je isključena."
+        ],
+        [
+            "la vela",
+            "sveća",
+            "Encendimos una vela.",
+            "Upalili smo sveću."
+        ],
+        [
+            "la linterna",
+            "baterijska lampa",
+            "La linterna está en el cajón.",
+            "Baterijska lampa je u fioci."
+        ],
+        [
+            "la radio",
+            "radio",
+            "Por la radio dan noticias.",
+            "Preko radija se prenose vesti."
+        ],
+        [
+            "el tejado",
+            "krov",
+            "El viento arrancó el tejado.",
+            "Vetar je skinuo krov."
+        ],
+        [
+            "el peligro",
+            "opasnost",
+            "El peligro ha pasado.",
+            "Opasnost je prošla."
+        ],
+        [
+            "la calma",
+            "tišina",
+            "Tras la tormenta llegó la calma.",
+            "Posle grmljavine je nastala tišina."
+        ],
+        [
+            "la frescura",
+            "svežina",
+            "En el aire hay frescura.",
+            "U vazduhu je svežina."
+        ],
+        [
+            "tronar",
+            "grmeti",
+            "Truena.",
+            "Grom tutnji."
+        ],
+        [
+            "relampaguear",
+            "sevati",
+            "Relampaguea.",
+            "Munja seva."
+        ],
+        [
+            "llover a cántaros",
+            "liti",
+            "Llueve a cántaros.",
+            "Kiša lije kao iz kabla."
+        ],
+        [
+            "soplar",
+            "duvati",
+            "El viento sopla fuerte.",
+            "Vetar jako duva."
+        ],
+        [
+            "arreciar",
+            "besneti",
+            "El temporal arrecia.",
+            "Bura besni."
+        ],
+        [
+            "inundar",
+            "potapati",
+            "El agua inunda el sótano.",
+            "Voda potapa podrum."
+        ],
+        [
+            "esconderse",
+            "kriti se",
+            "Nos escondemos bajo un tejado.",
+            "Krijemo se pod krovom."
+        ],
+        [
+            "cerrar",
+            "zatvarati",
+            "¡Cierra las ventanas!",
+            "Zatvori prozore!"
+        ],
+        [
+            "apagar",
+            "isključivati",
+            "Apaga el televisor.",
+            "Isključi televizor."
+        ],
+        [
+            "tener miedo",
+            "bojati se",
+            "No tengas miedo, es solo una tormenta.",
+            "Ne boj se, to je samo grmljavina."
+        ],
+        [
+            "amainar",
+            "stišavati se",
+            "La tormenta amaina.",
+            "Grmljavina se stišava."
+        ],
+        [
+            "fuerte",
+            "jak",
+            "El viento es fuerte.",
+            "Vetar je jak."
+        ],
+        [
+            "estruendoso",
+            "glasan",
+            "El trueno es muy estruendoso.",
+            "Grom je veoma glasan."
+        ],
+        [
+            "oscuro",
+            "taman",
+            "El cielo está oscuro.",
+            "Nebo je tamno."
+        ]
+    ],
+    "story": {
+        "title_es": "Una tormenta de verano",
+        "title_sr": "Letnja grmljavina",
+        "text": "Esta{ove|este} tarde{večeri|tarde} el{—|el} cielo{nebo|cielo} se{se|se} puso{postalo je|poner} oscuro{tamno|oscuro}. Había{bilo je|haber} un{jedan|un} nubarrón{oblak|nubarrón} sobre{iznad|sobre} el{—|el} bosque{šume|bosque}. El{—|el} pronóstico{prognoza|pronóstico} anunció{najavio je|anunciar} una{jednu|un} tormenta{grmljavinu|tormenta} y{i|y} la{—|el} sirena{sirena|sirena} avisó{upozorila je|avisar} a{—|a} la{—|el} gente{ljude|gente}.\n\nCerramos{zatvaramo|cerrar} las{—|el} ventanas{prozore|ventana}. Empezó{počeo je|empezar} a{da|a} llover{pada|llover} y{i|y} cayeron{pale su|caer} las{—|el} primeras{prve|primero} gotas{kapi|gota}. Luego{zatim|luego} llegó{stigao je|llegar} el{—|el} chaparrón{pljusak|chaparrón}. Un{jedan|un} relámpago{munja|relámpago} iluminó{osvetlila je|iluminar} el{—|el} cielo{nebo|cielo} y{i|y} el{—|el} trueno{grom|trueno} retumbó{zagrmeo je|retumbar}. El{—|el} viento{vetar|viento} soplaba{duvao je|soplar} fuerte{jako|fuerte}.\n\nSe{se|se} cortó{prekinuta je|cortar} la{—|el} electricidad{struja|electricidad}, y{i|y} encendimos{upalili smo|encender} una{jednu|un} vela{sveću|vela} y{i|y} una{jednu|un} linterna{baterijsku lampu|linterna}. Después{posle|después} la{—|el} tormenta{oluja|tormenta} amainó{se stišala|amainar}. Apareció{pojavila se|aparecer} un{jedna|un} arcoíris{duga|arcoíris} y{i|y} en{na|en} la{—|el} carretera{putu|carretera} había{bile su|haber} charcos{bare|charco}. ¡Qué{kakva|qué} calma{tišina|calma}!"
+    }
+}

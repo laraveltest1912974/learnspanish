@@ -1,0 +1,313 @@
+{
+    "slug": "polyarnye-regiony",
+    "name_es": "El Norte y el Ártico",
+    "name_sr": "Sever i Arktik",
+    "description": "Polarna noć, led, belo medvedi, polarnici, sanke i život na hladnom severu",
+    "words": [
+        [
+            "el Ártico",
+            "Arktik",
+            "El Ártico es muy frío.",
+            "Arktik je veoma hladan."
+        ],
+        [
+            "el Norte",
+            "sever",
+            "Vamos al Norte.",
+            "Putujemo na sever."
+        ],
+        [
+            "el polo",
+            "pol",
+            "El Polo Norte está cubierto de hielo.",
+            "Severni pol je prekriven ledom."
+        ],
+        [
+            "el explorador polar",
+            "polarnik",
+            "El explorador polar vive en la estación.",
+            "Polarnik živi na stanici."
+        ],
+        [
+            "la estación polar",
+            "polarna stanica",
+            "La estación polar está sobre un témpano.",
+            "Polarna stanica stoji na santi."
+        ],
+        [
+            "la expedición",
+            "ekspedicija",
+            "La expedición dura un año.",
+            "Ekspedicija traje godinu dana."
+        ],
+        [
+            "el científico",
+            "naučnik",
+            "El científico mide la temperatura.",
+            "Naučnik meri temperaturu."
+        ],
+        [
+            "el hielo",
+            "led",
+            "El hielo es muy grueso.",
+            "Led je veoma debeo."
+        ],
+        [
+            "el témpano",
+            "santa leda",
+            "Un témpano deriva por el mar.",
+            "Santa leda pliva morem."
+        ],
+        [
+            "el iceberg",
+            "ledeni breg",
+            "El iceberg es enorme.",
+            "Ledeni breg je ogroman."
+        ],
+        [
+            "el rompehielos",
+            "ledolomac",
+            "El rompehielos rompe el hielo.",
+            "Ledolomac lomi led."
+        ],
+        [
+            "el glaciar",
+            "lednik",
+            "El glaciar se arrastra despacio.",
+            "Lednik polako puzi."
+        ],
+        [
+            "la nieve",
+            "sneg",
+            "La nieve cubre todo el invierno.",
+            "Sneg leži celu zimu."
+        ],
+        [
+            "la ventisca",
+            "mećava",
+            "La ventisca aúlla tres días.",
+            "Mećava zavija tri dana."
+        ],
+        [
+            "la helada",
+            "mraz",
+            "La helada es de cincuenta bajo cero.",
+            "Mraz je minus pedeset."
+        ],
+        [
+            "el frío",
+            "hladnoća",
+            "El frío es muy fuerte.",
+            "Hladnoća je veoma jaka."
+        ],
+        [
+            "la noche polar",
+            "polarna noć",
+            "La noche polar dura meses.",
+            "Polarna noć traje mesecima."
+        ],
+        [
+            "el día polar",
+            "polarni dan",
+            "El día polar es sol las veinticuatro horas.",
+            "Polarni dan je sunce ceo dan."
+        ],
+        [
+            "la aurora boreal",
+            "polarna svetlost",
+            "La aurora boreal es muy hermosa.",
+            "Polarna svetlost je veoma lepa."
+        ],
+        [
+            "la estrella",
+            "zvezda",
+            "En el cielo hay muchas estrellas.",
+            "Na nebu ima mnogo zvezda."
+        ],
+        [
+            "el oso polar",
+            "beli medved",
+            "El oso polar vive sobre el hielo.",
+            "Beli medved živi na ledu."
+        ],
+        [
+            "la foca",
+            "foka",
+            "La foca está sobre un témpano.",
+            "Foka leži na santi."
+        ],
+        [
+            "la morsa",
+            "morž",
+            "La morsa tiene grandes colmillos.",
+            "Morž ima velike očnjake."
+        ],
+        [
+            "el pingüino",
+            "pingvin",
+            "El pingüino vive en el sur.",
+            "Pingvin živi na jugu."
+        ],
+        [
+            "el reno",
+            "irvas",
+            "El reno corre por la tundra.",
+            "Irvas trči po tundri."
+        ],
+        [
+            "el zorro polar",
+            "polarna lisica",
+            "El zorro polar es blanco en invierno.",
+            "Polarna lisica je bela zimi."
+        ],
+        [
+            "el trineo",
+            "sanke",
+            "El trineo va por la nieve.",
+            "Sanke idu po snegu."
+        ],
+        [
+            "la tundra",
+            "tundra",
+            "En la tundra casi no hay árboles.",
+            "U tundri skoro da nema drveća."
+        ],
+        [
+            "el chum",
+            "čum",
+            "El chum está sobre la nieve.",
+            "Čum stoji na snegu."
+        ],
+        [
+            "el pastor de renos",
+            "uzgajivač irvasa",
+            "El pastor de renos cuida el rebaño.",
+            "Uzgajivač irvasa čuva stado."
+        ],
+        [
+            "el abrigo de piel",
+            "bunda",
+            "Un abrigo de piel cálido salva del frío.",
+            "Topla bunda spasava od hladnoće."
+        ],
+        [
+            "el gorro",
+            "kapa",
+            "El gorro de piel cubre las orejas.",
+            "Krznena kapa pokriva uši."
+        ],
+        [
+            "las botas de fieltro",
+            "valenke",
+            "Las botas de fieltro son muy calientes.",
+            "Valenke su veoma tople."
+        ],
+        [
+            "las manoplas",
+            "rukavice",
+            "Las manoplas son de piel.",
+            "Rukavice su od krzna."
+        ],
+        [
+            "la tienda",
+            "šator",
+            "La tienda está sobre el hielo.",
+            "Šator stoji na ledu."
+        ],
+        [
+            "la estufa",
+            "peć",
+            "La estufa calienta la tienda.",
+            "Peć greje šator."
+        ],
+        [
+            "la radio",
+            "radio",
+            "El tiempo se transmite por radio.",
+            "Preko radija se prenosi vreme."
+        ],
+        [
+            "el avión",
+            "avion",
+            "Un avión trae comida.",
+            "Avion dovozi namirnice."
+        ],
+        [
+            "el helicóptero",
+            "helikopter",
+            "El helicóptero aterriza en el hielo.",
+            "Helikopter sleće na led."
+        ],
+        [
+            "el barco",
+            "brod",
+            "El barco navega entre el hielo.",
+            "Brod ide kroz led."
+        ],
+        [
+            "congelarse",
+            "smrzavati se",
+            "El agua se congela a cero grados.",
+            "Voda se smrzava na nuli."
+        ],
+        [
+            "derretirse",
+            "topiti se",
+            "El hielo se derrite en verano.",
+            "Led se topi leti."
+        ],
+        [
+            "derivar",
+            "plutati",
+            "El témpano deriva.",
+            "Santa leda pluta."
+        ],
+        [
+            "invernar",
+            "zimovati",
+            "Los exploradores polares invernan en la estación.",
+            "Polarnici zimuju na stanici."
+        ],
+        [
+            "cazar",
+            "loviti",
+            "El oso caza focas.",
+            "Medved lovi foke."
+        ],
+        [
+            "tener frío",
+            "zebsti",
+            "Tengo frío con el viento.",
+            "Zebem na vetru."
+        ],
+        [
+            "explorar",
+            "istraživati",
+            "Los científicos exploran el Ártico.",
+            "Naučnici istražuju Arktik."
+        ],
+        [
+            "lejano",
+            "dalek",
+            "Es el lejano Norte.",
+            "Ovo je daleki sever."
+        ],
+        [
+            "duro",
+            "surov",
+            "Un clima duro.",
+            "Surova klima."
+        ],
+        [
+            "blanco",
+            "beo",
+            "Todo alrededor es blanco.",
+            "Sve je okolo belo."
+        ]
+    ],
+    "story": {
+        "title_es": "Invernando en el norte",
+        "title_sr": "Zimovanje na severu",
+        "text": "Mi{moj|mi} tío{ujak|tío} es{je|ser} explorador{istraživač|explorador} polar{polarni|polar}. Pasa{provodi|pasar} el{—|el} invierno{zimu|invierno} en{u|en} una{jednoj|un} estación{stanici|estación} polar{polarnoj|polar} en{na|en} el{—|el} Ártico{Arktiku|Ártico}. Allí{tamo|allí} la{—|el} noche{noć|noche} polar{polarna|polar} dura{traje|durar} meses{mesecima|mes} y{i|y} la{—|el} helada{mraz|helada} es{je|ser} de{—|de} cincuenta{pedeset|cincuenta} bajo{ispod|bajo} cero{nule|cero}.\n\nEn{u|en} la{—|el} tienda{šatoru|tienda} hay{ima|haber} una{jedna|un} estufa{peć|estufa}. Lleva{nosi|llevar} un{jedan|un} abrigo{bundu|abrigo} de{od|de} piel{krzna|piel}, un{jednu|un} gorro{kapu|gorro}, manoplas{rukavice|manopla} y{i|y} botas{valenke|bota} de{od|de} fieltro{filca|fieltro}. Afuera{napolju|afuera} hay{ima|haber} hielo{leda|hielo}, nieve{snega|nieve} y{i|y} ventisca{mećava|ventisca}.\n\nVe{vidi|ver} a{—|a} veces{ponekad|vez} un{belog|un} oso{medveda|oso} polar{—|polar}, focas{foke|foca} y{i|y} morsas{morže|morsa}. Por{noću|por} la{—|el} noche{—|noche} aparece{pojavljuje se|aparecer} la{—|el} aurora{polarna|aurora} boreal{svetlost|boreal}. Un{jedan|un} avión{avion|avión} le{mu|le} trae{donosi|traer} comida{hranu|comida}. ¡Es{je|ser} un{jedan|un} clima{klima|clima} duro{surova|duro}, pero{ali|pero} él{on|él} ama{voli|amar} el{—|el} Norte{Sever|Norte}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "podezd-i-lift",
+    "name_es": "El portal y el ascensor",
+    "name_sr": "Ulaz u zgradu i lift",
+    "description": "Zgrada, ulaz, lift, sprat, komšije, interfon i život u stambenoj zgradi",
+    "words": [
+        [
+            "el bloque de pisos",
+            "višespratnica",
+            "Vivimos en un bloque de pisos.",
+            "Živimo u višespratnici."
+        ],
+        [
+            "el portal",
+            "ulaz u zgradu",
+            "El portal está limpio.",
+            "U ulazu je čisto."
+        ],
+        [
+            "la puerta",
+            "vrata",
+            "La puerta del portal es pesada.",
+            "Vrata ulaza su teška."
+        ],
+        [
+            "el portero automático",
+            "interfon",
+            "El portero automático no funciona.",
+            "Interfon ne radi."
+        ],
+        [
+            "el código",
+            "šifra",
+            "Me sé el código de la puerta.",
+            "Šifru za vrata znam."
+        ],
+        [
+            "la llave",
+            "ključ",
+            "La llave está en el bolsillo.",
+            "Ključ je u džepu."
+        ],
+        [
+            "el buzón",
+            "poštansko sanduče",
+            "En el buzón hay una carta.",
+            "U poštanskom sandučetu je pismo."
+        ],
+        [
+            "el conserje",
+            "vratar",
+            "El conserje está sentado en la entrada.",
+            "Vratar sedi kod ulaza."
+        ],
+        [
+            "el ascensor",
+            "lift",
+            "El ascensor sube a la novena planta.",
+            "Lift ide na deveti sprat."
+        ],
+        [
+            "el botón",
+            "dugme",
+            "Pulsa el botón.",
+            "Pritisni dugme."
+        ],
+        [
+            "la planta",
+            "sprat",
+            "Vivimos en la quinta planta.",
+            "Živimo na petom spratu."
+        ],
+        [
+            "la planta baja",
+            "prizemlje",
+            "En la planta baja hay una tienda.",
+            "U prizemlju je prodavnica."
+        ],
+        [
+            "el último piso",
+            "poslednji sprat",
+            "El último piso es el más alto.",
+            "Poslednji sprat je najviši."
+        ],
+        [
+            "la escalera",
+            "stepenice",
+            "Subo por la escalera.",
+            "Stepenicama idem peške."
+        ],
+        [
+            "el peldaño",
+            "stepenik",
+            "El peldaño es muy alto.",
+            "Stepenik je veoma visok."
+        ],
+        [
+            "el pasamanos",
+            "rukohvat",
+            "Agárrate al pasamanos.",
+            "Drži se za rukohvat."
+        ],
+        [
+            "el rellano",
+            "odmorište",
+            "En el rellano hay cuatro pisos.",
+            "Na odmorištu su četiri stana."
+        ],
+        [
+            "el piso",
+            "stan",
+            "Nuestro piso es el número doce.",
+            "Naš stan je broj dvanaest."
+        ],
+        [
+            "el timbre",
+            "zvono",
+            "El timbre suena fuerte.",
+            "Zvono zvoni glasno."
+        ],
+        [
+            "el felpudo",
+            "otirač",
+            "El felpudo está junto a la puerta.",
+            "Otirač leži kraj vrata."
+        ],
+        [
+            "el vecino",
+            "komšija",
+            "El vecino vive un piso más arriba.",
+            "Komšija živi sprat iznad."
+        ],
+        [
+            "la vecina",
+            "komšinica",
+            "La vecina es muy amable.",
+            "Komšinica je veoma dobra."
+        ],
+        [
+            "el ruido",
+            "buka",
+            "Por la noche se oye ruido.",
+            "Noću se čuje buka."
+        ],
+        [
+            "el silencio",
+            "tišina",
+            "Después de las diez hay silencio.",
+            "Posle deset je tišina."
+        ],
+        [
+            "el conducto de basuras",
+            "šaht za smeće",
+            "La basura se tira por el conducto.",
+            "Smeće se baca u šaht."
+        ],
+        [
+            "el contenedor",
+            "kontejner",
+            "El contenedor está en el patio.",
+            "Kontejner stoji u dvorištu."
+        ],
+        [
+            "el patio",
+            "dvorište",
+            "Los niños juegan en el patio.",
+            "U dvorištu se igraju deca."
+        ],
+        [
+            "el banco",
+            "klupa",
+            "Junto al portal hay un banco.",
+            "Kraj ulaza stoji klupa."
+        ],
+        [
+            "el arenero",
+            "peskovnik",
+            "Los pequeños juegan en el arenero.",
+            "U peskovniku se igraju mališani."
+        ],
+        [
+            "el aparcamiento",
+            "parking",
+            "El aparcamiento junto a la casa está lleno.",
+            "Parking kraj zgrade je pun."
+        ],
+        [
+            "el sótano",
+            "podrum",
+            "Las bicicletas se guardan en el sótano.",
+            "U podrumu se čuvaju bicikli."
+        ],
+        [
+            "el desván",
+            "tavan",
+            "La entrada al desván está cerrada.",
+            "Ulaz na tavan je zatvoren."
+        ],
+        [
+            "el tejado",
+            "krov",
+            "En el tejado hay una antena.",
+            "Na krovu stoji antena."
+        ],
+        [
+            "el radiador",
+            "radijator",
+            "El radiador está caliente.",
+            "Radijator je topao."
+        ],
+        [
+            "la calefacción",
+            "grejanje",
+            "La calefacción se encendió en octubre.",
+            "Grejanje je uključeno u oktobru."
+        ],
+        [
+            "el agua caliente",
+            "topla voda",
+            "Cortaron el agua caliente.",
+            "Topla voda je isključena."
+        ],
+        [
+            "el contador",
+            "brojilo",
+            "Hay que anotar la lectura del contador.",
+            "Očitavanje brojila treba zapisati."
+        ],
+        [
+            "el administrador",
+            "upravnik zgrade",
+            "El administrador se ocupa de los asuntos del edificio.",
+            "Upravnik zgrade rešava pitanja zgrade."
+        ],
+        [
+            "el inquilino",
+            "stanar",
+            "Los inquilinos se reunieron en el patio.",
+            "Stanari su se okupili u dvorištu."
+        ],
+        [
+            "la reunión",
+            "sastanak",
+            "La reunión de vecinos es el sábado.",
+            "Sastanak stanara je u subotu."
+        ],
+        [
+            "el anuncio",
+            "oglas",
+            "En la puerta cuelga un anuncio.",
+            "Na vratima visi oglas."
+        ],
+        [
+            "entrar",
+            "ulaziti",
+            "Pase, por favor.",
+            "Uđite, molim vas."
+        ],
+        [
+            "salir",
+            "izlaziti",
+            "Salgo del portal.",
+            "Izlazim iz ulaza."
+        ],
+        [
+            "subir",
+            "penjati se",
+            "Subimos en el ascensor.",
+            "Penjemo se liftom."
+        ],
+        [
+            "bajar",
+            "spuštati se",
+            "Los niños bajan por la escalera.",
+            "Deca se spuštaju stepenicama."
+        ],
+        [
+            "pulsar",
+            "pritiskati",
+            "Pulsa el botón.",
+            "Pritiskaj dugme."
+        ],
+        [
+            "llamar al timbre",
+            "zvoniti",
+            "Los invitados llaman al timbre.",
+            "Gosti zvone na vrata."
+        ],
+        [
+            "abrir",
+            "otvarati",
+            "Abro la puerta con la llave.",
+            "Otvaram vrata ključem."
+        ],
+        [
+            "cerrar",
+            "zatvarati",
+            "La puerta está cerrada con llave.",
+            "Vrata se zaključavaju."
+        ],
+        [
+            "saludar",
+            "pozdravljati se",
+            "Hay que saludar a los vecinos.",
+            "Sa komšijama treba da se pozdravljamo."
+        ]
+    ],
+    "story": {
+        "title_es": "En un bloque de pisos",
+        "title_sr": "U višespratnici",
+        "text": "Vivimos{živimo|vivir} en{u|en} un{jednoj|un} bloque{zgradi|bloque} de{—|de} pisos{stanova|piso}. En{na|en} el{—|el} portal{ulazu|portal} hay{ima|haber} un{jedan|un} portero{interfon|portero} automático{—|automático} y{i|y} un{jedan|un} conserje{vratar|conserje}. Saco{vadim|sacar} la{—|el} llave{ključ|llave} del{iz|de} bolsillo{džepa|bolsillo} y{i|y} abro{otvaram|abrir} la{—|el} puerta{vrata|puerta}.\n\nPulso{pritiskam|pulsar} el{—|el} botón{dugme|botón} del{—|de} ascensor{lifta|ascensor}. Vivimos{živimo|vivir} en{na|en} la{—|el} quinta{petom|quinto} planta{spratu|planta}. A{ponekad|a} veces{—|vez} subo{penjem se|subir} por{uz|por} la{—|el} escalera{stepenice|escalera}. En{na|en} el{—|el} rellano{odmorištu|rellano} hay{ima|haber} cuatro{četiri|cuatro} pisos{stana|piso}. Delante{ispred|delante} de{—|de} la{—|el} puerta{vrata|puerta} hay{ima|haber} un{jedan|un} felpudo{otirač|felpudo}.\n\nLos{—|el} vecinos{komšije|vecino} son{su|ser} amables{ljubazni|amable}: siempre{uvek|siempre} nos{se|nos} saludamos{pozdravljamo|saludar}. Después{posle|después} de{—|de} las{—|el} diez{deset|diez} hay{ima|haber} silencio{tišina|silencio}. En{u|en} el{—|el} patio{dvorištu|patio} hay{ima|haber} un{jedan|un} banco{klupa|banco} y{i|y} un{jedan|un} arenero{peskovnik|arenero}. ¡Es{je|ser} un{jedan|un} edificio{zgrada|edificio} tranquilo{miran|tranquilo}!"
+    }
+}

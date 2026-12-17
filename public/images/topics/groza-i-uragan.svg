@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- clouds -->
+  <g fill="#1e293b"><ellipse cx="80" cy="50" rx="70" ry="28"/><ellipse cx="170" cy="42" rx="80" ry="32"/><ellipse cx="250" cy="54" rx="64" ry="26"/></g>
+  <g fill="#475569"><ellipse cx="110" cy="64" rx="50" ry="18"/><ellipse cx="210" cy="64" rx="56" ry="18"/></g>
+  <!-- lightning -->
+  <path d="M170 70 L146 112 H166 L150 160 L192 100 H170 L186 70z" fill="#fde047" stroke="#a16207" stroke-width="2.5"/>
+  <!-- rain -->
+  <g stroke="#bae6fd" stroke-width="3" stroke-linecap="round"><path d="M60 90 l-6 20 M90 100 l-6 20 M124 92 l-6 20 M220 96 l-6 20 M250 90 l-6 20 M280 104 l-6 20 M40 130 l-6 20 M80 140 l-6 20 M230 140 l-6 20 M270 136 l-6 20"/></g>
+  <!-- tree bending -->
+  <rect y="172" width="320" height="28" fill="#166534"/>
+  <path d="M290 172 q-4 -40 -30 -56" stroke="#78350f" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M250 120 q-16 -10 -6 -24 q14 4 18 18z" fill="#22c55e"/><path d="M262 112 q-6 -18 10 -22 q8 14 -2 26z" fill="#16a34a"/>
+  <!-- umbrella -->
+  <g transform="translate(60 150)"><path d="M-24 0 q24 -34 48 0z" fill="#ef4444" stroke="#7f1d1d" stroke-width="2.5"/><path d="M0 0 V22" stroke="#475569" stroke-width="3"/></g>
+</svg>

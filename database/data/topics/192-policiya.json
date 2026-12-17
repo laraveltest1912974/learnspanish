@@ -1,0 +1,313 @@
+{
+    "slug": "policiya",
+    "name_es": "La policía y el orden público",
+    "name_sr": "Policija i red",
+    "description": "Policajac, patrola, prijava, saobraćajni prekršaj i briga o bezbednosti",
+    "words": [
+        [
+            "la policía",
+            "policija",
+            "La policía mantiene el orden.",
+            "Policija čuva red."
+        ],
+        [
+            "el agente de policía",
+            "policajac",
+            "El agente de policía está en el cruce.",
+            "Policajac stoji na raskrsnici."
+        ],
+        [
+            "el agente de barrio",
+            "pozornik",
+            "El agente de barrio conoce a todos los vecinos.",
+            "Pozornik poznaje sve stanovnike."
+        ],
+        [
+            "el inspector",
+            "inspektor",
+            "El inspector comprueba los documentos.",
+            "Inspektor proverava dokumenta."
+        ],
+        [
+            "la patrulla",
+            "patrola",
+            "La patrulla recorre las calles.",
+            "Patrola šeta ulicama."
+        ],
+        [
+            "la comisaría",
+            "policijska stanica",
+            "La comisaría está cerca.",
+            "Policijska stanica je blizu."
+        ],
+        [
+            "el uniforme",
+            "uniforma",
+            "El policía lleva un uniforme azul.",
+            "Policajac nosi plavu uniformu."
+        ],
+        [
+            "la radio",
+            "voki-toki",
+            "La radio crepita.",
+            "Voki-toki pucketa."
+        ],
+        [
+            "el coche patrulla",
+            "policijski automobil",
+            "El coche patrulla está junto a la casa.",
+            "Policijski automobil stoji kraj kuće."
+        ],
+        [
+            "la luz giratoria",
+            "rotaciona svetla",
+            "La luz giratoria es azul.",
+            "Rotaciona svetla gore plavo."
+        ],
+        [
+            "la ley",
+            "zakon",
+            "La ley es igual para todos.",
+            "Zakon je isti za sve."
+        ],
+        [
+            "la norma",
+            "pravilo",
+            "No se deben infringir las normas.",
+            "Pravila se ne smeju kršiti."
+        ],
+        [
+            "la infracción",
+            "prekršaj",
+            "Es una infracción de las normas.",
+            "Ovo je prekršaj pravila."
+        ],
+        [
+            "la multa",
+            "kazna",
+            "La multa hay que pagarla.",
+            "Kaznu treba platiti."
+        ],
+        [
+            "el atestado",
+            "zapisnik",
+            "El agente escribe un atestado.",
+            "Policajac piše zapisnik."
+        ],
+        [
+            "la denuncia",
+            "prijava",
+            "Presenté una denuncia.",
+            "Napisao sam prijavu."
+        ],
+        [
+            "el testigo",
+            "svedok",
+            "El testigo lo vio todo.",
+            "Svedok je sve video."
+        ],
+        [
+            "el perjudicado",
+            "oštećeni",
+            "El perjudicado vino a la comisaría.",
+            "Oštećeni je došao u stanicu."
+        ],
+        [
+            "el robo",
+            "krađa",
+            "El robo ocurrió por la noche.",
+            "Krađa se dogodila noću."
+        ],
+        [
+            "el ladrón",
+            "lopov",
+            "El ladrón huyó.",
+            "Lopov je pobegao."
+        ],
+        [
+            "la cartera",
+            "novčanik",
+            "La cartera está perdida.",
+            "Novčanik je izgubljen."
+        ],
+        [
+            "el objeto encontrado",
+            "nalaz",
+            "El objeto encontrado se llevó a la policía.",
+            "Nalaz su odneli u policiju."
+        ],
+        [
+            "la pérdida",
+            "gubitak",
+            "La pérdida de documentos es un fastidio.",
+            "Gubitak dokumenata je neprijatnost."
+        ],
+        [
+            "el documento",
+            "dokument",
+            "Enseña tus documentos.",
+            "Pokažite dokumenta."
+        ],
+        [
+            "el pasaporte",
+            "pasoš",
+            "El pasaporte está en el bolso.",
+            "Pasoš je u torbi."
+        ],
+        [
+            "el carné de conducir",
+            "vozačka dozvola",
+            "Hay que llevar el carné de conducir.",
+            "Vozačku dozvolu treba imati sa sobom."
+        ],
+        [
+            "la matrícula",
+            "broj",
+            "Se recordó la matrícula del coche.",
+            "Broj automobila je zapamćen."
+        ],
+        [
+            "la carretera",
+            "put",
+            "La carretera estaba vacía.",
+            "Put je bio prazan."
+        ],
+        [
+            "el cruce",
+            "raskrsnica",
+            "En el cruce hay un accidente.",
+            "Na raskrsnici je nesreća."
+        ],
+        [
+            "el semáforo",
+            "semafor",
+            "Un semáforo en rojo significa parar.",
+            "Crveno svetlo semafora znači stop."
+        ],
+        [
+            "el peatón",
+            "pešak",
+            "El peatón cruza la calle.",
+            "Pešak prelazi put."
+        ],
+        [
+            "el conductor",
+            "vozač",
+            "El conductor superó la velocidad.",
+            "Vozač je prekoračio brzinu."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad es demasiado alta.",
+            "Brzina je prevelika."
+        ],
+        [
+            "el accidente",
+            "nesreća",
+            "El accidente ocurrió por la mañana.",
+            "Nesreća se dogodila ujutru."
+        ],
+        [
+            "el orden",
+            "red",
+            "En la calle hay orden.",
+            "Na ulici je red."
+        ],
+        [
+            "la seguridad",
+            "bezbednost",
+            "La seguridad es importante para todos.",
+            "Bezbednost je važna za sve."
+        ],
+        [
+            "la ayuda",
+            "pomoć",
+            "Hace falta la ayuda de la policía.",
+            "Potrebna je pomoć policije."
+        ],
+        [
+            "la llamada",
+            "poziv",
+            "La llamada llegó a las dos.",
+            "Poziv je stigao u dva sata."
+        ],
+        [
+            "vigilar",
+            "čuvati",
+            "La policía vigila la ciudad.",
+            "Policija čuva grad."
+        ],
+        [
+            "comprobar",
+            "proveravati",
+            "El inspector comprueba los documentos.",
+            "Inspektor proverava dokumenta."
+        ],
+        [
+            "parar",
+            "zaustavljati",
+            "El agente para el coche.",
+            "Policajac zaustavlja automobil."
+        ],
+        [
+            "detener",
+            "privoditi",
+            "Detienen al ladrón.",
+            "Lopova privode."
+        ],
+        [
+            "buscar",
+            "tražiti",
+            "La policía busca a un testigo.",
+            "Policija traži svedoka."
+        ],
+        [
+            "escribir",
+            "pisati",
+            "Escribe un atestado.",
+            "On piše zapisnik."
+        ],
+        [
+            "ayudar",
+            "pomagati",
+            "La policía ayuda a la gente.",
+            "Policija pomaže ljudima."
+        ],
+        [
+            "infringir",
+            "kršiti",
+            "No se debe infringir la ley.",
+            "Ne sme se kršiti zakon."
+        ],
+        [
+            "pagar",
+            "plaćati",
+            "Hay que pagar una multa.",
+            "Treba platiti kaznu."
+        ],
+        [
+            "honrado",
+            "pošten",
+            "Es un hombre honrado.",
+            "On je pošten čovek."
+        ],
+        [
+            "educado",
+            "učtiv",
+            "El agente es educado.",
+            "Policajac je učtiv."
+        ],
+        [
+            "estricto",
+            "strog",
+            "La ley es estricta.",
+            "Zakon je strog."
+        ]
+    ],
+    "story": {
+        "title_es": "Una cartera perdida",
+        "title_sr": "Izgubljeni novčanik",
+        "text": "Ayer{juče|ayer} perdí{izgubio sam|perder} mi{svoj|mi} cartera{novčanik|cartera}. Dentro{unutra|dentro} estaban{su bili|estar} mis{moji|mi} documentos{dokumenti|documento}: el{—|el} pasaporte{pasoš|pasaporte} y{i|y} el{—|el} carné{vozačka|carné} de{—|de} conducir{dozvola|conducir}. Fui{otišao sam|ir} a{u|a} la{—|el} comisaría{policijsku stanicu|comisaría}.\n\nEl{—|el} policía{policajac|policía} escribió{napisao je|escribir} una{jednu|un} denuncia{prijavu|denuncia} y{i|y} me{mi|me} hizo{postavio je|hacer} preguntas{pitanja|pregunta}. Me{mi|me} dijo{rekao je|decir}: «La{—|el} patrulla{patrola|patrulla} buscará{tražiće|buscar} un{jednog|un} testigo{svedoka|testigo}». Dos{dva|dos} días{dana|día} después{posle|después} recibí{dobio sam|recibir} una{jedan|un} llamada{poziv|llamada}: alguien{neko|alguien} encontró{našao je|encontrar} la{—|el} cartera{novčanik|cartera}.\n\nUn{jedan|un} objeto{predmet|objeto} encontrado{nađen|encontrado} se{se|se} lleva{nosi|llevar} a{u|a} la{—|el} policía{policiju|policía}. Fui{otišao sam|ir} a{po|a} recogerla{da je uzmem|recoger}. ¡Qué{kako|qué} alegría{radost|alegría}! La{—|el} policía{policija|policía} ayuda{pomaže|ayudar} a{—|a} la{—|el} gente{ljudima|gente} y{i|y} mantiene{održava|mantener} el{—|el} orden{red|orden} en{na|en} la{—|el} calle{ulici|calle}. ¡Los{—|el} agentes{agenti|agente} son{su|ser} educados{učtivi|educado}!"
+    }
+}

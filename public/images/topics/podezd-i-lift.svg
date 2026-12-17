@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#f1f5f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="172" width="320" height="28" fill="#94a3b8"/>
+  <!-- building -->
+  <rect x="40" y="16" width="140" height="156" fill="#fde68a" stroke="#a16207" stroke-width="3"/>
+  <g fill="#bae6fd" stroke="#a16207" stroke-width="2">
+    <rect x="52" y="28" width="22" height="22"/><rect x="88" y="28" width="22" height="22"/><rect x="124" y="28" width="22" height="22"/>
+    <rect x="52" y="64" width="22" height="22"/><rect x="88" y="64" width="22" height="22"/><rect x="124" y="64" width="22" height="22"/>
+    <rect x="52" y="100" width="22" height="22"/><rect x="88" y="100" width="22" height="22"/><rect x="124" y="100" width="22" height="22"/>
+  </g>
+  <rect x="94" y="138" width="34" height="34" fill="#78350f" stroke="#451a03" stroke-width="2"/>
+  <rect x="100" y="148" width="10" height="14" fill="#e2e8f0"/>
+  <!-- lift cabin -->
+  <rect x="208" y="30" width="80" height="130" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="4"/>
+  <path d="M248 30 V160" stroke="#475569" stroke-width="3"/>
+  <rect x="226" y="10" width="44" height="16" rx="4" fill="#0f172a"/>
+  <path d="M240 18 l6 -4 l6 4" stroke="#22c55e" stroke-width="3" fill="none"/>
+  <rect x="290" y="70" width="14" height="40" rx="4" fill="#475569"/>
+  <circle cx="297" cy="82" r="3.5" fill="#fde047"/><circle cx="297" cy="98" r="3.5" fill="#94a3b8"/>
+  <!-- number -->
+  <text x="248" y="190" font-size="14" text-anchor="middle" fill="#475569" font-family="sans-serif">9</text>
+</svg>

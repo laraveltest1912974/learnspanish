@@ -1,0 +1,210 @@
+{
+    "name": "The fire service",
+    "description": "Firefighters, fire, the fire engine, rescue and fire safety",
+    "words": [
+        [
+            "firefighter",
+            "The firefighter arrives quickly."
+        ],
+        [
+            "fire",
+            "A fire broke out in the house."
+        ],
+        [
+            "fire",
+            "The fire spreads quickly."
+        ],
+        [
+            "flame",
+            "The flame is very high."
+        ],
+        [
+            "smoke",
+            "Black smoke comes from the window."
+        ],
+        [
+            "spark",
+            "One spark can cause a fire."
+        ],
+        [
+            "match",
+            "Matches are not toys for children."
+        ],
+        [
+            "fire engine",
+            "The fire engine drives with a siren."
+        ],
+        [
+            "siren",
+            "The siren wails loudly."
+        ],
+        [
+            "fire station",
+            "The fire station is nearby."
+        ],
+        [
+            "number",
+            "The firefighters' number is zero one."
+        ],
+        [
+            "call",
+            "A call came in."
+        ],
+        [
+            "address",
+            "State the address."
+        ],
+        [
+            "hose",
+            "The firefighter pulls the hose."
+        ],
+        [
+            "hydrant",
+            "The hydrant stands in the street."
+        ],
+        [
+            "water",
+            "Water is poured on the fire."
+        ],
+        [
+            "foam",
+            "Oil fires are put out with foam."
+        ],
+        [
+            "fire extinguisher",
+            "The fire extinguisher hangs on the wall."
+        ],
+        [
+            "axe",
+            "An axe is needed to open the door."
+        ],
+        [
+            "ladder",
+            "The ladder goes up to the third floor."
+        ],
+        [
+            "helmet",
+            "The helmet protects the head."
+        ],
+        [
+            "suit",
+            "A fireproof suit does not burn."
+        ],
+        [
+            "mask",
+            "The mask helps breathing in smoke."
+        ],
+        [
+            "gloves",
+            "Gloves protect the hands from fire."
+        ],
+        [
+            "rescuer",
+            "The rescuer carries out a child."
+        ],
+        [
+            "person",
+            "A person remained in the house."
+        ],
+        [
+            "victim",
+            "There are no victims."
+        ],
+        [
+            "burn",
+            "The burn is very painful."
+        ],
+        [
+            "ambulance",
+            "The ambulance is already on the way."
+        ],
+        [
+            "building",
+            "The building is on fire."
+        ],
+        [
+            "floor",
+            "The fire is on the fifth floor."
+        ],
+        [
+            "stairwell",
+            "The stairwell is full of smoke."
+        ],
+        [
+            "emergency exit",
+            "The emergency exit is open."
+        ],
+        [
+            "alarm",
+            "The alarm went off."
+        ],
+        [
+            "evacuation",
+            "The evacuation has begun."
+        ],
+        [
+            "panic",
+            "Panic will not help."
+        ],
+        [
+            "calm",
+            "The main thing is to stay calm."
+        ],
+        [
+            "to extinguish",
+            "Firefighters extinguish the fire."
+        ],
+        [
+            "to burn",
+            "The house is burning."
+        ],
+        [
+            "to rescue",
+            "They rescue people."
+        ],
+        [
+            "to call",
+            "Call zero one."
+        ],
+        [
+            "to run out",
+            "People run out of the house."
+        ],
+        [
+            "to breathe",
+            "It is hard to breathe in smoke."
+        ],
+        [
+            "to crawl",
+            "In smoke you must crawl."
+        ],
+        [
+            "to open",
+            "The door is opened carefully."
+        ],
+        [
+            "to warn",
+            "The siren warns people."
+        ],
+        [
+            "brave",
+            "Firefighters are very brave."
+        ],
+        [
+            "dangerous",
+            "Fire is dangerous."
+        ],
+        [
+            "hot",
+            "The wall is hot."
+        ],
+        [
+            "fast",
+            "Fast help is needed."
+        ]
+    ],
+    "story": {
+        "title": "Firefighters on a call",
+        "text": "Anoche{last night} se{—} declaró{broke out} un{a} incendio{fire} en{in} nuestro{our} edificio{building}. De{from} la{the} ventana{window} salía{came} humo{smoke} negro{black}. Un{a} vecino{neighbour} llamó{called} al{—} número{number} de{of} los{the} bomberos{firefighters} y{and} dijo{said} la{the} dirección{address}.\n\nPronto{soon} llegó{arrived} el{the} camión{fire} de{—} bomberos{engine} con{with} la{the} sirena{siren}. Los{the} bomberos{firefighters} llevaban{wore} casco{helmet}, un{a} traje{suit} ignífugo{—} y{and} una{a} máscara{mask}. Sacaron{pulled} la{the} manguera{hose} del{from the} hidrante{hydrant} y{and} apagaron{extinguished} el{the} fuego{fire}.\n\nUna{a} rescatador{rescuer} entró{went in} por{through} la{the} escalera{ladder} de{—} mano{—} y{and} sacó{carried out} a{—} una{a} persona{person}. No{there were} hubo{no} víctimas{victims}. La{the} evacuación{evacuation} fue{was} tranquila{calm}. ¡Los{the} bomberos{firefighters} son{are} muy{very} valientes{brave}!"
+    }
+}

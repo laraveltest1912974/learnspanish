@@ -1,0 +1,210 @@
+{
+    "name": "The entrance hall and the lift",
+    "description": "The building, the entrance, the lift, the floor, neighbors, the intercom and life in an apartment block",
+    "words": [
+        [
+            "apartment block",
+            "We live in an apartment block."
+        ],
+        [
+            "entrance hall",
+            "The entrance hall is clean."
+        ],
+        [
+            "door",
+            "The entrance door is heavy."
+        ],
+        [
+            "intercom",
+            "The intercom doesn't work."
+        ],
+        [
+            "code",
+            "I know the door code."
+        ],
+        [
+            "key",
+            "The key is in the pocket."
+        ],
+        [
+            "mailbox",
+            "There is a letter in the mailbox."
+        ],
+        [
+            "concierge",
+            "The concierge sits at the entrance."
+        ],
+        [
+            "lift",
+            "The lift goes to the ninth floor."
+        ],
+        [
+            "button",
+            "Press the button."
+        ],
+        [
+            "floor",
+            "We live on the fifth floor."
+        ],
+        [
+            "ground floor",
+            "There is a shop on the ground floor."
+        ],
+        [
+            "top floor",
+            "The top floor is the highest."
+        ],
+        [
+            "stairs",
+            "I walk up the stairs."
+        ],
+        [
+            "step",
+            "The step is very high."
+        ],
+        [
+            "handrail",
+            "Hold on to the handrail."
+        ],
+        [
+            "landing",
+            "There are four flats on the landing."
+        ],
+        [
+            "flat",
+            "Our flat is number twelve."
+        ],
+        [
+            "doorbell",
+            "The doorbell rings loudly."
+        ],
+        [
+            "doormat",
+            "The doormat lies by the door."
+        ],
+        [
+            "neighbor",
+            "The neighbor lives a floor above."
+        ],
+        [
+            "female neighbor",
+            "The neighbor is very kind."
+        ],
+        [
+            "noise",
+            "Noise is heard at night."
+        ],
+        [
+            "quiet",
+            "After ten it is quiet."
+        ],
+        [
+            "garbage chute",
+            "Rubbish is thrown into the chute."
+        ],
+        [
+            "bin",
+            "The bin stands in the yard."
+        ],
+        [
+            "yard",
+            "Children play in the yard."
+        ],
+        [
+            "bench",
+            "A bench stands by the entrance."
+        ],
+        [
+            "sandbox",
+            "Toddlers play in the sandbox."
+        ],
+        [
+            "parking",
+            "The car park by the house is full."
+        ],
+        [
+            "basement",
+            "Bicycles are kept in the basement."
+        ],
+        [
+            "attic",
+            "The entrance to the attic is closed."
+        ],
+        [
+            "roof",
+            "An antenna stands on the roof."
+        ],
+        [
+            "radiator",
+            "The radiator is warm."
+        ],
+        [
+            "heating",
+            "The heating was turned on in October."
+        ],
+        [
+            "hot water",
+            "The hot water was turned off."
+        ],
+        [
+            "meter",
+            "The meter reading must be recorded."
+        ],
+        [
+            "building manager",
+            "The building manager handles building matters."
+        ],
+        [
+            "resident",
+            "The residents gathered in the yard."
+        ],
+        [
+            "meeting",
+            "The residents' meeting is on Saturday."
+        ],
+        [
+            "notice",
+            "A notice hangs on the door."
+        ],
+        [
+            "to enter",
+            "Please come in."
+        ],
+        [
+            "to go out",
+            "I go out of the entrance."
+        ],
+        [
+            "to go up",
+            "We go up in the lift."
+        ],
+        [
+            "to go down",
+            "The children go down the stairs."
+        ],
+        [
+            "to press",
+            "Press the button."
+        ],
+        [
+            "to ring",
+            "The guests ring at the door."
+        ],
+        [
+            "to open",
+            "I open the door with a key."
+        ],
+        [
+            "to close",
+            "The door is locked."
+        ],
+        [
+            "to greet",
+            "You should greet your neighbors."
+        ]
+    ],
+    "story": {
+        "title": "In a block of flats",
+        "text": "Vivimos{we live} en{in} un{a} bloque{block} de{of} pisos{flats}. En{at} el{the} portal{entrance} hay{there is} un{a} portero{intercom} automático{—} y{and} un{a} conserje{concierge}. Saco{I take out} la{the} llave{key} del{from the} bolsillo{pocket} y{and} abro{I open} la{the} puerta{door}.\n\nPulso{I press} el{the} botón{button} del{of the} ascensor{lift}. Vivimos{we live} en{on} la{the} quinta{fifth} planta{floor}. A{—} veces{—} subo{I go up} por{up} la{the} escalera{stairs}. En{on} el{the} rellano{landing} hay{there are} cuatro{four} pisos{flats}. Delante{in front} de{of} la{the} puerta{door} hay{there is} un{a} felpudo{doormat}.\n\nLos{the} vecinos{neighbours} son{are} amables{kind}: siempre{always} nos{ourselves} saludamos{we greet}. Después{after} de{—} las{the} diez{ten} hay{there is} silencio{quiet}. En{in} el{the} patio{yard} hay{there are} un{a} banco{bench} y{and} un{a} arenero{sandbox}. ¡Es{is} un{a} edificio{building} tranquilo{quiet}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Thunderstorms and hurricanes",
+    "description": "Thunder, lightning, rain, wind, hurricanes, floods and preparing for bad weather",
+    "words": [
+        [
+            "thunderstorm",
+            "A thunderstorm began in the evening."
+        ],
+        [
+            "thunder",
+            "Thunder rumbles over the city."
+        ],
+        [
+            "lightning",
+            "Lightning lit up the sky."
+        ],
+        [
+            "storm cloud",
+            "There is a dark cloud over the forest."
+        ],
+        [
+            "sky",
+            "The sky turned grey."
+        ],
+        [
+            "rain",
+            "It rains all night."
+        ],
+        [
+            "downpour",
+            "The downpour lasts an hour."
+        ],
+        [
+            "drop",
+            "The first drop fell on the ground."
+        ],
+        [
+            "hail",
+            "Hail destroyed the flowers."
+        ],
+        [
+            "wind",
+            "The wind tears off leaves."
+        ],
+        [
+            "gust",
+            "A gust of wind closed the window."
+        ],
+        [
+            "storm",
+            "The storm rages for three hours."
+        ],
+        [
+            "hurricane",
+            "The hurricane approaches the coast."
+        ],
+        [
+            "tornado",
+            "The tornado raises dust."
+        ],
+        [
+            "flood",
+            "The flood submerged the streets."
+        ],
+        [
+            "puddle",
+            "There is a big puddle on the road."
+        ],
+        [
+            "stream",
+            "A stream runs along the street."
+        ],
+        [
+            "rainbow",
+            "A rainbow appeared after the storm."
+        ],
+        [
+            "forecast",
+            "The forecast promises a thunderstorm."
+        ],
+        [
+            "warning",
+            "A storm warning came."
+        ],
+        [
+            "siren",
+            "The siren warns of a storm."
+        ],
+        [
+            "shelter",
+            "People hide in a shelter."
+        ],
+        [
+            "basement",
+            "It is safe in the basement."
+        ],
+        [
+            "umbrella",
+            "Take an umbrella."
+        ],
+        [
+            "raincoat",
+            "The raincoat is waterproof."
+        ],
+        [
+            "rubber boots",
+            "Rubber boots stand in the hallway."
+        ],
+        [
+            "window",
+            "The window must be closed."
+        ],
+        [
+            "tree",
+            "A tree fell onto the road."
+        ],
+        [
+            "electricity",
+            "The electricity was cut off."
+        ],
+        [
+            "candle",
+            "We lit a candle."
+        ],
+        [
+            "flashlight",
+            "The flashlight lies in the drawer."
+        ],
+        [
+            "radio",
+            "News is broadcast on the radio."
+        ],
+        [
+            "roof",
+            "The wind tore off the roof."
+        ],
+        [
+            "danger",
+            "The danger has passed."
+        ],
+        [
+            "quiet",
+            "Quiet fell after the storm."
+        ],
+        [
+            "freshness",
+            "There is freshness in the air."
+        ],
+        [
+            "to thunder",
+            "Thunder rumbles."
+        ],
+        [
+            "to flash",
+            "Lightning flashes."
+        ],
+        [
+            "to pour",
+            "It is pouring rain."
+        ],
+        [
+            "to blow",
+            "The wind blows hard."
+        ],
+        [
+            "to rage",
+            "The storm rages."
+        ],
+        [
+            "to flood",
+            "Water floods the basement."
+        ],
+        [
+            "to hide",
+            "We hide under a roof."
+        ],
+        [
+            "to close",
+            "Close the windows!"
+        ],
+        [
+            "to turn off",
+            "Turn off the television."
+        ],
+        [
+            "to be afraid",
+            "Don't be afraid, it's only a storm."
+        ],
+        [
+            "to subside",
+            "The storm subsides."
+        ],
+        [
+            "strong",
+            "The wind is strong."
+        ],
+        [
+            "loud",
+            "The thunder is very loud."
+        ],
+        [
+            "dark",
+            "The sky is dark."
+        ]
+    ],
+    "story": {
+        "title": "A summer thunderstorm",
+        "text": "Esta{this} tarde{evening} el{the} cielo{sky} se{—} puso{turned} oscuro{dark}. Había{there was} un{a} nubarrón{storm cloud} sobre{over} el{the} bosque{forest}. El{the} pronóstico{forecast} anunció{announced} una{a} tormenta{thunderstorm} y{and} la{the} sirena{siren} avisó{warned} a{—} la{the} gente{people}.\n\nCerramos{we close} las{the} ventanas{windows}. Empezó{began} a{to} llover{rain} y{and} cayeron{fell} las{the} primeras{first} gotas{drops}. Luego{then} llegó{came} el{the} chaparrón{downpour}. Un{a} relámpago{lightning} iluminó{lit up} el{the} cielo{sky} y{and} el{the} trueno{thunder} retumbó{rumbled}. El{the} viento{wind} soplaba{blew} fuerte{hard}.\n\nSe{—} cortó{was cut} la{the} electricidad{electricity}, y{and} encendimos{we lit} una{a} vela{candle} y{and} una{a} linterna{flashlight}. Después{then} la{the} tormenta{storm} amainó{subsided}. Apareció{appeared} un{a} arcoíris{rainbow} y{and} en{on} la{the} carretera{road} había{there were} charcos{puddles}. ¡Qué{what} calma{calm}!"
+    }
+}
