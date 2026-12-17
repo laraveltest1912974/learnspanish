@@ -1,0 +1,210 @@
+{
+    "name": "Language and speech",
+    "description": "Words, grammar, pronunciation and learning a language",
+    "words": [
+        [
+            "language",
+            "The Russian language is beautiful."
+        ],
+        [
+            "speech",
+            "His speech is clear."
+        ],
+        [
+            "word",
+            "This is a new word."
+        ],
+        [
+            "sentence",
+            "Read the sentence aloud."
+        ],
+        [
+            "phrase",
+            "This phrase is very useful."
+        ],
+        [
+            "letter",
+            "The alphabet has thirty-three letters."
+        ],
+        [
+            "alphabet",
+            "I know the Russian alphabet."
+        ],
+        [
+            "sound",
+            "This is a hard sound."
+        ],
+        [
+            "vowel",
+            "“A” is a vowel."
+        ],
+        [
+            "consonant",
+            "“B” is a consonant."
+        ],
+        [
+            "stress",
+            "The stress falls on the second syllable."
+        ],
+        [
+            "syllable",
+            "The word has three syllables."
+        ],
+        [
+            "pronunciation",
+            "She has good pronunciation."
+        ],
+        [
+            "accent",
+            "He has a slight accent."
+        ],
+        [
+            "grammar",
+            "Grammar is hard."
+        ],
+        [
+            "case",
+            "Russian has six cases."
+        ],
+        [
+            "gender",
+            "The word is masculine."
+        ],
+        [
+            "verb",
+            "This is a verb of motion."
+        ],
+        [
+            "noun",
+            "“Dom” is a noun."
+        ],
+        [
+            "adjective",
+            "An adjective answers the question “what kind?”."
+        ],
+        [
+            "pronoun",
+            "“I” is a pronoun."
+        ],
+        [
+            "adverb",
+            "“Quickly” is an adverb."
+        ],
+        [
+            "ending",
+            "The ending of the word changes."
+        ],
+        [
+            "root",
+            "The root is the main part of the word."
+        ],
+        [
+            "dictionary",
+            "I look up the word in the dictionary."
+        ],
+        [
+            "textbook",
+            "The textbook is on the table."
+        ],
+        [
+            "translation",
+            "The translation is accurate."
+        ],
+        [
+            "translator",
+            "The translator knows three languages."
+        ],
+        [
+            "question",
+            "I have a question."
+        ],
+        [
+            "rule",
+            "You must learn this rule."
+        ],
+        [
+            "dictation",
+            "There is a dictation tomorrow."
+        ],
+        [
+            "reading",
+            "Reading helps you learn a language."
+        ],
+        [
+            "communication",
+            "Communication is key in learning a language."
+        ],
+        [
+            "joke",
+            "This joke is funny."
+        ],
+        [
+            "proverb",
+            "A Russian proverb is wise."
+        ],
+        [
+            "tongue twister",
+            "A tongue twister is hard to say."
+        ],
+        [
+            "poem",
+            "I learned the poem by heart."
+        ],
+        [
+            "to speak",
+            "I am learning to speak Russian."
+        ],
+        [
+            "to learn",
+            "I am learning new words."
+        ],
+        [
+            "to repeat",
+            "Repeat after me."
+        ],
+        [
+            "to remember",
+            "Words are easy to remember in a game."
+        ],
+        [
+            "to pronounce",
+            "How do you pronounce this word?"
+        ],
+        [
+            "to translate",
+            "I am translating a text."
+        ],
+        [
+            "to understand",
+            "I understand Russian."
+        ],
+        [
+            "to explain",
+            "The teacher explains the rule."
+        ],
+        [
+            "dialogue",
+            "Let's read the dialogue."
+        ],
+        [
+            "mistake",
+            "There is one mistake in the dictation."
+        ],
+        [
+            "exercise",
+            "Do the exercise."
+        ],
+        [
+            "letter",
+            "I am writing a letter in Russian."
+        ],
+        [
+            "number",
+            "This is plural."
+        ]
+    ],
+    "story": {
+        "title": "A Russian lesson",
+        "text": "Hoy{today} tenemos{we have} una{a} clase{class} de{of} español{Spanish}. La{the} profesora{teacher} explica{explains} una{a} regla{rule} de{of} gramática{grammar}. Escribimos{we write} una{a} oración{sentence} en{in} el{the} cuaderno{notebook} y{and} buscamos{we look up} una{a} palabra{word} nueva{new} en{in} el{the} diccionario{dictionary}.\n\nDespués{then} repetimos{we repeat} las{the} palabras{words} y{and} practicamos{we practise} la{the} pronunciación{pronunciation}. Hay{there are} sonidos{sounds} difíciles{difficult}, y{and} hay{there is} que{—} separar{divide} las{the} sílabas{syllables}. Aprendo{I learn} las{the} vocales{vowels} y{and} las{the} consonantes{consonants}.\n\nLuego{then} leemos{we read} un{a} diálogo{dialogue} y{and} hacemos{we do} un{a} ejercicio{exercise}. Entiendo{I understand} cada{more}  vez{—} más{—}. ¡Me{me} gusta{I like} hablar{to speak} español{Spanish}!"
+    }
+}

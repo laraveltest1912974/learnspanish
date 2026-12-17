@@ -1,0 +1,210 @@
+{
+    "name": "Autumn",
+    "description": "Leaves, rain, the harvest and autumn days",
+    "words": [
+        [
+            "autumn",
+            "Autumn is a beautiful time."
+        ],
+        [
+            "September",
+            "School starts in September."
+        ],
+        [
+            "October",
+            "October is cold."
+        ],
+        [
+            "November",
+            "There is little light in November."
+        ],
+        [
+            "leaf",
+            "A leaf fell to the ground."
+        ],
+        [
+            "leaf fall",
+            "The leaves are falling in the park."
+        ],
+        [
+            "yellow",
+            "The leaves are yellow."
+        ],
+        [
+            "red",
+            "The maple is red."
+        ],
+        [
+            "orange",
+            "The pumpkin is orange."
+        ],
+        [
+            "brown",
+            "Chestnuts are brown."
+        ],
+        [
+            "rain",
+            "It is raining."
+        ],
+        [
+            "puddle",
+            "Children jump in puddles."
+        ],
+        [
+            "umbrella",
+            "Take an umbrella."
+        ],
+        [
+            "raincoat",
+            "The raincoat is wet."
+        ],
+        [
+            "boots",
+            "I will put on boots."
+        ],
+        [
+            "wind",
+            "A cold wind is blowing."
+        ],
+        [
+            "fog",
+            "There is thick fog in the morning."
+        ],
+        [
+            "cloud",
+            "There is a grey cloud in the sky."
+        ],
+        [
+            "storm cloud",
+            "A storm cloud hangs over the city."
+        ],
+        [
+            "cold",
+            "The cold is getting stronger."
+        ],
+        [
+            "frost",
+            "There was a frost at night."
+        ],
+        [
+            "hoarfrost",
+            "There is hoarfrost on the grass."
+        ],
+        [
+            "harvest",
+            "The harvest has been gathered."
+        ],
+        [
+            "apple",
+            "The apple is ripe."
+        ],
+        [
+            "pear",
+            "The pear is sweet."
+        ],
+        [
+            "pumpkin",
+            "The pumpkin is very big."
+        ],
+        [
+            "grapes",
+            "The grapes are ripe."
+        ],
+        [
+            "mushroom",
+            "There are many mushrooms in autumn."
+        ],
+        [
+            "nut",
+            "The squirrel gathers nuts."
+        ],
+        [
+            "supplies",
+            "We make supplies for winter."
+        ],
+        [
+            "jam",
+            "Grandma makes jam."
+        ],
+        [
+            "flock",
+            "A flock of birds flies south."
+        ],
+        [
+            "jumper",
+            "I put on a jumper."
+        ],
+        [
+            "scarf",
+            "The scarf is warm."
+        ],
+        [
+            "hat",
+            "Put on a hat."
+        ],
+        [
+            "jacket",
+            "The jacket is warm."
+        ],
+        [
+            "warm",
+            "You need warm clothes."
+        ],
+        [
+            "damp",
+            "It is damp outside."
+        ],
+        [
+            "overcast",
+            "The day is overcast."
+        ],
+        [
+            "to get dark",
+            "It gets dark quickly in the evening."
+        ],
+        [
+            "to fall",
+            "The leaves fall."
+        ],
+        [
+            "to turn yellow",
+            "The grass starts to turn yellow."
+        ],
+        [
+            "to turn red",
+            "The rowan turns red."
+        ],
+        [
+            "to collect",
+            "We collect leaves."
+        ],
+        [
+            "to gather in",
+            "We gather in the harvest."
+        ],
+        [
+            "to get ready",
+            "Everyone gets ready for winter."
+        ],
+        [
+            "to feel sad",
+            "I feel a little sad in the rain."
+        ],
+        [
+            "to rustle",
+            "Leaves rustle underfoot."
+        ],
+        [
+            "to blow",
+            "The wind blows from the north."
+        ],
+        [
+            "to drizzle",
+            "It drizzles all day."
+        ]
+    ],
+    "story": {
+        "title": "An autumn walk",
+        "text": "Hoy{today} paseamos{we walk} por{through} el{the} parque{park}. Es{is} el{the} otoño{autumn}. Las{the} hojas{leaves} son{is} amarillas{yellow} y{and} rojas{red}, y{and} crujen{rustle} bajo{under} los{the} pies{feet}. Recogemos{we collect} hojas{leaves} bonitas{beautiful}.\n\nSopla{blows} un{a} viento{wind} frío{cold} y{and} me{me} pongo{I put on} la{the} bufanda{scarf} y{and} el{the} gorro{hat}. Por{in} la{the} mañana{morning} hubo{there was} niebla{fog} y{and} escarcha{hoarfrost}. Ahora{now} empieza{starts} a{to} lloviznar{drizzle}, y{and} abrimos{we open} el{the} paraguas{umbrella}.\n\nEn{at} casa{home} la{the} abuela{grandmother} guarda{stores} la{the} cosecha{harvest}: manzanas{apples}, peras{pears} y{and} calabazas{pumpkins}. Hace{makes} mermelada{jam} para{for} el{the} invierno{winter}. ¡El{the} otoño{autumn} es{is} hermoso{beautiful}!"
+    }
+}

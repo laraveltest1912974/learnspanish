@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- road -->
+  <rect y="120" width="320" height="80" fill="#475569"/>
+  <path d="M0 160 H320" stroke="#fff" stroke-width="4" stroke-dasharray="22 16"/>
+  <g stroke="#fff" stroke-width="10" opacity=".9"><path d="M240 124 v72 M258 124 v72 M276 124 v72 M294 124 v72"/></g>
+  <rect y="108" width="320" height="12" fill="#94a3b8"/>
+  <!-- traffic light -->
+  <g transform="translate(60 120)">
+    <rect x="-4" y="-80" width="8" height="80" fill="#334155"/>
+    <rect x="-18" y="-130" width="36" height="64" rx="8" fill="#1e293b"/>
+    <circle cx="0" cy="-116" r="9" fill="#ef4444"/><circle cx="0" cy="-98" r="9" fill="#78716c"/><circle cx="0" cy="-80" r="9" fill="#166534"/>
+  </g>
+  <!-- sign -->
+  <g transform="translate(140 108)">
+    <rect x="-3" y="-60" width="6" height="60" fill="#64748b"/>
+    <circle cy="-76" r="22" fill="#fff" stroke="#dc2626" stroke-width="6"/>
+    <text x="-12" y="-68" font-size="20" font-family="sans-serif" font-weight="700" fill="#0f172a">50</text>
+  </g>
+  <!-- car -->
+  <g transform="translate(120 160)">
+    <path d="M-56 0 v-18 q0 -10 10 -12 l16 -4 l12 -18 h44 l14 18 q22 2 24 14 v20z" fill="#2563eb"/>
+    <path d="M-14 -34 l8 -14 h34 l12 14z" fill="#bae6fd"/>
+    <circle cx="-30" cy="2" r="12" fill="#1e293b"/><circle cx="34" cy="2" r="12" fill="#1e293b"/>
+    <circle cx="-30" cy="2" r="5" fill="#cbd5e1"/><circle cx="34" cy="2" r="5" fill="#cbd5e1"/>
+    <rect x="62" y="-16" width="8" height="6" fill="#fde047"/>
+  </g>
+  <!-- pedestrian -->
+  <g transform="translate(268 120)">
+    <circle cy="-44" r="8" fill="#fcd9a8"/><path d="M-8 -34 h16 l4 22 h-24z" fill="#ec4899"/>
+    <path d="M-5 -12 v14 M5 -12 v14" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

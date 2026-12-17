@@ -1,0 +1,313 @@
+{
+    "slug": "dorozhnoe-dvizhenie",
+    "name_es": "El tráfico",
+    "name_sr": "Saobraćaj",
+    "description": "Semafor, pravila, vozila i bezbednost na putu",
+    "words": [
+        [
+            "la carretera",
+            "put",
+            "La carretera es ancha.",
+            "Put je širok."
+        ],
+        [
+            "la calle",
+            "ulica",
+            "Andamos por la calle.",
+            "Idemo ulicom."
+        ],
+        [
+            "el cruce",
+            "raskrsnica",
+            "En el cruce hay un semáforo.",
+            "Na raskrsnici je semafor."
+        ],
+        [
+            "el semáforo",
+            "semafor",
+            "El semáforo está en rojo.",
+            "Semafor pokazuje crveno."
+        ],
+        [
+            "el peatón",
+            "pešak",
+            "El peatón camina por el paso.",
+            "Pešak ide po prelazu."
+        ],
+        [
+            "el paso de peatones",
+            "pešački prelaz",
+            "El paso de peatones está cerca.",
+            "Pešački prelaz je blizu."
+        ],
+        [
+            "la acera",
+            "trotoar",
+            "Los niños van por la acera.",
+            "Deca idu po trotoaru."
+        ],
+        [
+            "el arcén",
+            "bankina",
+            "El coche está en el arcén.",
+            "Auto stoji na bankini."
+        ],
+        [
+            "el carril",
+            "traka",
+            "Este es el carril izquierdo.",
+            "Ovo je leva traka."
+        ],
+        [
+            "la señal",
+            "znak",
+            "La señal prohíbe girar.",
+            "Znak zabranjuje skretanje."
+        ],
+        [
+            "la marca vial",
+            "oznake na putu",
+            "Las marcas viales son blancas.",
+            "Oznake na putu su bele."
+        ],
+        [
+            "las normas",
+            "pravila",
+            "Hay que conocer las normas.",
+            "Pravila treba znati."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad aquí es de sesenta.",
+            "Brzina je ovde šezdeset."
+        ],
+        [
+            "el límite",
+            "ograničenje",
+            "El límite de velocidad es de cincuenta.",
+            "Ograničenje brzine je pedeset."
+        ],
+        [
+            "la multa",
+            "kazna",
+            "La multa por exceso de velocidad es grande.",
+            "Kazna za brzinu je velika."
+        ],
+        [
+            "el inspector",
+            "inspektor",
+            "El inspector paró el coche.",
+            "Inspektor je zaustavio auto."
+        ],
+        [
+            "el policía",
+            "policajac",
+            "El policía dirige el tráfico.",
+            "Policajac reguliše saobraćaj."
+        ],
+        [
+            "el conductor",
+            "vozač",
+            "El conductor conduce con cuidado.",
+            "Vozač vozi oprezno."
+        ],
+        [
+            "el pasajero",
+            "putnik",
+            "El pasajero se abrocha el cinturón.",
+            "Putnik vezuje pojas."
+        ],
+        [
+            "el coche",
+            "auto",
+            "El coche va rápido.",
+            "Auto vozi brzo."
+        ],
+        [
+            "el autobús",
+            "autobus",
+            "El autobús está en la parada.",
+            "Autobus stoji na stanici."
+        ],
+        [
+            "el camión",
+            "kamion",
+            "El camión lleva arena.",
+            "Kamion vozi pesak."
+        ],
+        [
+            "la moto",
+            "motocikl",
+            "La moto hace mucho ruido.",
+            "Motocikl je veoma bučan."
+        ],
+        [
+            "el taxi",
+            "taksi",
+            "El taxi espera en el portal.",
+            "Taksi čeka ispred ulaza."
+        ],
+        [
+            "el atasco",
+            "gužva",
+            "En el centro hay un atasco.",
+            "U centru je gužva."
+        ],
+        [
+            "el accidente",
+            "saobraćajna nesreća",
+            "Hubo un accidente en la carretera.",
+            "Na putu se dogodila nesreća."
+        ],
+        [
+            "el cinturón",
+            "pojas",
+            "Abróchate el cinturón.",
+            "Veži pojas."
+        ],
+        [
+            "la matrícula",
+            "tablica",
+            "La matrícula del coche se lee mal.",
+            "Tablica auta se loše čita."
+        ],
+        [
+            "el carné de conducir",
+            "vozačka dozvola",
+            "Tiene el carné de conducir.",
+            "On ima vozačku dozvolu."
+        ],
+        [
+            "el aparcamiento",
+            "parking",
+            "El aparcamiento es de pago.",
+            "Parking se plaća."
+        ],
+        [
+            "la gasolina",
+            "benzin",
+            "La gasolina es cada vez más cara.",
+            "Benzin poskupljuje."
+        ],
+        [
+            "la gasolinera",
+            "pumpa",
+            "La gasolinera está cerca.",
+            "Pumpa je blizu."
+        ],
+        [
+            "el giro",
+            "skretanje",
+            "Más adelante hay un giro a la izquierda.",
+            "Ispred je skretanje levo."
+        ],
+        [
+            "el cambio de sentido",
+            "okret",
+            "Está prohibido el cambio de sentido.",
+            "Okret je zabranjen."
+        ],
+        [
+            "el adelantamiento",
+            "preticanje",
+            "Aquí el adelantamiento es peligroso.",
+            "Preticanje je ovde opasno."
+        ],
+        [
+            "el freno",
+            "kočnica",
+            "Pisa el freno.",
+            "Pritisni kočnicu."
+        ],
+        [
+            "el intermitente",
+            "signal",
+            "El conductor pone el intermitente.",
+            "Vozač daje signal."
+        ],
+        [
+            "el faro",
+            "far",
+            "Los faros están encendidos.",
+            "Farovi gore."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "Mira en el espejo.",
+            "Pogledaj u ogledalo."
+        ],
+        [
+            "conducir",
+            "voziti",
+            "Conducimos a la ciudad.",
+            "Vozimo se u grad."
+        ],
+        [
+            "detenerse",
+            "zaustavljati se",
+            "El coche se detiene en rojo.",
+            "Auto se zaustavlja na crveno."
+        ],
+        [
+            "cruzar",
+            "prelaziti",
+            "Hay que cruzar por el paso de peatones.",
+            "Put treba prelaziti preko prelaza."
+        ],
+        [
+            "adelantar",
+            "preticati",
+            "No se debe adelantar en una curva.",
+            "Ne sme se preticati u krivini."
+        ],
+        [
+            "infringir",
+            "kršiti",
+            "No se deben infringir las normas.",
+            "Ne sme se kršiti pravila."
+        ],
+        [
+            "respetar",
+            "poštovati",
+            "Hay que respetar el límite de velocidad.",
+            "Treba poštovati brzinu."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "Es un cruce peligroso.",
+            "Ovo je opasna raskrsnica."
+        ],
+        [
+            "cuidadoso",
+            "oprezan",
+            "Sé cuidadoso en la carretera.",
+            "Budi oprezan na putu."
+        ],
+        [
+            "verde",
+            "zelen",
+            "Se encendió la luz verde.",
+            "Upalilo se zeleno svetlo."
+        ],
+        [
+            "la luz roja",
+            "crven",
+            "No se puede pasar con la luz roja.",
+            "Na crveno se ne sme ići."
+        ],
+        [
+            "la luz amarilla",
+            "žut",
+            "La luz amarilla significa «espera».",
+            "Žuto svetlo znači „čekaj”."
+        ]
+    ],
+    "story": {
+        "title_es": "En el cruce",
+        "title_sr": "Na raskrsnici",
+        "text": "Estoy{stojim|estar} en{na|en} el{—|el} cruce{raskrsnici|cruce}. El{—|el} semáforo{semafor|semáforo} está{je|estar} en{na|en} rojo{crveno|rojo}, y{i|y} los{—|el} coches{automobili|coche} se{se|se} detienen{zaustavljaju|detenerse}. Los{—|el} peatones{pešaci|peatón} cruzan{prelaze|cruzar} por{preko|por} el{—|el} paso{pešačkog|paso} de{—|de} peatones{prelaza|peatón}.\n\nLa{—|el} luz{svetlo|luz} amarilla{žuto|amarillo} significa{znači|significar} «espera{čekaj|esperar}». Después{posle|después} se{se|se} enciende{pali|encenderse} la{—|el} luz{svetlo|luz} verde{zeleno|verde}. El{—|el} conductor{vozač|conductor} pone{uključuje|poner} el{—|el} intermitente{migavac|intermitente} y{i|y} gira{skreće|girar}. Un{jedan|un} autobús{autobus|autobús} y{i|y} un{jedan|un} camión{kamion|camión} van{idu|ir} por{po|por} la{—|el} carretera{putu|carretera}.\n\nEl{—|el} policía{policajac|policía} dirige{reguliše|dirigir} el{—|el} tráfico{saobraćaj|tráfico}. Hay{ima|haber} un{jedan|un} atasco{gužva|atasco} y{i|y} hay{ima|haber} que{—|que} respetar{poštovati|respetar} las{—|el} normas{pravila|norma}. ¡Hay{treba|haber} que{—|que} conducir{voziti|conducir} con{sa|con} cuidado{pažnjom|cuidado}!"
+    }
+}

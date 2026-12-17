@@ -1,0 +1,313 @@
+{
+    "slug": "osen",
+    "name_es": "El otoño",
+    "name_sr": "Jesen",
+    "description": "Lišće, kiša, žetva i jesenji dani",
+    "words": [
+        [
+            "el otoño",
+            "jesen",
+            "El otoño es una época hermosa.",
+            "Jesen je lepo doba."
+        ],
+        [
+            "septiembre",
+            "septembar",
+            "En septiembre empieza el colegio.",
+            "U septembru počinje škola."
+        ],
+        [
+            "octubre",
+            "oktobar",
+            "Octubre es frío.",
+            "Oktobar je hladan."
+        ],
+        [
+            "noviembre",
+            "novembar",
+            "En noviembre hay poca luz.",
+            "U novembru ima malo svetla."
+        ],
+        [
+            "la hoja",
+            "list",
+            "Una hoja cayó al suelo.",
+            "List je pao na zemlju."
+        ],
+        [
+            "la caída de las hojas",
+            "opadanje lišća",
+            "En el parque cae la hoja.",
+            "U parku opada lišće."
+        ],
+        [
+            "amarillo",
+            "žut",
+            "Las hojas son amarillas.",
+            "Lišće je žuto."
+        ],
+        [
+            "rojo",
+            "crven",
+            "El arce es rojo.",
+            "Javor je crven."
+        ],
+        [
+            "anaranjado",
+            "narandžast",
+            "La calabaza es anaranjada.",
+            "Bundeva je narandžasta."
+        ],
+        [
+            "marrón",
+            "braon",
+            "Las castañas son marrones.",
+            "Kesteni su braon."
+        ],
+        [
+            "la lluvia",
+            "kiša",
+            "Está lloviendo.",
+            "Pada kiša."
+        ],
+        [
+            "el charco",
+            "bara",
+            "Los niños saltan en los charcos.",
+            "Deca skaču po barama."
+        ],
+        [
+            "el paraguas",
+            "kišobran",
+            "Coge un paraguas.",
+            "Uzmi kišobran."
+        ],
+        [
+            "el impermeable",
+            "kabanica",
+            "El impermeable está mojado.",
+            "Kabanica je mokra."
+        ],
+        [
+            "las botas",
+            "čizme",
+            "Me pondré las botas.",
+            "Obuću čizme."
+        ],
+        [
+            "el viento",
+            "vetar",
+            "Sopla un viento frío.",
+            "Duva hladan vetar."
+        ],
+        [
+            "la niebla",
+            "magla",
+            "Por la mañana hay niebla espesa.",
+            "Ujutru je gusta magla."
+        ],
+        [
+            "la nube",
+            "oblak",
+            "En el cielo hay una nube gris.",
+            "Na nebu je sivi oblak."
+        ],
+        [
+            "el nubarrón",
+            "kišni oblak",
+            "Un nubarrón cuelga sobre la ciudad.",
+            "Iznad grada je kišni oblak."
+        ],
+        [
+            "el frío",
+            "hladnoća",
+            "El frío aumenta.",
+            "Hladnoća se pojačava."
+        ],
+        [
+            "la helada",
+            "mraz",
+            "Por la noche hubo helada.",
+            "Noću je bio mraz."
+        ],
+        [
+            "la escarcha",
+            "inje",
+            "En la hierba hay escarcha.",
+            "Na travi je inje."
+        ],
+        [
+            "la cosecha",
+            "žetva",
+            "La cosecha ya está recogida.",
+            "Žetva je već završena."
+        ],
+        [
+            "la manzana",
+            "jabuka",
+            "La manzana está madura.",
+            "Jabuka je zrela."
+        ],
+        [
+            "la pera",
+            "kruška",
+            "La pera es dulce.",
+            "Kruška je slatka."
+        ],
+        [
+            "la calabaza",
+            "bundeva",
+            "La calabaza es muy grande.",
+            "Bundeva je veoma velika."
+        ],
+        [
+            "las uvas",
+            "grožđe",
+            "Las uvas están maduras.",
+            "Grožđe je sazrelo."
+        ],
+        [
+            "la seta",
+            "pečurka",
+            "En otoño hay muchas setas.",
+            "U jesen ima mnogo pečuraka."
+        ],
+        [
+            "la nuez",
+            "orah",
+            "La ardilla recoge nueces.",
+            "Veverica skuplja orahe."
+        ],
+        [
+            "las provisiones",
+            "zalihe",
+            "Hacemos provisiones para el invierno.",
+            "Pravimo zalihe za zimu."
+        ],
+        [
+            "la mermelada",
+            "džem",
+            "La abuela hace mermelada.",
+            "Baka kuva džem."
+        ],
+        [
+            "la bandada",
+            "jato",
+            "Una bandada de pájaros vuela al sur.",
+            "Jato ptica leti na jug."
+        ],
+        [
+            "el jersey",
+            "džemper",
+            "Me pongo un jersey.",
+            "Oblačim džemper."
+        ],
+        [
+            "la bufanda",
+            "šal",
+            "La bufanda es cálida.",
+            "Šal je topao."
+        ],
+        [
+            "el gorro",
+            "kapa",
+            "Ponte un gorro.",
+            "Stavi kapu."
+        ],
+        [
+            "la chaqueta",
+            "jakna",
+            "La chaqueta es abrigada.",
+            "Jakna je topla."
+        ],
+        [
+            "cálido",
+            "topao",
+            "Hace falta ropa cálida.",
+            "Potrebna je topla odeća."
+        ],
+        [
+            "húmedo",
+            "vlažan",
+            "Fuera hace humedad.",
+            "Napolju je vlažno."
+        ],
+        [
+            "nublado",
+            "oblačan",
+            "El día está nublado.",
+            "Dan je oblačan."
+        ],
+        [
+            "oscurecer",
+            "smrkavati se",
+            "Por la noche oscurece rápido.",
+            "Uveče se brzo smrkava."
+        ],
+        [
+            "caer",
+            "opadati",
+            "Las hojas caen.",
+            "Lišće opada."
+        ],
+        [
+            "amarillear",
+            "žuteti",
+            "La hierba empieza a amarillear.",
+            "Trava počinje da žuti."
+        ],
+        [
+            "enrojecer",
+            "crveneti",
+            "El serbal enrojece.",
+            "Jarebika crveni."
+        ],
+        [
+            "recoger",
+            "skupljati",
+            "Recogemos hojas.",
+            "Skupljamo lišće."
+        ],
+        [
+            "guardar",
+            "spremati",
+            "Guardamos la cosecha.",
+            "Spremamo žetvu."
+        ],
+        [
+            "prepararse",
+            "pripremati se",
+            "Todos se preparan para el invierno.",
+            "Svi se pripremaju za zimu."
+        ],
+        [
+            "entristecerse",
+            "tugovati",
+            "Con la lluvia me entristezco un poco.",
+            "Kad pada kiša, malo tugujem."
+        ],
+        [
+            "crujir",
+            "šuštati",
+            "Las hojas crujen bajo los pies.",
+            "Lišće šušti pod nogama."
+        ],
+        [
+            "soplar",
+            "duvati",
+            "El viento sopla del norte.",
+            "Vetar duva sa severa."
+        ],
+        [
+            "lloviznar",
+            "rominjati",
+            "Llovizna todo el día.",
+            "Ceo dan romnja."
+        ]
+    ],
+    "story": {
+        "title_es": "Un paseo de otoño",
+        "title_sr": "Jesenja šetnja",
+        "text": "Hoy{danas|hoy} paseamos{šetamo|pasear} por{po|por} el{—|el} parque{parku|parque}. Es{je|ser} el{—|el} otoño{jesen|otoño}. Las{—|el} hojas{lišće|hoja} son{je|ser} amarillas{žuto|amarillo} y{i|y} rojas{crveno|rojo}, y{i|y} crujen{šušti|crujir} bajo{pod|bajo} los{—|el} pies{nogama|pie}. Recogemos{skupljamo|recoger} hojas{lišće|hoja} bonitas{lepo|bonito}.\n\nSopla{duva|soplar} un{jedan|un} viento{vetar|viento} frío{hladan|frío} y{i|y} me{mi|me} pongo{stavljam|poner} la{—|el} bufanda{šal|bufanda} y{i|y} el{—|el} gorro{kapu|gorro}. Por{ujutru|por} la{—|el} mañana{jutro|mañana} hubo{bio je|haber} niebla{magla|niebla} y{i|y} escarcha{inje|escarcha}. Ahora{sada|ahora} empieza{počinje|empezar} a{da|a} lloviznar{rominja|lloviznar}, y{i|y} abrimos{otvaramo|abrir} el{—|el} paraguas{kišobran|paraguas}.\n\nEn{kod|en} casa{kuće|casa} la{—|el} abuela{baka|abuela} guarda{sprema|guardar} la{—|el} cosecha{žetvu|cosecha}: manzanas{jabuke|manzana}, peras{kruške|pera} y{i|y} calabazas{bundeve|calabaza}. Hace{pravi|hacer} mermelada{džem|mermelada} para{za|para} el{—|el} invierno{zimu|invierno}. ¡El{—|el} otoño{jesen|otoño} es{je|ser} hermoso{lepa|hermoso}!"
+    }
+}

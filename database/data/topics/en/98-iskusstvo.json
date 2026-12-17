@@ -1,0 +1,210 @@
+{
+    "name": "Art and painting",
+    "description": "Painters, galleries, colours and sculptures",
+    "words": [
+        [
+            "art",
+            "I love art."
+        ],
+        [
+            "painting",
+            "Russian painting is known all over the world."
+        ],
+        [
+            "painter",
+            "The painter paints a picture."
+        ],
+        [
+            "picture",
+            "The picture hangs in the hall."
+        ],
+        [
+            "portrait",
+            "This is a portrait of a young woman."
+        ],
+        [
+            "landscape",
+            "The landscape is very beautiful."
+        ],
+        [
+            "still life",
+            "The still life shows fruit."
+        ],
+        [
+            "sculptor",
+            "The sculptor works with marble."
+        ],
+        [
+            "sculpture",
+            "The sculpture stands in the garden."
+        ],
+        [
+            "statue",
+            "The statue is very old."
+        ],
+        [
+            "gallery",
+            "We are going to the gallery."
+        ],
+        [
+            "exhibition",
+            "The exhibition is open until five."
+        ],
+        [
+            "museum",
+            "There are many pictures in the museum."
+        ],
+        [
+            "studio",
+            "The painter's studio is in the attic."
+        ],
+        [
+            "easel",
+            "The canvas is on the easel."
+        ],
+        [
+            "brush",
+            "The brush is wet."
+        ],
+        [
+            "palette",
+            "There are bright paints on the palette."
+        ],
+        [
+            "paints",
+            "The paints are in the box."
+        ],
+        [
+            "canvas",
+            "The canvas is white."
+        ],
+        [
+            "frame",
+            "The picture is in a gold frame."
+        ],
+        [
+            "pencil",
+            "The drawing is done in pencil."
+        ],
+        [
+            "charcoal",
+            "Portraits are drawn in charcoal."
+        ],
+        [
+            "chalk",
+            "One writes with chalk on the board."
+        ],
+        [
+            "watercolour",
+            "Watercolour is very delicate."
+        ],
+        [
+            "clay",
+            "The sculptor models in clay."
+        ],
+        [
+            "plaster",
+            "The figure is made of plaster."
+        ],
+        [
+            "marble",
+            "The statue is made of white marble."
+        ],
+        [
+            "drawing",
+            "A child's drawing hangs on the wall."
+        ],
+        [
+            "sketch",
+            "First he makes a sketch."
+        ],
+        [
+            "copy",
+            "This is a copy of a famous picture."
+        ],
+        [
+            "original",
+            "The original is kept in the museum."
+        ],
+        [
+            "author",
+            "The author of the picture is unknown."
+        ],
+        [
+            "style",
+            "The painter has his own style."
+        ],
+        [
+            "colour",
+            "I like this colour."
+        ],
+        [
+            "shade",
+            "A delicate shade of pink."
+        ],
+        [
+            "light",
+            "The light falls from the left."
+        ],
+        [
+            "shadow",
+            "The shadow makes the picture lively."
+        ],
+        [
+            "composition",
+            "The composition is very successful."
+        ],
+        [
+            "line",
+            "The line is thin."
+        ],
+        [
+            "background",
+            "The background is dark."
+        ],
+        [
+            "figure",
+            "The figure stands in the centre."
+        ],
+        [
+            "inspiration",
+            "Inspiration came to the painter."
+        ],
+        [
+            "talent",
+            "She has great talent."
+        ],
+        [
+            "critic",
+            "The critic praises the exhibition."
+        ],
+        [
+            "viewer",
+            "The viewer looks at the picture for a long time."
+        ],
+        [
+            "to draw",
+            "I love drawing."
+        ],
+        [
+            "to paint",
+            "He paints in oils."
+        ],
+        [
+            "to model",
+            "Children model with clay."
+        ],
+        [
+            "to exhibit",
+            "The museum exhibits new pictures."
+        ],
+        [
+            "to admire",
+            "Everyone admires the picture."
+        ]
+    ],
+    "story": {
+        "title": "In the art gallery",
+        "text": "Hoy{today} visitamos{we visit} la{the} galería{gallery} de{of} arte{art}. Hay{there is} una{a} exposición{exhibition} nueva{new}. Vemos{we see} muchos{many} cuadros{paintings}: un{a} retrato{portrait}, un{a} paisaje{landscape} y{and} un{a} bodegón{still life}.\n\nEl{the} pintor{painter} usa{uses} colores{colours} vivos{bright} y{and} la{the} luz{light} cae{falls} desde{from} la{the} izquierda{left}. Tiene{he has} mucho{great} talento{talent} y{and} su{his} propio{own} estilo{style}. El{the} marco{frame} es{is} dorado{golden}.\n\nEn{in} otra{another} sala{room} hay{there are} esculturas{sculptures} de{of} mármol{marble} y{and} de{of} yeso{plaster}. Los{the} visitantes{visitors} admiran{admire} las{the} obras{works}. Yo{I} dibujo{draw} un{a} boceto{sketch} con{with} un{a} lápiz{pencil}. ¡Me{me} encanta{I love} el{the} arte{art}!"
+    }
+}

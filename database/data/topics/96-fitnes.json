@@ -1,0 +1,313 @@
+{
+    "slug": "fitnes",
+    "name_es": "El fitness y el gimnasio",
+    "name_sr": "Fitnes i teretana",
+    "description": "Vežbe, sprave, trening i zdrav način života",
+    "words": [
+        [
+            "el gimnasio",
+            "teretana",
+            "Voy al gimnasio.",
+            "Idem u teretanu."
+        ],
+        [
+            "la máquina",
+            "sprava",
+            "Esta máquina es para las piernas.",
+            "Ova sprava je za noge."
+        ],
+        [
+            "la mancuerna",
+            "tegovi",
+            "La mancuerna pesa mucho.",
+            "Tegovi su veoma teški."
+        ],
+        [
+            "la barra",
+            "šipka",
+            "La barra está en el soporte.",
+            "Šipka leži na stalku."
+        ],
+        [
+            "la pesa rusa",
+            "girja",
+            "La pesa rusa pesa dieciséis kilos.",
+            "Girja teži šesnaest kilograma."
+        ],
+        [
+            "la comba",
+            "vijača",
+            "La comba ayuda a adelgazar.",
+            "Vijača pomaže da se smrša."
+        ],
+        [
+            "la esterilla",
+            "prostirka",
+            "La esterilla está en el suelo.",
+            "Prostirka leži na podu."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador muestra el ejercicio.",
+            "Trener pokazuje vežbu."
+        ],
+        [
+            "el entrenamiento",
+            "trening",
+            "El entrenamiento dura una hora.",
+            "Trening traje sat vremena."
+        ],
+        [
+            "el ejercicio",
+            "vežba",
+            "Es un ejercicio sencillo.",
+            "Ovo je jednostavna vežba."
+        ],
+        [
+            "el calentamiento",
+            "zagrevanje",
+            "El calentamiento es obligatorio.",
+            "Zagrevanje je obavezno."
+        ],
+        [
+            "el estiramiento",
+            "istezanje",
+            "El estiramiento va después del entrenamiento.",
+            "Posle treninga sledi istezanje."
+        ],
+        [
+            "los abdominales",
+            "trbušnjaci",
+            "Entreno los abdominales.",
+            "Radim trbušnjake."
+        ],
+        [
+            "la flexión",
+            "sklek",
+            "Haz diez flexiones.",
+            "Uradi deset sklekova."
+        ],
+        [
+            "la sentadilla",
+            "čučanj",
+            "Las sentadillas fortalecen las piernas.",
+            "Čučnjevi jačaju noge."
+        ],
+        [
+            "la dominada",
+            "zgib",
+            "La dominada es un ejercicio difícil.",
+            "Zgib je teška vežba."
+        ],
+        [
+            "la carrera",
+            "trčanje",
+            "La carrera es buena para el corazón.",
+            "Trčanje je dobro za srce."
+        ],
+        [
+            "la cinta de correr",
+            "traka",
+            "Corro en la cinta de correr.",
+            "Trčim po traci."
+        ],
+        [
+            "el yoga",
+            "joga",
+            "El yoga calma.",
+            "Joga smiruje."
+        ],
+        [
+            "el pilates",
+            "pilates",
+            "El pilates fortalece la espalda.",
+            "Pilates jača leđa."
+        ],
+        [
+            "el aeróbic",
+            "aerobik",
+            "El aeróbic es divertido.",
+            "Aerobik je zabavan."
+        ],
+        [
+            "la natación",
+            "plivanje",
+            "La natación es buena para la espalda.",
+            "Plivanje je dobro za leđa."
+        ],
+        [
+            "la piscina",
+            "bazen",
+            "La piscina abre hasta las diez.",
+            "Bazen radi do deset."
+        ],
+        [
+            "la ducha",
+            "tuš",
+            "Después del entrenamiento me doy una ducha.",
+            "Posle treninga se tuširam."
+        ],
+        [
+            "el vestuario",
+            "svlačionica",
+            "En el vestuario hay muchas taquillas.",
+            "U svlačionici ima mnogo ormarića."
+        ],
+        [
+            "la taquilla",
+            "ormarić",
+            "Mi taquilla es la número cinco.",
+            "Moj ormarić je broj pet."
+        ],
+        [
+            "la toalla",
+            "peškir",
+            "Lleva una toalla al gimnasio.",
+            "Ponesi peškir u salu."
+        ],
+        [
+            "la botella",
+            "flaša",
+            "Siempre llevo una botella de agua.",
+            "Flaša vode je uvek sa mnom."
+        ],
+        [
+            "el agua",
+            "voda",
+            "Hay que beber agua.",
+            "Treba piti vodu."
+        ],
+        [
+            "la proteína",
+            "protein",
+            "Él toma proteína.",
+            "On pije protein."
+        ],
+        [
+            "la dieta",
+            "dijeta",
+            "Una dieta ayuda a adelgazar.",
+            "Dijeta pomaže da se smrša."
+        ],
+        [
+            "el peso",
+            "težina",
+            "Mi peso ha bajado.",
+            "Moja težina se smanjila."
+        ],
+        [
+            "los músculos",
+            "mišići",
+            "Me duelen los músculos tras el entrenamiento.",
+            "Mišići bole posle treninga."
+        ],
+        [
+            "la fuerza",
+            "snaga",
+            "Tiene mucha fuerza.",
+            "On ima veliku snagu."
+        ],
+        [
+            "la resistencia",
+            "izdržljivost",
+            "Correr desarrolla la resistencia.",
+            "Trčanje razvija izdržljivost."
+        ],
+        [
+            "la flexibilidad",
+            "gipkost",
+            "El yoga da flexibilidad.",
+            "Joga daje gipkost."
+        ],
+        [
+            "el pulso",
+            "puls",
+            "El pulso es de ciento veinte latidos.",
+            "Puls je sto dvadeset otkucaja."
+        ],
+        [
+            "la respiración",
+            "disanje",
+            "La respiración es regular.",
+            "Disanje je ravnomerno."
+        ],
+        [
+            "levantar",
+            "podizati",
+            "Levanta la barra.",
+            "On podiže šipku."
+        ],
+        [
+            "agacharse",
+            "čučati",
+            "Hay que agacharse veinte veces.",
+            "Treba čučnuti dvadeset puta."
+        ],
+        [
+            "estirar",
+            "istezati",
+            "Estira los brazos hacia arriba.",
+            "Istegni ruke uvis."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Me gusta correr por la mañana.",
+            "Volim da trčim ujutru."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "Se puede saltar con una cuerda.",
+            "Može se skakati na vijači."
+        ],
+        [
+            "respirar",
+            "disati",
+            "Respira hondo.",
+            "Diši duboko."
+        ],
+        [
+            "sudar",
+            "znojiti se",
+            "Sudo mucho.",
+            "Jako se znojim."
+        ],
+        [
+            "adelgazar",
+            "mršaviti",
+            "Ella quiere adelgazar.",
+            "Ona želi da smrša."
+        ],
+        [
+            "entrenar",
+            "trenirati",
+            "Entrenamos tres veces por semana.",
+            "Treniramo tri puta nedeljno."
+        ],
+        [
+            "la salud",
+            "zdravlje",
+            "El deporte fortalece la salud.",
+            "Sport jača zdravlje."
+        ],
+        [
+            "el cansancio",
+            "umor",
+            "Después del gimnasio hay un cansancio agradable.",
+            "Posle sale je prijatan umor."
+        ],
+        [
+            "el objetivo",
+            "cilj",
+            "Tengo un objetivo.",
+            "Imam cilj."
+        ]
+    ],
+    "story": {
+        "title_es": "En el gimnasio",
+        "title_sr": "U teretani",
+        "text": "Tres{tri|tres} veces{puta|vez} por{nedeljno|por} semana{—|semana} voy{idem|ir} al{u|a} gimnasio{teretanu|gimnasio}. El{—|el} entrenador{trener|entrenador} me{mi|me} enseña{pokazuje|enseñar} los{—|el} ejercicios{vežbe|ejercicio}. Primero{prvo|primero} hacemos{radimo|hacer} el{—|el} calentamiento{zagrevanje|calentamiento}, y{i|y} después{posle|después} estiro{istežem|estirar} los{—|el} brazos{ruke|brazo}.\n\nLevanto{podižem|levantar} la{—|el} barra{šipku|barra} y{i|y} la{—|el} mancuerna{tegove|mancuerna}, hago{radim|hacer} flexiones{sklekove|flexión} y{i|y} sentadillas{čučnjeve|sentadilla}. Después{posle|después} corro{trčim|correr} en{na|en} la{—|el} cinta{traci|cinta}. Sudo{znojim se|sudar} mucho{mnogo|mucho} y{i|y} respiro{dišem|respirar} hondo{duboko|hondo}. Mi{moj|mi} pulso{puls|pulso} sube{raste|subir}.\n\nAl{na|a} final{kraju|final} bebo{pijem|beber} agua{vodu|agua} de{iz|de} mi{svoje|mi} botella{flaše|botella}. Me{se|me} doy{tuširam|dar} una{jedan|un} ducha{tuš|ducha} en{u|en} el{—|el} vestuario{svlačionici|vestuario} y{i|y} dejo{ostavljam|dejar} la{—|el} toalla{peškir|toalla} en{u|en} la{—|el} taquilla{ormarić|taquilla}. Mi{moj|mi} objetivo{cilj|objetivo} es{je|ser} la{—|el} salud{zdravlje|salud}. ¡Qué{kakav|qué} cansancio{umor|cansancio} tan{tako|tan} agradable{prijatan|agradable}!"
+    }
+}

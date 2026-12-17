@@ -1,0 +1,210 @@
+{
+    "name": "Road traffic",
+    "description": "Traffic lights, rules, vehicles and road safety",
+    "words": [
+        [
+            "road",
+            "The road is wide."
+        ],
+        [
+            "street",
+            "We walk along the street."
+        ],
+        [
+            "crossroads",
+            "There is a traffic light at the crossroads."
+        ],
+        [
+            "traffic light",
+            "The traffic light shows red."
+        ],
+        [
+            "pedestrian",
+            "The pedestrian walks on the crossing."
+        ],
+        [
+            "crossing",
+            "The crossing is nearby."
+        ],
+        [
+            "pavement",
+            "The children walk on the pavement."
+        ],
+        [
+            "verge",
+            "The car is on the verge."
+        ],
+        [
+            "lane",
+            "This is the left lane."
+        ],
+        [
+            "sign",
+            "The sign forbids a turn."
+        ],
+        [
+            "road marking",
+            "The road markings are white."
+        ],
+        [
+            "rules",
+            "You must know the rules."
+        ],
+        [
+            "speed",
+            "The speed here is sixty."
+        ],
+        [
+            "limit",
+            "The speed limit is fifty."
+        ],
+        [
+            "fine",
+            "The fine for speeding is big."
+        ],
+        [
+            "inspector",
+            "The inspector stopped the car."
+        ],
+        [
+            "policeman",
+            "The policeman directs traffic."
+        ],
+        [
+            "driver",
+            "The driver drives carefully."
+        ],
+        [
+            "passenger",
+            "The passenger fastens the seat belt."
+        ],
+        [
+            "car",
+            "The car goes fast."
+        ],
+        [
+            "bus",
+            "The bus is at the stop."
+        ],
+        [
+            "lorry",
+            "The lorry carries sand."
+        ],
+        [
+            "motorcycle",
+            "The motorcycle is very noisy."
+        ],
+        [
+            "taxi",
+            "The taxi waits at the entrance."
+        ],
+        [
+            "traffic jam",
+            "There is a traffic jam in the centre."
+        ],
+        [
+            "accident",
+            "An accident happened on the road."
+        ],
+        [
+            "seat belt",
+            "Fasten your seat belt."
+        ],
+        [
+            "plate",
+            "The car's number is hard to read."
+        ],
+        [
+            "driving licence",
+            "He has a driving licence."
+        ],
+        [
+            "parking",
+            "Parking is paid."
+        ],
+        [
+            "petrol",
+            "Petrol is getting more expensive."
+        ],
+        [
+            "petrol station",
+            "The petrol station is nearby."
+        ],
+        [
+            "turn",
+            "There is a left turn ahead."
+        ],
+        [
+            "U-turn",
+            "U-turns are forbidden."
+        ],
+        [
+            "overtaking",
+            "Overtaking is dangerous here."
+        ],
+        [
+            "brake",
+            "Press the brake."
+        ],
+        [
+            "signal",
+            "The driver gives a signal."
+        ],
+        [
+            "headlight",
+            "The headlights are on."
+        ],
+        [
+            "mirror",
+            "Look in the mirror."
+        ],
+        [
+            "to drive",
+            "We are driving to town."
+        ],
+        [
+            "to stop",
+            "The car stops at red."
+        ],
+        [
+            "to cross",
+            "You must cross the road at the crossing."
+        ],
+        [
+            "to overtake",
+            "You must not overtake on a bend."
+        ],
+        [
+            "to violate",
+            "You must not break the rules."
+        ],
+        [
+            "to observe",
+            "You must observe the speed limit."
+        ],
+        [
+            "dangerous",
+            "This is a dangerous crossroads."
+        ],
+        [
+            "careful",
+            "Be careful on the road."
+        ],
+        [
+            "green",
+            "The green light came on."
+        ],
+        [
+            "red",
+            "You must not go on red."
+        ],
+        [
+            "yellow",
+            "Yellow means “wait”."
+        ]
+    ],
+    "story": {
+        "title": "At the crossroads",
+        "text": "Estoy{I am} en{at} el{the} cruce{crossroads}. El{the} semáforo{traffic light} está{is} en{on} rojo{red}, y{and} los{the} coches{cars} se{—} detienen{stop}. Los{the} peatones{pedestrians} cruzan{cross} por{via} el{the} paso{crossing} de{—} peatones{—}.\n\nLa{the} luz{light} amarilla{yellow} significa{means} «espera{wait}». Después{then} se{—} enciende{comes on} la{the} luz{light} verde{green}. El{the} conductor{driver} pone{puts on} el{the} intermitente{indicator} y{and} gira{turns}. Un{a} autobús{bus} y{and} un{a} camión{lorry} van{go} por{along} la{the} carretera{road}.\n\nEl{the} policía{policeman} dirige{directs} el{the} tráfico{traffic}. Hay{there is} un{a} atasco{traffic jam} y{and} hay{there are} que{—} respetar{observe} las{the} normas{rules}. ¡Hay{one must} que{—} conducir{drive} con{with} cuidado{care}!"
+    }
+}

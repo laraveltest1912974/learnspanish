@@ -1,0 +1,313 @@
+{
+    "slug": "yazyk-i-rech",
+    "name_es": "La lengua y el habla",
+    "name_sr": "Jezik i govor",
+    "description": "Reči, gramatika, izgovor i učenje jezika",
+    "words": [
+        [
+            "la lengua",
+            "jezik",
+            "El español es una lengua hermosa.",
+            "Ruski jezik je lep."
+        ],
+        [
+            "el habla",
+            "govor",
+            "Su habla es clara.",
+            "Njegov govor je razumljiv."
+        ],
+        [
+            "la palabra",
+            "reč",
+            "Es una palabra nueva.",
+            "Ovo je nova reč."
+        ],
+        [
+            "la oración",
+            "rečenica",
+            "Lee la oración en voz alta.",
+            "Pročitaj rečenicu naglas."
+        ],
+        [
+            "la frase",
+            "fraza",
+            "Esta frase es muy útil.",
+            "Ova fraza je veoma korisna."
+        ],
+        [
+            "la letra",
+            "slovo",
+            "El alfabeto tiene veintisiete letras.",
+            "U azbuci ima trideset tri slova."
+        ],
+        [
+            "el alfabeto",
+            "azbuka",
+            "Conozco el alfabeto español.",
+            "Znam rusku azbuku."
+        ],
+        [
+            "el sonido",
+            "glas",
+            "Es un sonido difícil.",
+            "Ovo je tvrd glas."
+        ],
+        [
+            "la vocal",
+            "samoglasnik",
+            "«A» es una vocal.",
+            "„A” je samoglasnik."
+        ],
+        [
+            "la consonante",
+            "suglasnik",
+            "«B» es una consonante.",
+            "„B” je suglasnik."
+        ],
+        [
+            "el acento tónico",
+            "akcenat",
+            "El acento tónico cae en la segunda sílaba.",
+            "Akcenat pada na drugi slog."
+        ],
+        [
+            "la sílaba",
+            "slog",
+            "La palabra tiene tres sílabas.",
+            "U reči su tri sloga."
+        ],
+        [
+            "la pronunciación",
+            "izgovor",
+            "Ella tiene buena pronunciación.",
+            "Ona ima dobar izgovor."
+        ],
+        [
+            "el acento",
+            "akcenat (naglasak)",
+            "Tiene un ligero acento.",
+            "On ima blag naglasak."
+        ],
+        [
+            "la gramática",
+            "gramatika",
+            "La gramática es difícil.",
+            "Gramatika je teška."
+        ],
+        [
+            "el caso",
+            "padež",
+            "En latín hay seis casos.",
+            "U ruskom ima šest padeža."
+        ],
+        [
+            "el género",
+            "rod",
+            "La palabra es masculina.",
+            "Reč je muškog roda."
+        ],
+        [
+            "el verbo",
+            "glagol",
+            "Es un verbo de movimiento.",
+            "Ovo je glagol kretanja."
+        ],
+        [
+            "el sustantivo",
+            "imenica",
+            "«Casa» es un sustantivo.",
+            "„Dom” je imenica."
+        ],
+        [
+            "el adjetivo",
+            "pridev",
+            "Un adjetivo responde a la pregunta «¿cómo?».",
+            "Pridev odgovara na pitanje „kakav?”."
+        ],
+        [
+            "el pronombre",
+            "zamenica",
+            "«Yo» es un pronombre.",
+            "„Ja” je zamenica."
+        ],
+        [
+            "el adverbio",
+            "prilog",
+            "«Rápidamente» es un adverbio.",
+            "„Brzo” je prilog."
+        ],
+        [
+            "la terminación",
+            "nastavak",
+            "La terminación de la palabra cambia.",
+            "Nastavak reči se menja."
+        ],
+        [
+            "la raíz",
+            "koren",
+            "La raíz es la parte principal de la palabra.",
+            "Koren reči je glavni deo."
+        ],
+        [
+            "el diccionario",
+            "rečnik",
+            "Busco la palabra en el diccionario.",
+            "Tražim reč u rečniku."
+        ],
+        [
+            "el libro de texto",
+            "udžbenik",
+            "El libro de texto está sobre la mesa.",
+            "Udžbenik je na stolu."
+        ],
+        [
+            "la traducción",
+            "prevod",
+            "La traducción es exacta.",
+            "Prevod je tačan."
+        ],
+        [
+            "el traductor",
+            "prevodilac",
+            "El traductor conoce tres lenguas.",
+            "Prevodilac zna tri jezika."
+        ],
+        [
+            "la pregunta",
+            "pitanje",
+            "Tengo una pregunta.",
+            "Imam pitanje."
+        ],
+        [
+            "la regla",
+            "pravilo",
+            "Hay que aprender esta regla.",
+            "Ovo pravilo treba naučiti."
+        ],
+        [
+            "el dictado",
+            "diktat",
+            "Mañana hay dictado.",
+            "Sutra je diktat."
+        ],
+        [
+            "la lectura",
+            "čitanje",
+            "La lectura ayuda a aprender una lengua.",
+            "Čitanje pomaže u učenju jezika."
+        ],
+        [
+            "la comunicación",
+            "komunikacija",
+            "La comunicación es la clave para aprender una lengua.",
+            "Komunikacija je glavna u učenju jezika."
+        ],
+        [
+            "el chiste",
+            "šala",
+            "Este chiste es gracioso.",
+            "Ova šala je smešna."
+        ],
+        [
+            "el refrán",
+            "poslovica",
+            "Un refrán español es sabio.",
+            "Ruska poslovica je mudra."
+        ],
+        [
+            "el trabalenguas",
+            "brzalica",
+            "Un trabalenguas es difícil de decir.",
+            "Brzalicu je teško izgovoriti."
+        ],
+        [
+            "el poema",
+            "stih",
+            "Aprendí el poema de memoria.",
+            "Naučio sam pesmu napamet."
+        ],
+        [
+            "hablar",
+            "govoriti",
+            "Aprendo a hablar español.",
+            "Učim da govorim ruski."
+        ],
+        [
+            "aprender",
+            "učiti",
+            "Aprendo palabras nuevas.",
+            "Učim nove reči."
+        ],
+        [
+            "repetir",
+            "ponavljati",
+            "Repite después de mí.",
+            "Ponavljajte za mnom."
+        ],
+        [
+            "memorizar",
+            "pamtiti",
+            "Las palabras se memorizan fácil en un juego.",
+            "Reči se lako pamte u igri."
+        ],
+        [
+            "pronunciar",
+            "izgovarati",
+            "¿Cómo se pronuncia esta palabra?",
+            "Kako se izgovara ova reč?"
+        ],
+        [
+            "traducir",
+            "prevoditi",
+            "Estoy traduciendo un texto.",
+            "Prevodim tekst."
+        ],
+        [
+            "entender",
+            "razumeti",
+            "Entiendo el español.",
+            "Razumem ruski jezik."
+        ],
+        [
+            "explicar",
+            "objašnjavati",
+            "La profesora explica la regla.",
+            "Nastavnik objašnjava pravilo."
+        ],
+        [
+            "el diálogo",
+            "dijalog",
+            "Leamos el diálogo.",
+            "Hajde da pročitamo dijalog."
+        ],
+        [
+            "el error",
+            "greška",
+            "Hay un error en el dictado.",
+            "U diktatu je jedna greška."
+        ],
+        [
+            "el ejercicio",
+            "vežba",
+            "Haz el ejercicio.",
+            "Uradite vežbu."
+        ],
+        [
+            "la carta",
+            "pismo",
+            "Escribo una carta en español.",
+            "Pišem pismo na ruskom."
+        ],
+        [
+            "el número",
+            "broj",
+            "Este es el plural.",
+            "Ovo je množina."
+        ]
+    ],
+    "story": {
+        "title_es": "Una clase de español",
+        "title_sr": "Čas ruskog",
+        "text": "Hoy{danas|hoy} tenemos{imamo|tener} una{jedan|un} clase{čas|clase} de{—|de} español{španskog|español}. La{—|el} profesora{nastavnica|profesora} explica{objašnjava|explicar} una{jedno|un} regla{pravilo|regla} de{iz|de} gramática{gramatike|gramática}. Escribimos{pišemo|escribir} una{jednu|un} oración{rečenicu|oración} en{u|en} el{—|el} cuaderno{svesku|cuaderno} y{i|y} buscamos{tražimo|buscar} una{jednu|un} palabra{reč|palabra} nueva{novu|nuevo} en{u|en} el{—|el} diccionario{rečniku|diccionario}.\n\nDespués{posle|después} repetimos{ponavljamo|repetir} las{—|el} palabras{reči|palabra} y{i|y} practicamos{vežbamo|practicar} la{—|el} pronunciación{izgovor|pronunciación}. Hay{ima|haber} sonidos{glasova|sonido} difíciles{teških|difícil}, y{i|y} hay{ima|haber} que{—|que} separar{da se podele|separar} las{—|el} sílabas{slogove|sílaba}. Aprendo{učim|aprender} las{—|el} vocales{samoglasnike|vocal} y{i|y} las{—|el} consonantes{suglasnike|consonante}.\n\nLuego{zatim|luego} leemos{čitamos|leer} un{jedan|un} diálogo{dijalog|diálogo} y{i|y} hacemos{radimo|hacer} un{jedan|un} ejercicio{vežbu|ejercicio}. Entiendo{razumem|entender} cada{sve|cada}  vez{—|vez} más{više|más}. ¡Me{mi|me} gusta{sviđa se|gustar} hablar{da govorim|hablar} español{španski|español}!"
+    }
+}

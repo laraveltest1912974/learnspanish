@@ -1,0 +1,210 @@
+{
+    "name": "Fitness and the gym",
+    "description": "Exercises, equipment, training and a healthy lifestyle",
+    "words": [
+        [
+            "gym",
+            "I go to the gym."
+        ],
+        [
+            "exercise machine",
+            "This machine is for the legs."
+        ],
+        [
+            "dumbbell",
+            "The dumbbell is very heavy."
+        ],
+        [
+            "barbell",
+            "The barbell is on the rack."
+        ],
+        [
+            "kettlebell",
+            "The kettlebell weighs sixteen kilograms."
+        ],
+        [
+            "skipping rope",
+            "A skipping rope helps you lose weight."
+        ],
+        [
+            "mat",
+            "The mat is on the floor."
+        ],
+        [
+            "trainer",
+            "The trainer shows the exercise."
+        ],
+        [
+            "workout",
+            "The workout lasts an hour."
+        ],
+        [
+            "exercise",
+            "This is a simple exercise."
+        ],
+        [
+            "warm-up",
+            "A warm-up is a must."
+        ],
+        [
+            "stretching",
+            "Stretching comes after the workout."
+        ],
+        [
+            "abs",
+            "I train my abs."
+        ],
+        [
+            "push-up",
+            "Do ten push-ups."
+        ],
+        [
+            "squat",
+            "Squats strengthen the legs."
+        ],
+        [
+            "pull-up",
+            "A pull-up is a hard exercise."
+        ],
+        [
+            "running",
+            "Running is good for the heart."
+        ],
+        [
+            "treadmill",
+            "I am running on the treadmill."
+        ],
+        [
+            "yoga",
+            "Yoga calms you down."
+        ],
+        [
+            "pilates",
+            "Pilates strengthens the back."
+        ],
+        [
+            "aerobics",
+            "Aerobics is fun."
+        ],
+        [
+            "swimming",
+            "Swimming is good for the back."
+        ],
+        [
+            "pool",
+            "The pool is open until ten."
+        ],
+        [
+            "shower",
+            "After the workout I take a shower."
+        ],
+        [
+            "changing room",
+            "There are many lockers in the changing room."
+        ],
+        [
+            "locker",
+            "My locker is number five."
+        ],
+        [
+            "towel",
+            "Take a towel to the gym."
+        ],
+        [
+            "bottle",
+            "A bottle of water is always with me."
+        ],
+        [
+            "water",
+            "You need to drink water."
+        ],
+        [
+            "protein",
+            "He drinks protein."
+        ],
+        [
+            "diet",
+            "A diet helps you lose weight."
+        ],
+        [
+            "weight",
+            "My weight has gone down."
+        ],
+        [
+            "muscles",
+            "My muscles ache after a workout."
+        ],
+        [
+            "strength",
+            "He has great strength."
+        ],
+        [
+            "stamina",
+            "Running develops stamina."
+        ],
+        [
+            "flexibility",
+            "Yoga gives flexibility."
+        ],
+        [
+            "pulse",
+            "The pulse is a hundred and twenty beats."
+        ],
+        [
+            "breathing",
+            "Breathing is even."
+        ],
+        [
+            "to lift",
+            "He lifts the barbell."
+        ],
+        [
+            "to squat",
+            "You need to squat twenty times."
+        ],
+        [
+            "to stretch",
+            "Stretch your arms up."
+        ],
+        [
+            "to run",
+            "I like running in the morning."
+        ],
+        [
+            "to jump",
+            "You can jump with a rope."
+        ],
+        [
+            "to breathe",
+            "Breathe deeply."
+        ],
+        [
+            "to sweat",
+            "I sweat a lot."
+        ],
+        [
+            "to lose weight",
+            "She wants to lose weight."
+        ],
+        [
+            "to train",
+            "We train three times a week."
+        ],
+        [
+            "health",
+            "Sport strengthens health."
+        ],
+        [
+            "tiredness",
+            "After the gym there is a pleasant tiredness."
+        ],
+        [
+            "goal",
+            "I have a goal."
+        ]
+    ],
+    "story": {
+        "title": "At the gym",
+        "text": "Tres{three} veces{times} por{a} semana{—} voy{I go} al{to the} gimnasio{gym}. El{the} entrenador{trainer} me{me} enseña{shows} los{the} ejercicios{exercises}. Primero{first} hacemos{we do} el{the} calentamiento{warm-up}, y{and} después{then} estiro{I stretch} los{the} brazos{arms}.\n\nLevanto{I lift} la{the} barra{barbell} y{and} la{the} mancuerna{dumbbell}, hago{I do} flexiones{push-ups} y{and} sentadillas{squats}. Después{then} corro{I run} en{on} la{the} cinta{treadmill}. Sudo{I sweat} mucho{a lot} y{and} respiro{I breathe} hondo{deeply}. Mi{my} pulso{pulse} sube{rises}.\n\nAl{at the} final{end} bebo{I drink} agua{water} de{from} mi{my} botella{bottle}. Me{myself} doy{I take} una{a} ducha{shower} en{in} el{the} vestuario{changing room} y{and} dejo{I leave} la{the} toalla{towel} en{in} la{the} taquilla{locker}. Mi{my} objetivo{goal} es{is} la{the} salud{health}. ¡Qué{what a} cansancio{tiredness} tan{so} agradable{pleasant}!"
+    }
+}

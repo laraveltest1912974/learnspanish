@@ -1,0 +1,313 @@
+{
+    "slug": "iskusstvo",
+    "name_es": "El arte y la pintura",
+    "name_sr": "Umetnost i slikarstvo",
+    "description": "Slikari, galerije, boje i skulpture",
+    "words": [
+        [
+            "el arte",
+            "umetnost",
+            "Me encanta el arte.",
+            "Volim umetnost."
+        ],
+        [
+            "la pintura",
+            "slikarstvo",
+            "La pintura rusa es conocida en todo el mundo.",
+            "Rusko slikarstvo je poznato celom svetu."
+        ],
+        [
+            "el pintor",
+            "slikar",
+            "El pintor pinta un cuadro.",
+            "Slikar slika sliku."
+        ],
+        [
+            "el cuadro",
+            "slika",
+            "El cuadro cuelga en la sala.",
+            "Slika visi u sali."
+        ],
+        [
+            "el retrato",
+            "portret",
+            "Es un retrato de una joven.",
+            "Ovo je portret mlade žene."
+        ],
+        [
+            "el paisaje",
+            "pejzaž",
+            "El paisaje es muy bonito.",
+            "Pejzaž je veoma lep."
+        ],
+        [
+            "el bodegón",
+            "mrtva priroda",
+            "El bodegón muestra fruta.",
+            "Na mrtvoj prirodi je voće."
+        ],
+        [
+            "el escultor",
+            "vajar",
+            "El escultor trabaja con mármol.",
+            "Vajar radi sa mermerom."
+        ],
+        [
+            "la escultura",
+            "skulptura",
+            "La escultura está en el jardín.",
+            "Skulptura stoji u bašti."
+        ],
+        [
+            "la estatua",
+            "statua",
+            "La estatua es muy antigua.",
+            "Statua je veoma stara."
+        ],
+        [
+            "la galería",
+            "galerija",
+            "Vamos a la galería.",
+            "Idemo u galeriju."
+        ],
+        [
+            "la exposición",
+            "izložba",
+            "La exposición está abierta hasta las cinco.",
+            "Izložba radi do pet."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "En el museo hay muchos cuadros.",
+            "U muzeju ima mnogo slika."
+        ],
+        [
+            "el estudio",
+            "atelje",
+            "El estudio del pintor está en el desván.",
+            "Slikarski atelje je na tavanu."
+        ],
+        [
+            "el caballete",
+            "štafelaj",
+            "El lienzo está en el caballete.",
+            "Platno stoji na štafelaju."
+        ],
+        [
+            "el pincel",
+            "četkica",
+            "El pincel está mojado.",
+            "Četkica je mokra."
+        ],
+        [
+            "la paleta",
+            "paleta",
+            "En la paleta hay pinturas vivas.",
+            "Na paleti su jarke boje."
+        ],
+        [
+            "las pinturas",
+            "boje",
+            "Las pinturas están en la caja.",
+            "Boje su u kutiji."
+        ],
+        [
+            "el lienzo",
+            "platno",
+            "El lienzo es blanco.",
+            "Platno je belo."
+        ],
+        [
+            "el marco",
+            "ram",
+            "El cuadro está en un marco dorado.",
+            "Slika je u zlatnom ramu."
+        ],
+        [
+            "el lápiz",
+            "olovka",
+            "El dibujo está hecho a lápiz.",
+            "Crtež je urađen olovkom."
+        ],
+        [
+            "el carboncillo",
+            "ugalj",
+            "Los retratos se dibujan con carboncillo.",
+            "Ugljem se crtaju portreti."
+        ],
+        [
+            "la tiza",
+            "kreda",
+            "En la pizarra se escribe con tiza.",
+            "Kredom se piše na tabli."
+        ],
+        [
+            "la acuarela",
+            "akvarel",
+            "La acuarela es muy delicada.",
+            "Akvarel je veoma nežan."
+        ],
+        [
+            "la arcilla",
+            "glina",
+            "El escultor modela con arcilla.",
+            "Vajar vaja od gline."
+        ],
+        [
+            "el yeso",
+            "gips",
+            "La figura es de yeso.",
+            "Figura je od gipsa."
+        ],
+        [
+            "el mármol",
+            "mermer",
+            "La estatua es de mármol blanco.",
+            "Statua je od belog mermera."
+        ],
+        [
+            "el dibujo",
+            "crtež",
+            "En la pared cuelga el dibujo de un niño.",
+            "Dečji crtež visi na zidu."
+        ],
+        [
+            "el boceto",
+            "skica",
+            "Primero hace un boceto.",
+            "Prvo pravi skicu."
+        ],
+        [
+            "la copia",
+            "kopija",
+            "Es una copia de un cuadro famoso.",
+            "Ovo je kopija poznate slike."
+        ],
+        [
+            "el original",
+            "original",
+            "El original se guarda en el museo.",
+            "Original se čuva u muzeju."
+        ],
+        [
+            "el autor",
+            "autor",
+            "El autor del cuadro es desconocido.",
+            "Autor slike je nepoznat."
+        ],
+        [
+            "el estilo",
+            "stil",
+            "El pintor tiene su propio estilo.",
+            "Slikar ima svoj stil."
+        ],
+        [
+            "el color",
+            "boja",
+            "Me gusta este color.",
+            "Sviđa mi se ova boja."
+        ],
+        [
+            "el matiz",
+            "nijansa",
+            "Un matiz delicado de rosa.",
+            "Nežna nijansa roze."
+        ],
+        [
+            "la luz",
+            "svetlost",
+            "La luz cae desde la izquierda.",
+            "Svetlost pada sleva."
+        ],
+        [
+            "la sombra",
+            "senka",
+            "La sombra da vida al cuadro.",
+            "Senka čini sliku živom."
+        ],
+        [
+            "la composición",
+            "kompozicija",
+            "La composición es muy lograda.",
+            "Kompozicija je veoma uspešna."
+        ],
+        [
+            "la línea",
+            "linija",
+            "La línea es fina.",
+            "Linija je tanka."
+        ],
+        [
+            "el fondo",
+            "pozadina",
+            "El fondo es oscuro.",
+            "Pozadina je tamna."
+        ],
+        [
+            "la figura",
+            "figura",
+            "La figura está en el centro.",
+            "Figura stoji u sredini."
+        ],
+        [
+            "la inspiración",
+            "inspiracija",
+            "Le llegó la inspiración al pintor.",
+            "Slikaru je došla inspiracija."
+        ],
+        [
+            "el talento",
+            "talenat",
+            "Ella tiene mucho talento.",
+            "Ona ima veliki talenat."
+        ],
+        [
+            "el crítico",
+            "kritičar",
+            "El crítico elogia la exposición.",
+            "Kritičar hvali izložbu."
+        ],
+        [
+            "el visitante",
+            "posetilac",
+            "El visitante mira el cuadro durante mucho tiempo.",
+            "Posetilac dugo gleda sliku."
+        ],
+        [
+            "dibujar",
+            "crtati",
+            "Me encanta dibujar.",
+            "Volim da crtam."
+        ],
+        [
+            "pintar",
+            "slikati",
+            "Pinta al óleo.",
+            "On slika uljem."
+        ],
+        [
+            "modelar",
+            "vajati",
+            "Los niños modelan con arcilla.",
+            "Deca vajaju od gline."
+        ],
+        [
+            "exponer",
+            "izlagati",
+            "El museo expone cuadros nuevos.",
+            "Muzej izlaže nove slike."
+        ],
+        [
+            "admirar",
+            "diviti se",
+            "Todos admiran el cuadro.",
+            "Svi se dive slici."
+        ]
+    ],
+    "story": {
+        "title_es": "En la galería de arte",
+        "title_sr": "U umetničkoj galeriji",
+        "text": "Hoy{danas|hoy} visitamos{posećujemo|visitar} la{—|el} galería{galeriju|galería} de{—|de} arte{umetnosti|arte}. Hay{ima|haber} una{jedna|un} exposición{izložba|exposición} nueva{nova|nuevo}. Vemos{vidimo|ver} muchos{mnogo|mucho} cuadros{slika|cuadro}: un{jedan|un} retrato{portret|retrato}, un{jedan|un} paisaje{pejzaž|paisaje} y{i|y} un{jedan|un} bodegón{mrtva priroda|bodegón}.\n\nEl{—|el} pintor{slikar|pintor} usa{koristi|usar} colores{boje|color} vivos{žive|vivo} y{i|y} la{—|el} luz{svetlost|luz} cae{pada|caer} desde{sa|desde} la{—|el} izquierda{leve|izquierda}. Tiene{ima|tener} mucho{veliki|mucho} talento{talenat|talento} y{i|y} su{svoj|su} propio{—|propio} estilo{stil|estilo}. El{—|el} marco{ram|marco} es{je|ser} dorado{zlatan|dorado}.\n\nEn{u|en} otra{drugoj|otro} sala{sali|sala} hay{ima|haber} esculturas{skulptura|escultura} de{od|de} mármol{mermera|mármol} y{i|y} de{od|de} yeso{gipsa|yeso}. Los{—|el} visitantes{posetioci|visitante} admiran{dive se|admirar} las{—|el} obras{delima|obra}. Yo{ja|yo} dibujo{crtam|dibujar} un{jedan|un} boceto{skicu|boceto} con{sa|con} un{jednom|un} lápiz{olovkom|lápiz}. ¡Me{mi|me} encanta{sviđa se|encantar} el{—|el} arte{umetnost|arte}!"
+    }
+}
