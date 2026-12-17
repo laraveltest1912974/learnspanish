@@ -6,7 +6,7 @@ LearnSpanish je aplikacija za učenje španskog vokabulara za govornike srpskog,
 
 ## Sadržaj
 
-Trenutno ima **10 oblasti po 50 pojmova** (500 pojmova, 10 priča): kuća, kuhinja, prodavnica, kamp, porodica, grad i prevoz, restoran, zdravlje, posao, putovanje. Ostale oblasti se dodaju istim postupkom kao kod ruskog (plan je 200 oblasti, iste teme).
+Ima **200 oblasti po 50 pojmova** (10 000 pojmova, 200 priča). Lista oblasti, redosled i slug oznake isti su kao u ruskoj aplikaciji (od kuće i kuhinje do automobilizma), a srpski i engleski prevodi su preuzeti iz nje; španski su reči, rečenice i priče. Španski tekst nije pregledao izvorni govornik.
 
 Razlike u odnosu na ruski:
 - **Nema posebnih oznaka za naglasak.** Španski ima pisane akcente (á, é, í, ó, ú, ñ), koji su deo reči i ne uklanjaju se.
@@ -29,6 +29,8 @@ Portovi (različiti od ostalih projekata): aplikacija `8050`, Vite `5213`, MySQL
 
 ## Kako se dodaje sadržaj
 
+Svih 200 oblasti je gotovo, pa nov sadržaj treba samo za izmene ili dodatne oblasti. Postupak je bio: `.claude/lite_tools.py` iz ruskog JSON-a izvuče srpske i engleske pojmove (`prep`), španski deo se piše u kratkom `.lite` formatu (reč, rečenica, priča), a `convert` pravi izvorni `.txt` (glose reči u priči se dopunjuju iz `.claude/lexicon.tsv`).
+
 Izvorni fajlovi oblasti su tekstualni (format je opisan na vrhu `.claude/build_topics.py`). Skripta ih proveri (50 pojmova, 6 polja, bez ćirilice, svaka reč priče mora biti token, najmanje 12 povezanih pojmova) i pravi `database/data/topics/NN-slug.json` plus `en/NN-slug.json`:
 
 ```bash
@@ -37,7 +39,7 @@ python3 .claude/build_topics.py IZVORI_DIR database/data/topics  # provera i pis
 vendor/bin/sail artisan db:seed --class=ContentSeeder --force
 ```
 
-Sličica oblasti je `public/images/topics/<slug>.svg` (320×200). Sledeći broj za novu oblast je 11.
+Sličica oblasti je `public/images/topics/<slug>.svg` (320×200). Sledeći broj za novu oblast je 201.
 
 ## Testovi
 
@@ -45,7 +47,6 @@ Sličica oblasti je `public/images/topics/<slug>.svg` (320×200). Sledeći broj 
 
 ## Šta još treba
 
-1. Dodati preostale oblasti (11–200).
-2. GitHub repozitorijum, Render servis i TiDB baza (isti recept kao za LearnRussian, vidi `~/projects/radni-tokovi-i-alati.md`).
-3. Novi OAuth klijenti za Google i Facebook i novi Brevo podaci (ne koristiti ključeve ruske aplikacije).
-4. Pregled španskog teksta od strane izvornog govornika.
+1. GitHub repozitorijum, Render servis i TiDB baza (isti recept kao za LearnRussian, vidi `~/projects/radni-tokovi-i-alati.md`).
+2. Novi OAuth klijenti za Google i Facebook i novi Brevo podaci (ne koristiti ključeve ruske aplikacije).
+3. Pregled španskog teksta od strane izvornog govornika (neke rečenice prate rusku temu, jer su srpski i engleski prevodi preuzeti iz ruske aplikacije).

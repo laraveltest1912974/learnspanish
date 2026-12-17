@@ -5,7 +5,7 @@ Aplikacija za učenje španskog vokabulara za govornike srpskog. Napravljena kao
 ## Stanje
 
 - Lokalno: http://localhost:8050 (Sail; portovi 8050 / 5213 / 3350 / 6350 / 1165 / 8165).
-- **10 oblasti** (500 pojmova, 10 priča). Plan: ista lista tema kao kod ruskog (200).
+- **200 oblasti** (10 000 pojmova, 200 priča), iste teme, redosled i sličice kao kod ruskog. Sledeći broj za novu oblast je 201.
 - Git: lokalni repozitorijum (`main`), bez udaljenog. Render, TiDB, GitHub, OAuth i Brevo nisu podešeni.
 - 115 testova prolazi, Pint čist.
 
@@ -24,12 +24,21 @@ Aplikacija za učenje španskog vokabulara za govornike srpskog. Napravljena kao
 
 Pravila za pisanje: 50 pojmova po oblasti (`es|sr|en|rečenica es|rečenica sr|rečenica en`), imenice sa članom, svaka reč priče kao token `reč{sr|lemma|en}`, članovi `la{—|el|the}`, najmanje 12 povezanih pojmova, ekavica u srpskom.
 
+### Postupak kojim je nastalo 200 oblasti (alati u `.claude/`)
+
+1. `python3 .claude/lite_tools.py prep OD DO` ispisuje za oblasti OD–DO srpske i engleske pojmove iz ruskog JSON-a (`indeks|sr|en|en rečenica`), plus naslov i opis.
+2. Španski deo se piše u `.lite` fajl: zaglavlje `name_es` / `story_es`, `---words` (50 redova `španska reč sa članom|španska rečenica`), `---story` (paragrafi sa tokenima `reč{sr|lemma|en}`, članovi `la{—|el|the}`).
+3. `lite_tools.py convert` pravi izvorni `.txt` (sr/en polja iz ruskog JSON-a, glose reči u priči iz tokena, iz pojmova oblasti ili iz `.claude/lexicon.tsv`; `lite_tools.py add "oblik|sr|lemma|en"` dopunjuje rečnik), a `build_topics.py` proverava i piše JSON.
+4. Česte greške koje validacija hvata: broj pojmova različit od 50, duplikat posle skidanja člana (`el policía` / `la policía`, `la mañana` / `mañana`, `el dulce` / `dulce`), priča sa manje od 12 povezanih pojmova (za izraze od više reči lemma mora biti ceo izraz, npr. `por{ujutru|por la mañana|…}`).
+5. Gotove oblasti idu u `database/data/topics` (+ `en/`), sličice se kopiraju iz `learnrussian/public/images/topics/` po slug oznaci.
+
+Napomena o kvalitetu: srpski i engleski primeri su preuzeti iz ruske aplikacije, pa neke rečenice prate rusku temu (npr. „rublja“, „Moskva“); španski tekst nije pregledao izvorni govornik.
+
 ## Oblasti
 
-- **1–10:** La casa, La cocina, La tienda, El camping, La familia, La ciudad y el transporte, El restaurante, La salud, El trabajo, El viaje.
+Isti popis i redosled kao kod ruskog (`database/data/topics/NN-slug.json`, `NN` = 01–200): prvih deset su La casa, La cocina, La tienda, El camping, La familia, La ciudad y el transporte, El restaurante, La salud, El trabajo, El viaje; poslednja (200) je El automovilismo.
 
 ## Sledeći koraci
 
-1. Oblasti 11–200 (iste teme kao u ruskoj aplikaciji, istim redosledom, da se mogu preuzeti sličice).
-2. Postavka na internet (GitHub, Render, TiDB, OAuth, Brevo) tek kad korisnik odluči.
-3. Pregled španskog teksta od strane izvornog govornika.
+1. Postavka na internet (GitHub, Render, TiDB, OAuth, Brevo) tek kad korisnik odluči.
+2. Pregled španskog teksta od strane izvornog govornika.
