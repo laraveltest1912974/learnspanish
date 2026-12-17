@@ -1,0 +1,313 @@
+{
+    "slug": "myaso-i-ryba",
+    "name_es": "La carne y el pescado",
+    "name_sr": "Meso i riba",
+    "description": "Vrste mesa i ribe, spremanje i kupovina na pijaci",
+    "words": [
+        [
+            "la carne",
+            "meso",
+            "La carne está en la nevera.",
+            "Meso je u frižideru."
+        ],
+        [
+            "la carne de vaca",
+            "govedina",
+            "La carne de vaca está dura.",
+            "Govedina je žilava."
+        ],
+        [
+            "el cerdo",
+            "svinjetina",
+            "El cerdo es graso.",
+            "Svinjetina je masna."
+        ],
+        [
+            "el cordero",
+            "jagnjetina",
+            "El cordero se asa al fuego.",
+            "Jagnjetina se peče na vatri."
+        ],
+        [
+            "la ternera",
+            "teletina",
+            "La ternera es tierna.",
+            "Teletina je nežna."
+        ],
+        [
+            "el pollo",
+            "piletina",
+            "Para cenar habrá pollo.",
+            "Za večeru će biti piletina."
+        ],
+        [
+            "el pavo",
+            "ćuretina",
+            "El pavo es muy sano.",
+            "Ćuretina je veoma zdrava."
+        ],
+        [
+            "el salchichón",
+            "kobasica",
+            "Corto salchichón para los bocadillos.",
+            "Sečem kobasicu za sendviče."
+        ],
+        [
+            "el frankfurt",
+            "viršla",
+            "A los niños les encantan los frankfurt.",
+            "Deca vole viršle."
+        ],
+        [
+            "el jamón",
+            "šunka",
+            "El jamón con queso está rico.",
+            "Šunka sa sirom je ukusna."
+        ],
+        [
+            "el tocino",
+            "slanina",
+            "El tocino se come con pan.",
+            "Slanina se jede sa hlebom."
+        ],
+        [
+            "la carne picada",
+            "mleveno meso",
+            "Para las hamburguesas hace falta carne picada.",
+            "Za pljeskavice treba mleveno meso."
+        ],
+        [
+            "la hamburguesa",
+            "pljeskavica",
+            "Mamá fríe hamburguesas.",
+            "Mama prži pljeskavice."
+        ],
+        [
+            "el filete empanado",
+            "šnicla",
+            "El filete empanado con patatas es mi cena favorita.",
+            "Šnicla s krompirom je moja omiljena večera."
+        ],
+        [
+            "el bistec",
+            "biftek",
+            "El bistec está listo.",
+            "Biftek je gotov."
+        ],
+        [
+            "la brocheta",
+            "ražnjići",
+            "En verano comemos brochetas.",
+            "Leti jedemo ražnjiće."
+        ],
+        [
+            "el hígado",
+            "džigerica",
+            "El hígado es bueno para la salud.",
+            "Džigerica je zdrava."
+        ],
+        [
+            "el pescado",
+            "riba",
+            "Hoy comemos pescado.",
+            "Danas jedemo ribu."
+        ],
+        [
+            "el salmón",
+            "losos",
+            "El salmón está muy rico.",
+            "Losos je veoma ukusan."
+        ],
+        [
+            "la trucha",
+            "pastrmka",
+            "La trucha vive en el río.",
+            "Pastrmka živi u reci."
+        ],
+        [
+            "el arenque",
+            "haringa",
+            "El arenque con cebolla es un aperitivo.",
+            "Haringa sa lukom je predjelo."
+        ],
+        [
+            "el bacalao",
+            "bakalar",
+            "El bacalao es un pescado blanco.",
+            "Bakalar je bela riba."
+        ],
+        [
+            "el lucio",
+            "štuka",
+            "El lucio se pesca en el río.",
+            "Štuka se lovi na reci."
+        ],
+        [
+            "la carpa",
+            "šaran",
+            "La carpa vive en un estanque.",
+            "Šaran živi u bari."
+        ],
+        [
+            "el atún",
+            "tunjevina",
+            "El atún es un pescado de mar.",
+            "Tunjevina je morska riba."
+        ],
+        [
+            "la gamba",
+            "škamp",
+            "La gamba se cuece cinco minutos.",
+            "Škampi se kuvaju pet minuta."
+        ],
+        [
+            "el cangrejo",
+            "rak",
+            "El cangrejo vive en el mar.",
+            "Rak živi u moru."
+        ],
+        [
+            "el calamar",
+            "lignja",
+            "El calamar es tierno.",
+            "Lignja je nežna."
+        ],
+        [
+            "el mejillón",
+            "dagnja",
+            "Los mejillones se sirven con limón.",
+            "Dagnje se služe sa limunom."
+        ],
+        [
+            "la ostra",
+            "kamenica",
+            "Las ostras son un plato caro.",
+            "Kamenice su skupo jelo."
+        ],
+        [
+            "las huevas",
+            "ikra",
+            "Huevas rojas en el bocadillo.",
+            "Crvena ikra na sendviču."
+        ],
+        [
+            "la conserva",
+            "konzerva",
+            "Las conservas de pescado están en el armario.",
+            "Riblje konzerve su u ormanu."
+        ],
+        [
+            "fresco",
+            "svež",
+            "El pescado tiene que estar fresco.",
+            "Riba mora biti sveža."
+        ],
+        [
+            "freír",
+            "pržiti",
+            "Frío la carne en la sartén.",
+            "Pržim meso u tiganju."
+        ],
+        [
+            "hervir",
+            "kuvati",
+            "La abuela hierve sopa con carne.",
+            "Baka kuva supu sa mesom."
+        ],
+        [
+            "estofar",
+            "dinstati",
+            "La carne hay que estofarla una hora.",
+            "Meso treba dinstati sat vremena."
+        ],
+        [
+            "ahumar",
+            "dimiti",
+            "El pescado se ahuma con humo.",
+            "Riba se dimi u dimu."
+        ],
+        [
+            "salar",
+            "soliti",
+            "El pescado hay que salarlo antes.",
+            "Ribu treba posoliti unapred."
+        ],
+        [
+            "cortar",
+            "seći",
+            "Corta la carne con un cuchillo.",
+            "On seče meso nožem."
+        ],
+        [
+            "limpiar",
+            "čistiti",
+            "Estoy limpiando el pescado.",
+            "Čistim ribu."
+        ],
+        [
+            "pesar",
+            "meriti",
+            "El vendedor pesa la carne.",
+            "Prodavac meri meso."
+        ],
+        [
+            "el carnicero",
+            "mesar",
+            "El carnicero corta la carne.",
+            "Mesar seče meso."
+        ],
+        [
+            "el hueso",
+            "kost",
+            "En el pescado hay muchos huesos.",
+            "U ribi ima mnogo kostiju."
+        ],
+        [
+            "la grasa",
+            "mast",
+            "En el cerdo hay mucha grasa.",
+            "U svinjetini ima mnogo masti."
+        ],
+        [
+            "el lomo",
+            "filet",
+            "El lomo de pollo es carne dietética.",
+            "Pileći file je dijetalno meso."
+        ],
+        [
+            "el caldo",
+            "supa",
+            "El caldo de pollo es sano.",
+            "Pileća supa je zdrava."
+        ],
+        [
+            "la parrilla",
+            "roštilj",
+            "La carne se hace a la parrilla.",
+            "Meso se sprema na roštilju."
+        ],
+        [
+            "el trozo",
+            "komad",
+            "Dame un trozo de carne.",
+            "Dajte mi komad mesa."
+        ],
+        [
+            "la especia",
+            "začin",
+            "A la carne le gustan las especias.",
+            "Meso voli začine."
+        ],
+        [
+            "sabroso",
+            "ukusan",
+            "El pescado está muy sabroso.",
+            "Riba je veoma ukusna."
+        ]
+    ],
+    "story": {
+        "title_es": "Cena para toda la familia",
+        "title_sr": "Večera za celu porodicu",
+        "text": "Hoy{danas|hoy} preparamos{pripremamo|preparar} la{—|el} cena{večeru|cena} para{za|para} toda{celu|todo} la{—|el} familia{porodicu|familia}. Mamá{mama|mamá} compra{kupuje|comprar} carne{meso|carne} en{kod|en} la{—|el} carnicería{mesara|carnicería}: pollo{piletinu|pollo}, cerdo{svinjetinu|cerdo} y{i|y} un{jedan|un} poco{malo|poco} de{—|de} ternera{teletine|ternera}.\n\nPapá{tata|papá} compra{kupuje|comprar} pescado{ribu|pescado} fresco{svežu|fresco}: salmón{lososa|salmón}, trucha{pastrmku|trucha} y{i|y} gambas{škampe|gamba}. El{—|el} vendedor{prodavac|vendedor} corta{seče|cortar} y{i|y} pesa{meri|pesar} todo{sve|todo}. En{kod|en} casa{kuće|casa} freímos{pržimo|freír} el{—|el} pollo{piletinu|pollo} y{i|y} hervimos{kuvamo|hervir} las{—|el} gambas{škampe|gamba}.\n\nHacemos{pravimo|hacer} también{takođe|también} un{jedan|un} caldo{čorbu|caldo} con{sa|con} especias{začinima|especia}. El{—|el} pescado{riba|pescado} está{je|estar} sabroso{ukusna|sabroso} y{i|y} la{—|el} carne{meso|carne} está{je|estar} tierna{nežno|tierno}. ¡Qué{kakva|qué} cena{večera|cena} tan{tako|tan} rica{ukusna|rico}!"
+    }
+}

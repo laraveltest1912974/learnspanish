@@ -1,0 +1,210 @@
+{
+    "name": "Football",
+    "description": "The match, players, goals and fans",
+    "words": [
+        [
+            "football",
+            "I love football."
+        ],
+        [
+            "ball",
+            "The ball is round."
+        ],
+        [
+            "footballer",
+            "The footballer runs fast."
+        ],
+        [
+            "player",
+            "There are eleven players in a team."
+        ],
+        [
+            "team",
+            "Our team won."
+        ],
+        [
+            "coach",
+            "The coach gives advice."
+        ],
+        [
+            "referee",
+            "The referee shows a card."
+        ],
+        [
+            "captain",
+            "The captain leads the team."
+        ],
+        [
+            "goalkeeper",
+            "The goalkeeper caught the ball."
+        ],
+        [
+            "defender",
+            "The defender stands by the goal."
+        ],
+        [
+            "forward",
+            "The forward scored a goal."
+        ],
+        [
+            "midfielder",
+            "The midfielder passes the ball."
+        ],
+        [
+            "goal posts",
+            "The ball flies into the goal."
+        ],
+        [
+            "goal",
+            "Goal! We are winning!"
+        ],
+        [
+            "kick",
+            "The kick was strong."
+        ],
+        [
+            "pass",
+            "A good pass!"
+        ],
+        [
+            "penalty",
+            "The referee awarded a penalty."
+        ],
+        [
+            "offside",
+            "That was offside."
+        ],
+        [
+            "pitch",
+            "The players come onto the pitch."
+        ],
+        [
+            "stadium",
+            "The stadium is full of people."
+        ],
+        [
+            "stand",
+            "We sit in the stand."
+        ],
+        [
+            "fan",
+            "The fans sing songs."
+        ],
+        [
+            "match",
+            "The match starts at six."
+        ],
+        [
+            "half",
+            "The first half is over."
+        ],
+        [
+            "break",
+            "We drink water at the break."
+        ],
+        [
+            "score",
+            "The score is two–one."
+        ],
+        [
+            "victory",
+            "This is our victory!"
+        ],
+        [
+            "defeat",
+            "The defeat was disappointing."
+        ],
+        [
+            "draw",
+            "The match ended in a draw."
+        ],
+        [
+            "championship",
+            "The championship goes on all summer."
+        ],
+        [
+            "cup",
+            "The team received the cup."
+        ],
+        [
+            "tournament",
+            "We are playing in a tournament."
+        ],
+        [
+            "whistle",
+            "The whistle blew."
+        ],
+        [
+            "card",
+            "The referee showed a yellow card."
+        ],
+        [
+            "kit",
+            "Our kit is red."
+        ],
+        [
+            "boot",
+            "The boot tore."
+        ],
+        [
+            "training",
+            "Training is at five o'clock."
+        ],
+        [
+            "attack",
+            "The attack was dangerous."
+        ],
+        [
+            "defence",
+            "The defence is playing well."
+        ],
+        [
+            "dribbling",
+            "His dribbling is superb."
+        ],
+        [
+            "to kick",
+            "He shoots at the goal."
+        ],
+        [
+            "to score",
+            "He often scores goals."
+        ],
+        [
+            "to pass",
+            "You must pass to your teammate."
+        ],
+        [
+            "to win",
+            "We love to win."
+        ],
+        [
+            "to lose",
+            "Nobody likes losing."
+        ],
+        [
+            "to support",
+            "I support our team."
+        ],
+        [
+            "to run",
+            "Players run across the pitch."
+        ],
+        [
+            "opponent",
+            "The opponent is strong."
+        ],
+        [
+            "teammate",
+            "The teammate is waiting for the ball."
+        ],
+        [
+            "mistake",
+            "That was the referee's mistake."
+        ]
+    ],
+    "story": {
+        "title": "A match at the stadium",
+        "text": "Hoy{today} voy{I go} al{to the} estadio{stadium} con{with} mi{my} padre{father}. Hay{there are} miles{thousands} de{of} aficionados{fans} en{in} la{the} grada{stand}. Los{the} jugadores{players} salen{come out} al{onto the} campo{pitch} y{and} el{the} árbitro{referee} suena{blows} el{the} silbato{whistle}.\n\nNuestro{our} equipo{team} juega{plays} muy{very} bien{well}. El{the} delantero{forward} recibe{receives} un{a} pase{pass} y{and} chuta{shoots}: ¡gol{goal}! El{the} portero{goalkeeper} rival{rival} no{does not} puede{can} atrapar{catch} el{the} balón{ball}.\n\nEn{at} el{the} descanso{break} el{the} resultado{score} es{is} uno{one} a{to} cero{zero}. Al{at the} final{end} ganamos{we win} dos{two} a{to} uno{one}. ¡Qué{what a} victoria{victory}!"
+    }
+}

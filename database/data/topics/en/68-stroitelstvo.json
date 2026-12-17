@@ -1,0 +1,210 @@
+{
+    "name": "Construction",
+    "description": "The building site, materials, machines and tools",
+    "words": [
+        [
+            "construction",
+            "Construction is going fast."
+        ],
+        [
+            "building site",
+            "There are many people on the building site."
+        ],
+        [
+            "builder",
+            "The builders work all day."
+        ],
+        [
+            "worker",
+            "The worker wears a helmet."
+        ],
+        [
+            "foreman",
+            "The foreman checks the work."
+        ],
+        [
+            "architect",
+            "The architect designed the house."
+        ],
+        [
+            "engineer",
+            "The engineer calculates the load."
+        ],
+        [
+            "project",
+            "The project is ready."
+        ],
+        [
+            "drawing",
+            "The staircase is visible on the drawing."
+        ],
+        [
+            "foundation",
+            "The foundation is made of concrete."
+        ],
+        [
+            "brick",
+            "The house is made of red brick."
+        ],
+        [
+            "concrete",
+            "Concrete is very heavy."
+        ],
+        [
+            "cement",
+            "Cement is grey."
+        ],
+        [
+            "sand",
+            "Sand lies in the yard."
+        ],
+        [
+            "board",
+            "The board is long."
+        ],
+        [
+            "log",
+            "The log is very heavy."
+        ],
+        [
+            "beam",
+            "The beam supports the ceiling."
+        ],
+        [
+            "rebar",
+            "Rebar is put into the concrete."
+        ],
+        [
+            "crane",
+            "The crane lifts the load."
+        ],
+        [
+            "bulldozer",
+            "The bulldozer levels the ground."
+        ],
+        [
+            "excavator",
+            "The excavator digs a pit."
+        ],
+        [
+            "concrete mixer",
+            "The concrete mixer turns."
+        ],
+        [
+            "shovel",
+            "He has a shovel in his hands."
+        ],
+        [
+            "wheelbarrow",
+            "He carries sand in a wheelbarrow."
+        ],
+        [
+            "ladder",
+            "The painter stands on a ladder."
+        ],
+        [
+            "scaffolding",
+            "Scaffolding stands around the house."
+        ],
+        [
+            "roof",
+            "The roof is almost ready."
+        ],
+        [
+            "roof tile",
+            "The roof is covered with tiles."
+        ],
+        [
+            "floor",
+            "The building has five floors."
+        ],
+        [
+            "window",
+            "The window faces the yard."
+        ],
+        [
+            "door",
+            "The door is not installed yet."
+        ],
+        [
+            "pipe",
+            "Pipes lie on the ground."
+        ],
+        [
+            "wire",
+            "Wires lead into every room."
+        ],
+        [
+            "hard hat",
+            "The hard hat protects the head."
+        ],
+        [
+            "gloves",
+            "The workers put on gloves."
+        ],
+        [
+            "hammer",
+            "The hammer is in the box."
+        ],
+        [
+            "nail",
+            "A nail is driven into the board."
+        ],
+        [
+            "screw",
+            "A screw holds firmer than a nail."
+        ],
+        [
+            "drill",
+            "The drill is very noisy."
+        ],
+        [
+            "saw",
+            "Boards are cut with a saw."
+        ],
+        [
+            "paint",
+            "The paint has not dried yet."
+        ],
+        [
+            "plaster",
+            "Plaster is on the wall."
+        ],
+        [
+            "insulation",
+            "The house needs good insulation."
+        ],
+        [
+            "wall",
+            "The wall is made of brick."
+        ],
+        [
+            "to build",
+            "They are building a new house."
+        ],
+        [
+            "to dig",
+            "The workers dig a pit."
+        ],
+        [
+            "to lay",
+            "The builder lays bricks."
+        ],
+        [
+            "to concrete",
+            "Tomorrow we will concrete the floor."
+        ],
+        [
+            "to paint",
+            "The painter is painting the walls."
+        ],
+        [
+            "to repair",
+            "We are repairing the roof."
+        ]
+    ],
+    "story": {
+        "title": "A building site in the yard",
+        "text": "En{in} nuestro{our} patio{yard} hay{there is} una{a} obra{building site}. Los{the} obreros{workers} llevan{wear} casco{helmets} y{and} guantes{gloves}. El{the} capataz{foreman} revisa{checks} el{the} plano{plan} y{and} el{the} arquitecto{architect} habla{talks} con{with} el{the} ingeniero{engineer}.\n\nUna{a} grúa{crane} levanta{lifts} vigas{beams} y{and} una{a} excavadora{excavator} cava{digs} un{a} foso{pit}. Una{a} hormigonera{mixer} gira{turns} y{and} los{the} obreros{workers} llevan{carry} arena{sand} en{in} carretillas{wheelbarrows}.\n\nLos{the} cimientos{foundations} son{are} de{of} hormigón{concrete} y{and} los{the} muros{walls} de{of} ladrillo{brick}. Pronto{soon} construyen{they build} el{the} tejado{roof} y{and} ponen{they put} las{the} ventanas{windows} y{and} las{the} puertas{doors}. ¡Qué{what a} gran{big} construcción{construction}!"
+    }
+}

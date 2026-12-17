@@ -1,0 +1,210 @@
+{
+    "name": "Meat and fish",
+    "description": "Kinds of meat and fish, cooking and shopping at the market",
+    "words": [
+        [
+            "meat",
+            "The meat is in the fridge."
+        ],
+        [
+            "beef",
+            "The beef is tough."
+        ],
+        [
+            "pork",
+            "The pork is fatty."
+        ],
+        [
+            "lamb",
+            "Lamb is roasted over a fire."
+        ],
+        [
+            "veal",
+            "Veal is tender."
+        ],
+        [
+            "chicken",
+            "There will be chicken for dinner."
+        ],
+        [
+            "turkey",
+            "Turkey is very healthy."
+        ],
+        [
+            "sausage",
+            "I slice sausage for sandwiches."
+        ],
+        [
+            "frankfurter",
+            "Children love frankfurters."
+        ],
+        [
+            "ham",
+            "Ham with cheese is tasty."
+        ],
+        [
+            "lard",
+            "Lard is eaten with bread."
+        ],
+        [
+            "minced meat",
+            "You need minced meat for patties."
+        ],
+        [
+            "cutlet",
+            "Mom is frying cutlets."
+        ],
+        [
+            "chop",
+            "A chop with potatoes is my favourite dinner."
+        ],
+        [
+            "steak",
+            "The steak is ready."
+        ],
+        [
+            "shashlik",
+            "In summer we eat shashlik."
+        ],
+        [
+            "liver",
+            "Liver is good for health."
+        ],
+        [
+            "fish",
+            "Today we are eating fish."
+        ],
+        [
+            "salmon",
+            "Salmon is very tasty."
+        ],
+        [
+            "trout",
+            "Trout lives in the river."
+        ],
+        [
+            "herring",
+            "Herring with onion is an appetizer."
+        ],
+        [
+            "cod",
+            "Cod is a white fish."
+        ],
+        [
+            "pike",
+            "Pike is caught in the river."
+        ],
+        [
+            "carp",
+            "Carp lives in a pond."
+        ],
+        [
+            "tuna",
+            "Tuna is a sea fish."
+        ],
+        [
+            "shrimp",
+            "Shrimp is boiled for five minutes."
+        ],
+        [
+            "crab",
+            "A crab lives in the sea."
+        ],
+        [
+            "squid",
+            "Squid is tender."
+        ],
+        [
+            "mussel",
+            "Mussels are served with lemon."
+        ],
+        [
+            "oyster",
+            "Oysters are an expensive dish."
+        ],
+        [
+            "roe",
+            "Red roe on a sandwich."
+        ],
+        [
+            "canned food",
+            "Canned fish is in the cupboard."
+        ],
+        [
+            "fresh",
+            "Fish must be fresh."
+        ],
+        [
+            "to fry",
+            "I fry meat in a pan."
+        ],
+        [
+            "to boil",
+            "Grandma cooks soup with meat."
+        ],
+        [
+            "to stew",
+            "The meat needs to stew for an hour."
+        ],
+        [
+            "to smoke",
+            "Fish is smoked in smoke."
+        ],
+        [
+            "to salt",
+            "Fish needs to be salted in advance."
+        ],
+        [
+            "to cut",
+            "He cuts meat with a knife."
+        ],
+        [
+            "to clean",
+            "I am cleaning the fish."
+        ],
+        [
+            "to weigh",
+            "The seller weighs the meat."
+        ],
+        [
+            "butcher",
+            "The butcher cuts the meat."
+        ],
+        [
+            "bone",
+            "There are many bones in the fish."
+        ],
+        [
+            "fat",
+            "There is a lot of fat in pork."
+        ],
+        [
+            "fillet",
+            "Chicken fillet is diet meat."
+        ],
+        [
+            "broth",
+            "Chicken broth is healthy."
+        ],
+        [
+            "grill",
+            "The meat is cooked on the grill."
+        ],
+        [
+            "piece",
+            "Give me a piece of meat."
+        ],
+        [
+            "spice",
+            "Meat loves spices."
+        ],
+        [
+            "tasty",
+            "The fish is very tasty."
+        ]
+    ],
+    "story": {
+        "title": "Dinner for the whole family",
+        "text": "Hoy{today} preparamos{we prepare} la{the} cena{dinner} para{for} toda{the whole} la{the} familia{family}. Mamá{Mum} compra{buys} carne{meat} en{at} la{the} carnicería{butcher's}: pollo{chicken}, cerdo{pork} y{and} un{a} poco{little} de{of} ternera{veal}.\n\nPapá{Dad} compra{buys} pescado{fish} fresco{fresh}: salmón{salmon}, trucha{trout} y{and} gambas{shrimp}. El{the} vendedor{seller} corta{cuts} y{and} pesa{weighs} todo{everything}. En{at} casa{home} freímos{we fry} el{the} pollo{chicken} y{and} hervimos{we boil} las{the} gambas{shrimp}.\n\nHacemos{we make} también{also} un{a} caldo{broth} con{with} especias{spices}. El{the} pescado{fish} está{is} sabroso{tasty} y{and} la{the} carne{meat} está{is} tierna{tender}. ¡Qué{what a} cena{dinner} tan{so} rica{tasty}!"
+    }
+}

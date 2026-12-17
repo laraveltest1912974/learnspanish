@@ -1,0 +1,313 @@
+{
+    "slug": "zakon-i-pravo",
+    "name_es": "La ley y la justicia",
+    "name_sr": "Zakon i pravo",
+    "description": "Sud, advokati, zločin i kazna",
+    "words": [
+        [
+            "la ley",
+            "zakon",
+            "La ley es igual para todos.",
+            "Zakon je isti za sve."
+        ],
+        [
+            "el derecho",
+            "pravo",
+            "Todos tienen derecho a defenderse.",
+            "Svako ima pravo na odbranu."
+        ],
+        [
+            "el tribunal",
+            "sud",
+            "El tribunal examina el caso.",
+            "Slučaj razmatra sud."
+        ],
+        [
+            "el juez",
+            "sudija",
+            "El juez hace una pregunta.",
+            "Sudija postavlja pitanje."
+        ],
+        [
+            "el fiscal",
+            "tužilac",
+            "El fiscal lee la acusación.",
+            "Tužilac čita optužnicu."
+        ],
+        [
+            "el abogado",
+            "advokat",
+            "El abogado defiende al cliente.",
+            "Advokat brani klijenta."
+        ],
+        [
+            "el notario",
+            "notar",
+            "El notario legaliza el documento.",
+            "Notar overava dokument."
+        ],
+        [
+            "el jurista",
+            "pravnik",
+            "Mi hermano es jurista.",
+            "Moj brat je pravnik."
+        ],
+        [
+            "el acusado",
+            "optuženi",
+            "El acusado está sentado en la sala.",
+            "Optuženi sedi u sali."
+        ],
+        [
+            "el perjudicado",
+            "oštećeni",
+            "El perjudicado prestó declaración.",
+            "Oštećeni je dao iskaz."
+        ],
+        [
+            "el testigo",
+            "svedok",
+            "El testigo lo vio todo.",
+            "Svedok je sve video."
+        ],
+        [
+            "el jurado",
+            "porotnik",
+            "Los miembros del jurado escuchan con atención.",
+            "Porotnici slušaju pažljivo."
+        ],
+        [
+            "el investigador",
+            "istražitelj",
+            "El investigador lleva el caso.",
+            "Istražitelj vodi slučaj."
+        ],
+        [
+            "el delincuente",
+            "zločinac",
+            "El delincuente fue capturado.",
+            "Zločinac je uhvaćen."
+        ],
+        [
+            "el ladrón",
+            "lopov",
+            "El ladrón huyó.",
+            "Lopov je pobegao."
+        ],
+        [
+            "la víctima",
+            "žrtva",
+            "La víctima llamó a la policía.",
+            "Žrtva je pozvala policiju."
+        ],
+        [
+            "el delito",
+            "zločin",
+            "Es un delito grave.",
+            "Ovo je težak zločin."
+        ],
+        [
+            "el robo",
+            "krađa",
+            "El robo ocurrió por la noche.",
+            "Krađa se dogodila noću."
+        ],
+        [
+            "el asesinato",
+            "ubistvo",
+            "El asesinato es el delito más grave.",
+            "Ubistvo je najteži zločin."
+        ],
+        [
+            "la infracción",
+            "prekršaj",
+            "Es una infracción de la ley.",
+            "Ovo je kršenje zakona."
+        ],
+        [
+            "la multa",
+            "novčana kazna",
+            "Pagó una multa.",
+            "On je platio novčanu kaznu."
+        ],
+        [
+            "la pena",
+            "kazna",
+            "La pena debe ser justa.",
+            "Kazna mora biti pravična."
+        ],
+        [
+            "la cárcel",
+            "zatvor",
+            "Está en la cárcel.",
+            "On je u zatvoru."
+        ],
+        [
+            "la detención",
+            "hapšenje",
+            "La detención fue por la noche.",
+            "Hapšenje je bilo noću."
+        ],
+        [
+            "la policía",
+            "policija",
+            "La policía llegó rápido.",
+            "Policija je stigla brzo."
+        ],
+        [
+            "el interrogatorio",
+            "ispitivanje",
+            "El interrogatorio duró dos horas.",
+            "Ispitivanje je trajalo dva sata."
+        ],
+        [
+            "la pista",
+            "trag",
+            "El investigador encontró una pista.",
+            "Istražitelj je našao trag."
+        ],
+        [
+            "la prueba",
+            "dokaz",
+            "No tenemos pruebas.",
+            "Nemamo dokaza."
+        ],
+        [
+            "la sentencia",
+            "presuda",
+            "El tribunal dictó sentencia.",
+            "Sud je izrekao presudu."
+        ],
+        [
+            "la decisión",
+            "odluka",
+            "La decisión del tribunal es definitiva.",
+            "Odluka suda je konačna."
+        ],
+        [
+            "la demanda",
+            "tužba",
+            "Presentó una demanda ante el tribunal.",
+            "Podneo je tužbu sudu."
+        ],
+        [
+            "la queja",
+            "žalba",
+            "Ella escribió una queja.",
+            "Napisala je žalbu."
+        ],
+        [
+            "el contrato",
+            "ugovor",
+            "El contrato está firmado.",
+            "Ugovor je potpisan."
+        ],
+        [
+            "la constitución",
+            "ustav",
+            "La constitución es la ley fundamental.",
+            "Ustav je osnovni zakon."
+        ],
+        [
+            "el artículo",
+            "član",
+            "Es el artículo diez.",
+            "Ovo je deseti član."
+        ],
+        [
+            "el deber",
+            "dužnost",
+            "Es nuestro deber.",
+            "To je naša dužnost."
+        ],
+        [
+            "la justicia",
+            "pravda",
+            "Todos quieren justicia.",
+            "Svi žele pravdu."
+        ],
+        [
+            "la culpa",
+            "krivica",
+            "Su culpa está probada.",
+            "Njegova krivica je dokazana."
+        ],
+        [
+            "culpable",
+            "kriv",
+            "El tribunal lo declaró culpable.",
+            "Sud ga je proglasio krivim."
+        ],
+        [
+            "inocente",
+            "nevin",
+            "Es un hombre inocente.",
+            "On je nevin čovek."
+        ],
+        [
+            "la vista",
+            "ročište",
+            "La vista empieza a las diez.",
+            "Ročište počinje u deset."
+        ],
+        [
+            "la prohibición",
+            "zabrana",
+            "La prohibición rige desde el lunes.",
+            "Zabrana važi od ponedeljka."
+        ],
+        [
+            "el permiso",
+            "dozvola",
+            "Hay que obtener un permiso.",
+            "Treba dobiti dozvolu."
+        ],
+        [
+            "juzgar",
+            "suditi",
+            "El tribunal lo juzgará.",
+            "Sud će mu suditi."
+        ],
+        [
+            "acusar",
+            "optuživati",
+            "Lo acusan de robo.",
+            "Optužuju ga za krađu."
+        ],
+        [
+            "defender",
+            "braniti",
+            "El abogado lo defiende.",
+            "Advokat ga brani."
+        ],
+        [
+            "infringir",
+            "kršiti",
+            "No se puede infringir la ley.",
+            "Ne sme se kršiti zakon."
+        ],
+        [
+            "respetar",
+            "poštovati",
+            "Todos deben respetar las normas.",
+            "Svi moraju poštovati pravila."
+        ],
+        [
+            "demostrar",
+            "dokazivati",
+            "El fiscal demuestra la culpa.",
+            "Tužilac dokazuje krivicu."
+        ],
+        [
+            "el testimonio",
+            "iskaz",
+            "El testimonio del testigo es importante.",
+            "Iskaz svedoka je važan."
+        ]
+    ],
+    "story": {
+        "title_es": "En la sala del tribunal",
+        "title_sr": "U sudnici",
+        "text": "Hoy{danas|hoy} voy{idem|ir} al{u|a} tribunal{sud|tribunal}. Soy{ja sam|ser} testigo{svedok|testigo} de{u|de} un{jednom|un} caso{slučaju|caso}. En{u|en} la{—|el} sala{sali|sala} están{su|estar} el{—|el} juez{sudija|juez}, el{—|el} fiscal{tužilac|fiscal}, el{—|el} abogado{advokat|abogado} y{i|y} el{—|el} acusado{optuženi|acusado}.\n\nEl{—|el} fiscal{tužilac|fiscal} lee{čita|leer} la{—|el} acusación{optužbu|acusación}: el{—|el} acusado{optuženi|acusado} cometió{počinio je|cometer} un{jedan|un} robo{krađu|robo} por{noću|por} la{—|el} noche{—|noche}. El{—|el} abogado{advokat|abogado} lo{ga|lo} defiende{brani|defender} y{i|y} dice{kaže|decir} que{da|que} es{je|ser} inocente{nevin|inocente}.\n\nYo{ja|yo} doy{dajem|dar} mi{svoj|mi} testimonio{iskaz|testimonio}. Hay{ima|haber} pruebas{dokaza|prueba} y{i|y} el{—|el} juez{sudija|juez} dicta{donosi|dictar} la{—|el} sentencia{presudu|sentencia}: el{—|el} acusado{optuženi|acusado} es{je|ser} culpable{kriv|culpable} y{i|y} paga{plaća|pagar} una{jednu|un} multa{kaznu|multa}. ¡La{—|el} justicia{pravda|justicia} es{je|ser} importante{važna|importante}!"
+    }
+}

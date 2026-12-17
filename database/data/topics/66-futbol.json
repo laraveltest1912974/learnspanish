@@ -1,0 +1,313 @@
+{
+    "slug": "futbol",
+    "name_es": "El fútbol",
+    "name_sr": "Fudbal",
+    "description": "Utakmica, igrači, golovi i navijači",
+    "words": [
+        [
+            "el fútbol",
+            "fudbal",
+            "Me encanta el fútbol.",
+            "Volim fudbal."
+        ],
+        [
+            "el balón",
+            "lopta",
+            "El balón es redondo.",
+            "Lopta je okrugla."
+        ],
+        [
+            "el futbolista",
+            "fudbaler",
+            "El futbolista corre rápido.",
+            "Fudbaler brzo trči."
+        ],
+        [
+            "el jugador",
+            "igrač",
+            "En un equipo hay once jugadores.",
+            "U timu ima jedanaest igrača."
+        ],
+        [
+            "el equipo",
+            "tim",
+            "Nuestro equipo ganó.",
+            "Naš tim je pobedio."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador da consejos.",
+            "Trener daje savet."
+        ],
+        [
+            "el árbitro",
+            "sudija",
+            "El árbitro saca una tarjeta.",
+            "Sudija pokazuje karton."
+        ],
+        [
+            "el capitán",
+            "kapiten",
+            "El capitán dirige al equipo.",
+            "Kapiten vodi tim."
+        ],
+        [
+            "el portero",
+            "golman",
+            "El portero atrapó el balón.",
+            "Golman je uhvatio loptu."
+        ],
+        [
+            "el zaguero",
+            "odbrambeni igrač",
+            "El zaguero está junto a la portería.",
+            "Odbrambeni igrač stoji kod gola."
+        ],
+        [
+            "el delantero",
+            "napadač",
+            "El delantero marcó un gol.",
+            "Napadač je dao gol."
+        ],
+        [
+            "el centrocampista",
+            "vezni igrač",
+            "El centrocampista pasa el balón.",
+            "Vezni igrač dodaje loptu."
+        ],
+        [
+            "la portería",
+            "gol (okvir)",
+            "El balón vuela a la portería.",
+            "Lopta leti u gol."
+        ],
+        [
+            "el gol",
+            "gol",
+            "¡Gol! ¡Estamos ganando!",
+            "Gol! Pobeđujemo!"
+        ],
+        [
+            "el disparo",
+            "udarac",
+            "El disparo fue fuerte.",
+            "Udarac je bio jak."
+        ],
+        [
+            "el pase",
+            "dodavanje",
+            "¡Buen pase!",
+            "Dobro dodavanje!"
+        ],
+        [
+            "el penalti",
+            "penal",
+            "El árbitro pitó penalti.",
+            "Sudija je dosudio penal."
+        ],
+        [
+            "el fuera de juego",
+            "ofsajd",
+            "Eso fue fuera de juego.",
+            "To je bio ofsajd."
+        ],
+        [
+            "el campo",
+            "teren",
+            "Los jugadores salen al campo.",
+            "Igrači izlaze na teren."
+        ],
+        [
+            "el estadio",
+            "stadion",
+            "El estadio está lleno de gente.",
+            "Stadion je pun ljudi."
+        ],
+        [
+            "la grada",
+            "tribina",
+            "Nos sentamos en la grada.",
+            "Sedimo na tribini."
+        ],
+        [
+            "el aficionado",
+            "navijač",
+            "Los aficionados cantan canciones.",
+            "Navijači pevaju pesme."
+        ],
+        [
+            "el partido",
+            "utakmica",
+            "El partido empieza a las seis.",
+            "Utakmica počinje u šest."
+        ],
+        [
+            "la primera parte",
+            "poluvreme",
+            "La primera parte ha terminado.",
+            "Prvo poluvreme je završeno."
+        ],
+        [
+            "el descanso",
+            "pauza",
+            "En el descanso bebemos agua.",
+            "U pauzi pijemo vodu."
+        ],
+        [
+            "el resultado",
+            "rezultat",
+            "El resultado es dos a uno.",
+            "Rezultat je dva—jedan."
+        ],
+        [
+            "la victoria",
+            "pobeda",
+            "¡Es nuestra victoria!",
+            "Ovo je naša pobeda!"
+        ],
+        [
+            "la derrota",
+            "poraz",
+            "La derrota fue decepcionante.",
+            "Poraz je bio uvredljiv."
+        ],
+        [
+            "el empate",
+            "nerešeno",
+            "El partido terminó en empate.",
+            "Utakmica je završila nerešeno."
+        ],
+        [
+            "el campeonato",
+            "prvenstvo",
+            "El campeonato dura todo el verano.",
+            "Prvenstvo traje celo leto."
+        ],
+        [
+            "la copa",
+            "pehar",
+            "El equipo recibió la copa.",
+            "Tim je dobio pehar."
+        ],
+        [
+            "el torneo",
+            "turnir",
+            "Jugamos en un torneo.",
+            "Igramo na turniru."
+        ],
+        [
+            "el silbato",
+            "zvižduk",
+            "Sonó el silbato.",
+            "Začuo se zvižduk."
+        ],
+        [
+            "la tarjeta",
+            "karton",
+            "El árbitro sacó tarjeta amarilla.",
+            "Sudija je pokazao žuti karton."
+        ],
+        [
+            "la camiseta",
+            "dres",
+            "Nuestra camiseta es roja.",
+            "Naš dres je crven."
+        ],
+        [
+            "la bota",
+            "kopačka",
+            "Se rompió la bota.",
+            "Kopačka se pocepala."
+        ],
+        [
+            "el entrenamiento",
+            "trening",
+            "El entrenamiento es a las cinco.",
+            "Trening je u pet sati."
+        ],
+        [
+            "el ataque",
+            "napad",
+            "El ataque fue peligroso.",
+            "Napad je bio opasan."
+        ],
+        [
+            "la defensa",
+            "odbrana",
+            "La defensa juega bien.",
+            "Odbrana igra dobro."
+        ],
+        [
+            "el regate",
+            "driblanje",
+            "Su regate es magnífico.",
+            "Njegovo driblanje je sjajno."
+        ],
+        [
+            "chutar",
+            "udariti",
+            "Chuta a la portería.",
+            "On udara na gol."
+        ],
+        [
+            "marcar",
+            "davati gol",
+            "Marca goles a menudo.",
+            "On često daje golove."
+        ],
+        [
+            "pasar",
+            "dodavati",
+            "Hay que pasar al compañero.",
+            "Treba dodavati saigraču."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "Nos encanta ganar.",
+            "Volimo da pobeđujemo."
+        ],
+        [
+            "perder",
+            "gubiti",
+            "A nadie le gusta perder.",
+            "Niko ne voli da gubi."
+        ],
+        [
+            "animar",
+            "navijati",
+            "Animo a nuestro equipo.",
+            "Navijam za naš tim."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Los jugadores corren por el campo.",
+            "Igrači trče po terenu."
+        ],
+        [
+            "el rival",
+            "protivnik",
+            "El rival es fuerte.",
+            "Protivnik je jak."
+        ],
+        [
+            "el compañero",
+            "saigrač",
+            "El compañero espera el balón.",
+            "Saigrač čeka loptu."
+        ],
+        [
+            "el error",
+            "greška",
+            "Fue un error del árbitro.",
+            "To je bila greška sudije."
+        ]
+    ],
+    "story": {
+        "title_es": "Un partido en el estadio",
+        "title_sr": "Utakmica na stadionu",
+        "text": "Hoy{danas|hoy} voy{idem|ir} al{na|a} estadio{stadion|estadio} con{sa|con} mi{mojim|mi} padre{ocem|padre}. Hay{ima|haber} miles{hiljade|mil} de{—|de} aficionados{navijača|aficionado} en{na|en} la{—|el} grada{tribini|grada}. Los{—|el} jugadores{igrači|jugador} salen{izlaze|salir} al{na|a} campo{teren|campo} y{i|y} el{—|el} árbitro{sudija|árbitro} suena{zviždi|sonar} el{—|el} silbato{zvižduk|silbato}.\n\nNuestro{naš|nuestro} equipo{tim|equipo} juega{igra|jugar} muy{veoma|muy} bien{dobro|bien}. El{—|el} delantero{napadač|delantero} recibe{prima|recibir} un{jedan|un} pase{dodavanje|pase} y{i|y} chuta{šutira|chutar}: ¡gol{gol|gol}! El{—|el} portero{golman|portero} rival{protivnički|rival} no{ne|no} puede{može|poder} atrapar{da uhvati|atrapar} el{—|el} balón{loptu|balón}.\n\nEn{u|en} el{—|el} descanso{poluvremenu|descanso} el{—|el} resultado{rezultat|resultado} es{je|ser} uno{jedan|uno} a{prema|a} cero{nula|cero}. Al{na|a} final{kraju|final} ganamos{pobeđujemo|ganar} dos{dva|dos} a{prema|a} uno{jedan|uno}. ¡Qué{kakva|qué} victoria{pobeda|victoria}!"
+    }
+}

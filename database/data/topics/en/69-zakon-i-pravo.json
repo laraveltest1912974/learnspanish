@@ -1,0 +1,210 @@
+{
+    "name": "Law and justice",
+    "description": "The court, lawyers, crime and punishment",
+    "words": [
+        [
+            "law",
+            "The law is the same for everyone."
+        ],
+        [
+            "right",
+            "Everyone has the right to a defence."
+        ],
+        [
+            "court",
+            "The court is hearing the case."
+        ],
+        [
+            "judge",
+            "The judge asks a question."
+        ],
+        [
+            "prosecutor",
+            "The prosecutor reads the charge."
+        ],
+        [
+            "lawyer",
+            "The lawyer defends the client."
+        ],
+        [
+            "notary",
+            "The notary certifies the document."
+        ],
+        [
+            "legal expert",
+            "My brother is a legal expert."
+        ],
+        [
+            "defendant",
+            "The defendant sits in the hall."
+        ],
+        [
+            "injured party",
+            "The injured party gave testimony."
+        ],
+        [
+            "witness",
+            "The witness saw everything."
+        ],
+        [
+            "juror",
+            "The jurors listen attentively."
+        ],
+        [
+            "investigator",
+            "The investigator is handling the case."
+        ],
+        [
+            "criminal",
+            "The criminal was caught."
+        ],
+        [
+            "thief",
+            "The thief ran away."
+        ],
+        [
+            "victim",
+            "The victim called the police."
+        ],
+        [
+            "crime",
+            "This is a serious crime."
+        ],
+        [
+            "theft",
+            "The theft happened at night."
+        ],
+        [
+            "murder",
+            "Murder is the gravest crime."
+        ],
+        [
+            "violation",
+            "This is a violation of the law."
+        ],
+        [
+            "fine",
+            "He paid a fine."
+        ],
+        [
+            "punishment",
+            "The punishment must be fair."
+        ],
+        [
+            "prison",
+            "He is in prison."
+        ],
+        [
+            "arrest",
+            "The arrest was at night."
+        ],
+        [
+            "police",
+            "The police arrived quickly."
+        ],
+        [
+            "interrogation",
+            "The interrogation lasted two hours."
+        ],
+        [
+            "clue",
+            "The investigator found a clue."
+        ],
+        [
+            "evidence",
+            "We have no evidence."
+        ],
+        [
+            "verdict",
+            "The court passed a verdict."
+        ],
+        [
+            "decision",
+            "The court's decision is final."
+        ],
+        [
+            "lawsuit",
+            "He filed a lawsuit with the court."
+        ],
+        [
+            "complaint",
+            "She wrote a complaint."
+        ],
+        [
+            "contract",
+            "The contract is signed."
+        ],
+        [
+            "constitution",
+            "The constitution is the basic law."
+        ],
+        [
+            "article",
+            "This is article ten."
+        ],
+        [
+            "duty",
+            "It is our duty."
+        ],
+        [
+            "justice",
+            "Everyone wants justice."
+        ],
+        [
+            "guilt",
+            "His guilt is proven."
+        ],
+        [
+            "guilty",
+            "The court found him guilty."
+        ],
+        [
+            "innocent",
+            "He is an innocent man."
+        ],
+        [
+            "hearing",
+            "The hearing starts at ten."
+        ],
+        [
+            "ban",
+            "The ban applies from Monday."
+        ],
+        [
+            "permit",
+            "You need to get a permit."
+        ],
+        [
+            "to try",
+            "The court will try him."
+        ],
+        [
+            "to accuse",
+            "He is accused of theft."
+        ],
+        [
+            "to defend",
+            "The lawyer defends him."
+        ],
+        [
+            "to violate",
+            "You must not break the law."
+        ],
+        [
+            "to observe",
+            "Everyone must follow the rules."
+        ],
+        [
+            "to prove",
+            "The prosecutor proves guilt."
+        ],
+        [
+            "testimony",
+            "The witness's testimony is important."
+        ]
+    ],
+    "story": {
+        "title": "In the courtroom",
+        "text": "Hoy{today} voy{I go} al{to the} tribunal{court}. Soy{I am} testigo{witness} de{in} un{a} caso{case}. En{in} la{the} sala{hall} están{are} el{the} juez{judge}, el{the} fiscal{prosecutor}, el{the} abogado{lawyer} y{and} el{the} acusado{defendant}.\n\nEl{the} fiscal{prosecutor} lee{reads} la{the} acusación{accusation}: el{the} acusado{defendant} cometió{committed} un{a} robo{theft} por{at} la{the} noche{night}. El{the} abogado{lawyer} lo{him} defiende{defends} y{and} dice{says} que{that} es{is} inocente{innocent}.\n\nYo{I} doy{I give} mi{my} testimonio{testimony}. Hay{there is} pruebas{evidence} y{and} el{the} juez{judge} dicta{passes} la{the} sentencia{verdict}: el{the} acusado{defendant} es{is} culpable{guilty} y{and} paga{pays} una{a} multa{fine}. ¡La{the} justicia{justice} es{is} importante{important}!"
+    }
+}

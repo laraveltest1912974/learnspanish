@@ -1,0 +1,313 @@
+{
+    "slug": "stroitelstvo",
+    "name_es": "La construcción",
+    "name_sr": "Građevina",
+    "description": "Gradilište, materijal, mašine i alat",
+    "words": [
+        [
+            "la construcción",
+            "građevinarstvo",
+            "La construcción avanza rápido.",
+            "Gradnja ide brzo."
+        ],
+        [
+            "la obra",
+            "gradilište",
+            "En la obra hay mucha gente.",
+            "Na gradilištu ima mnogo ljudi."
+        ],
+        [
+            "el constructor",
+            "graditelj",
+            "Los constructores trabajan todo el día.",
+            "Graditelji rade ceo dan."
+        ],
+        [
+            "el obrero",
+            "radnik",
+            "El obrero lleva casco.",
+            "Radnik nosi šljem."
+        ],
+        [
+            "el capataz",
+            "poslovođa",
+            "El capataz revisa el trabajo.",
+            "Poslovođa proverava rad."
+        ],
+        [
+            "el arquitecto",
+            "arhitekta",
+            "El arquitecto diseñó la casa.",
+            "Arhitekta je nacrtao kuću."
+        ],
+        [
+            "el ingeniero",
+            "inženjer",
+            "El ingeniero calcula la carga.",
+            "Inženjer računa opterećenje."
+        ],
+        [
+            "el proyecto",
+            "projekat",
+            "El proyecto está listo.",
+            "Projekat je već gotov."
+        ],
+        [
+            "el plano",
+            "nacrt",
+            "En el plano se ve la escalera.",
+            "Na nacrtu se vidi stepenište."
+        ],
+        [
+            "los cimientos",
+            "temelj",
+            "Los cimientos son de hormigón.",
+            "Temelj se pravi od betona."
+        ],
+        [
+            "el ladrillo",
+            "cigla",
+            "La casa es de ladrillo rojo.",
+            "Kuća je od crvene cigle."
+        ],
+        [
+            "el hormigón",
+            "beton",
+            "El hormigón pesa mucho.",
+            "Beton je veoma težak."
+        ],
+        [
+            "el cemento",
+            "cement",
+            "El cemento es gris.",
+            "Cement je siv."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "En el patio hay arena.",
+            "Pesak leži u dvorištu."
+        ],
+        [
+            "la tabla",
+            "daska",
+            "La tabla es larga.",
+            "Daska je dugačka."
+        ],
+        [
+            "el tronco",
+            "balvan",
+            "El tronco es muy pesado.",
+            "Balvan je veoma težak."
+        ],
+        [
+            "la viga",
+            "greda",
+            "La viga sostiene el techo.",
+            "Greda drži plafon."
+        ],
+        [
+            "la armadura",
+            "armatura",
+            "Al hormigón se le pone armadura.",
+            "Armatura se stavlja u beton."
+        ],
+        [
+            "la grúa",
+            "dizalica",
+            "La grúa levanta la carga.",
+            "Dizalica diže teret."
+        ],
+        [
+            "la niveladora",
+            "buldožer",
+            "La niveladora nivela el terreno.",
+            "Buldožer ravna zemlju."
+        ],
+        [
+            "la excavadora",
+            "bager",
+            "La excavadora cava un foso.",
+            "Bager kopa rupu."
+        ],
+        [
+            "la hormigonera",
+            "mešalica za beton",
+            "La hormigonera gira.",
+            "Mešalica za beton se vrti."
+        ],
+        [
+            "la pala",
+            "lopata",
+            "Tiene una pala en las manos.",
+            "U rukama ima lopatu."
+        ],
+        [
+            "la carretilla",
+            "kolica",
+            "Lleva la arena en una carretilla.",
+            "On vozi pesak u kolicima."
+        ],
+        [
+            "la escalera",
+            "merdevine",
+            "El pintor está subido a una escalera.",
+            "Moler stoji na merdevinama."
+        ],
+        [
+            "el andamio",
+            "skele",
+            "Alrededor de la casa hay un andamio.",
+            "Oko kuće stoje skele."
+        ],
+        [
+            "el tejado",
+            "krov",
+            "El tejado está casi listo.",
+            "Krov je skoro gotov."
+        ],
+        [
+            "la teja",
+            "crep",
+            "El tejado está cubierto de tejas.",
+            "Krov se pokriva crepom."
+        ],
+        [
+            "la planta",
+            "sprat",
+            "El edificio tiene cinco plantas.",
+            "Kuća ima pet spratova."
+        ],
+        [
+            "la ventana",
+            "prozor",
+            "La ventana da al patio.",
+            "Prozor gleda na dvorište."
+        ],
+        [
+            "la puerta",
+            "vrata",
+            "La puerta aún no está colocada.",
+            "Vrata još nisu postavljena."
+        ],
+        [
+            "la tubería",
+            "cev",
+            "En el suelo hay tuberías.",
+            "Cevi leže na zemlji."
+        ],
+        [
+            "el cable",
+            "kabl",
+            "Los cables llegan a cada habitación.",
+            "Kablovi vode u svaku sobu."
+        ],
+        [
+            "el casco",
+            "šljem",
+            "El casco protege la cabeza.",
+            "Šljem štiti glavu."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Los obreros se ponen guantes.",
+            "Radnici su stavili rukavice."
+        ],
+        [
+            "el martillo",
+            "čekić",
+            "El martillo está en la caja.",
+            "Čekić je u kutiji."
+        ],
+        [
+            "el clavo",
+            "ekser",
+            "Se clava un clavo en la tabla.",
+            "Ekser je zabijen u dasku."
+        ],
+        [
+            "el tornillo",
+            "šraf",
+            "Un tornillo sujeta más que un clavo.",
+            "Šraf drži čvršće od eksera."
+        ],
+        [
+            "el taladro",
+            "bušilica",
+            "El taladro hace mucho ruido.",
+            "Bušilica je veoma bučna."
+        ],
+        [
+            "la sierra",
+            "testera",
+            "Las tablas se cortan con sierra.",
+            "Testerom se seku daske."
+        ],
+        [
+            "la pintura",
+            "boja",
+            "La pintura aún no se ha secado.",
+            "Boja se još nije osušila."
+        ],
+        [
+            "el yeso",
+            "malter",
+            "En la pared hay yeso.",
+            "Malter je na zidu."
+        ],
+        [
+            "el aislamiento",
+            "izolacija",
+            "La casa necesita un buen aislamiento.",
+            "Kući treba dobra izolacija."
+        ],
+        [
+            "el muro",
+            "zid",
+            "El muro es de ladrillo.",
+            "Zid je od cigle."
+        ],
+        [
+            "construir",
+            "graditi",
+            "Están construyendo una casa nueva.",
+            "Oni grade novu kuću."
+        ],
+        [
+            "cavar",
+            "kopati",
+            "Los obreros cavan un foso.",
+            "Radnici kopaju rupu."
+        ],
+        [
+            "levantar",
+            "zidati",
+            "El albañil levanta ladrillos.",
+            "Graditelj zida cigle."
+        ],
+        [
+            "hormigonar",
+            "betonirati",
+            "Mañana hormigonaremos el suelo.",
+            "Sutra ćemo betonirati pod."
+        ],
+        [
+            "pintar",
+            "farbati",
+            "El pintor pinta las paredes.",
+            "Moler farba zidove."
+        ],
+        [
+            "reparar",
+            "popravljati",
+            "Reparamos el tejado.",
+            "Popravljamo krov."
+        ]
+    ],
+    "story": {
+        "title_es": "Una obra en el patio",
+        "title_sr": "Gradilište u dvorištu",
+        "text": "En{u|en} nuestro{našem|nuestro} patio{dvorištu|patio} hay{ima|haber} una{jedna|un} obra{gradilište|obra}. Los{—|el} obreros{radnici|obrero} llevan{nose|llevar} casco{šlem|casco} y{i|y} guantes{rukavice|guante}. El{—|el} capataz{poslovođa|capataz} revisa{proverava|revisar} el{—|el} plano{nacrt|plano} y{i|y} el{—|el} arquitecto{arhitekta|arquitecto} habla{razgovara|hablar} con{sa|con} el{—|el} ingeniero{inženjerom|ingeniero}.\n\nUna{jedna|un} grúa{dizalica|grúa} levanta{podiže|levantar} vigas{grede|viga} y{i|y} una{jedna|un} excavadora{bager|excavadora} cava{kopa|cavar} un{jedan|un} foso{rov|foso}. Una{jedna|un} hormigonera{mešalica|hormigonera} gira{se okreće|girar} y{i|y} los{—|el} obreros{radnici|obrero} llevan{nose|llevar} arena{pesak|arena} en{u|en} carretillas{kolicima|carretilla}.\n\nLos{—|el} cimientos{temelji|cimiento} son{su|ser} de{od|de} hormigón{betona|hormigón} y{i|y} los{—|el} muros{zidovi|muro} de{od|de} ladrillo{cigle|ladrillo}. Pronto{uskoro|pronto} construyen{grade|construir} el{—|el} tejado{krov|tejado} y{i|y} ponen{stavljaju|poner} las{—|el} ventanas{prozore|ventana} y{i|y} las{—|el} puertas{vrata|puerta}. ¡Qué{kakva|qué} gran{velika|grande} construcción{gradnja|construcción}!"
+    }
+}

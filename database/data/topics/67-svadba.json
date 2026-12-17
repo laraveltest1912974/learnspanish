@@ -1,0 +1,313 @@
+{
+    "slug": "svadba",
+    "name_es": "La boda",
+    "name_sr": "Venčanje",
+    "description": "Mladenci, gosti, prstenje i svadbeno slavlje",
+    "words": [
+        [
+            "la boda",
+            "venčanje",
+            "La boda será en verano.",
+            "Venčanje će biti leti."
+        ],
+        [
+            "el novio",
+            "mladoženja",
+            "El novio espera a la novia.",
+            "Mladoženja čeka mladu."
+        ],
+        [
+            "la novia",
+            "nevesta",
+            "La novia está muy guapa.",
+            "Nevesta je veoma lepa."
+        ],
+        [
+            "los recién casados",
+            "mladenci",
+            "Los recién casados son felices.",
+            "Mladenci su srećni."
+        ],
+        [
+            "el matrimonio",
+            "brak",
+            "Su matrimonio dura diez años.",
+            "Njihov brak traje deset godina."
+        ],
+        [
+            "el compromiso",
+            "veridba",
+            "El compromiso fue en primavera.",
+            "Veridba je bila u proleće."
+        ],
+        [
+            "la petición de mano",
+            "prosidba",
+            "Él le pidió la mano.",
+            "Zaprosio ju je."
+        ],
+        [
+            "el anillo",
+            "prsten",
+            "En el dedo lleva un anillo de oro.",
+            "Na prstu je zlatni prsten."
+        ],
+        [
+            "el vestido",
+            "haljina",
+            "El vestido blanco es muy bonito.",
+            "Bela haljina je veoma lepa."
+        ],
+        [
+            "el velo",
+            "veo",
+            "El velo le cubre la cara.",
+            "Veo pokriva lice."
+        ],
+        [
+            "el ramo",
+            "buket",
+            "La novia lanza el ramo.",
+            "Nevesta baca buket."
+        ],
+        [
+            "las flores",
+            "cveće",
+            "Los invitados regalan flores.",
+            "Gosti poklanjaju cveće."
+        ],
+        [
+            "el invitado",
+            "gost",
+            "Cada invitado recibió una invitación.",
+            "Svaki gost je dobio pozivnicu."
+        ],
+        [
+            "el padrino",
+            "kum",
+            "El padrino lleva los anillos.",
+            "Kum drži prstenje."
+        ],
+        [
+            "el pariente",
+            "rođak",
+            "Han venido todos los parientes.",
+            "Svi rođaci su došli."
+        ],
+        [
+            "el maestro de ceremonias",
+            "zdravičar",
+            "El maestro de ceremonias propone un brindis.",
+            "Zdravičar izgovara zdravicu."
+        ],
+        [
+            "el brindis",
+            "zdravica",
+            "Quiero hacer un brindis.",
+            "Želim da održim zdravicu."
+        ],
+        [
+            "el regalo",
+            "poklon",
+            "Compramos un regalo para los novios.",
+            "Kupili smo poklon mladencima."
+        ],
+        [
+            "la tarta nupcial",
+            "torta",
+            "La tarta nupcial es enorme.",
+            "Svadbena torta je ogromna."
+        ],
+        [
+            "el banquete",
+            "svečani ručak",
+            "El banquete es en un restaurante.",
+            "Svečani ručak je u restoranu."
+        ],
+        [
+            "el baile",
+            "ples",
+            "El primer baile es un vals.",
+            "Prvi ples je valcer."
+        ],
+        [
+            "la ceremonia",
+            "ceremonija",
+            "La ceremonia dura una hora.",
+            "Ceremonija traje sat vremena."
+        ],
+        [
+            "la iglesia",
+            "crkva",
+            "Se casan en una iglesia.",
+            "Oni se venčavaju u crkvi."
+        ],
+        [
+            "la boda religiosa",
+            "crkveno venčanje",
+            "La boda religiosa empieza a las dos.",
+            "Crkveno venčanje počinje u dva."
+        ],
+        [
+            "los votos",
+            "zakletva",
+            "Pronuncian sus votos.",
+            "Oni izgovaraju zakletvu."
+        ],
+        [
+            "el beso",
+            "poljubac",
+            "Todos esperan el beso.",
+            "Svi čekaju poljubac."
+        ],
+        [
+            "los padres",
+            "roditelji",
+            "Los padres lloran de felicidad.",
+            "Roditelji plaču od sreće."
+        ],
+        [
+            "la suegra",
+            "punica",
+            "La suegra hornea empanadas.",
+            "Punica peče pite."
+        ],
+        [
+            "la invitación",
+            "pozivnica",
+            "La invitación llegó por correo.",
+            "Pozivnica je stigla poštom."
+        ],
+        [
+            "la decoración",
+            "ukras",
+            "La sala está llena de decoración.",
+            "Sala je puna ukrasa."
+        ],
+        [
+            "el globo",
+            "balon",
+            "Sobre la mesa cuelgan globos.",
+            "Baloni vise iznad stola."
+        ],
+        [
+            "la limusina",
+            "limuzina",
+            "Los recién casados van en limusina.",
+            "Mladenci se voze limuzinom."
+        ],
+        [
+            "el champán",
+            "šampanjac",
+            "El champán está sobre la mesa.",
+            "Šampanjac je na stolu."
+        ],
+        [
+            "la copa",
+            "čaša",
+            "Levanta su copa.",
+            "On podiže čašu."
+        ],
+        [
+            "el deseo",
+            "želja",
+            "¡Los mejores deseos para los novios!",
+            "Najbolje želje mladima!"
+        ],
+        [
+            "la felicidad",
+            "sreća",
+            "¡Te deseo felicidad!",
+            "Želim vam sreću!"
+        ],
+        [
+            "el amor",
+            "ljubav",
+            "El amor es lo más importante.",
+            "Ljubav je najvažnija."
+        ],
+        [
+            "la fidelidad",
+            "vernost",
+            "La fidelidad es importante en el matrimonio.",
+            "Vernost je važna u braku."
+        ],
+        [
+            "la familia",
+            "porodica",
+            "Forman una familia.",
+            "Oni zasnivaju porodicu."
+        ],
+        [
+            "el apellido",
+            "prezime",
+            "Ella toma su apellido.",
+            "Ona uzima njegovo prezime."
+        ],
+        [
+            "la fecha",
+            "datum",
+            "La fecha de la boda es el cinco de junio.",
+            "Datum venčanja je peti jun."
+        ],
+        [
+            "casarse",
+            "ženiti se",
+            "Él quiere casarse.",
+            "On hoće da se ženi."
+        ],
+        [
+            "besarse",
+            "ljubiti se",
+            "Los recién casados se besan.",
+            "Mladenci se ljube."
+        ],
+        [
+            "bailar",
+            "plesati",
+            "Bailaremos toda la noche.",
+            "Plesaćemo celu noć."
+        ],
+        [
+            "felicitar",
+            "čestitati",
+            "Todos felicitan a los novios.",
+            "Svi čestitaju mladima."
+        ],
+        [
+            "invitar",
+            "pozivati",
+            "Invitamos a todos nuestros amigos.",
+            "Pozivamo sve prijatelje."
+        ],
+        [
+            "llorar",
+            "plakati",
+            "Mamá llora de alegría.",
+            "Mama plače od radosti."
+        ],
+        [
+            "alegrarse",
+            "radovati se",
+            "Todos se alegran juntos.",
+            "Svi se raduju zajedno."
+        ],
+        [
+            "abrazar",
+            "grliti",
+            "Ella abraza a su amiga.",
+            "Ona grli drugaricu."
+        ],
+        [
+            "regalar",
+            "poklanjati",
+            "Regalamos flores.",
+            "Poklanjamo cveće."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día feliz",
+        "title_sr": "Srećan dan",
+        "text": "Hoy{danas|hoy} es{je|ser} un{jedan|un} día{dan|día} muy{veoma|muy} feliz{srećan|feliz}: ¡es{je|ser} la{—|el} boda{svadba|boda} de{od|de} mi{moje|mi} hermana{sestre|hermana}! La{—|el} novia{nevesta|novia} lleva{nosi|llevar} un{jednu|un} vestido{haljinu|vestido} blanco{belu|blanco} y{i|y} un{jedan|un} velo{veo|velo}. El{—|el} novio{mladoženja|novio} la{je|la} espera{čeka|esperar} en{u|en} la{—|el} iglesia{crkvi|iglesia}.\n\nLos{—|el} invitados{gosti|invitado} llegan{stižu|llegar} con{sa|con} flores{cvećem|flor} y{i|y} regalos{poklonima|regalo}. En{na|en} la{—|el} ceremonia{ceremoniji|ceremonia} los{—|el} novios{mladenci|novio} dicen{izgovaraju|decir} sus{svoje|su} votos{zakletve|voto} y{i|y} se{se|se} dan{daju|dar} el{—|el} anillo{prsten|anillo}. Se{se|se} besan{ljube|besarse} y{i|y} todos{svi|todo} aplauden{aplaudiraju|aplaudir}.\n\nDespués{posle|después} hay{ima|haber} un{jedan|un} banquete{svečani ručak|banquete} con{sa|con} una{jednom|un} tarta{tortom|tarta} enorme{ogromnom|enorme}. El{—|el} padrino{kum|padrino} hace{drži|hacer} un{jednu|un} brindis{zdravicu|brindis} y{i|y} los{—|el} recién{mladenci|recién} casados{—|casado} bailan{plešu|bailar} el{—|el} primer{prvi|primero} baile{ples|baile}. ¡Les{im|les} deseamos{želimo|desear} mucha{mnogo|mucho} felicidad{sreće|felicidad}!"
+    }
+}

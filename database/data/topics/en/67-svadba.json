@@ -1,0 +1,210 @@
+{
+    "name": "Wedding",
+    "description": "The couple, guests, rings and the wedding celebration",
+    "words": [
+        [
+            "wedding",
+            "The wedding will be in summer."
+        ],
+        [
+            "groom",
+            "The groom is waiting for the bride."
+        ],
+        [
+            "bride",
+            "The bride is very beautiful."
+        ],
+        [
+            "newlyweds",
+            "The newlyweds are happy."
+        ],
+        [
+            "marriage",
+            "Their marriage has lasted ten years."
+        ],
+        [
+            "engagement",
+            "The engagement was in spring."
+        ],
+        [
+            "proposal",
+            "He proposed to her."
+        ],
+        [
+            "ring",
+            "There is a gold ring on the finger."
+        ],
+        [
+            "dress",
+            "The white dress is very beautiful."
+        ],
+        [
+            "veil",
+            "The veil covers her face."
+        ],
+        [
+            "bouquet",
+            "The bride throws the bouquet."
+        ],
+        [
+            "flowers",
+            "The guests give flowers."
+        ],
+        [
+            "guest",
+            "Every guest received an invitation."
+        ],
+        [
+            "best man",
+            "The best man holds the rings."
+        ],
+        [
+            "relative",
+            "All the relatives came."
+        ],
+        [
+            "toastmaster",
+            "The toastmaster gives a toast."
+        ],
+        [
+            "toast",
+            "I want to give a toast."
+        ],
+        [
+            "gift",
+            "We bought a gift for the couple."
+        ],
+        [
+            "cake",
+            "The wedding cake is huge."
+        ],
+        [
+            "banquet",
+            "The banquet is in a restaurant."
+        ],
+        [
+            "dance",
+            "The first dance is a waltz."
+        ],
+        [
+            "ceremony",
+            "The ceremony lasts an hour."
+        ],
+        [
+            "church",
+            "They are getting married in a church."
+        ],
+        [
+            "church wedding",
+            "The church wedding starts at two."
+        ],
+        [
+            "vow",
+            "They say their vows."
+        ],
+        [
+            "kiss",
+            "Everyone waits for the kiss."
+        ],
+        [
+            "parents",
+            "The parents cry from happiness."
+        ],
+        [
+            "mother-in-law",
+            "The mother-in-law bakes pies."
+        ],
+        [
+            "invitation",
+            "The invitation came by post."
+        ],
+        [
+            "decoration",
+            "The hall is full of decorations."
+        ],
+        [
+            "balloon",
+            "Balloons hang above the table."
+        ],
+        [
+            "limousine",
+            "The newlyweds ride in a limousine."
+        ],
+        [
+            "champagne",
+            "The champagne is on the table."
+        ],
+        [
+            "glass",
+            "He raises his glass."
+        ],
+        [
+            "wish",
+            "Best wishes to the couple!"
+        ],
+        [
+            "happiness",
+            "I wish you happiness!"
+        ],
+        [
+            "love",
+            "Love is the most important thing."
+        ],
+        [
+            "fidelity",
+            "Fidelity is important in marriage."
+        ],
+        [
+            "family",
+            "They are starting a family."
+        ],
+        [
+            "surname",
+            "She takes his surname."
+        ],
+        [
+            "date",
+            "The wedding date is June fifth."
+        ],
+        [
+            "to get married",
+            "He wants to get married."
+        ],
+        [
+            "to kiss",
+            "The newlyweds kiss."
+        ],
+        [
+            "to dance",
+            "We will dance all night."
+        ],
+        [
+            "to congratulate",
+            "Everyone congratulates the couple."
+        ],
+        [
+            "to invite",
+            "We invite all our friends."
+        ],
+        [
+            "to cry",
+            "Mom cries with joy."
+        ],
+        [
+            "to rejoice",
+            "Everyone rejoices together."
+        ],
+        [
+            "to hug",
+            "She hugs her friend."
+        ],
+        [
+            "to give as a gift",
+            "We give flowers."
+        ]
+    ],
+    "story": {
+        "title": "A happy day",
+        "text": "Hoy{today} es{is} un{a} día{day} muy{very} feliz{happy}: ¡es{is} la{the} boda{wedding} de{of} mi{my} hermana{sister}! La{the} novia{bride} lleva{wears} un{a} vestido{dress} blanco{white} y{and} un{a} velo{veil}. El{the} novio{groom} la{her} espera{waits for} en{in} la{the} iglesia{church}.\n\nLos{the} invitados{guests} llegan{arrive} con{with} flores{flowers} y{and} regalos{presents}. En{at} la{the} ceremonia{ceremony} los{the} novios{couple} dicen{say} sus{their} votos{vows} y{and} se{—} dan{give} el{the} anillo{ring}. Se{—} besan{kiss} y{and} todos{everyone} aplauden{applaud}.\n\nDespués{then} hay{there is} un{a} banquete{banquet} con{with} una{a} tarta{cake} enorme{enormous}. El{the} padrino{best man} hace{makes} un{a} brindis{toast} y{and} los{the} recién{newly} casados{—} bailan{dance} el{the} primer{first} baile{dance}. ¡Les{them} deseamos{we wish} mucha{much} felicidad{happiness}!"
+    }
+}

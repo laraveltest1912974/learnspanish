@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#fdba74"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="164" width="320" height="36" fill="#a16207"/>
+  <!-- building -->
+  <rect x="150" y="64" width="90" height="100" fill="#fb923c"/>
+  <g stroke="#c2410c" stroke-width="2" opacity=".8">
+    <path d="M150 84 H240 M150 104 H240 M150 124 H240 M150 144 H240"/>
+    <path d="M172 64 V84 M200 84 V104 M224 104 V124 M180 124 V144 M214 144 V164"/>
+  </g>
+  <g fill="#bae6fd" stroke="#92400e" stroke-width="2">
+    <rect x="160" y="92" width="14" height="14"/><rect x="190" y="92" width="14" height="14"/>
+    <rect x="218" y="92" width="14" height="14"/><rect x="160" y="132" width="14" height="14"/>
+  </g>
+  <!-- scaffolding -->
+  <g stroke="#475569" stroke-width="3">
+    <path d="M244 36 V164 M276 36 V164 M244 64 H276 M244 100 H276 M244 136 H276 M244 64 L276 100 M244 100 L276 136"/>
+  </g>
+  <rect x="240" y="30" width="40" height="6" fill="#92400e"/>
+  <!-- crane -->
+  <path d="M60 164 V28" stroke="#facc15" stroke-width="10"/>
+  <path d="M60 28 H190 M60 28 L30 50" stroke="#facc15" stroke-width="7" stroke-linecap="round"/>
+  <path d="M64 28 L120 56 M64 44 L120 56" stroke="#ca8a04" stroke-width="3"/>
+  <rect x="48" y="20" width="24" height="16" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+  <path d="M172 28 V74" stroke="#1e293b" stroke-width="3"/>
+  <rect x="158" y="74" width="28" height="12" fill="#64748b"/>
+  <path d="M158 74 l14 -10 l14 10" stroke="#1e293b" stroke-width="3" fill="none"/>
+  <!-- worker -->
+  <g transform="translate(112 164)">
+    <rect x="-8" y="-32" width="16" height="22" rx="4" fill="#f97316"/>
+    <circle cx="0" cy="-40" r="9" fill="#fcd34d"/>
+    <path d="M-11 -42 a11 11 0 0 1 22 0z" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+    <path d="M-5 -10 v10 M5 -10 v10" stroke="#1e3a8a" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- bricks pile -->
+  <g fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.5">
+    <rect x="8" y="152" width="22" height="12"/><rect x="32" y="152" width="22" height="12"/>
+    <rect x="20" y="140" width="22" height="12"/>
+  </g>
+</svg>
