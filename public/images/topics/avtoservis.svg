@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2e8f0"/>
+      <stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="156" width="320" height="44" fill="#475569"/>
+  <!-- lifted car -->
+  <path d="M60 128 q6 -34 40 -38 h88 q34 4 46 38z" fill="#ef4444" stroke="#7f1d1d" stroke-width="3"/>
+  <path d="M104 94 h40 v30 h-52 q2 -26 12 -30z M152 94 h36 q16 8 22 30 h-58z" fill="#bae6fd" stroke="#7f1d1d" stroke-width="2"/>
+  <rect x="48" y="124" width="204" height="22" rx="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="3"/>
+  <circle cx="98" cy="148" r="18" fill="#1e293b"/><circle cx="98" cy="148" r="7" fill="#94a3b8"/>
+  <circle cx="206" cy="148" r="18" fill="#1e293b"/><circle cx="206" cy="148" r="7" fill="#94a3b8"/>
+  <!-- wrench -->
+  <g transform="translate(262 60) rotate(40)">
+    <rect x="-5" y="-4" width="10" height="70" rx="4" fill="#94a3b8" stroke="#334155" stroke-width="2.5"/>
+    <path d="M-14 -4 a14 14 0 0 1 28 0 v-10 h-8 v8 h-12 v-8 h-8z" fill="#94a3b8" stroke="#334155" stroke-width="2.5"/>
+  </g>
+  <!-- jack -->
+  <path d="M146 156 h24 l-6 -20 h-12z" fill="#facc15" stroke="#a16207" stroke-width="2.5"/>
+  <!-- gear -->
+  <circle cx="36" cy="48" r="16" fill="#f59e0b" stroke="#92400e" stroke-width="3"/><circle cx="36" cy="48" r="6" fill="#e2e8f0"/>
+</svg>

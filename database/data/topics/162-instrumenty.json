@@ -1,0 +1,313 @@
+{
+    "slug": "instrumenty",
+    "name_es": "Instrumentos musicales",
+    "name_sr": "Muzički instrumenti",
+    "description": "Gitara, klavir, violina, bubnjevi, orkestar i vežbanje muzike",
+    "words": [
+        [
+            "el instrumento",
+            "instrument",
+            "¿Qué instrumento elegiste?",
+            "Koji instrument si izabrao?"
+        ],
+        [
+            "la guitarra",
+            "gitara",
+            "Tengo una guitarra nueva.",
+            "Imam novu gitaru."
+        ],
+        [
+            "la cuerda",
+            "žica",
+            "Se ha roto una cuerda.",
+            "Jedna žica je pukla."
+        ],
+        [
+            "el piano",
+            "pianino",
+            "El piano está en el salón.",
+            "Pianino stoji u dnevnoj sobi."
+        ],
+        [
+            "el piano de cola",
+            "klavir",
+            "El piano de cola es grande y negro.",
+            "Klavir je veliki i crn."
+        ],
+        [
+            "la tecla",
+            "dirka",
+            "Pulsa la tecla.",
+            "Pritisni dirku."
+        ],
+        [
+            "el violín",
+            "violina",
+            "El violín suena delicado.",
+            "Violina zvuči nežno."
+        ],
+        [
+            "el arco",
+            "gudalo",
+            "El arco está sobre el violín.",
+            "Gudalo leži na violini."
+        ],
+        [
+            "el violonchelo",
+            "violončelo",
+            "El violonchelo suena muy grave.",
+            "Violončelo zvuči veoma nisko."
+        ],
+        [
+            "el arpa",
+            "harfa",
+            "El arpa parece un ala.",
+            "Harfa liči na krilo."
+        ],
+        [
+            "la flauta",
+            "flauta",
+            "La niña toca la flauta.",
+            "Devojčica svira flautu."
+        ],
+        [
+            "la trompeta",
+            "truba",
+            "La trompeta suena fuerte.",
+            "Truba zvuči glasno."
+        ],
+        [
+            "el saxofón",
+            "saksofon",
+            "El saxofón toca jazz.",
+            "Saksofon svira džez."
+        ],
+        [
+            "el tambor",
+            "bubanj",
+            "El tambor marca el ritmo.",
+            "Bubanj udara ritam."
+        ],
+        [
+            "el acordeón",
+            "harmonika",
+            "El abuelo toca el acordeón.",
+            "Deda svira harmoniku."
+        ],
+        [
+            "la balalaica",
+            "balalajka",
+            "La balalaica tiene tres cuerdas.",
+            "Balalajka ima tri žice."
+        ],
+        [
+            "la concertina",
+            "harmonika",
+            "La concertina suena alegre.",
+            "Harmonika zvuči veselo."
+        ],
+        [
+            "el órgano",
+            "orgulje",
+            "En el templo suena un órgano.",
+            "U hramu zvuče orgulje."
+        ],
+        [
+            "el sintetizador",
+            "sintisajzer",
+            "El sintetizador se puede conectar a unos auriculares.",
+            "Sintisajzer se može priključiti na slušalice."
+        ],
+        [
+            "la orquesta",
+            "orkestar",
+            "La orquesta toca una sinfonía.",
+            "Orkestar svira simfoniju."
+        ],
+        [
+            "el director",
+            "dirigent",
+            "El director agita la batuta.",
+            "Dirigent maše štapićem."
+        ],
+        [
+            "el músico",
+            "muzičar",
+            "El músico sale al escenario.",
+            "Muzičar izlazi na scenu."
+        ],
+        [
+            "el conjunto",
+            "ansambl",
+            "Nuestro conjunto toca el sábado.",
+            "Naš ansambl svira u subotu."
+        ],
+        [
+            "la banda",
+            "bend",
+            "Mi banda da un concierto.",
+            "Moj bend daje koncert."
+        ],
+        [
+            "el solo",
+            "solo",
+            "El guitarrista toca un solo.",
+            "Gitarista svira solo."
+        ],
+        [
+            "la nota",
+            "nota",
+            "Conozco todas las notas.",
+            "Znam sve note."
+        ],
+        [
+            "la melodía",
+            "melodija",
+            "Es una melodía preciosa.",
+            "Ovo je lepa melodija."
+        ],
+        [
+            "el acorde",
+            "akord",
+            "Toca este acorde.",
+            "Odsviraj ovaj akord."
+        ],
+        [
+            "el ritmo",
+            "ritam",
+            "Mantén el ritmo.",
+            "Drži ritam."
+        ],
+        [
+            "el tempo",
+            "tempo",
+            "El tempo es demasiado rápido.",
+            "Tempo je prebrz."
+        ],
+        [
+            "la escala",
+            "lestvica",
+            "Cada día toco escalas.",
+            "Svakog dana sviram lestvice."
+        ],
+        [
+            "el atril",
+            "pult za note",
+            "La partitura está en el atril.",
+            "Note leže na pultu."
+        ],
+        [
+            "la clase",
+            "čas",
+            "La clase de música dura cuarenta minutos.",
+            "Čas muzike traje četrdeset minuta."
+        ],
+        [
+            "el profesor",
+            "učitelj",
+            "El profesor elogia al alumno.",
+            "Učitelj hvali učenika."
+        ],
+        [
+            "el alumno",
+            "učenik",
+            "El alumno toca su primera pieza.",
+            "Učenik svira prvi komad."
+        ],
+        [
+            "la pieza",
+            "komad",
+            "Esta pieza es muy difícil.",
+            "Ovaj komad je veoma težak."
+        ],
+        [
+            "el examen",
+            "ispit",
+            "Mañana hay un examen de música.",
+            "Sutra je ispit iz muzike."
+        ],
+        [
+            "el ensayo",
+            "proba",
+            "El ensayo empieza a las cinco.",
+            "Proba počinje u pet."
+        ],
+        [
+            "tocar",
+            "svirati",
+            "Toco la guitarra.",
+            "Sviram gitaru."
+        ],
+        [
+            "cantar",
+            "pevati",
+            "Le encanta cantar.",
+            "Ona voli da peva."
+        ],
+        [
+            "afinar",
+            "štimovati",
+            "Hay que afinar la guitarra.",
+            "Gitaru treba naštimovati."
+        ],
+        [
+            "aprender",
+            "učiti",
+            "Aprende a tocar el piano.",
+            "On uči da svira klavir."
+        ],
+        [
+            "repetir",
+            "ponavljati",
+            "Repite la pieza cada día.",
+            "Ponavljaj komad svakog dana."
+        ],
+        [
+            "memorizar",
+            "uvežbavati",
+            "Memorizamos una canción nueva.",
+            "Uvežbavamo novu pesmu."
+        ],
+        [
+            "escuchar",
+            "slušati",
+            "Me encanta escuchar una orquesta.",
+            "Volim da slušam orkestar."
+        ],
+        [
+            "aplaudir",
+            "aplaudirati",
+            "El público aplaude al músico.",
+            "Gledaoci aplaudiraju muzičaru."
+        ],
+        [
+            "fuerte",
+            "glasan",
+            "El tambor suena muy fuerte.",
+            "Bubanj je veoma glasan."
+        ],
+        [
+            "suave",
+            "tih",
+            "La flauta suena suave.",
+            "Flauta zvuči tiho."
+        ],
+        [
+            "delicado",
+            "nežan",
+            "El violín tiene un sonido delicado.",
+            "Violina ima nežan zvuk."
+        ],
+        [
+            "puro",
+            "čist",
+            "El sonido es muy puro.",
+            "Zvuk je veoma čist."
+        ]
+    ],
+    "story": {
+        "title_es": "Una clase de música",
+        "title_sr": "Čas muzike",
+        "text": "Hoy{danas|hoy} tengo{imam|tener} una{jedan|un} clase{čas|clase} de{—|de} música{muzike|música}. Toco{sviram|tocar} la{—|el} guitarra{gitaru|guitarra}. Mi{moj|mi} profesor{učitelj|profesor} me{mi|me} enseña{pokazuje|enseñar} las{—|el} notas{note|nota} y{i|y} los{—|el} acordes{akorde|acorde}. Primero{prvo|primero} afino{štimujem|afinar} las{—|el} cuerdas{žice|cuerda}.\n\nLa{—|el} partitura{note|partitura} está{su|estar} en{na|en} el{—|el} atril{pultu|atril}. Toco{sviram|tocar} una{jednu|un} melodía{melodiju|melodía} y{i|y} mantengo{držim|mantener} el{—|el} ritmo{ritam|ritmo}. Es{je|ser} una{jedan|un} pieza{komad|pieza} difícil{težak|difícil}, pero{ali|pero} la{—|el} repito{ponavljam|repetir} cada{svaki|cada} día{dan|día}.\n\nEn{u|en} casa{kući|casa} mi{moja|mi} hermana{sestra|hermana} toca{svira|tocar} la{—|el} flauta{flautu|flauta} y{i|y} mi{moj|mi} abuelo{deda|abuelo} toca{svira|tocar} el{—|el} acordeón{harmoniku|acordeón}. Los{—|el} sábados{subotom|sábado} tenemos{imamo|tener} un{jedan|un} ensayo{probu|ensayo} con{sa|con} la{—|el} orquesta{orkestrom|orquesta}. El{—|el} público{publika|público} aplaude{aplaudira|aplaudir} al{—|a} músico{muzičaru|músico}. ¡Me{mi|me} encanta{sviđa se|encantar} la{—|el} música{muzika|música}!"
+    }
+}

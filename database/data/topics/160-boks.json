@@ -1,0 +1,313 @@
+{
+    "slug": "boks",
+    "name_es": "El boxeo y las artes marciales",
+    "name_sr": "Boks i borilački sportovi",
+    "description": "Boks, rvanje, džudo, ring, trening i sportski duh",
+    "words": [
+        [
+            "el boxeo",
+            "boks",
+            "Mi hermano hace boxeo.",
+            "Moj brat trenira boks."
+        ],
+        [
+            "el boxeador",
+            "bokser",
+            "El boxeador sube al cuadrilátero.",
+            "Bokser izlazi na ring."
+        ],
+        [
+            "el cuadrilátero",
+            "ring",
+            "El cuadrilátero está rodeado de cuerdas.",
+            "Ring je ograđen užadima."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "El boxeador se pone guantes rojos.",
+            "Bokser oblači crvene rukavice."
+        ],
+        [
+            "el saco de boxeo",
+            "džak za udaranje",
+            "El saco de boxeo cuelga de una cadena.",
+            "Džak za udaranje visi na lancu."
+        ],
+        [
+            "el casco",
+            "kaciga",
+            "En la cabeza lleva un casco protector.",
+            "Na glavi je zaštitna kaciga."
+        ],
+        [
+            "el puñetazo",
+            "udarac",
+            "Fue un puñetazo fuerte.",
+            "To je bio jak udarac."
+        ],
+        [
+            "la defensa",
+            "odbrana",
+            "Una buena defensa es importante.",
+            "Dobra odbrana je važna."
+        ],
+        [
+            "la guardia",
+            "stav",
+            "El boxeador adopta su guardia.",
+            "Bokser zauzima stav."
+        ],
+        [
+            "el asalto",
+            "runda",
+            "Un asalto dura tres minutos.",
+            "Runda traje tri minuta."
+        ],
+        [
+            "el gong",
+            "gong",
+            "El gong suena fuerte.",
+            "Gong zvuči glasno."
+        ],
+        [
+            "el árbitro",
+            "sudija",
+            "El árbitro está entre los boxeadores.",
+            "Sudija stoji između boksera."
+        ],
+        [
+            "el nocaut",
+            "nokaut",
+            "El combate terminó en nocaut.",
+            "Borba se završila nokautom."
+        ],
+        [
+            "el combate",
+            "borba",
+            "Mañana tiene un combate.",
+            "Sutra ima borbu."
+        ],
+        [
+            "el rival",
+            "protivnik",
+            "El rival es más fuerte que yo.",
+            "Protivnik je jači od mene."
+        ],
+        [
+            "el campeón",
+            "šampion",
+            "Se convirtió en campeón de la ciudad.",
+            "On je postao šampion grada."
+        ],
+        [
+            "la medalla",
+            "medalja",
+            "En la pared hay una medalla de oro.",
+            "Zlatna medalja visi na zidu."
+        ],
+        [
+            "la copa",
+            "pehar",
+            "La copa está en la estantería.",
+            "Pehar stoji na polici."
+        ],
+        [
+            "la lucha",
+            "rvanje",
+            "La lucha requiere fuerza.",
+            "Rvanje zahteva snagu."
+        ],
+        [
+            "el luchador",
+            "rvač",
+            "El luchador es fuerte y ágil.",
+            "Rvač je jak i vešt."
+        ],
+        [
+            "el tatami",
+            "strunjača",
+            "Los luchadores salen al tatami.",
+            "Rvači izlaze na strunjaču."
+        ],
+        [
+            "el judo",
+            "džudo",
+            "Los niños hacen judo.",
+            "Deca treniraju džudo."
+        ],
+        [
+            "el kimono",
+            "kimono",
+            "El kimono es blanco.",
+            "Kimono je belo."
+        ],
+        [
+            "el cinturón",
+            "pojas",
+            "Tiene el cinturón negro.",
+            "On ima crni pojas."
+        ],
+        [
+            "el kárate",
+            "karate",
+            "El kárate enseña disciplina.",
+            "Karate uči disciplini."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador es estricto pero amable.",
+            "Trener je strog, ali dobar."
+        ],
+        [
+            "el entrenamiento",
+            "trening",
+            "El entrenamiento empieza a las seis.",
+            "Trening počinje u šest."
+        ],
+        [
+            "el gimnasio",
+            "sala",
+            "El gimnasio está en el sótano.",
+            "Sala je u podrumu."
+        ],
+        [
+            "el calentamiento",
+            "zagrevanje",
+            "El calentamiento dura diez minutos.",
+            "Zagrevanje traje deset minuta."
+        ],
+        [
+            "la comba",
+            "vijača",
+            "Hace falta una comba para el calentamiento.",
+            "Vijača je potrebna za zagrevanje."
+        ],
+        [
+            "la flexión",
+            "sklek",
+            "Hace veinte flexiones.",
+            "On radi dvadeset sklekova."
+        ],
+        [
+            "los abdominales",
+            "stomak",
+            "Hay que trabajar los abdominales.",
+            "Treba jačati stomačne mišiće."
+        ],
+        [
+            "los músculos",
+            "mišići",
+            "El boxeador tiene músculos fuertes.",
+            "Bokser ima jake mišiće."
+        ],
+        [
+            "la fuerza",
+            "snaga",
+            "La fuerza no es lo principal.",
+            "Snaga nije najvažnija."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad es muy importante.",
+            "Brzina je veoma važna."
+        ],
+        [
+            "la resistencia",
+            "izdržljivost",
+            "Hace falta mucha resistencia.",
+            "Potrebna je velika izdržljivost."
+        ],
+        [
+            "la disciplina",
+            "disciplina",
+            "La disciplina ayuda en el deporte.",
+            "Disciplina pomaže u sportu."
+        ],
+        [
+            "el respeto",
+            "poštovanje",
+            "En el deporte el respeto es importante.",
+            "U sportu je važno poštovanje."
+        ],
+        [
+            "la lesión",
+            "povreda",
+            "La lesión no fue grave.",
+            "Povreda nije bila ozbiljna."
+        ],
+        [
+            "golpear",
+            "udarati",
+            "No se debe golpear por debajo del cinturón.",
+            "Ne sme se udarati ispod pojasa."
+        ],
+        [
+            "defenderse",
+            "braniti se",
+            "El boxeador sabe defenderse.",
+            "Bokser zna da se brani."
+        ],
+        [
+            "entrenar",
+            "trenirati",
+            "Entrenamos tres veces por semana.",
+            "Treniramo tri puta nedeljno."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "A menudo gana.",
+            "On često pobeđuje."
+        ],
+        [
+            "perder",
+            "gubiti",
+            "A veces pierde.",
+            "Ponekad gubi."
+        ],
+        [
+            "caer",
+            "padati",
+            "El rival cae al tatami.",
+            "Protivnik pada na strunjaču."
+        ],
+        [
+            "levantarse",
+            "ustajati",
+            "El boxeador se levanta rápido.",
+            "Bokser brzo ustaje."
+        ],
+        [
+            "respetar",
+            "poštovati",
+            "Un deportista debe respetar a su rival.",
+            "Sportista treba da poštuje protivnika."
+        ],
+        [
+            "fuerte",
+            "jak",
+            "Es muy fuerte.",
+            "On je veoma jak."
+        ],
+        [
+            "ágil",
+            "vešt",
+            "El luchador es ágil y rápido.",
+            "Rvač je vešt i brz."
+        ],
+        [
+            "valiente",
+            "hrabar",
+            "Un boxeador valiente no tiene miedo.",
+            "Hrabar bokser se ne boji."
+        ]
+    ],
+    "story": {
+        "title_es": "Entrenando en el gimnasio",
+        "title_sr": "Trening u sali",
+        "text": "Mi{moj|mi} hermano{brat|hermano} hace{trenira|hacer} boxeo{boks|boxeo}. Entrena{trenira|entrenar} tres{tri|tres} veces{puta|vez} por{nedeljno|por} semana{—|semana} en{u|en} el{—|el} gimnasio{sali|gimnasio}. El{—|el} entrenador{trener|entrenador} es{je|ser} estricto{strog|estricto} pero{ali|pero} amable{ljubazan|amable}.\n\nPrimero{prvo|primero} hacen{rade|hacer} el{—|el} calentamiento{zagrevanje|calentamiento}: saltan{skaču|saltar} con{sa|con} la{—|el} comba{vijačom|comba} y{i|y} hacen{rade|hacer} flexiones{sklekove|flexión}. Después{posle|después} se{se|se} ponen{stavljaju|poner} los{—|el} guantes{rukavice|guante} y{i|y} golpean{udaraju|golpear} el{—|el} saco{džak|saco} de{—|de} boxeo{za udaranje|boxeo}. Necesitan{potrebni su|necesitar} fuerza{snaga|fuerza}, velocidad{brzina|velocidad} y{i|y} resistencia{izdržljivost|resistencia}.\n\nEn{u|en} el{—|el} cuadrilátero{ringu|cuadrilátero} suena{zvoni|sonar} el{—|el} gong{gong|gong} y{i|y} empieza{počinje|empezar} el{—|el} asalto{runda|asalto}. Mi{moj|mi} hermano{brat|hermano} se{se|se} defiende{brani|defenderse} y{i|y} ataca{napada|atacar}. A{ponekad|a} veces{—|vez} gana{pobeđuje|ganar} y{i|y} a{ponekad|a} veces{—|vez} pierde{gubi|perder}. ¡El{—|el} respeto{poštovanje|respeto} y{i|y} la{—|el} disciplina{disciplina|disciplina} son{su|ser} importantes{važni|importante}!"
+    }
+}

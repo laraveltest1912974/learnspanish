@@ -1,0 +1,210 @@
+{
+    "name": "Musical instruments",
+    "description": "Guitar, piano, violin, drums, the orchestra and practicing music",
+    "words": [
+        [
+            "instrument",
+            "Which instrument did you choose?"
+        ],
+        [
+            "guitar",
+            "I have a new guitar."
+        ],
+        [
+            "string",
+            "One string broke."
+        ],
+        [
+            "piano",
+            "The piano stands in the living room."
+        ],
+        [
+            "grand piano",
+            "The grand piano is big and black."
+        ],
+        [
+            "key",
+            "Press the key."
+        ],
+        [
+            "violin",
+            "The violin sounds gentle."
+        ],
+        [
+            "bow",
+            "The bow lies on the violin."
+        ],
+        [
+            "cello",
+            "The cello sounds very low."
+        ],
+        [
+            "harp",
+            "The harp looks like a wing."
+        ],
+        [
+            "flute",
+            "The girl plays the flute."
+        ],
+        [
+            "trumpet",
+            "The trumpet sounds loud."
+        ],
+        [
+            "saxophone",
+            "The saxophone plays jazz."
+        ],
+        [
+            "drum",
+            "The drum beats the rhythm."
+        ],
+        [
+            "accordion",
+            "Grandpa plays the accordion."
+        ],
+        [
+            "balalaika",
+            "The balalaika has three strings."
+        ],
+        [
+            "concertina",
+            "The concertina sounds cheerful."
+        ],
+        [
+            "organ",
+            "An organ sounds in the temple."
+        ],
+        [
+            "synthesizer",
+            "The synthesizer can be connected to headphones."
+        ],
+        [
+            "orchestra",
+            "The orchestra plays a symphony."
+        ],
+        [
+            "conductor",
+            "The conductor waves his baton."
+        ],
+        [
+            "musician",
+            "The musician comes out on stage."
+        ],
+        [
+            "ensemble",
+            "Our ensemble plays on Saturday."
+        ],
+        [
+            "band",
+            "My band is giving a concert."
+        ],
+        [
+            "solo",
+            "The guitarist plays a solo."
+        ],
+        [
+            "note",
+            "I know all the notes."
+        ],
+        [
+            "melody",
+            "This is a beautiful melody."
+        ],
+        [
+            "chord",
+            "Play this chord."
+        ],
+        [
+            "rhythm",
+            "Keep the rhythm."
+        ],
+        [
+            "tempo",
+            "The tempo is too fast."
+        ],
+        [
+            "scale",
+            "Every day I play scales."
+        ],
+        [
+            "music stand",
+            "The sheet music lies on the music stand."
+        ],
+        [
+            "lesson",
+            "The music lesson lasts forty minutes."
+        ],
+        [
+            "teacher",
+            "The teacher praises the student."
+        ],
+        [
+            "student",
+            "The student plays his first piece."
+        ],
+        [
+            "piece",
+            "This piece is very difficult."
+        ],
+        [
+            "exam",
+            "There is a music exam tomorrow."
+        ],
+        [
+            "rehearsal",
+            "The rehearsal starts at five."
+        ],
+        [
+            "to play",
+            "I play the guitar."
+        ],
+        [
+            "to sing",
+            "She loves to sing."
+        ],
+        [
+            "to tune",
+            "The guitar must be tuned."
+        ],
+        [
+            "to learn",
+            "He is learning to play the piano."
+        ],
+        [
+            "to repeat",
+            "Repeat the piece every day."
+        ],
+        [
+            "to learn by heart",
+            "We are learning a new song."
+        ],
+        [
+            "to listen",
+            "I love listening to an orchestra."
+        ],
+        [
+            "to applaud",
+            "The audience applauds the musician."
+        ],
+        [
+            "loud",
+            "The drum is very loud."
+        ],
+        [
+            "quiet",
+            "The flute sounds quiet."
+        ],
+        [
+            "gentle",
+            "The violin has a gentle sound."
+        ],
+        [
+            "pure",
+            "The sound is very pure."
+        ]
+    ],
+    "story": {
+        "title": "A music lesson",
+        "text": "Hoy{today} tengo{I have} una{a} clase{lesson} de{of} música{music}. Toco{I play} la{the} guitarra{guitar}. Mi{my} profesor{teacher} me{me} enseña{shows} las{the} notas{notes} y{and} los{the} acordes{chords}. Primero{first} afino{I tune} las{the} cuerdas{strings}.\n\nLa{the} partitura{sheet music} está{is} en{on} el{the} atril{music stand}. Toco{I play} una{a} melodía{melody} y{and} mantengo{I keep} el{the} ritmo{rhythm}. Es{is} una{a} pieza{piece} difícil{difficult}, pero{but} la{the} repito{I repeat} cada{every} día{day}.\n\nEn{in} casa{home} mi{my} hermana{sister} toca{plays} la{the} flauta{flute} y{and} mi{my} abuelo{grandfather} toca{plays} el{the} acordeón{accordion}. Los{the} sábados{on Saturdays} tenemos{we have} un{a} ensayo{rehearsal} con{with} la{the} orquesta{orchestra}. El{the} público{audience} aplaude{applauds} al{the} músico{musician}. ¡Me{me} encanta{I love} la{the} música{music}!"
+    }
+}

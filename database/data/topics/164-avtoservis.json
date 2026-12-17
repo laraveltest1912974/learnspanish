@@ -1,0 +1,313 @@
+{
+    "slug": "avtoservis",
+    "name_es": "El taller mecánico",
+    "name_sr": "Auto-servis",
+    "description": "Kvar na automobilu, mehaničar, delovi, gume, benzin i tehnički pregled",
+    "words": [
+        [
+            "el taller mecánico",
+            "auto-servis",
+            "El taller mecánico está cerca de nuestra casa.",
+            "Auto-servis je blizu kuće."
+        ],
+        [
+            "el mecánico",
+            "mehaničar",
+            "El mecánico revisa el coche.",
+            "Mehaničar pregleda auto."
+        ],
+        [
+            "el coche",
+            "auto",
+            "Mi coche no arranca.",
+            "Moj auto neće da upali."
+        ],
+        [
+            "el motor",
+            "motor",
+            "El motor hace mucho ruido.",
+            "Motor jako buči."
+        ],
+        [
+            "la batería",
+            "akumulator",
+            "Se ha agotado la batería.",
+            "Akumulator se ispraznio."
+        ],
+        [
+            "la bujía",
+            "svećica",
+            "Hay que cambiar la bujía.",
+            "Svećicu treba zameniti."
+        ],
+        [
+            "el filtro",
+            "filter",
+            "El filtro está muy sucio.",
+            "Filter je veoma prljav."
+        ],
+        [
+            "el aceite",
+            "ulje",
+            "El aceite se cambia cada diez mil kilómetros.",
+            "Ulje se menja svakih deset hiljada kilometara."
+        ],
+        [
+            "la gasolina",
+            "benzin",
+            "La gasolina se ha encarecido.",
+            "Benzin je postao skuplji."
+        ],
+        [
+            "el depósito",
+            "rezervoar",
+            "El depósito está casi vacío.",
+            "Rezervoar je skoro prazan."
+        ],
+        [
+            "la rueda",
+            "točak",
+            "La rueda se ha pinchado.",
+            "Točak je ostao bez vazduha."
+        ],
+        [
+            "el neumático",
+            "guma",
+            "El neumático está completamente gastado.",
+            "Guma je sasvim izlizana."
+        ],
+        [
+            "el freno",
+            "kočnica",
+            "El freno chirría.",
+            "Kočnica škripi."
+        ],
+        [
+            "el volante",
+            "volan",
+            "El volante gira con dificultad.",
+            "Volan se teško okreće."
+        ],
+        [
+            "el pedal",
+            "pedala",
+            "Pisa el pedal.",
+            "Pritisni pedalu."
+        ],
+        [
+            "el embrague",
+            "kvačilo",
+            "El embrague está gastado.",
+            "Kvačilo je istrošeno."
+        ],
+        [
+            "la caja de cambios",
+            "menjač",
+            "La caja de cambios hace ruido.",
+            "Menjač buči."
+        ],
+        [
+            "el faro",
+            "far",
+            "El faro izquierdo no funciona.",
+            "Levi far ne gori."
+        ],
+        [
+            "la bombilla",
+            "sijalica",
+            "La bombilla se cambió en un minuto.",
+            "Sijalica je zamenjena za minut."
+        ],
+        [
+            "el cristal",
+            "staklo",
+            "El parabrisas se agrietó.",
+            "Vetrobran je pukao."
+        ],
+        [
+            "el limpiaparabrisas",
+            "brisač",
+            "Los limpiaparabrisas limpian mal el cristal.",
+            "Brisači loše brišu staklo."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "El espejo lateral está roto.",
+            "Bočno ogledalo je slomljeno."
+        ],
+        [
+            "la carrocería",
+            "karoserija",
+            "La carrocería está rayada.",
+            "Karoserija je izgrebana."
+        ],
+        [
+            "la pintura",
+            "boja",
+            "La pintura se desconchó.",
+            "Boja se ljušti."
+        ],
+        [
+            "la abolladura",
+            "ulubljenje",
+            "En la puerta hay una abolladura.",
+            "Na vratima je ulubljenje."
+        ],
+        [
+            "la puerta",
+            "vrata",
+            "La puerta no cierra.",
+            "Vrata se ne zatvaraju."
+        ],
+        [
+            "la correa",
+            "kaiš",
+            "Se rompió la correa.",
+            "Kaiš je pukao."
+        ],
+        [
+            "el repuesto",
+            "rezervni deo",
+            "Hace falta un repuesto nuevo.",
+            "Potreban je novi rezervni deo."
+        ],
+        [
+            "la herramienta",
+            "alat",
+            "Las herramientas están en la caja.",
+            "Alat leži u sanduku."
+        ],
+        [
+            "la llave inglesa",
+            "ključ",
+            "El mecánico coge una llave inglesa.",
+            "Majstor uzima francuski ključ."
+        ],
+        [
+            "el gato",
+            "dizalica",
+            "El coche se levantó con un gato.",
+            "Auto je podignut dizalicom."
+        ],
+        [
+            "el foso",
+            "jama",
+            "El coche está sobre el foso.",
+            "Auto stoji iznad jame."
+        ],
+        [
+            "el diagnóstico",
+            "dijagnostika",
+            "El diagnóstico lleva una hora.",
+            "Dijagnostika traje sat vremena."
+        ],
+        [
+            "la reparación",
+            "popravka",
+            "La reparación es cara.",
+            "Popravka je skupa."
+        ],
+        [
+            "la factura",
+            "račun",
+            "El mecánico hizo la factura.",
+            "Majstor je ispisao račun."
+        ],
+        [
+            "la garantía",
+            "garancija",
+            "Se da garantía por el trabajo.",
+            "Na rad se daje garancija."
+        ],
+        [
+            "la ITV",
+            "tehnički pregled",
+            "La ITV hay que pasarla una vez al año.",
+            "Tehnički pregled treba obaviti jednom godišnje."
+        ],
+        [
+            "el seguro",
+            "osiguranje",
+            "Caducó el seguro.",
+            "Osiguranje je isteklo."
+        ],
+        [
+            "la grúa",
+            "šlep služba",
+            "La grúa se llevó el coche.",
+            "Šlep služba je odvukla auto."
+        ],
+        [
+            "la gasolinera",
+            "benzinska pumpa",
+            "La gasolinera está a la vuelta de la esquina.",
+            "Benzinska pumpa je iza ugla."
+        ],
+        [
+            "averiarse",
+            "pokvariti se",
+            "El coche se averió en el camino.",
+            "Auto se pokvario usput."
+        ],
+        [
+            "arreglar",
+            "popravljati",
+            "El mecánico arregla el motor.",
+            "Mehaničar popravlja motor."
+        ],
+        [
+            "cambiar",
+            "menjati",
+            "Tengo que cambiar los neumáticos.",
+            "Treba da menjam gume."
+        ],
+        [
+            "arrancar",
+            "paliti",
+            "El coche arranca mal.",
+            "Auto se loše pali."
+        ],
+        [
+            "frenar",
+            "kočiti",
+            "El coche frena mal.",
+            "Auto loše koči."
+        ],
+        [
+            "comprobar",
+            "proveravati",
+            "El mecánico comprueba el aceite.",
+            "Mehaničar proverava ulje."
+        ],
+        [
+            "repostar",
+            "točiti gorivo",
+            "Reposto el depósito lleno.",
+            "Točim pun rezervoar."
+        ],
+        [
+            "pagar",
+            "plaćati",
+            "Pago con tarjeta.",
+            "Plaćam karticom."
+        ],
+        [
+            "averiado",
+            "pokvaren",
+            "Es una pieza averiada.",
+            "Ovo je pokvaren deo."
+        ],
+        [
+            "en buen estado",
+            "ispravan",
+            "Ahora el coche está en buen estado.",
+            "Sada je auto ispravan."
+        ]
+    ],
+    "story": {
+        "title_es": "Se averió el coche",
+        "title_sr": "Auto se pokvario",
+        "text": "Ayer{juče|ayer} se{se|se} averió{pokvario|averiarse} mi{moj|mi} coche{auto|coche} en{na|en} el{—|el} camino{putu|camino}. El{—|el} motor{motor|motor} hacía{pravio|hacer} mucho{mnogo|mucho} ruido{buke|ruido} y{i|y} el{—|el} coche{auto|coche} no{nije|no} arrancaba{palio|arrancar}. Llamé{pozvao sam|llamar} a{—|a} la{—|el} grúa{šlep službu|grúa}, y{i|y} se{ga|se} llevó{odvukla|llevar} el{—|el} coche{auto|coche} al{u|a} taller{servis|taller}.\n\nEl{—|el} mecánico{mehaničar|mecánico} revisó{pregledao|revisar} el{—|el} motor{motor|motor}, el{—|el} aceite{ulje|aceite} y{i|y} la{—|el} batería{akumulator|batería}. Hizo{uradio je|hacer} un{jednu|un} diagnóstico{dijagnostiku|diagnóstico} y{i|y} dijo{rekao je|decir}: «Hay{treba|haber} que{—|que} cambiar{da se zameni|cambiar} la{—|el} bujía{svećica|bujía} y{i|y} el{—|el} filtro{filter|filtro}». También{takođe|también} cambió{zamenio je|cambiar} un{jedan|un} neumático{gumu|neumático} gastado{pohabanu|gastado}.\n\nLa{—|el} reparación{popravka|reparación} no{nije|no} fue{—|ser} barata{jeftina|barato}, pero{ali|pero} el{—|el} mecánico{majstor|mecánico} dio{dao je|dar} una{jednu|un} garantía{garanciju|garantía}. Pagué{platio sam|pagar} con{sa|con} tarjeta{karticom|tarjeta}. Ahora{sada|ahora} el{—|el} coche{auto|coche} está{je|estar} en{u|en} buen{ispravnom|bueno} estado{stanju|estado}. Voy{idem|ir} a{na|a} la{—|el} gasolinera{benzinsku pumpu|gasolinera} a{da|a} repostar{natočim gorivo|repostar}."
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "rukodelie",
+    "name_es": "Manualidades y punto",
+    "name_sr": "Ručni rad i pletenje",
+    "description": "Pletenje, vez, šivenje, konac, igle i izrada stvari rukama",
+    "words": [
+        [
+            "la manualidad",
+            "ručni rad",
+            "A la abuela le encantan las manualidades.",
+            "Baka voli ručni rad."
+        ],
+        [
+            "el tricotado",
+            "pletenje",
+            "El tricotado es relajante.",
+            "Pletenje smiruje."
+        ],
+        [
+            "las agujas de tejer",
+            "igle za pletenje",
+            "Las agujas de tejer están en la cesta.",
+            "Igle za pletenje leže u korpi."
+        ],
+        [
+            "el ganchillo",
+            "kuka za heklanje",
+            "Las servilletas se hacen con ganchillo.",
+            "Heklanje se radi kukom."
+        ],
+        [
+            "el estambre",
+            "vuna za pletenje",
+            "El estambre es suave y cálido.",
+            "Vuna je mekana i topla."
+        ],
+        [
+            "el ovillo",
+            "klupko",
+            "El gato juega con un ovillo.",
+            "Mačka se igra klupkom."
+        ],
+        [
+            "el hilo",
+            "konac",
+            "El hilo es blanco.",
+            "Konac je beo."
+        ],
+        [
+            "la aguja",
+            "igla",
+            "La aguja está muy afilada.",
+            "Igla je veoma oštra."
+        ],
+        [
+            "el dedal",
+            "naprstak",
+            "El dedal protege el dedo.",
+            "Naprstak štiti prst."
+        ],
+        [
+            "el botón",
+            "dugme",
+            "Se ha caído el botón.",
+            "Dugme se odvuklo."
+        ],
+        [
+            "la cremallera",
+            "rajsferšlus",
+            "Se ha roto la cremallera.",
+            "Rajsferšlus se pokvario."
+        ],
+        [
+            "la tela",
+            "tkanina",
+            "La tela es suave y ligera.",
+            "Tkanina je meka i laka."
+        ],
+        [
+            "el patrón",
+            "kroj",
+            "El patrón está sobre la mesa.",
+            "Kroj leži na stolu."
+        ],
+        [
+            "las tijeras",
+            "makaze",
+            "Las tijeras están afiladas.",
+            "Makaze su oštre."
+        ],
+        [
+            "la regla",
+            "lenjir",
+            "Mide la tela con una regla.",
+            "Izmeri tkaninu lenjirom."
+        ],
+        [
+            "la cinta métrica",
+            "metar za krojenje",
+            "El sastre coge la cinta métrica.",
+            "Krojač uzima metar."
+        ],
+        [
+            "la máquina de coser",
+            "šivaća mašina",
+            "La máquina de coser está junto a la ventana.",
+            "Šivaća mašina stoji kraj prozora."
+        ],
+        [
+            "la costura",
+            "šav",
+            "La costura salió pareja.",
+            "Šav je ispao ravan."
+        ],
+        [
+            "el bordado",
+            "vez",
+            "El bordado adorna el vestido.",
+            "Vez ukrašava haljinu."
+        ],
+        [
+            "el estampado",
+            "šara",
+            "El estampado es muy bonito.",
+            "Šara je veoma lepa."
+        ],
+        [
+            "el punto",
+            "petlja",
+            "Se cayó un punto.",
+            "Jedna petlja se spustila."
+        ],
+        [
+            "la manga",
+            "rukav",
+            "La manga es demasiado larga.",
+            "Rukav je predugačak."
+        ],
+        [
+            "el cuello",
+            "kragna",
+            "El cuello es blanco.",
+            "Kragna je bela."
+        ],
+        [
+            "la bufanda",
+            "šal",
+            "La bufanda está tejida de lana.",
+            "Šal je isplet od vune."
+        ],
+        [
+            "el jersey",
+            "džemper",
+            "El jersey es cálido y suave.",
+            "Džemper je topao i mekan."
+        ],
+        [
+            "los calcetines",
+            "čarape",
+            "La abuela teje calcetines.",
+            "Baka plete čarape."
+        ],
+        [
+            "las manoplas",
+            "rukavice bez prstiju",
+            "Las manoplas calientan las manos.",
+            "Rukavice greju ruke."
+        ],
+        [
+            "el gorro",
+            "kapa",
+            "Un gorro con pompón.",
+            "Kapa sa pomponom."
+        ],
+        [
+            "la manta",
+            "ćebe",
+            "La manta está tejida con estambre grueso.",
+            "Ćebe je isplet od debele vune."
+        ],
+        [
+            "el tapete",
+            "salveta",
+            "El tapete está hecho a ganchillo.",
+            "Salveta je heklana."
+        ],
+        [
+            "el cojín",
+            "jastuk",
+            "En el cojín hay una flor bordada.",
+            "Na jastuku je izvezen cvet."
+        ],
+        [
+            "la muñeca",
+            "lutka",
+            "Mamá cosió una muñeca.",
+            "Mama je sašila lutku."
+        ],
+        [
+            "el juguete",
+            "igračka",
+            "El juguete está relleno de algodón.",
+            "Igračka je napunjena vatom."
+        ],
+        [
+            "la guata",
+            "vata",
+            "La guata es blanda.",
+            "Vata je mekana."
+        ],
+        [
+            "la lana",
+            "vuna",
+            "La lana pica.",
+            "Vuna bocka."
+        ],
+        [
+            "el algodón",
+            "pamuk",
+            "El algodón es agradable al tacto.",
+            "Pamuk je prijatan na dodir."
+        ],
+        [
+            "la seda",
+            "svila",
+            "La seda es muy suave.",
+            "Svila je veoma glatka."
+        ],
+        [
+            "la cinta",
+            "traka",
+            "La cinta roja está atada en un lazo.",
+            "Crvena traka je vezana u mašnu."
+        ],
+        [
+            "las cuentas",
+            "perle",
+            "Las cuentas brillan.",
+            "Perle sijaju."
+        ],
+        [
+            "tejer",
+            "presti",
+            "La abuela teje por las noches.",
+            "Baka plete uveče."
+        ],
+        [
+            "coser",
+            "šiti",
+            "Estoy aprendiendo a coser un vestido.",
+            "Učim da šijem haljinu."
+        ],
+        [
+            "bordar",
+            "vesti",
+            "Ella borda flores.",
+            "Ona veze cveće."
+        ],
+        [
+            "cortar",
+            "seći",
+            "La tela se corta con tijeras.",
+            "Tkanina se seče makazama."
+        ],
+        [
+            "pegar",
+            "prišivati",
+            "Hay que pegar el botón.",
+            "Dugme treba prišiti."
+        ],
+        [
+            "deshacer",
+            "rasparati",
+            "Hubo que deshacer el jersey fallido.",
+            "Neuspeli džemper je trebalo rasparati."
+        ],
+        [
+            "medir",
+            "meriti",
+            "El sastre mide la manga.",
+            "Krojač meri rukav."
+        ],
+        [
+            "paciente",
+            "strpljiv",
+            "Las manualidades requieren una persona paciente.",
+            "Ručni rad zahteva strpljivog čoveka."
+        ],
+        [
+            "hecho a mano",
+            "ručni",
+            "Es un trabajo hecho a mano.",
+            "Ovo je ručni rad."
+        ],
+        [
+            "cuidado",
+            "uredan",
+            "La costura está muy cuidada.",
+            "Šav je veoma uredan."
+        ],
+        [
+            "abrigado",
+            "topao",
+            "Los calcetines son abrigados.",
+            "Čarape su tople."
+        ]
+    ],
+    "story": {
+        "title_es": "Los calcetines de la abuela",
+        "title_sr": "Bakine čarape",
+        "text": "A{baki|a} mi{moja|mi} abuela{—|abuela} le{se|le} encantan{sviđaju|encantar} las{—|el} manualidades{ručni radovi|manualidad}. Por{uveče|por} las{—|el} noches{—|noche} teje{plete|tejer} con{sa|con} las{—|el} agujas{iglama|aguja} de{—|de} tejer{za pletenje|tejer}. Usa{koristi|usar} estambre{vunu|estambre} suave{meku|suave} y{i|y} cálido{toplu|cálido}.\n\nHoy{danas|hoy} teje{plete|tejer} unos{jedne|uno} calcetines{čarape|calcetín} para{za|para} mí{mene|mí}. El{—|el} gato{mačak|gato} juega{igra se|jugar} con{sa|con} el{—|el} ovillo{klupkom|ovillo}. También{takođe|también} sabe{zna|saber} coser{da šije|coser}: usa{koristi|usar} la{—|el} máquina{mašinu|máquina} de{—|de} coser{za šivenje|coser}, el{—|el} hilo{konac|hilo} y{i|y} las{—|el} tijeras{makaze|tijera}. Corta{seče|cortar} la{—|el} tela{tkaninu|tela} y{i|y} pega{prišiva|pegar} un{jedno|un} botón{dugme|botón}.\n\nSu{njen|su} bordado{vez|bordado} es{je|ser} muy{veoma|muy} cuidado{uredan|cuidado} y{i|y} bonito{lep|bonito}. Borda{veze|bordar} flores{cveće|flor} en{na|en} un{jedan|un} cojín{jastuk|cojín}. Las{—|el} manualidades{ručni radovi|manualidad} requieren{zahtevaju|requerir} una{strpljivu|un} persona{osobu|persona} paciente{—|paciente}. ¡Todo{sve|todo} está{je|estar} hecho{napravljeno|hecho} a{—|a} mano{ruke|mano}!"
+    }
+}

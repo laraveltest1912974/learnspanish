@@ -1,0 +1,210 @@
+{
+    "name": "Skiing and snowboarding",
+    "description": "The ski slope, the cable car, equipment, falls and enjoying the snow",
+    "words": [
+        [
+            "skis",
+            "The skis stand in the corner."
+        ],
+        [
+            "snowboard",
+            "My brother rides a snowboard."
+        ],
+        [
+            "skier",
+            "The skier goes down fast."
+        ],
+        [
+            "snowboarder",
+            "The snowboarder jumps from a ramp."
+        ],
+        [
+            "mountain",
+            "We are going to the mountains."
+        ],
+        [
+            "slope",
+            "The slope is very steep."
+        ],
+        [
+            "piste",
+            "This piste is for beginners."
+        ],
+        [
+            "ski lift",
+            "The ski lift takes us to the top."
+        ],
+        [
+            "cable car",
+            "The cable car goes to the summit."
+        ],
+        [
+            "summit",
+            "The whole city can be seen from the summit."
+        ],
+        [
+            "snow",
+            "The snow is fresh and soft."
+        ],
+        [
+            "ice",
+            "There is ice on the piste."
+        ],
+        [
+            "boots",
+            "The boots are very heavy."
+        ],
+        [
+            "binding",
+            "The binding must be checked."
+        ],
+        [
+            "pole",
+            "The poles help keep balance."
+        ],
+        [
+            "helmet",
+            "The helmet protects the head."
+        ],
+        [
+            "goggles",
+            "Ski goggles protect from the sun."
+        ],
+        [
+            "gloves",
+            "The gloves are warm and waterproof."
+        ],
+        [
+            "ski suit",
+            "The red ski suit can be seen from afar."
+        ],
+        [
+            "jacket",
+            "The jacket keeps out the wind."
+        ],
+        [
+            "hat",
+            "The hat covers the ears."
+        ],
+        [
+            "rental",
+            "You can take skis from the rental."
+        ],
+        [
+            "ski pass",
+            "The ski pass is expensive."
+        ],
+        [
+            "instructor",
+            "The instructor teaches children to ski."
+        ],
+        [
+            "beginner",
+            "A beginner falls often."
+        ],
+        [
+            "descent",
+            "The first descent was scary."
+        ],
+        [
+            "turn",
+            "Make a turn to the left."
+        ],
+        [
+            "braking",
+            "Braking is the main skill."
+        ],
+        [
+            "speed",
+            "The speed on the descent is high."
+        ],
+        [
+            "fall",
+            "The fall was soft."
+        ],
+        [
+            "injury",
+            "The leg got injured."
+        ],
+        [
+            "rescuer",
+            "The rescuer helped the skier."
+        ],
+        [
+            "blizzard",
+            "A blizzard began in the mountains."
+        ],
+        [
+            "café",
+            "People drink tea in the café on the slope."
+        ],
+        [
+            "hot chocolate",
+            "Hot chocolate warms you up."
+        ],
+        [
+            "hotel",
+            "Our hotel is near the lift."
+        ],
+        [
+            "skiing",
+            "Skiing continues until evening."
+        ],
+        [
+            "to ski",
+            "We love to ski in winter."
+        ],
+        [
+            "to descend",
+            "We go down the piste."
+        ],
+        [
+            "to ascend",
+            "We go up to the summit by lift."
+        ],
+        [
+            "to fall",
+            "Don't be afraid to fall."
+        ],
+        [
+            "to brake",
+            "You must brake on time."
+        ],
+        [
+            "to turn",
+            "Turn smoothly."
+        ],
+        [
+            "to jump",
+            "He jumps from the ramp."
+        ],
+        [
+            "to freeze",
+            "Hands freeze in the cold."
+        ],
+        [
+            "to warm up",
+            "We warm up in the café."
+        ],
+        [
+            "steep",
+            "This slope is too steep."
+        ],
+        [
+            "slippery",
+            "The ice is slippery."
+        ],
+        [
+            "cold",
+            "The wind is cold."
+        ],
+        [
+            "dangerous",
+            "An avalanche is dangerous."
+        ]
+    ],
+    "story": {
+        "title": "A day on the ski slope",
+        "text": "En{in} invierno{winter} vamos{we go} a{to} la{the} montaña{the mountains}. Alquilamos{we rent} esquís{skis}, botas{boots} y{and} un{a} casco{helmet}. Compramos{we buy} un{a} forfait{ski pass} y{and} subimos{we go up} en{by} la{the} telecabina{cable car} hasta{to} la{the} cima{summit}.\n\nDesde{from} la{the} cima{summit} se{—} ve{can be seen} toda{the whole} la{the} montaña{mountain}. La{the} nieve{snow} es{is} fresca{fresh}. El{the} monitor{instructor} nos{us} enseña{shows} a{to} esquiar{ski} y{and} a{to} frenar{brake}. Mi{my} hermano{brother} va{rides} en{—} snowboard{snowboard}.\n\nHago{I make} un{a} giro{turn} y{and} bajo{I go down} por{down} la{the} pista{piste}. A{—} veces{—} me{myself} caigo{I fall}, pero{but} la{the} nieve{snow} es{is} blanda{soft}. Después{then} nos{ourselves} calentamos{we warm up} en{in} la{the} cafetería{café} con{with} un{a} chocolate{chocolate} caliente{hot}. ¡Qué{what a} día{day} tan{so} divertido{fun}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "lyzhi",
+    "name_es": "El esquí y el snowboard",
+    "name_sr": "Skijanje i snoubord",
+    "description": "Ski staza, žičara, oprema, pad i uživanje na snegu",
+    "words": [
+        [
+            "los esquís",
+            "skije",
+            "Los esquís están en el rincón.",
+            "Skije stoje u uglu."
+        ],
+        [
+            "el snowboard",
+            "snoubord",
+            "Mi hermano va en snowboard.",
+            "Brat se spušta na snoubordu."
+        ],
+        [
+            "el esquiador",
+            "skijaš",
+            "El esquiador baja rápido.",
+            "Skijaš se brzo spušta."
+        ],
+        [
+            "el practicante de snowboard",
+            "snoubordista",
+            "El practicante de snowboard salta desde una rampa.",
+            "Snoubordista skače sa skakaonice."
+        ],
+        [
+            "la montaña",
+            "planina",
+            "Vamos a la montaña.",
+            "Idemo u planine."
+        ],
+        [
+            "la ladera",
+            "padina",
+            "La ladera es muy empinada.",
+            "Padina je veoma strma."
+        ],
+        [
+            "la pista",
+            "staza",
+            "Esta pista es para principiantes.",
+            "Ova staza je za početnike."
+        ],
+        [
+            "el telesilla",
+            "žičara",
+            "El telesilla nos lleva a la cima.",
+            "Žičara nas diže na vrh."
+        ],
+        [
+            "la telecabina",
+            "gondola",
+            "La telecabina va hasta la cumbre.",
+            "Gondola ide do vrha."
+        ],
+        [
+            "la cima",
+            "vrh",
+            "Desde la cima se ve toda la ciudad.",
+            "Sa vrha se vidi ceo grad."
+        ],
+        [
+            "la nieve",
+            "sneg",
+            "La nieve es fresca y blanda.",
+            "Sneg je svež i mekan."
+        ],
+        [
+            "el hielo",
+            "led",
+            "En la pista hay hielo.",
+            "Na stazi je led."
+        ],
+        [
+            "las botas",
+            "pancerice",
+            "Las botas pesan mucho.",
+            "Pancerice su veoma teške."
+        ],
+        [
+            "la fijación",
+            "vezovi",
+            "Hay que revisar la fijación.",
+            "Veze treba proveriti."
+        ],
+        [
+            "el bastón",
+            "štap",
+            "Los bastones ayudan a mantener el equilibrio.",
+            "Štapovi pomažu da se održi ravnoteža."
+        ],
+        [
+            "el casco",
+            "kaciga",
+            "El casco protege la cabeza.",
+            "Kaciga štiti glavu."
+        ],
+        [
+            "las gafas",
+            "naočare",
+            "Las gafas de esquí protegen del sol.",
+            "Skijaške naočare štite od sunca."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Los guantes son cálidos e impermeables.",
+            "Rukavice su tople i nepromočive."
+        ],
+        [
+            "el mono de esquí",
+            "kombinezon",
+            "El mono de esquí rojo se ve desde lejos.",
+            "Crveni kombinezon se vidi izdaleka."
+        ],
+        [
+            "la chaqueta",
+            "jakna",
+            "La chaqueta protege del viento.",
+            "Jakna ne propušta vetar."
+        ],
+        [
+            "el gorro",
+            "kapa",
+            "El gorro cubre las orejas.",
+            "Kapa pokriva uši."
+        ],
+        [
+            "el alquiler",
+            "iznajmljivanje",
+            "En el alquiler se pueden coger esquís.",
+            "Skije se mogu uzeti u iznajmljivanju."
+        ],
+        [
+            "el forfait",
+            "ski-karta",
+            "El forfait es caro.",
+            "Ski-karta je skupa."
+        ],
+        [
+            "el monitor",
+            "instruktor",
+            "El monitor enseña a esquiar a los niños.",
+            "Instruktor uči decu da skijaju."
+        ],
+        [
+            "el principiante",
+            "početnik",
+            "Un principiante se cae a menudo.",
+            "Početnik često pada."
+        ],
+        [
+            "el descenso",
+            "spust",
+            "El primer descenso daba miedo.",
+            "Prvi spust je bio strašan."
+        ],
+        [
+            "el giro",
+            "okret",
+            "Haz un giro a la izquierda.",
+            "Napravi okret ulevo."
+        ],
+        [
+            "el frenado",
+            "kočenje",
+            "El frenado es la habilidad principal.",
+            "Kočenje je glavna veština."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad en la bajada es alta.",
+            "Brzina na spustu je velika."
+        ],
+        [
+            "la caída",
+            "pad",
+            "La caída fue blanda.",
+            "Pad je bio mekan."
+        ],
+        [
+            "la lesión",
+            "povreda",
+            "Se lesionó la pierna.",
+            "Noga je povređena."
+        ],
+        [
+            "el socorrista",
+            "spasilac",
+            "El socorrista ayudó al esquiador.",
+            "Spasilac je pomogao skijašu."
+        ],
+        [
+            "la ventisca",
+            "mećava",
+            "En la montaña empezó una ventisca.",
+            "U planinama je počela mećava."
+        ],
+        [
+            "la cafetería",
+            "kafić",
+            "En la cafetería de la pista se toma té.",
+            "U kafiću na padini se pije čaj."
+        ],
+        [
+            "el chocolate caliente",
+            "topla čokolada",
+            "El chocolate caliente da calor.",
+            "Topla čokolada greje."
+        ],
+        [
+            "el hotel",
+            "hotel",
+            "Nuestro hotel está cerca del telesilla.",
+            "Naš hotel je blizu žičare."
+        ],
+        [
+            "el esquí",
+            "skijanje",
+            "El esquí dura hasta la noche.",
+            "Skijanje traje do večeri."
+        ],
+        [
+            "esquiar",
+            "skijati se",
+            "Nos encanta esquiar en invierno.",
+            "Volimo da skijamo zimi."
+        ],
+        [
+            "descender",
+            "spuštati se",
+            "Descendemos por la pista.",
+            "Spuštamo se stazom."
+        ],
+        [
+            "subir",
+            "penjati se",
+            "Subimos a la cima en telesilla.",
+            "Žičarom se penjemo na vrh."
+        ],
+        [
+            "caer",
+            "padati",
+            "No tengas miedo de caer.",
+            "Ne boj se da padneš."
+        ],
+        [
+            "frenar",
+            "kočiti",
+            "Hay que frenar a tiempo.",
+            "Treba kočiti na vreme."
+        ],
+        [
+            "girar",
+            "skretati",
+            "Gira con suavidad.",
+            "Skreći glatko."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "Salta desde la rampa.",
+            "On skače sa skakaonice."
+        ],
+        [
+            "congelarse",
+            "smrzavati se",
+            "Las manos se congelan con el frío.",
+            "Ruke se smrzavaju na hladnoći."
+        ],
+        [
+            "calentarse",
+            "grejati se",
+            "Nos calentamos en la cafetería.",
+            "U kafiću se grejemo."
+        ],
+        [
+            "empinado",
+            "strm",
+            "Esta ladera es demasiado empinada.",
+            "Ova padina je previše strma."
+        ],
+        [
+            "resbaladizo",
+            "klizav",
+            "El hielo es resbaladizo.",
+            "Led je klizav."
+        ],
+        [
+            "frío",
+            "hladan",
+            "El viento es frío.",
+            "Vetar je hladan."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "Un alud es peligroso.",
+            "Lavina je opasna."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día en la pista de esquí",
+        "title_sr": "Dan na skijalištu",
+        "text": "En{u|en} invierno{zimu|invierno} vamos{idemo|ir} a{u|a} la{—|el} montaña{planinu|montaña}. Alquilamos{iznajmljujemo|alquilar} esquís{skije|esquí}, botas{pancerice|bota} y{i|y} un{jedan|un} casco{kacigu|casco}. Compramos{kupujemo|comprar} un{jednu|un} forfait{ski-kartu|forfait} y{i|y} subimos{penjemo se|subir} en{u|en} la{—|el} telecabina{gondoli|telecabina} hasta{do|hasta} la{—|el} cima{vrha|cima}.\n\nDesde{sa|desde} la{—|el} cima{vrha|cima} se{se|se} ve{vidi|ver} toda{ceo|todo} la{—|el} montaña{planina|montaña}. La{—|el} nieve{sneg|nieve} es{je|ser} fresca{svež|fresco}. El{—|el} monitor{instruktor|monitor} nos{nam|nos} enseña{pokazuje|enseñar} a{da|a} esquiar{skijamo|esquiar} y{i|y} a{da|a} frenar{kočimo|frenar}. Mi{moj|mi} hermano{brat|hermano} va{vozi|ir} en{—|en} snowboard{snoubord|snowboard}.\n\nHago{pravim|hacer} un{jedan|un} giro{okret|giro} y{i|y} bajo{spuštam|bajar} por{niz|por} la{—|el} pista{stazu|pista}. A{ponekad|a} veces{—|vez} me{se|me} caigo{padam|caer}, pero{ali|pero} la{—|el} nieve{sneg|nieve} es{je|ser} blanda{mekan|blando}. Después{posle|después} nos{se|nos} calentamos{grejemo|calentarse} en{u|en} la{—|el} cafetería{kafiću|cafetería} con{uz|con} un{jednu|un} chocolate{čokoladu|chocolate} caliente{toplu|caliente}. ¡Qué{kakav|qué} día{dan|día} tan{tako|tan} divertido{zabavan|divertido}!"
+    }
+}

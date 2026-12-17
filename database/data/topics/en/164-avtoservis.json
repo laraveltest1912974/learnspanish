@@ -1,0 +1,210 @@
+{
+    "name": "The car repair shop",
+    "description": "A car breakdown, the mechanic, parts, tyres, fuel and the technical inspection",
+    "words": [
+        [
+            "car repair shop",
+            "The car repair shop is near our house."
+        ],
+        [
+            "mechanic",
+            "The mechanic inspects the car."
+        ],
+        [
+            "car",
+            "My car won't start."
+        ],
+        [
+            "engine",
+            "The engine is very noisy."
+        ],
+        [
+            "battery",
+            "The battery died."
+        ],
+        [
+            "spark plug",
+            "The spark plug must be replaced."
+        ],
+        [
+            "filter",
+            "The filter is very dirty."
+        ],
+        [
+            "oil",
+            "The oil is changed every ten thousand kilometers."
+        ],
+        [
+            "petrol",
+            "Petrol has become more expensive."
+        ],
+        [
+            "tank",
+            "The tank is almost empty."
+        ],
+        [
+            "wheel",
+            "The wheel went flat."
+        ],
+        [
+            "tyre",
+            "The tyre is completely worn out."
+        ],
+        [
+            "brake",
+            "The brake squeaks."
+        ],
+        [
+            "steering wheel",
+            "The steering wheel turns heavily."
+        ],
+        [
+            "pedal",
+            "Press the pedal."
+        ],
+        [
+            "clutch",
+            "The clutch is worn."
+        ],
+        [
+            "gearbox",
+            "The gearbox is noisy."
+        ],
+        [
+            "headlight",
+            "The left headlight is out."
+        ],
+        [
+            "bulb",
+            "The bulb was replaced in a minute."
+        ],
+        [
+            "glass",
+            "The windscreen cracked."
+        ],
+        [
+            "wiper",
+            "The wipers clean the glass badly."
+        ],
+        [
+            "mirror",
+            "The side mirror is broken."
+        ],
+        [
+            "body",
+            "The body is scratched."
+        ],
+        [
+            "paint",
+            "The paint peeled."
+        ],
+        [
+            "dent",
+            "There is a dent on the door."
+        ],
+        [
+            "door",
+            "The door doesn't close."
+        ],
+        [
+            "belt",
+            "The belt snapped."
+        ],
+        [
+            "spare part",
+            "A new spare part is needed."
+        ],
+        [
+            "tool",
+            "The tools lie in the box."
+        ],
+        [
+            "wrench",
+            "The master takes a wrench."
+        ],
+        [
+            "jack",
+            "The car was lifted with a jack."
+        ],
+        [
+            "pit",
+            "The car stands over the pit."
+        ],
+        [
+            "diagnostics",
+            "Diagnostics takes an hour."
+        ],
+        [
+            "repair",
+            "The repair is expensive."
+        ],
+        [
+            "bill",
+            "The master wrote out the bill."
+        ],
+        [
+            "warranty",
+            "A warranty is given on the work."
+        ],
+        [
+            "inspection",
+            "The inspection must be done once a year."
+        ],
+        [
+            "insurance",
+            "The insurance expired."
+        ],
+        [
+            "tow truck",
+            "The tow truck took the car away."
+        ],
+        [
+            "gas station",
+            "The gas station is around the corner."
+        ],
+        [
+            "to break down",
+            "The car broke down on the way."
+        ],
+        [
+            "to fix",
+            "The mechanic fixes the engine."
+        ],
+        [
+            "to change",
+            "I need to change the tyres."
+        ],
+        [
+            "to start",
+            "The car starts badly."
+        ],
+        [
+            "to brake",
+            "The car brakes badly."
+        ],
+        [
+            "to check",
+            "The mechanic checks the oil."
+        ],
+        [
+            "to refuel",
+            "I fill the full tank."
+        ],
+        [
+            "to pay",
+            "I pay by card."
+        ],
+        [
+            "broken",
+            "This is a broken part."
+        ],
+        [
+            "working",
+            "Now the car is in working order."
+        ]
+    ],
+    "story": {
+        "title": "The car broke down",
+        "text": "Ayer{yesterday} se{—} averió{broke down} mi{my} coche{car} en{on} el{the} camino{road}. El{the} motor{engine} hacía{made} mucho{a lot of} ruido{noise} y{and} el{the} coche{car} no{did not} arrancaba{start}. Llamé{I called} a{—} la{the} grúa{tow truck}, y{and} se{—} llevó{took} el{the} coche{car} al{to the} taller{workshop}.\n\nEl{the} mecánico{mechanic} revisó{checked} el{the} motor{engine}, el{the} aceite{oil} y{and} la{the} batería{battery}. Hizo{he did} un{a} diagnóstico{diagnostics} y{and} dijo{said}: «Hay{one needs} que{—} cambiar{to change} la{the} bujía{spark plug} y{and} el{the} filtro{filter}». También{also} cambió{changed} un{a} neumático{tyre} gastado{worn}.\n\nLa{the} reparación{repair} no{was not} fue{—} barata{cheap}, pero{but} el{the} mecánico{master} dio{gave} una{a} garantía{warranty}. Pagué{I paid} con{by} tarjeta{card}. Ahora{now} el{the} coche{car} está{is} en{in} buen{good} estado{condition}. Voy{I go} a{to} la{the} gasolinera{gas station} a{to} repostar{refuel}."
+    }
+}
