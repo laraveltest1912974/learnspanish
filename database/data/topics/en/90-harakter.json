@@ -1,0 +1,210 @@
+{
+    "name": "Character and traits",
+    "description": "People's traits, behaviour and relationships",
+    "words": [
+        [
+            "character",
+            "She has a good character."
+        ],
+        [
+            "quality",
+            "Honesty is an important quality."
+        ],
+        [
+            "kindness",
+            "Kindness makes people better."
+        ],
+        [
+            "courage",
+            "This takes courage."
+        ],
+        [
+            "honesty",
+            "Honesty is the basis of friendship."
+        ],
+        [
+            "patience",
+            "The teacher has a lot of patience."
+        ],
+        [
+            "laziness",
+            "Laziness gets in the way of studying."
+        ],
+        [
+            "greed",
+            "Greed is a bad quality."
+        ],
+        [
+            "envy",
+            "Envy spoils friendship."
+        ],
+        [
+            "pride",
+            "He feels pride."
+        ],
+        [
+            "modesty",
+            "Modesty adorns a person."
+        ],
+        [
+            "mind",
+            "He has a sharp mind."
+        ],
+        [
+            "stupidity",
+            "That was stupid."
+        ],
+        [
+            "wisdom",
+            "Wisdom comes with years."
+        ],
+        [
+            "will",
+            "She has a strong will."
+        ],
+        [
+            "habit",
+            "This is a bad habit."
+        ],
+        [
+            "mood",
+            "I am in a good mood."
+        ],
+        [
+            "smile",
+            "She has a kind smile."
+        ],
+        [
+            "laughter",
+            "Cheerful laughter is heard."
+        ],
+        [
+            "trust",
+            "Trust must be earned."
+        ],
+        [
+            "respect",
+            "We treat each other with respect."
+        ],
+        [
+            "friend",
+            "A friend will always help."
+        ],
+        [
+            "enemy",
+            "He has no enemies."
+        ],
+        [
+            "leader",
+            "He is the team leader."
+        ],
+        [
+            "kind",
+            "My brother is kind."
+        ],
+        [
+            "mean",
+            "A mean person hurts others."
+        ],
+        [
+            "clever",
+            "She is a clever girl."
+        ],
+        [
+            "foolish",
+            "This is a foolish question."
+        ],
+        [
+            "brave",
+            "A brave person is not afraid."
+        ],
+        [
+            "cowardly",
+            "The cowardly dog ran away."
+        ],
+        [
+            "honest",
+            "He is an honest man."
+        ],
+        [
+            "lying",
+            "A lying person loses friends."
+        ],
+        [
+            "lazy",
+            "The lazy cat sleeps all day."
+        ],
+        [
+            "hardworking",
+            "My father is very hardworking."
+        ],
+        [
+            "polite",
+            "A polite boy says hello."
+        ],
+        [
+            "rude",
+            "A rude answer hurts."
+        ],
+        [
+            "generous",
+            "He is a generous man."
+        ],
+        [
+            "greedy",
+            "A greedy person doesn't share."
+        ],
+        [
+            "modest",
+            "She is a modest girl."
+        ],
+        [
+            "proud",
+            "The father is proud of his son."
+        ],
+        [
+            "cheerful",
+            "He is a cheerful person."
+        ],
+        [
+            "sad",
+            "Today he is sad."
+        ],
+        [
+            "calm",
+            "She is very calm."
+        ],
+        [
+            "stubborn",
+            "My brother is stubborn."
+        ],
+        [
+            "patient",
+            "The teacher is very patient."
+        ],
+        [
+            "attentive",
+            "The doctor is attentive."
+        ],
+        [
+            "caring",
+            "Grandma is very caring."
+        ],
+        [
+            "sociable",
+            "He is a sociable person."
+        ],
+        [
+            "shy",
+            "The little one is shy."
+        ],
+        [
+            "to trust",
+            "I trust my friend."
+        ]
+    ],
+    "story": {
+        "title": "Two brothers",
+        "text": "Tengo{I have} dos{two} hermanos{brothers}. Mi{my} hermano{brother} mayor{older} es{is} valiente{brave} y{and} trabajador{hardworking}. Tiene{he has} una{a} voluntad{will} fuerte{—} y{and} es{is} un{a} líder{leader} en{in} su{his} equipo{team}.\n\nMi{my} otro{other} hermano{brother} es{is} tímido{shy} pero{but} muy{very} bondadoso{kind}. A{—} veces{—} es{is} terco{stubborn}, pero{but} siempre{always} es{is} honrado{honest}. Tiene{he has} mucha{a lot of} paciencia{patience} y{and} una{a} sonrisa{smile} amable{kind}.\n\nLos{the} dos{both} se{—} respetan{respect} y{and} confían{trust} el{each} uno{—} en{in} el{the} otro{other}. Son{are} muy{very} buenos{good} amigos{friends}. ¡Estoy{I am} orgulloso{proud} de{of} mis{my} hermanos{brothers}!"
+    }
+}

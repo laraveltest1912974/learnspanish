@@ -1,0 +1,210 @@
+{
+    "name": "Sweets and desserts",
+    "description": "Cakes, sweets, tea and treats",
+    "words": [
+        [
+            "sweet",
+            "Children love sweets."
+        ],
+        [
+            "cake",
+            "The cake is decorated with berries."
+        ],
+        [
+            "pastry",
+            "The pastry is very delicate."
+        ],
+        [
+            "pie",
+            "Grandma bakes an apple pie."
+        ],
+        [
+            "biscuit",
+            "The biscuit crunches."
+        ],
+        [
+            "gingerbread",
+            "Gingerbread smells of honey."
+        ],
+        [
+            "sweet",
+            "I took a sweet."
+        ],
+        [
+            "chocolate",
+            "Dark chocolate is healthy."
+        ],
+        [
+            "ice cream",
+            "Ice cream is cold."
+        ],
+        [
+            "jam",
+            "Raspberry jam is tasty."
+        ],
+        [
+            "halva",
+            "Halva is very sweet."
+        ],
+        [
+            "marshmallow",
+            "Marshmallow is soft and white."
+        ],
+        [
+            "pastila",
+            "Pastila is made from apples."
+        ],
+        [
+            "fruit jelly",
+            "The fruit jelly is bright."
+        ],
+        [
+            "wafer",
+            "The wafer is crispy."
+        ],
+        [
+            "pancake",
+            "Pancakes are eaten with sour cream."
+        ],
+        [
+            "doughnut",
+            "The doughnut is sprinkled with sugar."
+        ],
+        [
+            "bun",
+            "The bun is still warm."
+        ],
+        [
+            "cake",
+            "A cake with raisins."
+        ],
+        [
+            "cream",
+            "The cream is very delicate."
+        ],
+        [
+            "icing",
+            "The icing is sweet."
+        ],
+        [
+            "nut",
+            "Nuts are put in the cake."
+        ],
+        [
+            "raisins",
+            "Raisins are in the cake."
+        ],
+        [
+            "poppy seed",
+            "A bun with poppy seeds."
+        ],
+        [
+            "cinnamon",
+            "Cinnamon smells nice."
+        ],
+        [
+            "vanilla",
+            "There is vanilla in the cream."
+        ],
+        [
+            "sugar",
+            "Add sugar to the dough."
+        ],
+        [
+            "icing sugar",
+            "The cake is dusted with icing sugar."
+        ],
+        [
+            "dough",
+            "The dough must be kneaded."
+        ],
+        [
+            "flour",
+            "The flour is white."
+        ],
+        [
+            "butter",
+            "Butter is added to the dough."
+        ],
+        [
+            "tea",
+            "The tea is hot and sweet."
+        ],
+        [
+            "samovar",
+            "The samovar is on the table."
+        ],
+        [
+            "saucer",
+            "The cup is on a saucer."
+        ],
+        [
+            "dessert",
+            "For dessert there is ice cream."
+        ],
+        [
+            "treat",
+            "Treats await the guests."
+        ],
+        [
+            "sweet tooth",
+            "My sister has a sweet tooth."
+        ],
+        [
+            "taste",
+            "The cake has a wonderful taste."
+        ],
+        [
+            "aroma",
+            "The aroma of vanilla is everywhere."
+        ],
+        [
+            "sweet",
+            "The tea is too sweet."
+        ],
+        [
+            "bitter",
+            "The chocolate is bitter."
+        ],
+        [
+            "delicate",
+            "The cream is delicate."
+        ],
+        [
+            "crispy",
+            "The biscuit is crispy."
+        ],
+        [
+            "to bake",
+            "Mom loves baking pies."
+        ],
+        [
+            "to knead",
+            "You need to knead the dough by hand."
+        ],
+        [
+            "to treat",
+            "Grandma treats her grandchildren."
+        ],
+        [
+            "to indulge",
+            "The children indulge in sweets."
+        ],
+        [
+            "oven",
+            "The pie is in the oven."
+        ],
+        [
+            "small piece",
+            "Give me a small piece of cake."
+        ],
+        [
+            "crumb",
+            "There are crumbs on the table."
+        ]
+    ],
+    "story": {
+        "title": "Tea time",
+        "text": "Por{in} la{the} tarde{afternoon} es{is} la{the} hora{time} del{of the} té{tea}. La{the} abuela{grandmother} pone{puts} el{the} samovar{samovar} sobre{on} la{the} mesa{table} y{and} prepara{prepares} un{a} té{tea} caliente{hot}. Hornea{bakes} un{a} pastel{pie} de{of} manzana{apple} y{and} un{a} bizcocho{cake} con{with} pasas{raisins}.\n\nLa{the} masa{dough} lleva{has} harina{flour}, azúcar{sugar}, mantequilla{butter} y{and} canela{cinnamon}. El{the} aroma{aroma} llena{fills} toda{the whole} la{the} casa{house}. Mamá{Mum} prepara{prepares} una{a} crema{cream} con{with} vainilla{vanilla}.\n\nEn{on} la{the} mesa{table} hay{there are} galletas{biscuits}, caramelos{sweets}, mermelada{jam} y{and} chocolate{chocolate}. Mi{my} hermana{sister} es{is} una{a} golosa{sweet tooth}. ¡Qué{what a} postre{dessert} tan{so} delicado{delicate}!"
+    }
+}

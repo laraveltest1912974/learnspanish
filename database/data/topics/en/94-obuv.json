@@ -1,0 +1,210 @@
+{
+    "name": "Footwear",
+    "description": "Shoes, boots, slippers and shopping for footwear",
+    "words": [
+        [
+            "footwear",
+            "I need new footwear."
+        ],
+        [
+            "shoes",
+            "The shoes are black and shiny."
+        ],
+        [
+            "ankle boots",
+            "In autumn I wear ankle boots."
+        ],
+        [
+            "boots",
+            "In winter you need warm boots."
+        ],
+        [
+            "trainers",
+            "The trainers are comfortable."
+        ],
+        [
+            "plimsolls",
+            "The plimsolls are white."
+        ],
+        [
+            "sandals",
+            "In summer I wear sandals."
+        ],
+        [
+            "strappy sandals",
+            "Strappy sandals with a heel."
+        ],
+        [
+            "slippers",
+            "At home I walk in slippers."
+        ],
+        [
+            "flip-flops",
+            "You need flip-flops on the beach."
+        ],
+        [
+            "felt boots",
+            "Felt boots are very warm."
+        ],
+        [
+            "galoshes",
+            "Galoshes protect from mud."
+        ],
+        [
+            "heel",
+            "The heel is too high."
+        ],
+        [
+            "sole",
+            "The sole is soft."
+        ],
+        [
+            "shoelace",
+            "The shoelace came undone."
+        ],
+        [
+            "fastening",
+            "The fastening broke."
+        ],
+        [
+            "zip",
+            "The zip on the boot has jammed."
+        ],
+        [
+            "buckle",
+            "The buckle shines."
+        ],
+        [
+            "insole",
+            "The insole is warm."
+        ],
+        [
+            "heel (of foot)",
+            "My heel hurts."
+        ],
+        [
+            "size",
+            "What size are you?"
+        ],
+        [
+            "pair",
+            "I bought a pair of boots."
+        ],
+        [
+            "left",
+            "The left shoe pinches."
+        ],
+        [
+            "right",
+            "The right shoe is loose."
+        ],
+        [
+            "leather",
+            "Leather shoes are expensive."
+        ],
+        [
+            "suede",
+            "Suede boots are soft."
+        ],
+        [
+            "warm",
+            "The boots are warm."
+        ],
+        [
+            "light",
+            "The trainers are light."
+        ],
+        [
+            "tight",
+            "The boots are tight."
+        ],
+        [
+            "loose",
+            "These shoes are loose."
+        ],
+        [
+            "comfortable",
+            "This is comfortable footwear."
+        ],
+        [
+            "fashionable",
+            "These are fashionable plimsolls."
+        ],
+        [
+            "new",
+            "I have new shoes."
+        ],
+        [
+            "old",
+            "My boots are old."
+        ],
+        [
+            "wet",
+            "The boots are wet."
+        ],
+        [
+            "to clean",
+            "I am cleaning my boots."
+        ],
+        [
+            "brush",
+            "Shoes are cleaned with a brush."
+        ],
+        [
+            "to try on",
+            "May I try on the shoes?"
+        ],
+        [
+            "to put on",
+            "I put on my boots."
+        ],
+        [
+            "to take off",
+            "Take off your shoes at home."
+        ],
+        [
+            "to tie",
+            "The child is learning to tie laces."
+        ],
+        [
+            "to unfasten",
+            "I unzip the boot."
+        ],
+        [
+            "to fasten",
+            "Fasten the buckle."
+        ],
+        [
+            "to pinch",
+            "The new boots pinch."
+        ],
+        [
+            "to run",
+            "It's comfortable to run in trainers."
+        ],
+        [
+            "to wear",
+            "I like wearing plimsolls."
+        ],
+        [
+            "to repair",
+            "The cobbler repairs shoes."
+        ],
+        [
+            "cobbler",
+            "The cobbler works in a workshop."
+        ],
+        [
+            "shop",
+            "The shoe shop is nearby."
+        ],
+        [
+            "to walk",
+            "It's hard to walk in tight shoes."
+        ]
+    ],
+    "story": {
+        "title": "In the shoe shop",
+        "text": "Necesito{I need} zapatos{shoes} nuevos{new} y{and} voy{I go} a{to} la{the} zapatería{shoe shop}. En{in} el{the} escaparate{window} hay{there is} mucho{a lot of} calzado{footwear}: botas{boots}, botines{ankle boots}, sandalias{sandals} y{and} zapatillas{trainers}.\n\nMe{myself} pruebo{I try on} unos{some} zapatos{shoes} de{of} cuero{leather}. El{the} zapato{shoe} izquierdo{left} es{is} cómodo{comfortable}, pero{but} el{the} derecho{right} aprieta{pinches}. La{the} vendedora{saleswoman} me{me} trae{brings} otro{another} número{size}.\n\nEstos{these} botines{ankle boots} son{are} abrigados{warm} y{and} ligeros{light}. Me{me} gustan{I like} y{and} los{them} compro{I buy}. ¡Salgo{I leave} calzado{shod} con{with} un{a} par{pair} nuevo{new}!"
+    }
+}

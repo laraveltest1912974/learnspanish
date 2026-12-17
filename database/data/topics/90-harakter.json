@@ -1,0 +1,313 @@
+{
+    "slug": "harakter",
+    "name_es": "El carácter y las cualidades",
+    "name_sr": "Karakter i osobine",
+    "description": "Osobine ljudi, ponašanje i odnosi",
+    "words": [
+        [
+            "el carácter",
+            "karakter",
+            "Ella tiene buen carácter.",
+            "Ona ima dobar karakter."
+        ],
+        [
+            "la cualidad",
+            "osobina",
+            "La honradez es una cualidad importante.",
+            "Poštenje je važna osobina."
+        ],
+        [
+            "la bondad",
+            "dobrota",
+            "La bondad hace mejores a las personas.",
+            "Dobrota čini ljude boljim."
+        ],
+        [
+            "el valor",
+            "hrabrost",
+            "Esto requiere valor.",
+            "Za to je potrebna hrabrost."
+        ],
+        [
+            "la honradez",
+            "poštenje",
+            "La honradez es la base de la amistad.",
+            "Poštenje je osnova prijateljstva."
+        ],
+        [
+            "la paciencia",
+            "strpljenje",
+            "La profesora tiene mucha paciencia.",
+            "Nastavnik ima mnogo strpljenja."
+        ],
+        [
+            "la pereza",
+            "lenjost",
+            "La pereza estorba para estudiar.",
+            "Lenjost smeta učenju."
+        ],
+        [
+            "la codicia",
+            "pohlepa",
+            "La codicia es una mala cualidad.",
+            "Pohlepa je loša osobina."
+        ],
+        [
+            "la envidia",
+            "zavist",
+            "La envidia estropea la amistad.",
+            "Zavist kvari prijateljstvo."
+        ],
+        [
+            "el orgullo",
+            "ponos",
+            "Siente orgullo.",
+            "On oseća ponos."
+        ],
+        [
+            "la modestia",
+            "skromnost",
+            "La modestia adorna a la persona.",
+            "Skromnost krasi čoveka."
+        ],
+        [
+            "la mente",
+            "um",
+            "Tiene una mente aguda.",
+            "On ima oštar um."
+        ],
+        [
+            "la tontería",
+            "glupost",
+            "Eso fue una tontería.",
+            "To je bila glupost."
+        ],
+        [
+            "la sabiduría",
+            "mudrost",
+            "La sabiduría llega con los años.",
+            "Mudrost dolazi sa godinama."
+        ],
+        [
+            "la voluntad",
+            "volja",
+            "Ella tiene una voluntad fuerte.",
+            "Ona ima jaku volju."
+        ],
+        [
+            "el hábito",
+            "navika",
+            "Es un mal hábito.",
+            "Ovo je loša navika."
+        ],
+        [
+            "el humor",
+            "raspoloženje",
+            "Estoy de buen humor.",
+            "Dobro sam raspoložen."
+        ],
+        [
+            "la sonrisa",
+            "osmeh",
+            "Ella tiene una sonrisa amable.",
+            "Ona ima dobar osmeh."
+        ],
+        [
+            "la risa",
+            "smeh",
+            "Se oye una risa alegre.",
+            "Čuje se veseo smeh."
+        ],
+        [
+            "la confianza",
+            "poverenje",
+            "La confianza hay que ganársela.",
+            "Poverenje treba zaslužiti."
+        ],
+        [
+            "el respeto",
+            "poštovanje",
+            "Nos tratamos con respeto.",
+            "Odnosimo se sa poštovanjem."
+        ],
+        [
+            "el amigo",
+            "prijatelj",
+            "Un amigo siempre ayuda.",
+            "Prijatelj će uvek pomoći."
+        ],
+        [
+            "el enemigo",
+            "neprijatelj",
+            "No tiene enemigos.",
+            "On nema neprijatelja."
+        ],
+        [
+            "el líder",
+            "vođa",
+            "Es el líder del equipo.",
+            "On je vođa tima."
+        ],
+        [
+            "bondadoso",
+            "dobar",
+            "Mi hermano es bondadoso.",
+            "Moj brat je dobar."
+        ],
+        [
+            "malvado",
+            "zao",
+            "Una persona malvada hace daño a otros.",
+            "Zao čovek vređa druge."
+        ],
+        [
+            "inteligente",
+            "pametan",
+            "Es una chica inteligente.",
+            "Ona je pametna devojčica."
+        ],
+        [
+            "tonto",
+            "glup",
+            "Es una pregunta tonta.",
+            "Ovo je glupo pitanje."
+        ],
+        [
+            "valiente",
+            "hrabar",
+            "Una persona valiente no tiene miedo.",
+            "Hrabar čovek se ne boji."
+        ],
+        [
+            "cobarde",
+            "kukavički",
+            "El perro cobarde huyó.",
+            "Kukavički pas je pobegao."
+        ],
+        [
+            "honrado",
+            "pošten",
+            "Es un hombre honrado.",
+            "On je pošten čovek."
+        ],
+        [
+            "mentiroso",
+            "lažljiv",
+            "Una persona mentirosa pierde amigos.",
+            "Lažljiv čovek gubi prijatelje."
+        ],
+        [
+            "perezoso",
+            "lenj",
+            "El gato perezoso duerme todo el día.",
+            "Lenj mačak spava ceo dan."
+        ],
+        [
+            "trabajador",
+            "vredan",
+            "Mi padre es muy trabajador.",
+            "Moj otac je veoma vredan."
+        ],
+        [
+            "educado",
+            "učtiv",
+            "Un niño educado saluda.",
+            "Učtiv dečak pozdravlja."
+        ],
+        [
+            "grosero",
+            "grub",
+            "Una respuesta grosera duele.",
+            "Grub odgovor vređa."
+        ],
+        [
+            "generoso",
+            "darežljiv",
+            "Es un hombre generoso.",
+            "On je darežljiv čovek."
+        ],
+        [
+            "codicioso",
+            "pohlepan",
+            "Una persona codiciosa no comparte.",
+            "Pohlepan čovek ne deli."
+        ],
+        [
+            "modesto",
+            "skroman",
+            "Ella es una chica modesta.",
+            "Ona je skromna devojka."
+        ],
+        [
+            "orgulloso",
+            "ponosan",
+            "El padre está orgulloso de su hijo.",
+            "Otac je ponosan na sina."
+        ],
+        [
+            "alegre",
+            "veseo",
+            "Es una persona alegre.",
+            "On je veseo čovek."
+        ],
+        [
+            "triste",
+            "tužan",
+            "Hoy está triste.",
+            "Danas je tužan."
+        ],
+        [
+            "tranquilo",
+            "miran",
+            "Ella es muy tranquila.",
+            "Ona je veoma mirna."
+        ],
+        [
+            "terco",
+            "tvrdoglav",
+            "Mi hermano es terco.",
+            "Moj brat je tvrdoglav."
+        ],
+        [
+            "paciente",
+            "strpljiv",
+            "La profesora es muy paciente.",
+            "Nastavnik je veoma strpljiv."
+        ],
+        [
+            "atento",
+            "pažljiv",
+            "El médico es atento.",
+            "Lekar je pažljiv."
+        ],
+        [
+            "cariñoso",
+            "brižan",
+            "La abuela es muy cariñosa.",
+            "Baka je veoma brižna."
+        ],
+        [
+            "sociable",
+            "društven",
+            "Es una persona sociable.",
+            "On je društven čovek."
+        ],
+        [
+            "tímido",
+            "stidljiv",
+            "El pequeño es tímido.",
+            "Mališan je stidljiv."
+        ],
+        [
+            "confiar",
+            "verovati",
+            "Confío en mi amigo.",
+            "Verujem prijatelju."
+        ]
+    ],
+    "story": {
+        "title_es": "Dos hermanos",
+        "title_sr": "Dva brata",
+        "text": "Tengo{imam|tener} dos{dva|dos} hermanos{brata|hermano}. Mi{moj|mi} hermano{brat|hermano} mayor{stariji|mayor} es{je|ser} valiente{hrabar|valiente} y{i|y} trabajador{vredan|trabajador}. Tiene{ima|tener} una{jaku|un} voluntad{volju|voluntad} fuerte{—|fuerte} y{i|y} es{je|ser} un{jedan|un} líder{vođa|líder} en{u|en} su{svom|su} equipo{timu|equipo}.\n\nMi{moj|mi} otro{drugi|otro} hermano{brat|hermano} es{je|ser} tímido{stidljiv|tímido} pero{ali|pero} muy{veoma|muy} bondadoso{dobar|bondadoso}. A{ponekad|a} veces{—|vez} es{je|ser} terco{tvrdoglav|terco}, pero{ali|pero} siempre{uvek|siempre} es{je|ser} honrado{pošten|honrado}. Tiene{ima|tener} mucha{mnogo|mucho} paciencia{strpljenja|paciencia} y{i|y} una{jedan|un} sonrisa{osmeh|sonrisa} amable{ljubazan|amable}.\n\nLos{—|el} dos{oba|dos} se{se|se} respetan{poštuju|respetar} y{i|y} confían{veruju|confiar} el{jedan|el} uno{—|uno} en{u|en} el{—|el} otro{drugog|otro}. Son{su|ser} muy{veoma|muy} buenos{dobri|bueno} amigos{prijatelji|amigo}. ¡Estoy{ponosan|estar} orgulloso{—|orgulloso} de{na|de} mis{svoju|mi} hermanos{braću|hermano}!"
+    }
+}

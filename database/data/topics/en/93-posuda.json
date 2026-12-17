@@ -1,0 +1,210 @@
+{
+    "name": "Tableware and table setting",
+    "description": "Plates, glasses, cutlery and setting the table",
+    "words": [
+        [
+            "dishes",
+            "The dishes are in the cupboard."
+        ],
+        [
+            "plate",
+            "The plate is clean."
+        ],
+        [
+            "saucer",
+            "The cup is on a saucer."
+        ],
+        [
+            "cup",
+            "The cup is hot."
+        ],
+        [
+            "tumbler",
+            "A glass of water, please."
+        ],
+        [
+            "wine glass",
+            "The wine glass is on the table."
+        ],
+        [
+            "shot glass",
+            "There is vodka in the shot glass."
+        ],
+        [
+            "mug",
+            "The mug is big."
+        ],
+        [
+            "spoon",
+            "The spoon lies on the right."
+        ],
+        [
+            "fork",
+            "The fork lies on the left."
+        ],
+        [
+            "knife",
+            "The knife is very sharp."
+        ],
+        [
+            "teapot",
+            "The kettle whistles."
+        ],
+        [
+            "coffee pot",
+            "The coffee pot is on the stove."
+        ],
+        [
+            "sugar bowl",
+            "The sugar bowl is empty."
+        ],
+        [
+            "salt cellar",
+            "The salt cellar is on the table."
+        ],
+        [
+            "pepper pot",
+            "The pepper pot is next to the salt cellar."
+        ],
+        [
+            "butter dish",
+            "There is butter in the butter dish."
+        ],
+        [
+            "salad bowl",
+            "The salad bowl is full."
+        ],
+        [
+            "tureen",
+            "The tureen is in the middle of the table."
+        ],
+        [
+            "bowl",
+            "There is fruit in the bowl."
+        ],
+        [
+            "jug",
+            "There is cold water in the jug."
+        ],
+        [
+            "decanter",
+            "The decanter is made of glass."
+        ],
+        [
+            "tray",
+            "The waiter carries a tray."
+        ],
+        [
+            "tablecloth",
+            "The tablecloth is white."
+        ],
+        [
+            "napkin",
+            "Take a napkin."
+        ],
+        [
+            "stand",
+            "Hot things are put on a stand."
+        ],
+        [
+            "frying pan",
+            "The frying pan is hot."
+        ],
+        [
+            "saucepan",
+            "There is soup in the saucepan."
+        ],
+        [
+            "lid",
+            "Cover the saucepan with a lid."
+        ],
+        [
+            "scoop",
+            "The scoop hangs on the wall."
+        ],
+        [
+            "colander",
+            "The pasta is in the colander."
+        ],
+        [
+            "grater",
+            "The grater is sharp."
+        ],
+        [
+            "corkscrew",
+            "We need a corkscrew."
+        ],
+        [
+            "opener",
+            "The opener is in the drawer."
+        ],
+        [
+            "thermos",
+            "There is hot tea in the thermos."
+        ],
+        [
+            "dinner service",
+            "This is a beautiful dinner service."
+        ],
+        [
+            "crystal",
+            "The crystal sparkles."
+        ],
+        [
+            "to lay",
+            "Mom is laying the table."
+        ],
+        [
+            "to put",
+            "I put the plates on the table."
+        ],
+        [
+            "to clear",
+            "We clear the dishes."
+        ],
+        [
+            "to wash",
+            "Dad washes the dishes."
+        ],
+        [
+            "to wipe",
+            "I dry the plates."
+        ],
+        [
+            "to break",
+            "Don't break the cup!"
+        ],
+        [
+            "to pour",
+            "I pour the tea."
+        ],
+        [
+            "to serve",
+            "Soup is served hot."
+        ],
+        [
+            "clean",
+            "The dishes are clean."
+        ],
+        [
+            "dirty",
+            "The plate is dirty."
+        ],
+        [
+            "beautiful",
+            "We have a beautiful dinner service."
+        ],
+        [
+            "fragile",
+            "Crystal is fragile."
+        ],
+        [
+            "table",
+            "The table is laid."
+        ]
+    ],
+    "story": {
+        "title": "Setting the table",
+        "text": "Hoy{today} vienen{are coming} invitados{guests} a{for} cenar{dinner}. Mamá{Mum} pone{lays} la{the} mesa{table}. Primero{first} extiende{spreads} un{a} mantel{tablecloth} blanco{white} y{and} yo{I} coloco{I put} los{the} platos{plates}.\n\nA{on} la{the} derecha{right} del{of the} plato{plate} pongo{I put} el{the} cuchillo{knife} y{and} la{the} cuchara{spoon}; a{on} la{the} izquierda{left} el{the} tenedor{fork}. Después{then} traigo{I bring} los{the} vasos{glasses} y{and} las{the} copas{wine glasses}, la{the} jarra{jug}, el{the} salero{salt cellar} y{and} las{the} servilletas{napkins}.\n\nMamá{Mum} lleva{brings} la{the} sopera{tureen} y{and} la{the} ensaladera{salad bowl}. En{on} el{the} salvamantel{stand} pone{puts} la{the} sartén{frying pan} caliente{hot}. ¡Qué{how} bonita{beautiful} está{is} la{the} vajilla{crockery}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "griby-i-yagody",
+    "name_es": "Setas y bayas",
+    "name_sr": "Pečurke i bobice",
+    "description": "Branje pečuraka i bobica u šumi",
+    "words": [
+        [
+            "la seta",
+            "pečurka",
+            "Una seta crece bajo el pino.",
+            "Pečurka raste ispod bora."
+        ],
+        [
+            "el boleto",
+            "vrganj",
+            "El boleto es el rey de las setas.",
+            "Vrganj je kralj pečuraka."
+        ],
+        [
+            "el rebozuelo",
+            "lisičarka",
+            "Los rebozuelos son amarillos.",
+            "Lisičarke su žute."
+        ],
+        [
+            "la armilaria",
+            "medna pečurka",
+            "Las armilarias crecen en un tocón.",
+            "Medne pečurke rastu na panju."
+        ],
+        [
+            "la amanita",
+            "muhara",
+            "La amanita es roja con puntos blancos.",
+            "Muhara je crvena sa belim tačkama."
+        ],
+        [
+            "el champiñón",
+            "šampinjon",
+            "Los champiñones se venden en las tiendas.",
+            "Šampinjoni se prodaju u prodavnici."
+        ],
+        [
+            "el hongo venenoso",
+            "otrovna pečurka",
+            "El hongo venenoso es muy tóxico.",
+            "Otrovna pečurka je veoma otrovna."
+        ],
+        [
+            "el sombrero",
+            "klobuk",
+            "El sombrero de la seta es marrón.",
+            "Klobuk pečurke je braon."
+        ],
+        [
+            "el pie",
+            "stručak",
+            "El pie de la seta es grueso.",
+            "Stručak pečurke je debeo."
+        ],
+        [
+            "la cesta",
+            "korpa",
+            "En la cesta hay setas.",
+            "U korpi su pečurke."
+        ],
+        [
+            "la baya",
+            "bobica",
+            "La baya es dulce y jugosa.",
+            "Bobica je slatka i sočna."
+        ],
+        [
+            "la fresa silvestre",
+            "divlja jagoda",
+            "Las fresas silvestres huelen a verano.",
+            "Divlja jagoda miriše na leto."
+        ],
+        [
+            "la fresa",
+            "jagoda",
+            "La fresa ya está madura.",
+            "Jagoda je već sazrela."
+        ],
+        [
+            "la frambuesa",
+            "malina",
+            "Las frambuesas crecen en el huerto.",
+            "Malina raste u bašti."
+        ],
+        [
+            "el arándano",
+            "borovnica",
+            "Los arándanos tiñen la lengua de azul.",
+            "Od borovnice je jezik plav."
+        ],
+        [
+            "el arándano azul",
+            "plava borovnica",
+            "Los arándanos azules crecen en el pantano.",
+            "Plava borovnica raste na močvari."
+        ],
+        [
+            "el arándano rojo",
+            "brusnica",
+            "Los arándanos rojos son ácidos.",
+            "Brusnica je kisela."
+        ],
+        [
+            "el arándano agrio",
+            "žuravina",
+            "Los arándanos agrios crecen en el pantano.",
+            "Žuravina raste na močvari."
+        ],
+        [
+            "la grosella",
+            "ribizla",
+            "Las grosellas son negras y rojas.",
+            "Ribizla je crna i crvena."
+        ],
+        [
+            "la uva espina",
+            "ogrozd",
+            "Las uvas espinas son ácidas.",
+            "Ogrozd je kiseo."
+        ],
+        [
+            "la zarzamora",
+            "kupina",
+            "Los zarzales de moras pinchan.",
+            "Kupina bode."
+        ],
+        [
+            "el escaramujo",
+            "šipak",
+            "El escaramujo es sano en invierno.",
+            "Šipak je koristan zimi."
+        ],
+        [
+            "el serbal",
+            "jarebika",
+            "El serbal está rojo en otoño.",
+            "Jarebika je crvena u jesen."
+        ],
+        [
+            "la nuez",
+            "orah",
+            "En el bosque crecen nueces.",
+            "U šumi rastu orasi."
+        ],
+        [
+            "el abeto",
+            "smrča",
+            "El abeto es una conífera.",
+            "Smrča je četinar."
+        ],
+        [
+            "el pino",
+            "bor",
+            "El pino huele a resina.",
+            "Bor miriše na smolu."
+        ],
+        [
+            "el abedul",
+            "breza",
+            "El abedul es blanco.",
+            "Breza je bela."
+        ],
+        [
+            "el musgo",
+            "mahovina",
+            "El musgo crece en la piedra.",
+            "Na kamenu raste mahovina."
+        ],
+        [
+            "la hierba",
+            "trava",
+            "La hierba está mojada de rocío.",
+            "Trava je mokra od rose."
+        ],
+        [
+            "el bosque",
+            "šuma",
+            "En el bosque hay silencio.",
+            "U šumi je tiho."
+        ],
+        [
+            "el claro",
+            "proplanak",
+            "En el claro hay muchas bayas.",
+            "Na proplanku ima mnogo bobica."
+        ],
+        [
+            "el sendero",
+            "staza",
+            "El sendero lleva al bosque.",
+            "Staza vodi u šumu."
+        ],
+        [
+            "la lluvia",
+            "kiša",
+            "Después de la lluvia crecen setas.",
+            "Posle kiše rastu pečurke."
+        ],
+        [
+            "el rocío",
+            "rosa",
+            "Por la mañana hay rocío en la hierba.",
+            "Ujutru je na travi rosa."
+        ],
+        [
+            "recoger",
+            "brati",
+            "Recogemos setas.",
+            "Beremo pečurke."
+        ],
+        [
+            "cortar",
+            "odsecati",
+            "Una seta hay que cortarla con un cuchillo.",
+            "Pečurku treba odseći nožem."
+        ],
+        [
+            "buscar",
+            "tražiti",
+            "Busco setas bajo los árboles.",
+            "Tražim pečurke ispod drveća."
+        ],
+        [
+            "encontrar",
+            "nalaziti",
+            "Encontré un boleto.",
+            "Našao sam vrganj."
+        ],
+        [
+            "secar",
+            "sušiti",
+            "Las setas se secan en un hilo.",
+            "Pečurke se suše na koncu."
+        ],
+        [
+            "encurtir",
+            "ukiseliti",
+            "Las setas se pueden encurtir.",
+            "Pečurke se mogu ukiseliti."
+        ],
+        [
+            "freír",
+            "pržiti",
+            "Freímos las setas con cebolla.",
+            "Pržimo pečurke sa lukom."
+        ],
+        [
+            "venenoso",
+            "otrovan",
+            "Esta seta es venenosa.",
+            "Ova pečurka je otrovna."
+        ],
+        [
+            "comestible",
+            "jestiv",
+            "Esta seta es comestible.",
+            "Ova pečurka je jestiva."
+        ],
+        [
+            "maduro",
+            "zreo",
+            "La baya ya está madura.",
+            "Bobica je već zrela."
+        ],
+        [
+            "ácido",
+            "kiseo",
+            "Los arándanos rojos son ácidos.",
+            "Žuravina je kisela."
+        ],
+        [
+            "fragante",
+            "mirisan",
+            "El aire del bosque es fragante.",
+            "Šumski vazduh je mirisan."
+        ],
+        [
+            "silvestre",
+            "šumski",
+            "Las bayas silvestres son ricas.",
+            "Šumske bobice su ukusne."
+        ],
+        [
+            "el recolector de setas",
+            "berač pečuraka",
+            "El recolector de setas madruga.",
+            "Berač pečuraka ustaje rano."
+        ],
+        [
+            "cocinar",
+            "kuvati",
+            "La abuela cocina mermelada.",
+            "Baka kuva džem."
+        ],
+        [
+            "el cuchillo",
+            "nož",
+            "El cuchillo está en la cesta.",
+            "Nož je u korpi."
+        ]
+    ],
+    "story": {
+        "title_es": "Recogiendo setas en el bosque",
+        "title_sr": "U šumi po pečurke",
+        "text": "Hoy{danas|hoy} vamos{idemo|ir} al{u|a} bosque{šumu|bosque} a{da|a} recoger{beremo|recoger} setas{pečurke|seta}. Llevamos{nosimo|llevar} una{jednu|un} cesta{korpu|cesta} y{i|y} un{jedan|un} cuchillo{nož|cuchillo}. Es{je|ser} temprano{rano|temprano} y{i|y} hay{ima|haber} rocío{rose|rocío} en{na|en} la{—|el} hierba{travi|hierba}.\n\nBuscamos{tražimo|buscar} setas{pečurke|seta} bajo{ispod|bajo} los{—|el} pinos{borova|pino} y{i|y} los{—|el} abetos{smrča|abeto}. ¡Encontré{našao sam|encontrar} un{jednog|un} boleto{vrganja|boleto}! Corto{sečem|cortar} la{—|el} seta{pečurku|seta} con{sa|con} cuidado{pažnjom|cuidado}. Mi{moj|mi} abuelo{deda|abuelo} dice{kaže|decir}: «Esta{ova|este} seta{pečurka|seta} es{je|ser} venenosa{otrovna|venenoso}, esta{ova|este} es{je|ser} comestible{jestiva|comestible}».\n\nEn{na|en} el{—|el} claro{proplanku|claro} hay{ima|haber} muchas{mnogo|mucho} bayas{bobica|baya}: fresas{jagoda|fresa}, frambuesas{malina|frambuesa} y{i|y} arándanos{borovnica|arándano}. Están{su|estar} maduras{zrele|maduro}. En{kod|en} casa{kuće|casa} la{—|el} abuela{baka|abuela} fríe{prži|freír} las{—|el} setas{pečurke|seta} con{sa|con} cebolla{lukom|cebolla}. ¡Qué{kakav|qué} día{dan|día} tan{tako|tan} rico{ukusan|rico}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Mushrooms and berries",
+    "description": "Picking mushrooms and berries in the forest",
+    "words": [
+        [
+            "mushroom",
+            "A mushroom grows under a pine."
+        ],
+        [
+            "porcini",
+            "Porcini is the king of mushrooms."
+        ],
+        [
+            "chanterelle",
+            "Chanterelles are yellow."
+        ],
+        [
+            "honey fungus",
+            "Honey fungi grow on a stump."
+        ],
+        [
+            "fly agaric",
+            "The fly agaric is red with white dots."
+        ],
+        [
+            "button mushroom",
+            "Button mushrooms are sold in shops."
+        ],
+        [
+            "toadstool",
+            "The toadstool is very poisonous."
+        ],
+        [
+            "cap",
+            "The mushroom cap is brown."
+        ],
+        [
+            "stem",
+            "The mushroom stem is thick."
+        ],
+        [
+            "basket",
+            "There are mushrooms in the basket."
+        ],
+        [
+            "berry",
+            "The berry is sweet and juicy."
+        ],
+        [
+            "wild strawberry",
+            "Wild strawberries smell of summer."
+        ],
+        [
+            "strawberry",
+            "The strawberry is already ripe."
+        ],
+        [
+            "raspberry",
+            "Raspberries grow in the garden."
+        ],
+        [
+            "bilberry",
+            "Bilberries turn the tongue blue."
+        ],
+        [
+            "bog bilberry",
+            "Bog bilberries grow in the marsh."
+        ],
+        [
+            "lingonberry",
+            "Lingonberries are sour."
+        ],
+        [
+            "cranberry",
+            "Cranberries grow in the marsh."
+        ],
+        [
+            "currant",
+            "Currants are black and red."
+        ],
+        [
+            "gooseberry",
+            "Gooseberries are sour."
+        ],
+        [
+            "blackberry",
+            "Blackberry bushes prick."
+        ],
+        [
+            "rosehip",
+            "Rosehip is healthy in winter."
+        ],
+        [
+            "rowan",
+            "Rowan is red in autumn."
+        ],
+        [
+            "nut",
+            "Nuts grow in the forest."
+        ],
+        [
+            "spruce",
+            "A spruce is a conifer."
+        ],
+        [
+            "pine",
+            "Pine smells of resin."
+        ],
+        [
+            "birch",
+            "The birch is white."
+        ],
+        [
+            "moss",
+            "Moss grows on the stone."
+        ],
+        [
+            "grass",
+            "The grass is wet with dew."
+        ],
+        [
+            "forest",
+            "It is quiet in the forest."
+        ],
+        [
+            "clearing",
+            "There are many berries in the clearing."
+        ],
+        [
+            "path",
+            "The path leads into the forest."
+        ],
+        [
+            "rain",
+            "Mushrooms grow after rain."
+        ],
+        [
+            "dew",
+            "There is dew on the grass in the morning."
+        ],
+        [
+            "to pick",
+            "We pick mushrooms."
+        ],
+        [
+            "to cut off",
+            "A mushroom must be cut with a knife."
+        ],
+        [
+            "to look for",
+            "I look for mushrooms under the trees."
+        ],
+        [
+            "to find",
+            "I found a porcini."
+        ],
+        [
+            "to dry",
+            "Mushrooms are dried on a string."
+        ],
+        [
+            "to pickle",
+            "Mushrooms can be pickled."
+        ],
+        [
+            "to fry",
+            "We fry mushrooms with onion."
+        ],
+        [
+            "poisonous",
+            "This mushroom is poisonous."
+        ],
+        [
+            "edible",
+            "This mushroom is edible."
+        ],
+        [
+            "ripe",
+            "The berry is already ripe."
+        ],
+        [
+            "sour",
+            "Cranberries are sour."
+        ],
+        [
+            "fragrant",
+            "The forest air is fragrant."
+        ],
+        [
+            "forest",
+            "Forest berries are tasty."
+        ],
+        [
+            "mushroom picker",
+            "The mushroom picker gets up early."
+        ],
+        [
+            "to cook",
+            "Grandma cooks jam."
+        ],
+        [
+            "knife",
+            "The knife is in the basket."
+        ]
+    ],
+    "story": {
+        "title": "Picking mushrooms in the forest",
+        "text": "Hoy{today} vamos{we go} al{to the} bosque{forest} a{to} recoger{pick} setas{mushrooms}. Llevamos{we take} una{a} cesta{basket} y{and} un{a} cuchillo{knife}. Es{is} temprano{early} y{and} hay{there is} rocío{dew} en{on} la{the} hierba{grass}.\n\nBuscamos{we look for} setas{mushrooms} bajo{under} los{the} pinos{pines} y{and} los{the} abetos{spruces}. ¡Encontré{I found} un{a} boleto{porcini}! Corto{I cut} la{the} seta{mushroom} con{with} cuidado{care}. Mi{my} abuelo{grandfather} dice{says}: «Esta{this} seta{mushroom} es{is} venenosa{poisonous}, esta{this} es{is} comestible{edible}».\n\nEn{in} el{the} claro{clearing} hay{there are} muchas{many} bayas{berries}: fresas{strawberries}, frambuesas{raspberries} y{and} arándanos{bilberries}. Están{are} maduras{ripe}. En{at} casa{home} la{the} abuela{grandmother} fríe{fries} las{the} setas{mushrooms} con{with} cebolla{onion}. ¡Qué{what a} día{day} tan{so} rico{tasty}!"
+    }
+}

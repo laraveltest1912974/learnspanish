@@ -1,0 +1,313 @@
+{
+    "slug": "obuv",
+    "name_es": "El calzado",
+    "name_sr": "Obuća",
+    "description": "Cipele, čizme, papuče i kupovina obuće",
+    "words": [
+        [
+            "el calzado",
+            "obuća",
+            "Necesito calzado nuevo.",
+            "Treba mi nova obuća."
+        ],
+        [
+            "los zapatos",
+            "cipele",
+            "Los zapatos son negros y brillantes.",
+            "Cipele su crne i sjajne."
+        ],
+        [
+            "los botines",
+            "gležnjače",
+            "En otoño llevo botines.",
+            "U jesen nosim gležnjače."
+        ],
+        [
+            "las botas",
+            "čizme",
+            "En invierno hacen falta botas calientes.",
+            "Zimi su potrebne tople čizme."
+        ],
+        [
+            "las zapatillas deportivas",
+            "patike",
+            "Las zapatillas deportivas son cómodas.",
+            "Patike su udobne."
+        ],
+        [
+            "las zapatillas de lona",
+            "starke",
+            "Las zapatillas de lona son blancas.",
+            "Starke su bele."
+        ],
+        [
+            "las sandalias",
+            "sandale",
+            "En verano llevo sandalias.",
+            "Leti nosim sandale."
+        ],
+        [
+            "las sandalias de tiras",
+            "otvorene sandale",
+            "Sandalias de tiras con tacón.",
+            "Otvorene sandale sa štiklom."
+        ],
+        [
+            "las zapatillas de casa",
+            "papuče",
+            "En casa ando con zapatillas.",
+            "Kod kuće hodam u papučama."
+        ],
+        [
+            "las chanclas",
+            "japanke",
+            "En la playa hacen falta chanclas.",
+            "Japanke trebaju na plaži."
+        ],
+        [
+            "las botas de fieltro",
+            "valenki",
+            "Las botas de fieltro son muy calientes.",
+            "Valenki su veoma topli."
+        ],
+        [
+            "los chanclos",
+            "kaljače",
+            "Los chanclos protegen del barro.",
+            "Kaljače štite od blata."
+        ],
+        [
+            "el tacón",
+            "štikla",
+            "El tacón es demasiado alto.",
+            "Štikla je previsoka."
+        ],
+        [
+            "la suela",
+            "đon",
+            "La suela es blanda.",
+            "Đon je mekan."
+        ],
+        [
+            "el cordón",
+            "pertla",
+            "Se ha desatado el cordón.",
+            "Pertla se odvezala."
+        ],
+        [
+            "el cierre",
+            "kopča",
+            "Se ha roto el cierre.",
+            "Kopča se pokvarila."
+        ],
+        [
+            "la cremallera",
+            "rajsferšlus",
+            "La cremallera de la bota se ha atascado.",
+            "Rajsferšlus na čizmi se zaglavio."
+        ],
+        [
+            "la hebilla",
+            "kopča (kaiš)",
+            "La hebilla brilla.",
+            "Kopča sija."
+        ],
+        [
+            "la plantilla",
+            "uložak",
+            "La plantilla es cálida.",
+            "Uložak je topao."
+        ],
+        [
+            "el talón",
+            "peta",
+            "Me duele el talón.",
+            "Peta me boli."
+        ],
+        [
+            "el número",
+            "broj",
+            "¿Qué número calzas?",
+            "Koji je vaš broj?"
+        ],
+        [
+            "el par",
+            "par",
+            "He comprado un par de botas.",
+            "Kupio sam par gležnjača."
+        ],
+        [
+            "izquierdo",
+            "levi",
+            "El zapato izquierdo aprieta.",
+            "Leva cipela žulja."
+        ],
+        [
+            "derecho",
+            "desni",
+            "El zapato derecho queda grande.",
+            "Desna cipela je široka."
+        ],
+        [
+            "de cuero",
+            "kožni",
+            "Los zapatos de cuero son caros.",
+            "Kožne cipele su skupe."
+        ],
+        [
+            "de ante",
+            "od brušene kože",
+            "Las botas de ante son suaves.",
+            "Gležnjače od brušene kože su meke."
+        ],
+        [
+            "abrigado",
+            "topao",
+            "Las botas son abrigadas.",
+            "Čizme su tople."
+        ],
+        [
+            "ligero",
+            "lak",
+            "Las zapatillas son ligeras.",
+            "Patike su lake."
+        ],
+        [
+            "estrecho",
+            "tesan",
+            "Las botas son estrechas.",
+            "Gležnjače su tesne."
+        ],
+        [
+            "ancho",
+            "širok",
+            "Estos zapatos son anchos.",
+            "Ove cipele su široke."
+        ],
+        [
+            "cómodo",
+            "udoban",
+            "Es un calzado cómodo.",
+            "Ovo je udobna obuća."
+        ],
+        [
+            "de moda",
+            "moderan",
+            "Son zapatillas de moda.",
+            "Ovo su moderne starke."
+        ],
+        [
+            "nuevo",
+            "nov",
+            "Tengo zapatos nuevos.",
+            "Imam nove cipele."
+        ],
+        [
+            "viejo",
+            "star",
+            "Mis botas son viejas.",
+            "Moje gležnjače su stare."
+        ],
+        [
+            "mojado",
+            "mokar",
+            "Las botas están mojadas.",
+            "Gležnjače su mokre."
+        ],
+        [
+            "limpiar",
+            "čistiti",
+            "Estoy limpiando mis botas.",
+            "Čistim gležnjače."
+        ],
+        [
+            "el cepillo",
+            "četka",
+            "Los zapatos se limpian con un cepillo.",
+            "Četkom se čisti obuća."
+        ],
+        [
+            "probarse",
+            "probati",
+            "¿Puedo probarme los zapatos?",
+            "Mogu li da probam cipele?"
+        ],
+        [
+            "calzarse",
+            "obuti",
+            "Me calzo las botas.",
+            "Obuvam čizme."
+        ],
+        [
+            "descalzarse",
+            "izuti",
+            "En casa hay que descalzarse.",
+            "Kod kuće izuj obuću."
+        ],
+        [
+            "atar",
+            "vezati",
+            "El niño aprende a atarse los cordones.",
+            "Dete uči da veže pertle."
+        ],
+        [
+            "abrir",
+            "raskopčavati",
+            "Abro la cremallera de la bota.",
+            "Raskopčavam rajsferšlus."
+        ],
+        [
+            "abrochar",
+            "zakopčavati",
+            "Abrocha la hebilla.",
+            "Zakopčaj kopču."
+        ],
+        [
+            "apretar",
+            "žuljati",
+            "Las botas nuevas aprietan.",
+            "Nove gležnjače žuljaju."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Con zapatillas deportivas se corre cómodo.",
+            "U patikama je udobno trčati."
+        ],
+        [
+            "llevar",
+            "nositi",
+            "Me gusta llevar zapatillas de lona.",
+            "Volim da nosim starke."
+        ],
+        [
+            "reparar",
+            "popravljati",
+            "El zapatero repara zapatos.",
+            "Obućar popravlja obuću."
+        ],
+        [
+            "el zapatero",
+            "obućar",
+            "El zapatero trabaja en un taller.",
+            "Obućar radi u radionici."
+        ],
+        [
+            "la zapatería",
+            "prodavnica",
+            "La zapatería está cerca.",
+            "Prodavnica obuće je blizu."
+        ],
+        [
+            "andar",
+            "hodati",
+            "Es difícil andar con zapatos estrechos.",
+            "U tesnoj obući je teško hodati."
+        ]
+    ],
+    "story": {
+        "title_es": "En la zapatería",
+        "title_sr": "U prodavnici obuće",
+        "text": "Necesito{trebaju mi|necesitar} zapatos{cipele|zapato} nuevos{nove|nuevo} y{i|y} voy{idem|ir} a{u|a} la{—|el} zapatería{prodavnicu obuće|zapatería}. En{u|en} el{—|el} escaparate{izlogu|escaparate} hay{ima|haber} mucho{mnogo|mucho} calzado{obuće|calzado}: botas{čizme|bota}, botines{gležnjače|botín}, sandalias{sandale|sandalia} y{i|y} zapatillas{patike|zapatilla}.\n\nMe{sebi|me} pruebo{probam|probarse} unos{jedne|uno} zapatos{cipele|zapato} de{od|de} cuero{kože|cuero}. El{—|el} zapato{cipela|zapato} izquierdo{leva|izquierdo} es{je|ser} cómodo{udobna|cómodo}, pero{ali|pero} el{—|el} derecho{desna|derecho} aprieta{žulja|apretar}. La{—|el} vendedora{prodavačica|vendedora} me{mi|me} trae{donosi|traer} otro{drugi|otro} número{broj|número}.\n\nEstos{ove|este} botines{gležnjače|botín} son{su|ser} abrigados{tople|abrigado} y{i|y} ligeros{lake|ligero}. Me{mi|me} gustan{sviđaju se|gustar} y{i|y} los{ih|los} compro{kupujem|comprar}. ¡Salgo{izlazim|salir} calzado{obuven|calzado} con{sa|con} un{jednim|un} par{parom|par} nuevo{novim|nuevo}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "sladosti",
+    "name_es": "Dulces y postres",
+    "name_sr": "Slatkiši i deserti",
+    "description": "Kolači, slatkiši, čaj i poslastice",
+    "words": [
+        [
+            "la golosina",
+            "slatkiš",
+            "A los niños les encantan las golosinas.",
+            "Deca vole slatkiše."
+        ],
+        [
+            "la tarta",
+            "torta",
+            "La tarta está decorada con frutos rojos.",
+            "Torta je ukrašena bobicama."
+        ],
+        [
+            "el pastelito",
+            "kolač",
+            "El pastelito es muy delicado.",
+            "Kolač je veoma nežan."
+        ],
+        [
+            "el pastel",
+            "pita",
+            "La abuela hornea un pastel de manzana.",
+            "Baka peče pitu od jabuka."
+        ],
+        [
+            "la galleta",
+            "keks",
+            "La galleta cruje.",
+            "Keks hrska."
+        ],
+        [
+            "el pan de especias",
+            "medenjak",
+            "El pan de especias huele a miel.",
+            "Medenjak miriše na med."
+        ],
+        [
+            "el caramelo",
+            "bombona",
+            "Cogí un caramelo.",
+            "Uzeo sam bombonu."
+        ],
+        [
+            "el chocolate",
+            "čokolada",
+            "El chocolate negro es sano.",
+            "Gorka čokolada je zdrava."
+        ],
+        [
+            "el helado",
+            "sladoled",
+            "El helado está frío.",
+            "Sladoled je hladan."
+        ],
+        [
+            "la mermelada",
+            "džem",
+            "La mermelada de frambuesa está rica.",
+            "Džem od malina je ukusan."
+        ],
+        [
+            "la halva",
+            "halva",
+            "La halva es muy dulce.",
+            "Halva je veoma slatka."
+        ],
+        [
+            "el malvavisco",
+            "zefir",
+            "El malvavisco es blando y blanco.",
+            "Zefir je mekan i beo."
+        ],
+        [
+            "la pastila",
+            "pastila",
+            "La pastila se hace con manzanas.",
+            "Pastila se pravi od jabuka."
+        ],
+        [
+            "la gelatina de fruta",
+            "marmelada",
+            "La gelatina de fruta es de colores vivos.",
+            "Marmelada je jarka."
+        ],
+        [
+            "el barquillo",
+            "vafl",
+            "El barquillo es crujiente.",
+            "Vafl je hrskav."
+        ],
+        [
+            "la crepe",
+            "palačinka",
+            "Las crepes se comen con nata agria.",
+            "Palačinke se jedu sa pavlakom."
+        ],
+        [
+            "el donut",
+            "krofna",
+            "El donut está espolvoreado de azúcar.",
+            "Krofna je posuta šećerom."
+        ],
+        [
+            "el bollo",
+            "lepinja",
+            "El bollo aún está caliente.",
+            "Lepinja je još topla."
+        ],
+        [
+            "el bizcocho",
+            "kolač (kek)",
+            "Un bizcocho con pasas.",
+            "Kek sa suvim grožđem."
+        ],
+        [
+            "la crema",
+            "krem",
+            "La crema es muy delicada.",
+            "Krem je veoma nežan."
+        ],
+        [
+            "el glaseado",
+            "glazura",
+            "El glaseado es dulce.",
+            "Glazura je slatka."
+        ],
+        [
+            "la nuez",
+            "orah",
+            "A la tarta se le ponen nueces.",
+            "U tortu se stavljaju orasi."
+        ],
+        [
+            "las pasas",
+            "suvo grožđe",
+            "En el bizcocho hay pasas.",
+            "Suvo grožđe je u keku."
+        ],
+        [
+            "la amapola",
+            "mak",
+            "Un bollo con semillas de amapola.",
+            "Lepinja sa makom."
+        ],
+        [
+            "la canela",
+            "cimet",
+            "La canela huele bien.",
+            "Cimet prijatno miriše."
+        ],
+        [
+            "la vainilla",
+            "vanila",
+            "La crema lleva vainilla.",
+            "U kremu ima vanile."
+        ],
+        [
+            "el azúcar",
+            "šećer",
+            "Añade azúcar a la masa.",
+            "Dodaj šećer u testo."
+        ],
+        [
+            "el azúcar glas",
+            "šećer u prahu",
+            "La tarta se espolvorea con azúcar glas.",
+            "Torta je posuta šećerom u prahu."
+        ],
+        [
+            "la masa",
+            "testo",
+            "Hay que amasar la masa.",
+            "Testo treba mesiti."
+        ],
+        [
+            "la harina",
+            "brašno",
+            "La harina es blanca.",
+            "Brašno je belo."
+        ],
+        [
+            "la mantequilla",
+            "puter",
+            "A la masa se le añade mantequilla.",
+            "U testo se dodaje puter."
+        ],
+        [
+            "el té",
+            "čaj",
+            "El té está caliente y dulce.",
+            "Čaj je vruć i sladak."
+        ],
+        [
+            "el samovar",
+            "samovar",
+            "El samovar está sobre la mesa.",
+            "Samovar stoji na stolu."
+        ],
+        [
+            "el platillo",
+            "tanjirić",
+            "La taza está sobre un platillo.",
+            "Šolja stoji na tanjiriću."
+        ],
+        [
+            "el postre",
+            "dezert",
+            "De postre hay helado.",
+            "Za dezert je sladoled."
+        ],
+        [
+            "el manjar",
+            "poslastica",
+            "A los invitados les esperan manjares.",
+            "Poslastice čekaju goste."
+        ],
+        [
+            "el goloso",
+            "slatkoljubac",
+            "Mi hermana es una golosa.",
+            "Moja sestra voli slatkiše."
+        ],
+        [
+            "el sabor",
+            "ukus",
+            "La tarta tiene un sabor maravilloso.",
+            "Torta ima divan ukus."
+        ],
+        [
+            "el aroma",
+            "miris",
+            "El aroma a vainilla está por todas partes.",
+            "Miris vanile je svuda."
+        ],
+        [
+            "dulce",
+            "sladak",
+            "El té está demasiado dulce.",
+            "Čaj je previše sladak."
+        ],
+        [
+            "amargo",
+            "gorak",
+            "El chocolate es amargo.",
+            "Čokolada je gorka."
+        ],
+        [
+            "delicado",
+            "nežan",
+            "La crema es delicada.",
+            "Krem je nežan."
+        ],
+        [
+            "crujiente",
+            "hrskav",
+            "La galleta es crujiente.",
+            "Keks je hrskav."
+        ],
+        [
+            "hornear",
+            "peći",
+            "A mamá le encanta hornear pasteles.",
+            "Mama voli da peče pite."
+        ],
+        [
+            "amasar",
+            "mesiti",
+            "La masa hay que amasarla a mano.",
+            "Testo treba mesiti rukama."
+        ],
+        [
+            "convidar",
+            "poslužiti",
+            "La abuela convida a sus nietos.",
+            "Baka časti unuke."
+        ],
+        [
+            "darse un capricho",
+            "uživati u poslastici",
+            "Los niños se dan un capricho con dulces.",
+            "Deca uživaju u bombonama."
+        ],
+        [
+            "el horno",
+            "rerna",
+            "El pastel está en el horno.",
+            "Pita je u rerni."
+        ],
+        [
+            "el trocito",
+            "komadić",
+            "Dame un trocito de tarta.",
+            "Daj mi komadić torte."
+        ],
+        [
+            "la miga",
+            "mrvica",
+            "En la mesa hay migas.",
+            "Na stolu su mrvice."
+        ]
+    ],
+    "story": {
+        "title_es": "La hora del té",
+        "title_sr": "Čaj sa kolačima",
+        "text": "Por{popodne|por} la{—|el} tarde{popodne|tarde} es{je|ser} la{—|el} hora{vreme|hora} del{—|de} té{čaja|té}. La{—|el} abuela{baka|abuela} pone{stavlja|poner} el{—|el} samovar{samovar|samovar} sobre{na|sobre} la{—|el} mesa{sto|mesa} y{i|y} prepara{priprema|preparar} un{jedan|un} té{čaj|té} caliente{vruć|caliente}. Hornea{peče|hornear} un{jedan|un} pastel{pita|pastel} de{od|de} manzana{jabuka|manzana} y{i|y} un{jedan|un} bizcocho{kolač|bizcocho} con{sa|con} pasas{suvim grožđem|pasas}.\n\nLa{—|el} masa{testo|masa} lleva{ima|llevar} harina{brašno|harina}, azúcar{šećer|azúcar}, mantequilla{puter|mantequilla} y{i|y} canela{cimet|canela}. El{—|el} aroma{miris|aroma} llena{ispunjava|llenar} toda{celu|todo} la{—|el} casa{kuću|casa}. Mamá{mama|mamá} prepara{priprema|preparar} una{jednu|un} crema{krem|crema} con{sa|con} vainilla{vanilom|vainilla}.\n\nEn{na|en} la{—|el} mesa{stolu|mesa} hay{ima|haber} galletas{keksa|galleta}, caramelos{bombona|caramelo}, mermelada{džema|mermelada} y{i|y} chocolate{čokolade|chocolate}. Mi{moja|mi} hermana{sestra|hermana} es{je|ser} una{jedna|un} golosa{slatkoljupka|goloso}. ¡Qué{kakav|qué} postre{dezert|postre} tan{tako|tan} delicado{nežan|delicado}!"
+    }
+}

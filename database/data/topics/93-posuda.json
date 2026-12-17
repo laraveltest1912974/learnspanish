@@ -1,0 +1,313 @@
+{
+    "slug": "posuda",
+    "name_es": "La vajilla y la mesa",
+    "name_sr": "Sudovi i postavljanje stola",
+    "description": "Tanjiri, čaše, escajg i postavljanje stola",
+    "words": [
+        [
+            "la vajilla",
+            "sudovi",
+            "La vajilla está en el armario.",
+            "Sudovi su u ormanu."
+        ],
+        [
+            "el plato",
+            "tanjir",
+            "El plato está limpio.",
+            "Tanjir je čist."
+        ],
+        [
+            "el platillo",
+            "tanjirić",
+            "La taza está sobre un platillo.",
+            "Šolja stoji na tanjiriću."
+        ],
+        [
+            "la taza",
+            "šolja",
+            "La taza está caliente.",
+            "Šolja je vruća."
+        ],
+        [
+            "el vaso",
+            "čaša",
+            "Un vaso de agua, por favor.",
+            "Čašu vode, molim."
+        ],
+        [
+            "la copa",
+            "pehar",
+            "La copa está sobre la mesa.",
+            "Pehar je na stolu."
+        ],
+        [
+            "el vasito",
+            "čašica",
+            "En el vasito hay vodka.",
+            "U čašici je rakija."
+        ],
+        [
+            "la jarra",
+            "krigla",
+            "La jarra es grande.",
+            "Krigla je velika."
+        ],
+        [
+            "la cuchara",
+            "kašika",
+            "La cuchara está a la derecha.",
+            "Kašika leži desno."
+        ],
+        [
+            "el tenedor",
+            "viljuška",
+            "El tenedor está a la izquierda.",
+            "Viljuška leži levo."
+        ],
+        [
+            "el cuchillo",
+            "nož",
+            "El cuchillo está muy afilado.",
+            "Nož je veoma oštar."
+        ],
+        [
+            "la tetera",
+            "čajnik",
+            "La tetera silba.",
+            "Čajnik zvižda."
+        ],
+        [
+            "la cafetera",
+            "džezva",
+            "La cafetera está en el fuego.",
+            "Džezva stoji na šporetu."
+        ],
+        [
+            "el azucarero",
+            "posuda za šećer",
+            "El azucarero está vacío.",
+            "Posuda za šećer je prazna."
+        ],
+        [
+            "el salero",
+            "slanik",
+            "El salero está sobre la mesa.",
+            "Slanik je na stolu."
+        ],
+        [
+            "el pimentero",
+            "biberarnica",
+            "El pimentero está junto al salero.",
+            "Biberarnica je pored slanika."
+        ],
+        [
+            "la mantequera",
+            "posuda za puter",
+            "En la mantequera hay mantequilla.",
+            "U posudi je puter."
+        ],
+        [
+            "la ensaladera",
+            "činija za salatu",
+            "La ensaladera está llena.",
+            "Činija za salatu je puna."
+        ],
+        [
+            "la sopera",
+            "posuda za supu",
+            "La sopera está en medio de la mesa.",
+            "Posuda za supu stoji na sredini stola."
+        ],
+        [
+            "el cuenco",
+            "činija",
+            "En el cuenco hay fruta.",
+            "U činiji je voće."
+        ],
+        [
+            "el cántaro",
+            "krčag",
+            "En el cántaro hay agua fría.",
+            "U krčagu je hladna voda."
+        ],
+        [
+            "la garrafa",
+            "bokal",
+            "La garrafa es de cristal.",
+            "Bokal je od stakla."
+        ],
+        [
+            "la bandeja",
+            "poslužavnik",
+            "El camarero lleva una bandeja.",
+            "Konobar nosi poslužavnik."
+        ],
+        [
+            "el mantel",
+            "stolnjak",
+            "El mantel es blanco.",
+            "Stolnjak je beo."
+        ],
+        [
+            "la servilleta",
+            "salveta",
+            "Coge una servilleta.",
+            "Uzmi salvetu."
+        ],
+        [
+            "el salvamantel",
+            "podmetač",
+            "Lo caliente se pone sobre un salvamantel.",
+            "Vruće se stavlja na podmetač."
+        ],
+        [
+            "la sartén",
+            "tiganj",
+            "La sartén está caliente.",
+            "Tiganj je vruć."
+        ],
+        [
+            "la cacerola",
+            "šerpa",
+            "En la cacerola hay sopa.",
+            "U šerpi je supa."
+        ],
+        [
+            "la tapa",
+            "poklopac",
+            "Tapa la cacerola con una tapa.",
+            "Pokrij šerpu poklopcem."
+        ],
+        [
+            "el cazo",
+            "manja kutlača",
+            "El cazo cuelga en la pared.",
+            "Mala kutlača visi na zidu."
+        ],
+        [
+            "el colador",
+            "cediljka",
+            "La pasta está en el colador.",
+            "Makarone su u cediljci."
+        ],
+        [
+            "el rallador",
+            "ribež",
+            "El rallador está afilado.",
+            "Ribež je oštar."
+        ],
+        [
+            "el sacacorchos",
+            "vadičep",
+            "Necesitamos un sacacorchos.",
+            "Treba vadičep."
+        ],
+        [
+            "el abrelatas",
+            "otvarač",
+            "El abrelatas está en el cajón.",
+            "Otvarač je u fioci."
+        ],
+        [
+            "el termo",
+            "termos",
+            "En el termo hay té caliente.",
+            "U termosu je vruć čaj."
+        ],
+        [
+            "el juego de vajilla",
+            "servis",
+            "Es un juego de vajilla precioso.",
+            "Ovo je lep servis."
+        ],
+        [
+            "el cristal",
+            "kristal",
+            "El cristal brilla.",
+            "Kristal sija."
+        ],
+        [
+            "poner la mesa",
+            "postavljati",
+            "Mamá pone la mesa.",
+            "Mama postavlja sto."
+        ],
+        [
+            "colocar",
+            "stavljati",
+            "Coloco los platos sobre la mesa.",
+            "Stavljam tanjire na sto."
+        ],
+        [
+            "recoger",
+            "sklanjati",
+            "Recogemos la vajilla.",
+            "Sklanjamo sudove."
+        ],
+        [
+            "lavar",
+            "prati",
+            "Papá lava los platos.",
+            "Tata pere sudove."
+        ],
+        [
+            "secar",
+            "brisati",
+            "Seco los platos.",
+            "Brišem tanjire."
+        ],
+        [
+            "romper",
+            "razbijati",
+            "¡No rompas la taza!",
+            "Ne razbij šolju!"
+        ],
+        [
+            "verter",
+            "sipati",
+            "Vierto el té.",
+            "Sipam čaj."
+        ],
+        [
+            "servir",
+            "služiti",
+            "La sopa se sirve caliente.",
+            "Supa se služi vruća."
+        ],
+        [
+            "limpio",
+            "čist",
+            "La vajilla está limpia.",
+            "Sudovi su čisti."
+        ],
+        [
+            "sucio",
+            "prljav",
+            "El plato está sucio.",
+            "Tanjir je prljav."
+        ],
+        [
+            "bonito",
+            "lep",
+            "Tenemos una vajilla bonita.",
+            "Imamo lep servis."
+        ],
+        [
+            "frágil",
+            "krt",
+            "El cristal es frágil.",
+            "Kristal je krt."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "La mesa está puesta.",
+            "Sto je postavljen."
+        ]
+    ],
+    "story": {
+        "title_es": "Poniendo la mesa",
+        "title_sr": "Postavljamo sto",
+        "text": "Hoy{danas|hoy} vienen{dolaze|venir} invitados{gosti|invitado} a{na|a} cenar{večeru|cenar}. Mamá{mama|mamá} pone{postavlja|poner} la{—|el} mesa{sto|mesa}. Primero{prvo|primero} extiende{prostire|extender} un{jedan|un} mantel{stolnjak|mantel} blanco{beli|blanco} y{i|y} yo{ja|yo} coloco{stavljam|colocar} los{—|el} platos{tanjire|plato}.\n\nA{sa|a} la{—|el} derecha{desne|derecha} del{—|de} plato{tanjira|plato} pongo{stavljam|poner} el{—|el} cuchillo{nož|cuchillo} y{i|y} la{—|el} cuchara{kašiku|cuchara}; a{sa|a} la{—|el} izquierda{leve|izquierda} el{—|el} tenedor{viljušku|tenedor}. Después{posle|después} traigo{donosim|traer} los{—|el} vasos{čaše|vaso} y{i|y} las{—|el} copas{pehare|copa}, la{—|el} jarra{krčag|jarra}, el{—|el} salero{slanik|salero} y{i|y} las{—|el} servilletas{salvete|servilleta}.\n\nMamá{mama|mamá} lleva{nosi|llevar} la{—|el} sopera{posudu za supu|sopera} y{i|y} la{—|el} ensaladera{činiju za salatu|ensaladera}. En{na|en} el{—|el} salvamantel{podmetač|salvamantel} pone{stavlja|poner} la{—|el} sartén{tiganj|sartén} caliente{vrući|caliente}. ¡Qué{kako|qué} bonita{lepa|bonito} está{je|estar} la{—|el} vajilla{posuđe|vajilla}!"
+    }
+}
