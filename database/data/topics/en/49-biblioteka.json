@@ -1,0 +1,210 @@
+{
+    "name": "Library and books",
+    "description": "Books, writers, reading and borrowing",
+    "words": [
+        [
+            "library",
+            "I joined the library."
+        ],
+        [
+            "book",
+            "This book is very interesting."
+        ],
+        [
+            "reading room",
+            "It is quiet in the reading room."
+        ],
+        [
+            "reader",
+            "Readers take books home."
+        ],
+        [
+            "librarian",
+            "The librarian helps to find a book."
+        ],
+        [
+            "catalogue",
+            "Look for the book in the catalogue."
+        ],
+        [
+            "shelf",
+            "The books are on the shelf."
+        ],
+        [
+            "novel",
+            "He is reading a historical novel."
+        ],
+        [
+            "short story",
+            "This short story is very short."
+        ],
+        [
+            "poem",
+            "We are learning a poem."
+        ],
+        [
+            "fairy tale",
+            "Grandma reads a fairy tale."
+        ],
+        [
+            "textbook",
+            "The textbook is in the backpack."
+        ],
+        [
+            "dictionary",
+            "I am looking up a word in the dictionary."
+        ],
+        [
+            "encyclopedia",
+            "The encyclopedia has many pictures."
+        ],
+        [
+            "magazine",
+            "I read a travel magazine."
+        ],
+        [
+            "newspaper",
+            "Grandad reads the newspaper."
+        ],
+        [
+            "author",
+            "Who is the author of this book?"
+        ],
+        [
+            "writer",
+            "Tolstoy is a great writer."
+        ],
+        [
+            "poet",
+            "Pushkin is a Russian poet."
+        ],
+        [
+            "translator",
+            "The translator translated the novel."
+        ],
+        [
+            "cover",
+            "The book has a beautiful cover."
+        ],
+        [
+            "binding",
+            "The old book has a leather binding."
+        ],
+        [
+            "page",
+            "Open page ten."
+        ],
+        [
+            "chapter",
+            "I have read the first chapter."
+        ],
+        [
+            "contents",
+            "Look at the contents at the end."
+        ],
+        [
+            "bookmark",
+            "The bookmark is in the book."
+        ],
+        [
+            "library card",
+            "Show your library card."
+        ],
+        [
+            "to borrow, to take",
+            "I want to take this book home."
+        ],
+        [
+            "to return",
+            "The book must be returned on Wednesday."
+        ],
+        [
+            "deadline",
+            "The return deadline is two weeks."
+        ],
+        [
+            "fine",
+            "You pay a fine for being late."
+        ],
+        [
+            "to extend",
+            "I extended the book for another week."
+        ],
+        [
+            "silence",
+            "Silence is needed in the library."
+        ],
+        [
+            "e-book",
+            "The e-book is in my bag."
+        ],
+        [
+            "audiobook",
+            "I listen to an audiobook on the road."
+        ],
+        [
+            "translation",
+            "This is a translation from English."
+        ],
+        [
+            "original",
+            "I read the novel in the original."
+        ],
+        [
+            "plot",
+            "The novel has an interesting plot."
+        ],
+        [
+            "hero, character",
+            "The main character is a young doctor."
+        ],
+        [
+            "edition",
+            "This is an old edition."
+        ],
+        [
+            "review",
+            "I read a review of the book."
+        ],
+        [
+            "bestseller",
+            "This book is a bestseller."
+        ],
+        [
+            "classics",
+            "I love Russian classics."
+        ],
+        [
+            "detective story",
+            "Mum is reading a detective story."
+        ],
+        [
+            "science fiction",
+            "My brother likes science fiction."
+        ],
+        [
+            "reading",
+            "Reading is my hobby."
+        ],
+        [
+            "to read aloud",
+            "She reads aloud to the children."
+        ],
+        [
+            "paper",
+            "The book is printed on good paper."
+        ],
+        [
+            "to write",
+            "He is writing a new book."
+        ],
+        [
+            "to find",
+            "I find the books I need."
+        ]
+    ],
+    "story": {
+        "title": "In the library",
+        "text": "Voy{I go} a{to} la{the} biblioteca{library} todos{every} los{the} sábados{Saturday}. Allí{there} hay{there is} silencio{silence} y{and} muchos{many} libros{books} en{on} los{the} estantes{shelves}. El{the} bibliotecario{librarian} me{me} ayuda{helps} a{to} buscar{look for} en{in} el{the} catálogo{catalogue}.\n\nHoy{today} tomo{I take} prestada{borrowed} una{a} novela{novel} de{by} un{a} escritor{writer} ruso{Russian} y{and} un{a} diccionario{dictionary}. Enseño{I show} mi{my} carné{card} de{of} biblioteca{library}. Tengo{I have} un{a} plazo{deadline} de{of} dos{two} semanas{weeks}.\n\nLeo{I read} el{the} primer{first} capítulo{chapter} en{in} la{the} sala{reading room} de{—} lectura{—}. La{the} trama{plot} es{is} muy{very} interesante{interesting}. Cuando{when} termino{I finish}, tengo{I have} que{to} devolver{return} el{the} libro{book}. ¡Me{me} encanta{I love} la{the} lectura{reading}!"
+    }
+}

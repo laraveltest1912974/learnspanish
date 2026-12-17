@@ -1,0 +1,313 @@
+{
+    "slug": "gory-i-zima",
+    "name_es": "Montañas e invierno",
+    "name_sr": "Planina i zima",
+    "description": "Sneg, skijanje, planinski vrhovi i topla odeća",
+    "words": [
+        [
+            "las montañas",
+            "planine",
+            "En verano vamos a las montañas.",
+            "Leti idemo u planine."
+        ],
+        [
+            "la montaña",
+            "planina, brdo",
+            "Esta montaña es muy alta.",
+            "Ova planina je veoma visoka."
+        ],
+        [
+            "la cima",
+            "vrh",
+            "Llegamos a la cima.",
+            "Stigli smo do vrha."
+        ],
+        [
+            "la ladera",
+            "padina",
+            "Los esquiadores bajan por la ladera.",
+            "Skijaši se spuštaju niz padinu."
+        ],
+        [
+            "el desfiladero",
+            "klisura",
+            "El río corre por el desfiladero.",
+            "Reka teče kroz klisuru."
+        ],
+        [
+            "el valle",
+            "dolina",
+            "En el valle hace calor.",
+            "U dolini je toplo."
+        ],
+        [
+            "el sendero",
+            "staza",
+            "Caminamos por un sendero de montaña.",
+            "Idemo planinskom stazom."
+        ],
+        [
+            "la roca",
+            "stena, litica",
+            "Un águila está posada en la roca.",
+            "Na steni sedi orao."
+        ],
+        [
+            "la cordillera",
+            "planinski venac",
+            "La cordillera del Cáucaso es muy larga.",
+            "Kavkaski venac je veoma dugačak."
+        ],
+        [
+            "el puerto",
+            "prevoj",
+            "Subimos hasta el puerto.",
+            "Popeli smo se na prevoj."
+        ],
+        [
+            "el glaciar",
+            "glečer",
+            "El glaciar brilla al sol.",
+            "Glečer se sjaji na suncu."
+        ],
+        [
+            "la cascada",
+            "vodopad",
+            "Vimos una cascada altísima.",
+            "Videli smo visok vodopad."
+        ],
+        [
+            "la cueva",
+            "pećina",
+            "En la cueva hace fresco.",
+            "U pećini je prohladno."
+        ],
+        [
+            "la nieve",
+            "sneg",
+            "Por la noche cayó mucha nieve.",
+            "Preko noći je palo mnogo snega."
+        ],
+        [
+            "el hielo",
+            "led",
+            "En el río hay hielo.",
+            "Na reci je led."
+        ],
+        [
+            "la helada",
+            "mraz",
+            "Hoy hay una fuerte helada.",
+            "Danas je jak mraz."
+        ],
+        [
+            "la ventisca",
+            "mećava",
+            "Fuera hay una ventisca.",
+            "Napolju je mećava."
+        ],
+        [
+            "el montón de nieve",
+            "smet",
+            "Junto a la casa hay un gran montón de nieve.",
+            "Ispred kuće je veliki smet."
+        ],
+        [
+            "el carámbano",
+            "ledenica",
+            "Del tejado cuelga un carámbano.",
+            "Sa krova visi ledenica."
+        ],
+        [
+            "la bola de nieve",
+            "grudva",
+            "Los niños lanzan bolas de nieve.",
+            "Deca bacaju grudve."
+        ],
+        [
+            "el muñeco de nieve",
+            "sneško Belić (snežni čovek)",
+            "Hicimos un muñeco de nieve.",
+            "Napravili smo sneška Belića."
+        ],
+        [
+            "los esquís",
+            "skije",
+            "Me he comprado esquís nuevos.",
+            "Kupio sam nove skije."
+        ],
+        [
+            "la tabla de snowboard",
+            "snoubord",
+            "Mi hermano va en tabla de snowboard.",
+            "Brat se snoubordom."
+        ],
+        [
+            "los patines",
+            "klizaljke",
+            "En invierno vamos a patinar.",
+            "Zimi se klizamo."
+        ],
+        [
+            "el trineo",
+            "sanke",
+            "Los niños van en trineo.",
+            "Deca se sankaju."
+        ],
+        [
+            "la estación de esquí",
+            "skijalište",
+            "Vamos a una estación de esquí.",
+            "Idemo na skijalište."
+        ],
+        [
+            "el telesquí",
+            "žičara (skijaška)",
+            "El telesquí funciona desde las nueve.",
+            "Žičara radi od devet."
+        ],
+        [
+            "el teleférico",
+            "žičara",
+            "Subimos en teleférico.",
+            "Popeli smo se žičarom."
+        ],
+        [
+            "el gorro",
+            "kapa",
+            "Ponte un gorro caliente.",
+            "Obuci toplu kapu."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Se me han mojado los guantes.",
+            "Moje rukavice su se pokvasile."
+        ],
+        [
+            "la bufanda",
+            "šal",
+            "La bufanda te abriga el cuello.",
+            "Šal greje vrat."
+        ],
+        [
+            "la chaqueta de abrigo",
+            "topla jakna",
+            "Tengo una chaqueta de abrigo.",
+            "Imam toplu jaknu."
+        ],
+        [
+            "las botas de fieltro",
+            "valenke (filcane čizme)",
+            "Con botas de fieltro no se pasa frío.",
+            "U valenkama nije hladno."
+        ],
+        [
+            "el termo",
+            "termos",
+            "En el termo hay té caliente.",
+            "U termosu je topao čaj."
+        ],
+        [
+            "el alud",
+            "lavina",
+            "Un alud es peligroso en la montaña.",
+            "U planinama je lavina opasna."
+        ],
+        [
+            "el alpinista",
+            "alpinista",
+            "Los alpinistas van hacia la cima.",
+            "Alpinisti idu ka vrhu."
+        ],
+        [
+            "la ascensión",
+            "uspon (na vrh)",
+            "La ascensión duró seis horas.",
+            "Uspon je trajao šest sati."
+        ],
+        [
+            "la altura",
+            "visina",
+            "La montaña tiene cuatro mil metros de altura.",
+            "Visina planine je četiri hiljade metara."
+        ],
+        [
+            "el eco",
+            "eho",
+            "En las montañas se oye el eco.",
+            "U planinama se čuje eho."
+        ],
+        [
+            "gélido",
+            "hladan",
+            "De las montañas sopla un viento gélido.",
+            "Hladan vetar duva sa planina."
+        ],
+        [
+            "resbaladizo",
+            "klizav",
+            "El camino está muy resbaladizo.",
+            "Put je veoma klizav."
+        ],
+        [
+            "congelarse",
+            "smrznuti se",
+            "Sin guantes me congelé.",
+            "Smrznuo sam se bez rukavica."
+        ],
+        [
+            "esquiar",
+            "voziti se (na skijama, sankama)",
+            "Vamos a esquiar.",
+            "Skijamo se."
+        ],
+        [
+            "subir",
+            "penjati se",
+            "Subimos por el sendero.",
+            "Penjemo se stazom."
+        ],
+        [
+            "bajar",
+            "spuštati se",
+            "Los esquiadores bajan rápido.",
+            "Skijaši se brzo spuštaju."
+        ],
+        [
+            "caer",
+            "padati",
+            "La nieve cae al suelo.",
+            "Sneg pada na zemlju."
+        ],
+        [
+            "derretirse",
+            "topiti se",
+            "En primavera la nieve se derrite.",
+            "Prolećem se sneg topi."
+        ],
+        [
+            "helarse",
+            "zamrzavati se",
+            "En invierno el río se hiela.",
+            "Zimi se reka zamrzava."
+        ],
+        [
+            "el invierno",
+            "zima",
+            "En invierno hay mucha nieve en las montañas.",
+            "Zimi u planinama ima mnogo snega."
+        ],
+        [
+            "el esquiador",
+            "skijaš",
+            "El esquiador baja rápido por la cuesta.",
+            "Skijaš se brzo spušta."
+        ]
+    ],
+    "story": {
+        "title_es": "Vacaciones de invierno en la montaña",
+        "title_sr": "Zimski raspust na planini",
+        "text": "En{u|en} invierno{zimi|invierno} vamos{idemo|ir} a{u|a} las{—|el} montañas{planine|montaña}. Hay{ima|haber} mucha{mnogo|mucho} nieve{snega|nieve} y{i|y} la{—|el} estación{stanica|estación} de{—|de} esquí{skijalište|esquí} está{je|estar} abierta{otvorena|abierto}. Me{mi|me} pongo{stavljam|poner} el{—|el} gorro{kapu|gorro}, los{—|el} guantes{rukavice|guante} y{i|y} una{jednu|un} chaqueta{jaknu|chaqueta} de{—|de} abrigo{toplu|abrigo}.\n\nSubimos{penjemo se|subir} en{—|en} teleférico{žičarom|teleférico} hasta{do|hasta} la{—|el} cima{vrha|cima}. Desde{sa|desde} allí{tamo|allí} los{—|el} esquiadores{skijaši|esquiador} bajan{se spuštaju|bajar} por{niz|por} la{—|el} ladera{padinu|ladera}. Mi{moj|mi} hermano{brat|hermano} usa{koristi|usar} la{—|el} tabla{tablu|tabla} de{za|de} snowboard{snoubord|snowboard} y{i|y} yo{ja|yo} uso{koristim|usar} los{—|el} esquís{skije|esquí}.\n\nLos{—|el} niños{deca|niño} lanzan{bacaju|lanzar} bolas{grudve|bola} de{—|de} nieve{—|nieve} y{i|y} hacen{prave|hacer} un{jednog|un} muñeco{sneška|muñeco}. Después{posle|después} bebemos{pijemo|beber} té{čaj|té} caliente{vruć|caliente} del{iz|de} termo{termosa|termo}. En{na|en} el{—|el} sendero{stazi|sendero} hay{ima|haber} hielo{leda|hielo} y{i|y} helada{mraza|helada}, pero{ali|pero} el{—|el} eco{jeka|eco} suena{zvuči|sonar} bonito{lepo|bonito}. ¡Me{mi|me} encanta{sviđa se|encantar} el{—|el} invierno{zima|invierno} en{u|en} la{—|el} montaña{planini|montaña}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "vannaya-i-gigiena",
+    "name_es": "El baño y la higiene",
+    "name_sr": "Kupatilo i higijena",
+    "description": "Tuširanje, pranje zuba i stvari za negu",
+    "words": [
+        [
+            "el baño",
+            "kupatilo",
+            "El baño está a la derecha.",
+            "Kupatilo je s desne strane."
+        ],
+        [
+            "la bañera",
+            "kada",
+            "Me gusta tumbarme en la bañera.",
+            "Volim da ležim u kadi."
+        ],
+        [
+            "la ducha",
+            "tuš",
+            "Me ducho todas las mañanas.",
+            "Tuširam se svako jutro."
+        ],
+        [
+            "el lavabo",
+            "lavabo",
+            "Lávate las manos en el lavabo.",
+            "Operi ruke u lavabou."
+        ],
+        [
+            "el grifo",
+            "slavina",
+            "Cierra el grifo, por favor.",
+            "Zatvori slavinu, molim te."
+        ],
+        [
+            "el agua caliente",
+            "topla voda",
+            "No hay agua caliente.",
+            "Nema tople vode."
+        ],
+        [
+            "el agua fría",
+            "hladna voda",
+            "Por la mañana me lavo con agua fría.",
+            "Ujutru se umivam hladnom vodom."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "El espejo cuelga sobre el lavabo.",
+            "Ogledalo visi iznad lavaboa."
+        ],
+        [
+            "el jabón",
+            "sapun",
+            "Pásame el jabón.",
+            "Dodaj mi sapun."
+        ],
+        [
+            "el champú",
+            "šampon",
+            "Este champú huele a manzana.",
+            "Ovaj šampon miriše na jabuku."
+        ],
+        [
+            "el gel de ducha",
+            "gel za tuširanje",
+            "El gel de ducha casi se ha acabado.",
+            "Gel za tuširanje je skoro gotov."
+        ],
+        [
+            "el cepillo de dientes",
+            "četkica za zube",
+            "Cada uno tiene su cepillo de dientes.",
+            "Svako ima svoju četkicu za zube."
+        ],
+        [
+            "la pasta de dientes",
+            "pasta za zube",
+            "Compra pasta de dientes.",
+            "Kupi pastu za zube."
+        ],
+        [
+            "la toalla",
+            "peškir",
+            "La toalla está en el radiador.",
+            "Peškir je na radijatoru."
+        ],
+        [
+            "el guante de baño",
+            "sunđer za kupanje",
+            "El guante de baño sirve para lavarse.",
+            "Sunđer služi za kupanje."
+        ],
+        [
+            "el peine",
+            "češalj",
+            "¿Dónde está mi peine?",
+            "Gde je moj češalj?"
+        ],
+        [
+            "el secador",
+            "fen",
+            "Ella se seca el pelo con el secador.",
+            "Suši kosu fenom."
+        ],
+        [
+            "la maquinilla de afeitar",
+            "brijač",
+            "Papá se afeita con maquinilla.",
+            "Tata se brije brijačem."
+        ],
+        [
+            "la espuma de afeitar",
+            "pena za brijanje",
+            "La espuma de afeitar está en el armarito.",
+            "Pena za brijanje je u ormariću."
+        ],
+        [
+            "el papel higiénico",
+            "toalet papir",
+            "Se ha acabado el papel higiénico.",
+            "Toalet papir je ostao bez zalihe."
+        ],
+        [
+            "el inodoro",
+            "šolja (WC)",
+            "Hay que limpiar el inodoro.",
+            "Šolju treba čistiti."
+        ],
+        [
+            "la lavadora",
+            "veš mašina",
+            "La lavadora está en el baño.",
+            "Veš mašina je u kupatilu."
+        ],
+        [
+            "el armarito",
+            "ormarić",
+            "Las medicinas están en el armarito.",
+            "Lekovi su u ormariću."
+        ],
+        [
+            "el desodorante",
+            "dezodorans",
+            "No olvides el desodorante.",
+            "Ne zaboravi dezodorans."
+        ],
+        [
+            "la crema",
+            "krem",
+            "La crema de manos está en el estante.",
+            "Krem za ruke je na polici."
+        ],
+        [
+            "el albornoz",
+            "bade-mantil",
+            "Después de la ducha me pongo el albornoz.",
+            "Posle tuša oblačim bade-mantil."
+        ],
+        [
+            "la alfombrilla",
+            "prostirka",
+            "En el suelo hay una alfombrilla.",
+            "Na podu je prostirka."
+        ],
+        [
+            "la cortina de ducha",
+            "zavesa (za tuš)",
+            "Corre la cortina de ducha.",
+            "Navuci zavesu u kupatilu."
+        ],
+        [
+            "el cubo",
+            "kofa",
+            "El trapo está en el cubo.",
+            "U kofi je krpa."
+        ],
+        [
+            "lavar la ropa",
+            "prati (veš)",
+            "Lavo la ropa los sábados.",
+            "Veš perem subotom."
+        ],
+        [
+            "el detergente",
+            "deterdžent (prašak)",
+            "El detergente está en el estante.",
+            "Deterdžent je na polici."
+        ],
+        [
+            "limpio",
+            "čist",
+            "La toalla está limpia.",
+            "Peškir je čist."
+        ],
+        [
+            "sucio",
+            "prljav",
+            "Las manos sucias hay que lavarlas.",
+            "Prljave ruke treba oprati."
+        ],
+        [
+            "lavar",
+            "prati",
+            "Nos lavamos las manos antes de comer.",
+            "Perem ruke pre jela."
+        ],
+        [
+            "lavarse",
+            "umivati se",
+            "Se lava la cara todas las mañanas.",
+            "Umiva se svako jutro."
+        ],
+        [
+            "cepillarse los dientes",
+            "prati zube",
+            "Los niños se cepillan los dientes dos veces al día.",
+            "Deca peru zube dva puta dnevno."
+        ],
+        [
+            "ducharse",
+            "tuširati se",
+            "Por la noche me ducho.",
+            "Uveče se tuširam."
+        ],
+        [
+            "secarse",
+            "brisati se",
+            "Se seca con una toalla.",
+            "Briše se peškirom."
+        ],
+        [
+            "afeitarse",
+            "brijati se",
+            "Papá se afeita por la mañana.",
+            "Tata se brije ujutru."
+        ],
+        [
+            "peinarse",
+            "češljati se",
+            "Ella se peina delante del espejo.",
+            "Češlja se ispred ogledala."
+        ],
+        [
+            "lavarse el pelo",
+            "prati kosu",
+            "Me lavo el pelo con champú.",
+            "Perem kosu šamponom."
+        ],
+        [
+            "secar",
+            "sušiti",
+            "La ropa se seca en el balcón.",
+            "Veš se suši na balkonu."
+        ],
+        [
+            "oler",
+            "mirisati",
+            "El jabón huele bien.",
+            "Sapun prijatno miriše."
+        ],
+        [
+            "el cuenco",
+            "činija",
+            "Echa agua en el cuenco.",
+            "Sipaj vodu u činiju."
+        ],
+        [
+            "la esponja",
+            "sunđer",
+            "La esponja está junto al grifo.",
+            "Sunđer je kraj slavine."
+        ],
+        [
+            "el cepillo",
+            "četka",
+            "Para el suelo hace falta un cepillo.",
+            "Za pod je potrebna četka."
+        ],
+        [
+            "el vapor",
+            "para",
+            "En el baño hay mucho vapor.",
+            "U kupatilu ima mnogo pare."
+        ],
+        [
+            "el ventilador",
+            "ventilator",
+            "Enciende el ventilador.",
+            "Uključi ventilator."
+        ],
+        [
+            "el desagüe",
+            "odvod",
+            "El desagüe está atascado.",
+            "Odvod se zapušio."
+        ],
+        [
+            "la tubería",
+            "cev",
+            "La tubería pierde agua.",
+            "Cev curi."
+        ]
+    ],
+    "story": {
+        "title_es": "Por la mañana en el baño",
+        "title_sr": "Jutro u kupatilu",
+        "text": "Por{ujutru|por} la{—|el} mañana{jutro|mañana} voy{idem|ir} al{u|a} baño{kupatilo|baño}. Primero{prvo|primero} abro{otvaram|abrir} el{—|el} grifo{slavinu|grifo} y{i|y} me{se|me} lavo{perem|lavarse} la{—|el} cara{lice|cara} en{u|en} el{—|el} lavabo{lavabou|lavabo} con{sa|con} agua{vodom|agua} fría{hladnom|frío}. Después{posle|después} me{se|me} cepillo{perem|cepillarse} los{—|el} dientes{zube|diente} con{sa|con} la{—|el} pasta{pastom|pasta}.\n\nLuego{zatim|luego} me{se|me} ducho{tuširam|ducharse}. Uso{koristim|usar} jabón{sapun|jabón} y{i|y} champú{šampon|champú}. Salgo{izlazim|salir} de{iz|de} la{—|el} ducha{tuša|ducha} y{i|y} me{se|me} seco{brišem|secarse} con{sa|con} una{jednim|un} toalla{peškirom|toalla} limpia{čistim|limpio}. Me{se|me} pongo{stavljam|poner} el{—|el} albornoz{bade-mantil|albornoz}.\n\nMi{moj|mi} padre{otac|padre} se{se|se} afeita{brije|afeitarse} delante{ispred|delante} del{—|de} espejo{ogledala|espejo} y{i|y} mi{moja|mi} hermana{sestra|hermana} se{se|se} seca{suši|secar} el{—|el} pelo{kosu|pelo} con{sa|con} el{—|el} secador{fenom|secador}. En{u|en} el{—|el} baño{kupatilu|baño} hay{ima|haber} mucho{mnogo|mucho} vapor{pare|vapor}. ¡Ya{već|ya} estoy{sam|estar} fresco{svež|fresco} para{za|para} el{—|el} día{dan|día}!"
+    }
+}

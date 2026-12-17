@@ -1,0 +1,313 @@
+{
+    "slug": "biblioteka",
+    "name_es": "La biblioteca y los libros",
+    "name_sr": "Biblioteka i knjige",
+    "description": "Knjige, pisci, čitanje i pozajmljivanje",
+    "words": [
+        [
+            "la biblioteca",
+            "biblioteka",
+            "Me he apuntado a la biblioteca.",
+            "Učlanio sam se u biblioteku."
+        ],
+        [
+            "el libro",
+            "knjiga",
+            "Este libro es muy interesante.",
+            "Ova knjiga je veoma zanimljiva."
+        ],
+        [
+            "la sala de lectura",
+            "čitaonica",
+            "En la sala de lectura hay silencio.",
+            "U čitaonici je tiho."
+        ],
+        [
+            "el lector",
+            "čitalac",
+            "Los lectores se llevan los libros a casa.",
+            "Čitaoci nose knjige kući."
+        ],
+        [
+            "el bibliotecario",
+            "bibliotekar",
+            "El bibliotecario ayuda a encontrar un libro.",
+            "Bibliotekar pomaže da se nađe knjiga."
+        ],
+        [
+            "el catálogo",
+            "katalog",
+            "Busca el libro en el catálogo.",
+            "Potraži knjigu u katalogu."
+        ],
+        [
+            "el estante",
+            "polica",
+            "Los libros están en el estante.",
+            "Knjige stoje na polici."
+        ],
+        [
+            "la novela",
+            "roman",
+            "Está leyendo una novela histórica.",
+            "Čita istorijski roman."
+        ],
+        [
+            "el cuento",
+            "priča (književna)",
+            "Este cuento es muy corto.",
+            "Ova priča je veoma kratka."
+        ],
+        [
+            "el poema",
+            "pesma (pesnička)",
+            "Estamos aprendiendo un poema.",
+            "Učimo pesmu napamet."
+        ],
+        [
+            "el cuento de hadas",
+            "bajka",
+            "La abuela lee un cuento de hadas.",
+            "Baka čita bajku."
+        ],
+        [
+            "el libro de texto",
+            "udžbenik",
+            "El libro de texto está en la mochila.",
+            "Udžbenik je u rancu."
+        ],
+        [
+            "el diccionario",
+            "rečnik",
+            "Busco una palabra en el diccionario.",
+            "Tražim reč u rečniku."
+        ],
+        [
+            "la enciclopedia",
+            "enciklopedija",
+            "La enciclopedia tiene muchas imágenes.",
+            "U enciklopediji ima mnogo slika."
+        ],
+        [
+            "la revista",
+            "časopis",
+            "Leo una revista de viajes.",
+            "Čitam časopis o putovanjima."
+        ],
+        [
+            "el periódico",
+            "novine",
+            "El abuelo lee el periódico.",
+            "Deda čita novine."
+        ],
+        [
+            "el autor",
+            "autor",
+            "¿Quién es el autor de este libro?",
+            "Ko je autor ove knjige?"
+        ],
+        [
+            "el escritor",
+            "pisac",
+            "Tolstói es un gran escritor.",
+            "Tolstoj je veliki pisac."
+        ],
+        [
+            "el poeta",
+            "pesnik",
+            "Pushkin es un poeta ruso.",
+            "Puškin je ruski pesnik."
+        ],
+        [
+            "el traductor",
+            "prevodilac",
+            "El traductor tradujo la novela.",
+            "Prevodilac je preveo roman."
+        ],
+        [
+            "la cubierta",
+            "korice",
+            "El libro tiene una cubierta preciosa.",
+            "Knjiga ima lepe korice."
+        ],
+        [
+            "la encuadernación",
+            "povez",
+            "El libro antiguo tiene encuadernación de piel.",
+            "Stara knjiga ima kožni povez."
+        ],
+        [
+            "la página",
+            "stranica",
+            "Abre la página diez.",
+            "Otvori stranu deset."
+        ],
+        [
+            "el capítulo",
+            "poglavlje",
+            "He leído el primer capítulo.",
+            "Pročitao sam prvo poglavlje."
+        ],
+        [
+            "el índice",
+            "sadržaj",
+            "Mira el índice al final.",
+            "Pogledaj sadržaj na kraju."
+        ],
+        [
+            "el marcapáginas",
+            "straničnik",
+            "El marcapáginas está en el libro.",
+            "Straničnik je u knjizi."
+        ],
+        [
+            "el carné de biblioteca",
+            "članska karta (biblioteke)",
+            "Enseñe su carné de biblioteca.",
+            "Pokažite člansku kartu."
+        ],
+        [
+            "tomar prestado",
+            "uzeti",
+            "Quiero llevarme este libro a casa.",
+            "Želim da uzmem ovu knjigu kući."
+        ],
+        [
+            "devolver",
+            "vratiti",
+            "El libro hay que devolverlo el miércoles.",
+            "Knjigu treba vratiti u sredu."
+        ],
+        [
+            "el plazo",
+            "rok",
+            "El plazo de devolución es de dos semanas.",
+            "Rok za vraćanje je dve nedelje."
+        ],
+        [
+            "la multa",
+            "kazna (zakasnina)",
+            "Por el retraso se paga una multa.",
+            "Za kašnjenje se plaća kazna."
+        ],
+        [
+            "prorrogar",
+            "produžiti",
+            "He prorrogado el libro una semana más.",
+            "Produžio sam knjigu za još nedelju dana."
+        ],
+        [
+            "el silencio",
+            "tišina",
+            "En la biblioteca hace falta silencio.",
+            "U biblioteci je potrebna tišina."
+        ],
+        [
+            "el libro electrónico",
+            "elektronska knjiga",
+            "El libro electrónico está en mi bolso.",
+            "Elektronska knjiga je u torbi."
+        ],
+        [
+            "el audiolibro",
+            "audio knjiga",
+            "Escucho un audiolibro en el camino.",
+            "U putu slušam audio knjigu."
+        ],
+        [
+            "la traducción",
+            "prevod",
+            "Es una traducción del inglés.",
+            "Ovo je prevod sa engleskog."
+        ],
+        [
+            "el original",
+            "original",
+            "Leí la novela en el original.",
+            "Čitam roman u originalu."
+        ],
+        [
+            "la trama",
+            "zaplet, radnja",
+            "La novela tiene una trama interesante.",
+            "Roman ima zanimljivu radnju."
+        ],
+        [
+            "el protagonista",
+            "junak",
+            "El protagonista es un joven médico.",
+            "Glavni junak je mladi lekar."
+        ],
+        [
+            "la edición",
+            "izdanje",
+            "Es una edición antigua.",
+            "Ovo je staro izdanje."
+        ],
+        [
+            "la reseña",
+            "osvrt, recenzija",
+            "Leí una reseña del libro.",
+            "Pročitao sam osvrt na knjigu."
+        ],
+        [
+            "el superventas",
+            "bestseler",
+            "Este libro es un superventas.",
+            "Ova knjiga je bestseler."
+        ],
+        [
+            "los clásicos",
+            "klasika",
+            "Me encantan los clásicos rusos.",
+            "Volim rusku klasiku."
+        ],
+        [
+            "la novela policíaca",
+            "detektivski roman",
+            "Mamá lee una novela policíaca.",
+            "Mama čita detektivski roman."
+        ],
+        [
+            "la ciencia ficción",
+            "naučna fantastika",
+            "A mi hermano le gusta la ciencia ficción.",
+            "Brat voli naučnu fantastiku."
+        ],
+        [
+            "la lectura",
+            "čitanje",
+            "La lectura es mi afición.",
+            "Čitanje je moj hobi."
+        ],
+        [
+            "leer en voz alta",
+            "čitati naglas",
+            "Ella lee en voz alta a los niños.",
+            "Ona čita naglas deci."
+        ],
+        [
+            "el papel",
+            "papir",
+            "El libro está impreso en buen papel.",
+            "Knjiga je štampana na dobrom papiru."
+        ],
+        [
+            "escribir",
+            "pisati",
+            "Está escribiendo un libro nuevo.",
+            "On piše novu knjigu."
+        ],
+        [
+            "encontrar",
+            "nalaziti",
+            "Encuentro los libros que necesito.",
+            "Nalazim potrebne knjige."
+        ]
+    ],
+    "story": {
+        "title_es": "En la biblioteca",
+        "title_sr": "U biblioteci",
+        "text": "Voy{idem|ir} a{u|a} la{—|el} biblioteca{biblioteku|biblioteca} todos{svakog|todo} los{—|el} sábados{subote|sábado}. Allí{tamo|allí} hay{ima|haber} silencio{tišina|silencio} y{i|y} muchos{mnogo|mucho} libros{knjiga|libro} en{na|en} los{—|el} estantes{policama|estante}. El{—|el} bibliotecario{bibliotekar|bibliotecario} me{mi|me} ayuda{pomaže|ayudar} a{da|a} buscar{tražim|buscar} en{u|en} el{—|el} catálogo{katalogu|catálogo}.\n\nHoy{danas|hoy} tomo{uzimam|tomar} prestada{na pozajmicu|prestado} una{jednu|un} novela{roman|novela} de{od|de} un{jednog|un} escritor{pisca|escritor} ruso{ruskog|ruso} y{i|y} un{jedan|un} diccionario{rečnik|diccionario}. Enseño{pokazujem|enseñar} mi{svoju|mi} carné{člansku|carné} de{—|de} biblioteca{biblioteke|biblioteca}. Tengo{imam|tener} un{rok|un} plazo{—|plazo} de{od|de} dos{dve|dos} semanas{nedelje|semana}.\n\nLeo{čitam|leer} el{—|el} primer{prvo|primero} capítulo{poglavlje|capítulo} en{u|en} la{—|el} sala{čitaonici|sala} de{—|de} lectura{—|lectura}. La{—|el} trama{zaplet|trama} es{je|ser} muy{veoma|muy} interesante{zanimljiv|interesante}. Cuando{kada|cuando} termino{završim|terminar}, tengo{moram|tener} que{da|que} devolver{vratim|devolver} el{—|el} libro{knjigu|libro}. ¡Me{mi|me} encanta{sviđa se|encantar} la{—|el} lectura{čitanje|lectura}!"
+    }
+}

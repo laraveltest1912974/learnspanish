@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="day" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#e9d5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#day)"/>
+  <circle cx="40" cy="40" r="24" fill="#fbbf24"/>
+  <g stroke="#fbbf24" stroke-width="4" stroke-linecap="round">
+    <path d="M40 6 v-0 M40 4 v8 M40 68 v8 M4 40 h8 M68 40 h8 M14 14 l6 6 M60 60 l6 6 M66 14 l-6 6 M20 60 l-6 6"/>
+  </g>
+  <path d="M250 18 a24 24 0 1 0 28 30 a20 20 0 0 1 -28 -30z" fill="#6366f1"/>
+  <circle cx="290" cy="30" r="2.5" fill="#fff"/>
+  <circle cx="268" cy="64" r="2" fill="#fff"/>
+  <circle cx="300" cy="62" r="2" fill="#fff"/>
+  <!-- clock -->
+  <circle cx="160" cy="104" r="62" fill="#fff" stroke="#7c3aed" stroke-width="8"/>
+  <g stroke="#475569" stroke-width="4" stroke-linecap="round">
+    <path d="M160 52 v10 M160 146 v10 M108 104 h10 M202 104 h10"/>
+  </g>
+  <g stroke="#cbd5e1" stroke-width="3" stroke-linecap="round">
+    <path d="M186 59 l-5 9 M134 59 l5 9 M186 149 l-5 -9 M134 149 l5 -9 M213 78 l-9 5 M107 78 l9 5 M213 130 l-9 -5 M107 130 l9 -5"/>
+  </g>
+  <path d="M160 104 l0 -34" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M160 104 l26 16" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M160 104 l-36 12" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="160" cy="104" r="6" fill="#7c3aed"/>
+  <!-- alarm bells -->
+  <circle cx="110" cy="52" r="14" fill="#a78bfa"/>
+  <circle cx="210" cy="52" r="14" fill="#a78bfa"/>
+  <!-- mug -->
+  <rect x="26" y="136" width="40" height="38" rx="8" fill="#fff"/>
+  <path d="M66 146 q16 4 0 20" stroke="#fff" stroke-width="6" fill="none"/>
+  <path d="M38 126 q-6 -8 0 -14 M50 126 q-6 -8 0 -14" stroke="#a8a29e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- book -->
+  <rect x="244" y="150" width="62" height="22" rx="3" fill="#10b981"/>
+  <rect x="248" y="154" width="54" height="14" fill="#d1fae5"/>
+</svg>

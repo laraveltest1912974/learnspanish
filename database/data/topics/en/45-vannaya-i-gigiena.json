@@ -1,0 +1,210 @@
+{
+    "name": "Bathroom and hygiene",
+    "description": "Showering, brushing teeth and toiletries",
+    "words": [
+        [
+            "bathroom",
+            "The bathroom is on the right."
+        ],
+        [
+            "bathtub",
+            "I like lying in the bath."
+        ],
+        [
+            "shower",
+            "I take a shower every morning."
+        ],
+        [
+            "sink",
+            "Wash your hands in the sink."
+        ],
+        [
+            "tap",
+            "Turn off the tap, please."
+        ],
+        [
+            "hot water",
+            "There is no hot water."
+        ],
+        [
+            "cold water",
+            "In the morning I wash with cold water."
+        ],
+        [
+            "mirror",
+            "The mirror hangs above the sink."
+        ],
+        [
+            "soap",
+            "Pass me the soap."
+        ],
+        [
+            "shampoo",
+            "This shampoo smells of apple."
+        ],
+        [
+            "shower gel",
+            "The shower gel is almost finished."
+        ],
+        [
+            "toothbrush",
+            "Everyone has their own toothbrush."
+        ],
+        [
+            "toothpaste",
+            "Buy some toothpaste."
+        ],
+        [
+            "towel",
+            "The towel is on the radiator."
+        ],
+        [
+            "washcloth",
+            "A washcloth is for washing."
+        ],
+        [
+            "comb",
+            "Where is my comb?"
+        ],
+        [
+            "hair dryer",
+            "She dries her hair with a hair dryer."
+        ],
+        [
+            "razor",
+            "Dad shaves with a razor."
+        ],
+        [
+            "shaving foam",
+            "The shaving foam is in the cabinet."
+        ],
+        [
+            "toilet paper",
+            "We have run out of toilet paper."
+        ],
+        [
+            "toilet",
+            "The toilet needs cleaning."
+        ],
+        [
+            "washing machine",
+            "The washing machine is in the bathroom."
+        ],
+        [
+            "cabinet",
+            "The medicines are in the cabinet."
+        ],
+        [
+            "deodorant",
+            "Don't forget the deodorant."
+        ],
+        [
+            "cream",
+            "The hand cream is on the shelf."
+        ],
+        [
+            "bathrobe",
+            "After the shower I put on a bathrobe."
+        ],
+        [
+            "bath mat",
+            "There is a mat on the floor."
+        ],
+        [
+            "shower curtain",
+            "Draw the shower curtain."
+        ],
+        [
+            "bucket",
+            "A cloth is in the bucket."
+        ],
+        [
+            "to wash (clothes)",
+            "I wash clothes on Saturdays."
+        ],
+        [
+            "washing powder",
+            "The washing powder is on the shelf."
+        ],
+        [
+            "clean",
+            "The towel is clean."
+        ],
+        [
+            "dirty",
+            "Dirty hands must be washed."
+        ],
+        [
+            "to wash",
+            "We wash our hands before eating."
+        ],
+        [
+            "to wash (oneself)",
+            "He washes his face every morning."
+        ],
+        [
+            "to brush teeth",
+            "Children brush their teeth twice a day."
+        ],
+        [
+            "to take a shower",
+            "In the evening I take a shower."
+        ],
+        [
+            "to dry oneself",
+            "He dries himself with a towel."
+        ],
+        [
+            "to shave",
+            "Dad shaves in the morning."
+        ],
+        [
+            "to comb one's hair",
+            "She combs her hair at the mirror."
+        ],
+        [
+            "to wash one's hair",
+            "I wash my hair with shampoo."
+        ],
+        [
+            "to dry",
+            "The washing is dried on the balcony."
+        ],
+        [
+            "to smell",
+            "The soap smells nice."
+        ],
+        [
+            "bowl",
+            "Pour water into the bowl."
+        ],
+        [
+            "sponge",
+            "The sponge is by the tap."
+        ],
+        [
+            "brush",
+            "You need a brush for the floor."
+        ],
+        [
+            "steam",
+            "There is a lot of steam in the bathroom."
+        ],
+        [
+            "fan",
+            "Turn on the fan."
+        ],
+        [
+            "drain",
+            "The drain is blocked."
+        ],
+        [
+            "pipe",
+            "The pipe is leaking."
+        ]
+    ],
+    "story": {
+        "title": "Morning in the bathroom",
+        "text": "Por{in} la{the} mañana{morning} voy{I go} al{to the} baño{bathroom}. Primero{first} abro{I open} el{the} grifo{tap} y{and} me{myself} lavo{wash} la{the} cara{face} en{in} el{the} lavabo{sink} con{with} agua{water} fría{cold}. Después{then} me{myself} cepillo{brush} los{the} dientes{teeth} con{with} la{the} pasta{paste}.\n\nLuego{then} me{myself} ducho{shower}. Uso{I use} jabón{soap} y{and} champú{shampoo}. Salgo{I get out} de{out of} la{the} ducha{shower} y{and} me{myself} seco{dry} con{with} una{a} toalla{towel} limpia{clean}. Me{myself} pongo{put on} el{the} albornoz{bathrobe}.\n\nMi{my} padre{father} se{—} afeita{shaves} delante{in front} del{of the} espejo{mirror} y{and} mi{my} hermana{sister} se{—} seca{dries} el{the} pelo{hair} con{with} el{the} secador{hairdryer}. En{in} el{the} baño{bathroom} hay{there is} mucho{a lot of} vapor{steam}. ¡Ya{already} estoy{I am} fresco{fresh} para{for} el{the} día{day}!"
+    }
+}

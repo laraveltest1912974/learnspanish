@@ -1,0 +1,210 @@
+{
+    "name": "Daily routine",
+    "description": "From waking up to going to bed, and how often",
+    "words": [
+        [
+            "to wake up",
+            "I wake up at seven o'clock."
+        ],
+        [
+            "to get up",
+            "It is hard for me to get up early."
+        ],
+        [
+            "alarm clock",
+            "The alarm clock rings at six."
+        ],
+        [
+            "morning exercises",
+            "Every morning I do exercises."
+        ],
+        [
+            "to wash",
+            "I wash with cold water."
+        ],
+        [
+            "to get dressed",
+            "The children get dressed for school."
+        ],
+        [
+            "to have breakfast",
+            "We have breakfast together."
+        ],
+        [
+            "breakfast",
+            "We have porridge for breakfast."
+        ],
+        [
+            "to get (somewhere)",
+            "I get to work by metro."
+        ],
+        [
+            "to work",
+            "He works in a bank."
+        ],
+        [
+            "working day",
+            "The working day begins at nine."
+        ],
+        [
+            "break",
+            "We have a lunch break."
+        ],
+        [
+            "to have lunch",
+            "We have lunch in the canteen."
+        ],
+        [
+            "lunch",
+            "Lunch is at one o'clock."
+        ],
+        [
+            "to study",
+            "My daughter studies at university."
+        ],
+        [
+            "to come back",
+            "I come home at six."
+        ],
+        [
+            "to rest",
+            "I rest after work."
+        ],
+        [
+            "to go for a walk",
+            "In the evening we walk in the park."
+        ],
+        [
+            "to cook",
+            "Mum is cooking dinner."
+        ],
+        [
+            "dinner",
+            "Dinner is at seven in the evening."
+        ],
+        [
+            "to have dinner",
+            "We have dinner as a whole family."
+        ],
+        [
+            "to tidy up",
+            "I clean the flat on Saturdays."
+        ],
+        [
+            "to read",
+            "I read a book before bed."
+        ],
+        [
+            "to watch TV",
+            "In the evening we watch TV."
+        ],
+        [
+            "to go to bed",
+            "I go to bed at eleven."
+        ],
+        [
+            "to fall asleep",
+            "The child falls asleep quickly."
+        ],
+        [
+            "sleep",
+            "Healthy sleep is very important."
+        ],
+        [
+            "morning",
+            "The morning starts with coffee."
+        ],
+        [
+            "day",
+            "It is a hot day today."
+        ],
+        [
+            "evening",
+            "Guests arrive in the evening."
+        ],
+        [
+            "night",
+            "Everyone sleeps at night."
+        ],
+        [
+            "early",
+            "I get up very early."
+        ],
+        [
+            "late",
+            "He goes to bed late."
+        ],
+        [
+            "always",
+            "I always drink tea in the morning."
+        ],
+        [
+            "usually",
+            "Usually I have lunch at home."
+        ],
+        [
+            "sometimes",
+            "Sometimes we have dinner at a café."
+        ],
+        [
+            "often",
+            "We often go to the cinema."
+        ],
+        [
+            "rarely",
+            "He rarely watches TV."
+        ],
+        [
+            "never",
+            "I never arrive late."
+        ],
+        [
+            "first",
+            "First I drink water."
+        ],
+        [
+            "then",
+            "Then I go to work."
+        ],
+        [
+            "after",
+            "After lunch I go for a walk."
+        ],
+        [
+            "before",
+            "Before sleep I read."
+        ],
+        [
+            "habit",
+            "Tea in the morning is my habit."
+        ],
+        [
+            "schedule",
+            "I have a busy schedule."
+        ],
+        [
+            "day off",
+            "I have a day off on Sunday."
+        ],
+        [
+            "weekdays",
+            "On weekdays I get up early."
+        ],
+        [
+            "time",
+            "I have little time."
+        ],
+        [
+            "hour",
+            "The journey takes an hour."
+        ],
+        [
+            "minute",
+            "Wait one minute."
+        ]
+    ],
+    "story": {
+        "title": "My ordinary day",
+        "text": "Mi{my} día{day} es{is} normal{ordinary}. Me{myself} despierto{wake up} a{at} las{the} siete{seven} y{and} me{myself} levanto{get up}. Hago{I do} gimnasia{exercises} matutina{morning}, me{myself} lavo{wash} y{and} me{myself} visto{get dressed}. Después{then} desayuno{I have breakfast} con{with} la{the} familia{family}.\n\nLos{the} días{days} laborables{working} llego{I arrive} al{at the} trabajo{work} a{at} las{the} nueve{nine} y{and} trabajo{I work} hasta{until} la{the} una{one}. En{in} el{the} descanso{break} almuerzo{I have lunch}. Por{in} la{the} tarde{afternoon} regreso{I return} a{to} casa{home} y{and} descanso{I rest}.\n\nPor{in} la{the} noche{evening} cocino{I cook} la{the} cena{dinner}, cenamos{we have dinner} y{and} vemos{we watch} la{the} televisión{television}. Antes{before} de{of} dormir{sleeping} leo{I read} un{a} libro{book}. Me{myself} acuesto{go to bed} a{at} las{the} once{eleven}. ¡Siempre{always} duermo{I sleep} bien{well}!"
+    }
+}

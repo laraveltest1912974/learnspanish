@@ -1,0 +1,210 @@
+{
+    "name": "Music and instruments",
+    "description": "Songs, instruments, concerts and bands",
+    "words": [
+        [
+            "music",
+            "I listen to music every day."
+        ],
+        [
+            "song",
+            "This is my favourite song."
+        ],
+        [
+            "melody",
+            "The song has a beautiful melody."
+        ],
+        [
+            "lyrics",
+            "I know the lyrics of this song."
+        ],
+        [
+            "voice",
+            "She has a wonderful voice."
+        ],
+        [
+            "singer (male)",
+            "This singer is known across the country."
+        ],
+        [
+            "singer (female)",
+            "The singer is singing on stage."
+        ],
+        [
+            "guitar",
+            "My brother plays the guitar."
+        ],
+        [
+            "piano",
+            "There is a piano in the room."
+        ],
+        [
+            "grand piano",
+            "A white grand piano is on the stage."
+        ],
+        [
+            "violin",
+            "The violin sounds very gentle."
+        ],
+        [
+            "drum",
+            "The drum sounds loud."
+        ],
+        [
+            "trumpet",
+            "He plays the trumpet."
+        ],
+        [
+            "flute",
+            "My sister plays the flute."
+        ],
+        [
+            "accordion",
+            "Grandad plays the accordion."
+        ],
+        [
+            "balalaika",
+            "The balalaika is a Russian folk instrument."
+        ],
+        [
+            "instrument",
+            "Which instrument do you play?"
+        ],
+        [
+            "orchestra",
+            "The orchestra plays Tchaikovsky."
+        ],
+        [
+            "choir",
+            "The children sing in the choir."
+        ],
+        [
+            "concert",
+            "We are going to a concert."
+        ],
+        [
+            "conductor",
+            "The conductor raises his hands."
+        ],
+        [
+            "composer",
+            "Tchaikovsky is a great composer."
+        ],
+        [
+            "note",
+            "I am learning the notes."
+        ],
+        [
+            "rhythm",
+            "This song has a fast rhythm."
+        ],
+        [
+            "musician",
+            "A musician is playing in the street."
+        ],
+        [
+            "band",
+            "Our band rehearses in the evening."
+        ],
+        [
+            "album",
+            "A new album has come out."
+        ],
+        [
+            "headphones",
+            "I listen to music with headphones."
+        ],
+        [
+            "speaker",
+            "Turn the speaker up."
+        ],
+        [
+            "microphone",
+            "The singer takes the microphone."
+        ],
+        [
+            "stage",
+            "The band comes on stage."
+        ],
+        [
+            "hall",
+            "The hall was full."
+        ],
+        [
+            "listener",
+            "The listeners clap."
+        ],
+        [
+            "applause",
+            "Applause rang out in the hall."
+        ],
+        [
+            "to sing",
+            "She loves to sing."
+        ],
+        [
+            "to play",
+            "He plays the piano."
+        ],
+        [
+            "to listen",
+            "We listen to the radio."
+        ],
+        [
+            "to dance",
+            "Everyone dances to the music."
+        ],
+        [
+            "to compose",
+            "He composes songs."
+        ],
+        [
+            "rehearsal",
+            "The rehearsal begins at six."
+        ],
+        [
+            "festival",
+            "In summer we go to a festival."
+        ],
+        [
+            "disc",
+            "He collects old CDs."
+        ],
+        [
+            "classical music",
+            "Grandma likes classical music."
+        ],
+        [
+            "jazz",
+            "In the evenings he listens to jazz."
+        ],
+        [
+            "rock",
+            "My brother likes rock."
+        ],
+        [
+            "pop music",
+            "Pop music plays in shops."
+        ],
+        [
+            "folk song",
+            "We sing folk songs."
+        ],
+        [
+            "music lesson",
+            "The music lesson is on Wednesday."
+        ],
+        [
+            "loudly",
+            "Don't play the music so loud."
+        ],
+        [
+            "quietly",
+            "She quietly sings a lullaby."
+        ]
+    ],
+    "story": {
+        "title": "A concert in the park",
+        "text": "Hoy{today} hay{there is} un{a} concierto{concert} en{in} el{the} parque{park}. Voy{I go} con{with} mi{my} hermano{brother} y{and} mis{my} amigos{friends}. En{on} el{the} escenario{stage} hay{there are} un{a} piano{piano}, una{a} guitarra{guitar} y{and} un{a} tambor{drum}.\n\nLa{the} cantante{singer} tiene{has} una{a} voz{voice} maravillosa{wonderful}. El{the} grupo{band} toca{plays} su{their} álbum{album} nuevo{new} y{and} todos{everyone} bailan{dance} al{to the} ritmo{rhythm}. El{the} violín{violin} suena{sounds} suave{gentle} y{and} la{the} melodía{melody} es{is} preciosa{lovely}.\n\nLos{the} oyentes{listeners} aplauden{applaud} mucho{a lot}. Al{at the} final{end} la{the} orquesta{orchestra} toca{plays} música{music} clásica{classical}. ¡Me{me} encanta{I love} la{the} música{music}!"
+    }
+}

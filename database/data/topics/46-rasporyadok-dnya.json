@@ -1,0 +1,313 @@
+{
+    "slug": "rasporyadok-dnya",
+    "name_es": "La rutina diaria",
+    "name_sr": "Dnevna rutina",
+    "description": "Od buđenja do spavanja, i koliko često",
+    "words": [
+        [
+            "despertarse",
+            "buditi se",
+            "Me despierto a las siete.",
+            "Budim se u sedam sati."
+        ],
+        [
+            "levantarse",
+            "ustati",
+            "Me cuesta levantarme temprano.",
+            "Teško mi je da ustajem rano."
+        ],
+        [
+            "el despertador",
+            "budilnik",
+            "El despertador suena a las seis.",
+            "Budilnik zvoni u šest."
+        ],
+        [
+            "la gimnasia matutina",
+            "jutarnja gimnastika",
+            "Todas las mañanas hago gimnasia.",
+            "Svako jutro radim gimnastiku."
+        ],
+        [
+            "lavarse",
+            "umivati se",
+            "Me lavo con agua fría.",
+            "Umivam se hladnom vodom."
+        ],
+        [
+            "vestirse",
+            "oblačiti se",
+            "Los niños se visten para ir al colegio.",
+            "Deca se oblače za školu."
+        ],
+        [
+            "desayunar",
+            "doručkovati",
+            "Desayunamos juntos.",
+            "Doručkujemo zajedno."
+        ],
+        [
+            "el desayuno",
+            "doručak",
+            "De desayuno tomamos papilla.",
+            "Za doručak imamo kašu."
+        ],
+        [
+            "llegar",
+            "stizati, dolaziti (prevozom)",
+            "Llego al trabajo en metro.",
+            "Na posao stižem metroom."
+        ],
+        [
+            "trabajar",
+            "raditi",
+            "Trabaja en un banco.",
+            "On radi u banci."
+        ],
+        [
+            "el día laborable",
+            "radni dan",
+            "El día laborable empieza a las nueve.",
+            "Radni dan počinje u devet."
+        ],
+        [
+            "el descanso",
+            "pauza",
+            "Tenemos un descanso para comer.",
+            "Imamo pauzu za ručak."
+        ],
+        [
+            "almorzar",
+            "ručati",
+            "Almorzamos en el comedor.",
+            "Ručamo u menzi."
+        ],
+        [
+            "el almuerzo",
+            "ručak",
+            "El almuerzo es a la una.",
+            "Ručak je u jedan popodne."
+        ],
+        [
+            "estudiar",
+            "učiti, studirati",
+            "Mi hija estudia en la universidad.",
+            "Ćerka studira na univerzitetu."
+        ],
+        [
+            "regresar",
+            "vraćati se",
+            "Regreso a casa a las seis.",
+            "Vraćam se kući u šest."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Descanso después del trabajo.",
+            "Posle posla se odmaram."
+        ],
+        [
+            "pasear",
+            "šetati",
+            "Por la tarde paseamos por el parque.",
+            "Uveče šetamo u parku."
+        ],
+        [
+            "cocinar",
+            "kuvati, spremati",
+            "Mamá cocina la cena.",
+            "Mama sprema večeru."
+        ],
+        [
+            "la cena",
+            "večera",
+            "La cena es a las siete de la tarde.",
+            "Večera je u sedam uveče."
+        ],
+        [
+            "cenar",
+            "večerati",
+            "Cenamos toda la familia.",
+            "Večeramo celom porodicom."
+        ],
+        [
+            "ordenar",
+            "spremati, čistiti",
+            "Los sábados ordeno el piso.",
+            "Stan spremam subotom."
+        ],
+        [
+            "leer",
+            "čitati",
+            "Leo un libro antes de dormir.",
+            "Pre spavanja čitam knjigu."
+        ],
+        [
+            "ver la televisión",
+            "gledati televiziju",
+            "Por la noche vemos la televisión.",
+            "Uveče gledamo televiziju."
+        ],
+        [
+            "acostarse",
+            "ići na spavanje",
+            "Me acuesto a las once.",
+            "Idem na spavanje u jedanaest."
+        ],
+        [
+            "dormirse",
+            "zaspati",
+            "El niño se duerme rápido.",
+            "Dete brzo zaspi."
+        ],
+        [
+            "el sueño",
+            "san, spavanje",
+            "Un sueño sano es muy importante.",
+            "Zdrav san je veoma važan."
+        ],
+        [
+            "la mañana",
+            "jutro",
+            "La mañana empieza con un café.",
+            "Jutro počinje kafom."
+        ],
+        [
+            "el día",
+            "dan",
+            "Hoy es un día caluroso.",
+            "Danas je vruć dan."
+        ],
+        [
+            "por la tarde",
+            "veče",
+            "Los invitados llegan por la tarde.",
+            "Uveče dolaze gosti."
+        ],
+        [
+            "la noche",
+            "noć",
+            "Por la noche todos duermen.",
+            "Noću svi spavaju."
+        ],
+        [
+            "temprano",
+            "rano",
+            "Me levanto muy temprano.",
+            "Ustajem veoma rano."
+        ],
+        [
+            "tarde",
+            "kasno",
+            "Se acuesta tarde.",
+            "On kasno ide na spavanje."
+        ],
+        [
+            "siempre",
+            "uvek",
+            "Siempre tomo té por la mañana.",
+            "Uvek pijem čaj ujutru."
+        ],
+        [
+            "normalmente",
+            "obično",
+            "Normalmente como en casa.",
+            "Obično ručam kod kuće."
+        ],
+        [
+            "a veces",
+            "ponekad",
+            "A veces cenamos en una cafetería.",
+            "Ponekad večeramo u kafiću."
+        ],
+        [
+            "a menudo",
+            "često",
+            "A menudo vamos al cine.",
+            "Često idemo u bioskop."
+        ],
+        [
+            "rara vez",
+            "retko",
+            "Rara vez ve la televisión.",
+            "Retko gleda televiziju."
+        ],
+        [
+            "nunca",
+            "nikad",
+            "Nunca llego tarde.",
+            "Nikad ne kasnim."
+        ],
+        [
+            "primero",
+            "prvo, najpre",
+            "Primero bebo agua.",
+            "Prvo pijem vodu."
+        ],
+        [
+            "luego",
+            "zatim",
+            "Luego voy al trabajo.",
+            "Zatim idem na posao."
+        ],
+        [
+            "después",
+            "posle",
+            "Después de comer doy un paseo.",
+            "Posle ručka šetam."
+        ],
+        [
+            "antes",
+            "pre, ispred",
+            "Antes de dormir leo.",
+            "Pre spavanja čitam."
+        ],
+        [
+            "la costumbre",
+            "navika",
+            "El té por la mañana es mi costumbre.",
+            "Čaj ujutru je moja navika."
+        ],
+        [
+            "el horario",
+            "raspored",
+            "Tengo un horario muy apretado.",
+            "Imam pretrpan raspored."
+        ],
+        [
+            "el día libre",
+            "slobodan dan",
+            "El domingo tengo el día libre.",
+            "U nedelju imam slobodan dan."
+        ],
+        [
+            "los días laborables",
+            "radni dani",
+            "Los días laborables me levanto temprano.",
+            "Radnim danima rano ustajem."
+        ],
+        [
+            "el tiempo",
+            "vreme",
+            "Tengo poco tiempo.",
+            "Imam malo vremena."
+        ],
+        [
+            "la hora",
+            "sat",
+            "El viaje dura una hora.",
+            "Put traje sat vremena."
+        ],
+        [
+            "el minuto",
+            "minut",
+            "Espera un minuto.",
+            "Sačekaj jedan minut."
+        ]
+    ],
+    "story": {
+        "title_es": "Mi día normal",
+        "title_sr": "Moj običan dan",
+        "text": "Mi{moj|mi} día{dan|día} es{je|ser} normal{običan|normal}. Me{se|me} despierto{budim|despertarse} a{u|a} las{—|el} siete{sedam|siete} y{i|y} me{se|me} levanto{ustajem|levantarse}. Hago{radim|hacer} gimnasia{gimnastiku|gimnasia} matutina{jutarnju|matutino}, me{se|me} lavo{perem|lavarse} y{i|y} me{se|me} visto{oblačim|vestirse}. Después{posle|después} desayuno{doručkujem|desayunar} con{sa|con} la{—|el} familia{porodicom|familia}.\n\nLos{—|el} días{dani|día} laborables{radni|laborable} llego{stižem|llegar} al{na|a} trabajo{posao|trabajo} a{u|a} las{—|el} nueve{devet|nueve} y{i|y} trabajo{radim|trabajar} hasta{do|hasta} la{—|el} una{jedan|uno}. En{u|en} el{—|el} descanso{odmoru|descanso} almuerzo{ručam|almorzar}. Por{popodne|por} la{—|el} tarde{popodne|tarde} regreso{vraćam se|regresar} a{kući|a} casa{—|casa} y{i|y} descanso{odmaram se|descansar}.\n\nPor{uveče|por} la{—|el} noche{noć|noche} cocino{kuvam|cocinar} la{—|el} cena{večeru|cena}, cenamos{večeramo|cenar} y{i|y} vemos{gledamo|ver} la{—|el} televisión{televiziju|televisión}. Antes{pre|antes} de{—|de} dormir{spavanja|dormir} leo{čitam|leer} un{jednu|un} libro{knjigu|libro}. Me{se|me} acuesto{ležem|acostarse} a{u|a} las{—|el} once{jedanaest|once}. ¡Siempre{uvek|siempre} duermo{spavam|dormir} bien{dobro|bien}!"
+    }
+}
