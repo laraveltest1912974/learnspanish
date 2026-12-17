@@ -1,0 +1,313 @@
+{
+    "slug": "hotel",
+    "name_es": "El hotel",
+    "name_sr": "Hotel",
+    "description": "Rezervacija, soba i usluge",
+    "words": [
+        [
+            "el hotel",
+            "hotel",
+            "El hotel está en el centro.",
+            "Hotel je u centru."
+        ],
+        [
+            "el establecimiento",
+            "hotel",
+            "Este es un establecimiento nuevo junto al mar.",
+            "Ovo je nov hotel pored mora."
+        ],
+        [
+            "el albergue",
+            "hostel",
+            "Los estudiantes se alojan en un albergue.",
+            "Studenti borave u hostelu."
+        ],
+        [
+            "la habitación",
+            "soba (hotelska)",
+            "Nuestra habitación está en el tercer piso.",
+            "Naša soba je na trećem spratu."
+        ],
+        [
+            "la habitación individual",
+            "jednokrevetna soba",
+            "Necesito una habitación individual.",
+            "Treba mi jednokrevetna soba."
+        ],
+        [
+            "la habitación doble",
+            "dvokrevetna soba",
+            "Hemos reservado una habitación doble.",
+            "Rezervisali smo dvokrevetnu sobu."
+        ],
+        [
+            "la reserva",
+            "rezervacija",
+            "¿Tiene usted una reserva?",
+            "Imate li rezervaciju?"
+        ],
+        [
+            "la recepción",
+            "recepcija",
+            "Deje las llaves en la recepción.",
+            "Ključeve ostavite na recepciji."
+        ],
+        [
+            "el recepcionista",
+            "recepcioner",
+            "El recepcionista habla inglés.",
+            "Recepcioner govori engleski."
+        ],
+        [
+            "la camarera de piso",
+            "sobarica",
+            "La camarera de piso limpia la habitación por la mañana.",
+            "Sobarica sprema sobu ujutru."
+        ],
+        [
+            "el botones",
+            "nosač prtljaga",
+            "El botones llevó las maletas a la habitación.",
+            "Nosač je odneo kofere u sobu."
+        ],
+        [
+            "el huésped",
+            "gost",
+            "Los huéspedes desayunan de siete a diez.",
+            "Gosti doručkuju od sedam do deset."
+        ],
+        [
+            "la llave",
+            "ključ",
+            "He perdido la llave de la habitación.",
+            "Izgubio sam ključ od sobe."
+        ],
+        [
+            "la tarjeta llave",
+            "kartica (ključ)",
+            "La puerta se abre con la tarjeta.",
+            "Vrata se otvaraju karticom."
+        ],
+        [
+            "el ascensor",
+            "lift",
+            "Hoy el ascensor no funciona.",
+            "Lift danas ne radi."
+        ],
+        [
+            "el piso",
+            "sprat",
+            "El restaurante está en la planta baja.",
+            "Restoran je u prizemlju."
+        ],
+        [
+            "el pasillo",
+            "hodnik",
+            "En el pasillo hay silencio.",
+            "U hodniku je tiho."
+        ],
+        [
+            "la cama",
+            "krevet",
+            "En la habitación hay dos camas.",
+            "U sobi su dva kreveta."
+        ],
+        [
+            "la almohada",
+            "jastuk",
+            "¿Podría darme una almohada más?",
+            "Mogu li da dobijem još jedan jastuk?"
+        ],
+        [
+            "la manta",
+            "ćebe",
+            "En el armario hay una manta caliente.",
+            "U ormaru ima toplo ćebe."
+        ],
+        [
+            "la toalla",
+            "peškir",
+            "Traiga toallas limpias, por favor.",
+            "Donesite čiste peškire, molim vas."
+        ],
+        [
+            "el jabón",
+            "sapun",
+            "En el baño no hay jabón.",
+            "U kupatilu nema sapuna."
+        ],
+        [
+            "el champú",
+            "šampon",
+            "El champú está junto a la ducha.",
+            "Šampon je pored tuša."
+        ],
+        [
+            "el secador",
+            "fen",
+            "¿Hay un secador en la habitación?",
+            "Ima li fen u sobi?"
+        ],
+        [
+            "la ducha",
+            "tuš",
+            "En la ducha no hay agua caliente.",
+            "U tušu nema tople vode."
+        ],
+        [
+            "el aire acondicionado",
+            "klima uređaj",
+            "El aire acondicionado hace mucho ruido.",
+            "Klima radi previše glasno."
+        ],
+        [
+            "la calefacción",
+            "grejanje",
+            "Aquí en invierno la calefacción es buena.",
+            "Zimi je ovde dobro grejanje."
+        ],
+        [
+            "la caja fuerte",
+            "sef",
+            "El pasaporte está en la caja fuerte.",
+            "Pasoš je u sefu."
+        ],
+        [
+            "el minibar",
+            "mini-bar",
+            "Las bebidas del minibar se cobran aparte.",
+            "Pića iz mini-bara se plaćaju."
+        ],
+        [
+            "el desayuno",
+            "doručak",
+            "El desayuno está incluido en el precio.",
+            "Doručak je uključen u cenu."
+        ],
+        [
+            "el bufé",
+            "švedski sto",
+            "Para desayunar hay bufé.",
+            "Za doručak imamo švedski sto."
+        ],
+        [
+            "la piscina",
+            "bazen",
+            "La piscina está abierta hasta las nueve de la noche.",
+            "Bazen je otvoren do devet uveče."
+        ],
+        [
+            "el aparcamiento",
+            "parking",
+            "El hotel tiene aparcamiento.",
+            "Hotel ima parking."
+        ],
+        [
+            "la vista",
+            "pogled",
+            "Desde la ventana hay vistas al mar.",
+            "Sa prozora je pogled na more."
+        ],
+        [
+            "el balcón",
+            "balkon",
+            "Tomamos café en el balcón.",
+            "Pijemo kafu na balkonu."
+        ],
+        [
+            "el equipaje",
+            "prtljag",
+            "¿Puedo dejar el equipaje hasta la noche?",
+            "Mogu li da ostavim prtljag do večeri?"
+        ],
+        [
+            "la maleta",
+            "kofer",
+            "Mi maleta no ha llegado.",
+            "Moj kofer nije stigao."
+        ],
+        [
+            "el pago",
+            "plaćanje",
+            "El pago se hace al llegar.",
+            "Plaćanje je pri prijavi."
+        ],
+        [
+            "la cuenta",
+            "račun",
+            "Prepare la cuenta, por favor.",
+            "Pripremite račun, molim vas."
+        ],
+        [
+            "la propina",
+            "napojnica",
+            "Le dejamos una propina a la camarera.",
+            "Ostavili smo sobarici napojnicu."
+        ],
+        [
+            "la opinión",
+            "recenzija, utisak",
+            "Este hotel tiene buenas opiniones.",
+            "Ovaj hotel ima dobre recenzije."
+        ],
+        [
+            "el registro de entrada",
+            "prijava u hotel",
+            "El registro de entrada es después de las dos de la tarde.",
+            "Prijava je posle dva popodne."
+        ],
+        [
+            "el registro de salida",
+            "odjava iz hotela",
+            "El registro de salida es hasta las doce.",
+            "Odjava je do dvanaest."
+        ],
+        [
+            "la limpieza",
+            "spremanje sobe",
+            "La habitación se limpia todos los días.",
+            "Soba se sprema svaki dan."
+        ],
+        [
+            "libre",
+            "slobodan",
+            "¿Tienen habitaciones libres?",
+            "Imate li slobodnih soba?"
+        ],
+        [
+            "limpio",
+            "čist",
+            "La habitación está muy limpia.",
+            "Soba je veoma čista."
+        ],
+        [
+            "ruidoso",
+            "bučan",
+            "La calle bajo la ventana es ruidosa.",
+            "Ulica ispod prozora je bučna."
+        ],
+        [
+            "silencioso",
+            "tih",
+            "Denos una habitación silenciosa.",
+            "Dajte nam tihu sobu."
+        ],
+        [
+            "reservar",
+            "rezervisati",
+            "Quisiera reservar una habitación para tres noches.",
+            "Želim da rezervišem sobu na tri noći."
+        ],
+        [
+            "alojarse",
+            "odsesti",
+            "Nos alojamos en un hotel cerca de la estación.",
+            "Odseli smo u hotelu pored železničke stanice."
+        ]
+    ],
+    "story": {
+        "title_es": "Una habitación con vistas al mar",
+        "title_sr": "Soba sa pogledom na more",
+        "text": "Hemos{smo|haber} reservado{rezervisali|reservar} una{jednu|un} habitación{sobu|habitación} doble{dvokrevetnu|doble} con{sa|con} vistas{pogledom|vista} al{na|a} mar{more|mar}. En{na|en} la{—|el} recepción{recepciji|recepción} el{—|el} recepcionista{recepcioner|recepcionista} nos{nam|nos} da{daje|dar} la{—|el} tarjeta{karticu|tarjeta} de{—|de} la{—|el} habitación{sobe|habitación}. El{—|el} botones{nosač|botones} lleva{nosi|llevar} las{—|el} maletas{kofere|maleta} al{do|a} ascensor{lifta|ascensor}.\n\nLa{—|el} habitación{soba|habitación} está{je|estar} en{na|en} el{—|el} quinto{petom|quinto} piso{spratu|piso}. Es{je|ser} muy{veoma|muy} limpia{čista|limpio} y{i|y} silenciosa{tiha|silencioso}. Hay{ima|haber} dos{dva|dos} camas{kreveta|cama}, una{jedan|un} ducha{tuš|ducha} y{i|y} una{jedna|un} caja{kasa|caja} fuerte{—|fuerte}. Desde{sa|desde} el{—|el} balcón{balkona|balcón} vemos{vidimo|ver} la{—|el} piscina{bazen|piscina}.\n\nEl{—|el} desayuno{doručak|desayuno} es{je|ser} un{jedan|un} bufé{švedski sto|bufé} y{i|y} está{je|estar} incluido{uključen|incluido} en{u|en} el{—|el} precio{ceni|precio}. Dejamos{ostavljamo|dejar} una{jednu|un} propina{napojnicu|propina} a{—|a} la{—|el} camarera{sobarici|camarera}. ¡Nos{nam|nos} gusta{sviđa se|gustar} mucho{mnogo|mucho} este{ovaj|este} hotel{hotel|hotel}!"
+    }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="feel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0e7ff"/>
+      <stop offset="1" stop-color="#fce7f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#feel)"/>
+  <!-- happy -->
+  <circle cx="74" cy="92" r="46" fill="#fde047"/>
+  <circle cx="58" cy="80" r="6" fill="#1c1917"/><circle cx="90" cy="80" r="6" fill="#1c1917"/>
+  <path d="M50 100 q24 28 48 0" fill="none" stroke="#1c1917" stroke-width="5" stroke-linecap="round"/>
+  <!-- sad -->
+  <circle cx="160" cy="118" r="46" fill="#93c5fd"/>
+  <circle cx="144" cy="106" r="6" fill="#1c1917"/><circle cx="176" cy="106" r="6" fill="#1c1917"/>
+  <path d="M138 142 q22 -22 44 0" fill="none" stroke="#1c1917" stroke-width="5" stroke-linecap="round"/>
+  <path d="M184 116 q6 12 0 16 q-6 -4 0 -16z" fill="#1d4ed8"/>
+  <!-- surprised -->
+  <circle cx="246" cy="92" r="46" fill="#fca5a5"/>
+  <circle cx="230" cy="78" r="7" fill="#1c1917"/><circle cx="262" cy="78" r="7" fill="#1c1917"/>
+  <path d="M220 64 q10 -8 20 0 M252 64 q10 -8 20 0" fill="none" stroke="#1c1917" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="246" cy="110" rx="10" ry="13" fill="#1c1917"/>
+  <!-- hearts -->
+  <path d="M160 34 c-5 -9 -19 -3 -14 7 c2 5 9 10 14 14 c5 -4 12 -9 14 -14 c5 -10 -9 -16 -14 -7z" fill="#f43f5e"/>
+  <path d="M40 168 c-3 -6 -12 -2 -9 4 c1 3 6 6 9 9 c3 -3 8 -6 9 -9 c3 -6 -6 -10 -9 -4z" fill="#f43f5e" opacity=".7"/>
+  <path d="M284 170 c-3 -6 -12 -2 -9 4 c1 3 6 6 9 9 c3 -3 8 -6 9 -9 c3 -6 -6 -10 -9 -4z" fill="#f43f5e" opacity=".7"/>
+</svg>

@@ -1,0 +1,210 @@
+{
+    "name": "Documents",
+    "description": "Papers, forms and counters",
+    "words": [
+        [
+            "document",
+            "Take all your documents with you."
+        ],
+        [
+            "passport",
+            "My passport is valid until May."
+        ],
+        [
+            "identity card",
+            "Show your identity card."
+        ],
+        [
+            "visa",
+            "A visa takes two weeks."
+        ],
+        [
+            "surname",
+            "Write your surname in capital letters."
+        ],
+        [
+            "first name",
+            "Your first name and surname?"
+        ],
+        [
+            "patronymic (father's name)",
+            "In Russia everyone has a patronymic."
+        ],
+        [
+            "date of birth",
+            "State your date of birth."
+        ],
+        [
+            "place of birth",
+            "Place of birth: Belgrade."
+        ],
+        [
+            "citizenship",
+            "What is your citizenship?"
+        ],
+        [
+            "address",
+            "Write your address."
+        ],
+        [
+            "signature",
+            "Sign at the bottom."
+        ],
+        [
+            "stamp, seal",
+            "There is no stamp on the certificate."
+        ],
+        [
+            "copy",
+            "Make a copy of your passport."
+        ],
+        [
+            "original",
+            "The original is needed, not a copy."
+        ],
+        [
+            "certificate, official note",
+            "I need a certificate from work."
+        ],
+        [
+            "application, request",
+            "Write an application addressed to the director."
+        ],
+        [
+            "form, questionnaire",
+            "Fill in the visa form."
+        ],
+        [
+            "blank form",
+            "The forms are on the table."
+        ],
+        [
+            "permit, permission",
+            "You need a permit to work."
+        ],
+        [
+            "birth certificate",
+            "Bring the child's birth certificate."
+        ],
+        [
+            "diploma, degree",
+            "He received an engineering degree."
+        ],
+        [
+            "contract",
+            "Both sides signed the contract."
+        ],
+        [
+            "power of attorney",
+            "The documents will not be issued without a power of attorney."
+        ],
+        [
+            "insurance",
+            "You need insurance for a visa."
+        ],
+        [
+            "fee, duty",
+            "Pay the fee first."
+        ],
+        [
+            "period of validity",
+            "The visa is valid for one year."
+        ],
+        [
+            "queue",
+            "The queue is moving slowly."
+        ],
+        [
+            "numbered ticket",
+            "Take a ticket and wait."
+        ],
+        [
+            "counter, window",
+            "Go to counter three."
+        ],
+        [
+            "official, clerk",
+            "The official checks the documents."
+        ],
+        [
+            "consulate",
+            "Visas are issued at the consulate."
+        ],
+        [
+            "embassy",
+            "The embassy is in the centre."
+        ],
+        [
+            "police",
+            "Report a lost passport to the police."
+        ],
+        [
+            "registration (of residence)",
+            "Foreigners need registration."
+        ],
+        [
+            "residence permit",
+            "He received a residence permit."
+        ],
+        [
+            "translation",
+            "A Russian translation of the diploma is needed."
+        ],
+        [
+            "notary",
+            "A notary certifies the copy."
+        ],
+        [
+            "law",
+            "It is forbidden by law."
+        ],
+        [
+            "rule",
+            "Those are the rules."
+        ],
+        [
+            "photograph",
+            "Two photographs are needed."
+        ],
+        [
+            "to fill in",
+            "Fill in the form with a pen."
+        ],
+        [
+            "to sign",
+            "Sign here and here."
+        ],
+        [
+            "to submit, to apply",
+            "Documents can be submitted online."
+        ],
+        [
+            "to receive, to get",
+            "When can I get my passport?"
+        ],
+        [
+            "to extend",
+            "I need to extend my visa."
+        ],
+        [
+            "to show, to present",
+            "Show your passport at the entrance."
+        ],
+        [
+            "to certify",
+            "The translation needs to be certified."
+        ],
+        [
+            "valid",
+            "Your passport is still valid."
+        ],
+        [
+            "expired",
+            "His visa has expired."
+        ]
+    ],
+    "story": {
+        "title": "The visa",
+        "text": "Para{for} viajar{travelling} necesito{I need} un{a} visado{visa}. Primero{first} voy{I go} al{to the} consulado{consulate} con{with} mi{my} pasaporte{passport}. Hay{there is} una{a} cola{queue} larga{long}, así{so} que{that} cojo{I take} un{a} turno{number} y{and} espero{I wait}.\n\nEn{at} la{the} ventanilla{counter} el{the} funcionario{official} me{me} da{gives} un{a} formulario{form}. Lo{it} relleno{I fill in} con{with} mi{my} nombre{first name}, mi{my} apellido{surname} y{and} mi{my} dirección{address}. Después{then} firmo{I sign} y{and} entrego{I hand in} una{a} fotografía{photograph} y{and} una{a} copia{copy} del{of the} documento{document}.\n\nPago{I pay} la{the} tasa{fee} y{and} recibo{I receive} un{a} papel{paper}. El{the} visado{visa} es{is} válido{valid} por{for} un{a} año{year}. ¡Qué{how} bien{good}, ya{already} tengo{I have} todo{everything}!"
+    }
+}

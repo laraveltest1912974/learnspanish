@@ -1,0 +1,210 @@
+{
+    "name": "Feelings and character",
+    "description": "Moods, traits and reactions",
+    "words": [
+        [
+            "feeling",
+            "It is a very pleasant feeling."
+        ],
+        [
+            "mood",
+            "I am in a good mood today."
+        ],
+        [
+            "joy",
+            "The children are shouting with joy."
+        ],
+        [
+            "happiness",
+            "Happiness is a healthy family."
+        ],
+        [
+            "love",
+            "Love makes people better."
+        ],
+        [
+            "sadness",
+            "There was sadness in his eyes."
+        ],
+        [
+            "fear",
+            "Many people have a fear of heights."
+        ],
+        [
+            "anger",
+            "He went red with anger."
+        ],
+        [
+            "hurt feelings, resentment",
+            "Do not hold a grudge against me."
+        ],
+        [
+            "shame",
+            "He was ashamed of his words."
+        ],
+        [
+            "pride",
+            "My son is my pride."
+        ],
+        [
+            "hope",
+            "Hope dies last."
+        ],
+        [
+            "surprise, astonishment",
+            "She looked at me in surprise."
+        ],
+        [
+            "boredom",
+            "The lesson was boring."
+        ],
+        [
+            "tiredness",
+            "By evening I feel tired."
+        ],
+        [
+            "calm, peace",
+            "I find peace in the mountains."
+        ],
+        [
+            "excitement, nervousness",
+            "I am nervous before an exam."
+        ],
+        [
+            "envy",
+            "Envy is a bad feeling."
+        ],
+        [
+            "jealousy",
+            "Jealousy destroys relationships."
+        ],
+        [
+            "character",
+            "She has a strong character."
+        ],
+        [
+            "smile",
+            "You have a lovely smile."
+        ],
+        [
+            "laughter",
+            "Laughter can be heard from the room."
+        ],
+        [
+            "tears",
+            "There are tears in her eyes."
+        ],
+        [
+            "cheerful",
+            "He is a cheerful and kind person."
+        ],
+        [
+            "sad",
+            "Why are you so sad?"
+        ],
+        [
+            "happy",
+            "I am a very happy person."
+        ],
+        [
+            "angry; mean",
+            "Do not be so angry."
+        ],
+        [
+            "kind",
+            "She has a kind heart."
+        ],
+        [
+            "clever",
+            "She is a very clever girl."
+        ],
+        [
+            "stupid",
+            "It was a stupid question."
+        ],
+        [
+            "brave",
+            "A brave person is not afraid of the truth."
+        ],
+        [
+            "cowardly",
+            "The hare is a timid animal."
+        ],
+        [
+            "honest",
+            "He is an honest man."
+        ],
+        [
+            "lazy",
+            "My cat is very lazy."
+        ],
+        [
+            "hard-working",
+            "She is a hard-working pupil."
+        ],
+        [
+            "polite",
+            "The waiter was very polite."
+        ],
+        [
+            "rude",
+            "Do not be rude to people."
+        ],
+        [
+            "modest",
+            "He is talented but modest."
+        ],
+        [
+            "generous",
+            "Grandpa was always generous."
+        ],
+        [
+            "greedy, stingy",
+            "A greedy person has no friends."
+        ],
+        [
+            "calm",
+            "He has a calm voice."
+        ],
+        [
+            "nervous",
+            "I am always nervous before a trip."
+        ],
+        [
+            "serious",
+            "This is a serious conversation."
+        ],
+        [
+            "funny",
+            "He told a funny story."
+        ],
+        [
+            "to be glad, to rejoice",
+            "I am glad of every day."
+        ],
+        [
+            "to be sad",
+            "Do not be sad, everything will be fine."
+        ],
+        [
+            "to be afraid",
+            "I am afraid of the dark."
+        ],
+        [
+            "to be angry",
+            "Do not be angry with me."
+        ],
+        [
+            "to laugh",
+            "We laughed all evening."
+        ],
+        [
+            "to cry",
+            "The child cries without his mum."
+        ]
+    ],
+    "story": {
+        "title": "Two brothers",
+        "text": "Tengo{I have} un{a} hermano{brother} mayor{older}. Es{he is} muy{very} serio{serious} y{and} tranquilo{calm}, pero{but} tiene{has} un{a} corazón{heart} amable{kind}. Yo{I} soy{am} más{more} alegre{cheerful} y{and} gracioso{funny}: siempre{always} cuento{I tell} historias{stories} y{and} me{—} río{I laugh}.\n\nMi{my} hermano{brother} es{is} trabajador{hard-working} y{and} honrado{honest}. Cuando{when} está{is} nervioso{nervous} antes{before} de{of} un{a} examen{exam}, yo{I} le{him} doy{give} ánimo{encouragement}. Él{he} no{does not} tiene{have} envidia{envy} y{and} nunca{never} es{is} grosero{rude}.\n\nA{—} veces{sometimes} nos{—} enfadamos{we get angry}, pero{but} el{the} enfado{anger} pasa{passes} rápido{quickly}. Entonces{then} sentimos{we feel} alegría{joy} y{and} mucho{a lot of} amor{love}. ¡Somos{we are} muy{very} felices{happy}!"
+    }
+}

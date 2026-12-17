@@ -1,0 +1,313 @@
+{
+    "slug": "osecanja",
+    "name_es": "Sentimientos y carácter",
+    "name_sr": "Osećanja i karakter",
+    "description": "Raspoloženja, osobine i reakcije",
+    "words": [
+        [
+            "el sentimiento",
+            "osećanje",
+            "Es un sentimiento muy agradable.",
+            "To je veoma prijatno osećanje."
+        ],
+        [
+            "el ánimo",
+            "raspoloženje",
+            "Hoy estoy de buen ánimo.",
+            "Danas sam dobro raspoložen."
+        ],
+        [
+            "la alegría",
+            "radost",
+            "Los niños gritan de alegría.",
+            "Deca viču od radosti."
+        ],
+        [
+            "la felicidad",
+            "sreća",
+            "La felicidad es una familia sana.",
+            "Sreća je zdrava porodica."
+        ],
+        [
+            "el amor",
+            "ljubav",
+            "El amor hace mejores a las personas.",
+            "Ljubav čini ljude boljima."
+        ],
+        [
+            "la tristeza",
+            "tuga",
+            "Había tristeza en sus ojos.",
+            "U njegovim očima je bila tuga."
+        ],
+        [
+            "el miedo",
+            "strah",
+            "Mucha gente tiene miedo a las alturas.",
+            "Mnogi imaju strah od visine."
+        ],
+        [
+            "el enfado",
+            "ljutnja, bes",
+            "Se puso rojo de enfado.",
+            "Pocrveneo je od besa."
+        ],
+        [
+            "el resentimiento",
+            "uvređenost",
+            "No me guardes rencor.",
+            "Nemoj da se ljutiš na mene."
+        ],
+        [
+            "la vergüenza",
+            "stid",
+            "Le dio vergüenza lo que dijo.",
+            "Bilo ga je stid zbog svojih reči."
+        ],
+        [
+            "el orgullo",
+            "ponos",
+            "Mi hijo es mi orgullo.",
+            "Sin je moj ponos."
+        ],
+        [
+            "la esperanza",
+            "nada",
+            "La esperanza es lo último que se pierde.",
+            "Nada poslednja umire."
+        ],
+        [
+            "la sorpresa",
+            "iznenađenje, čuđenje",
+            "Me miró con sorpresa.",
+            "Pogledala me je sa čuđenjem."
+        ],
+        [
+            "el aburrimiento",
+            "dosada",
+            "La clase fue aburrida.",
+            "Na času je bila dosada."
+        ],
+        [
+            "el cansancio",
+            "umor",
+            "Por la noche siento cansancio.",
+            "Predveče osećam umor."
+        ],
+        [
+            "la calma",
+            "mir, spokoj",
+            "En la montaña encuentro la calma.",
+            "U planinama nalazim mir."
+        ],
+        [
+            "los nervios",
+            "uzbuđenje, trema",
+            "Antes de un examen tengo nervios.",
+            "Pred ispit imam tremu."
+        ],
+        [
+            "la envidia",
+            "zavist",
+            "La envidia es un mal sentimiento.",
+            "Zavist je loše osećanje."
+        ],
+        [
+            "los celos",
+            "ljubomora",
+            "Los celos destruyen una relación.",
+            "Ljubomora uništava odnose."
+        ],
+        [
+            "el carácter",
+            "karakter",
+            "Ella tiene un carácter fuerte.",
+            "Ona ima jak karakter."
+        ],
+        [
+            "la sonrisa",
+            "osmeh",
+            "Tienes una sonrisa preciosa.",
+            "Imaš lep osmeh."
+        ],
+        [
+            "la risa",
+            "smeh",
+            "Desde la habitación se oyen risas.",
+            "Iz sobe se čuje smeh."
+        ],
+        [
+            "las lágrimas",
+            "suze",
+            "Tiene lágrimas en los ojos.",
+            "Njoj su suze u očima."
+        ],
+        [
+            "alegre",
+            "veseo",
+            "Es una persona alegre y amable.",
+            "On je veseo i dobar čovek."
+        ],
+        [
+            "triste",
+            "tužan",
+            "¿Por qué estás tan triste?",
+            "Zašto si tako tužan?"
+        ],
+        [
+            "feliz",
+            "srećan",
+            "Soy una persona muy feliz.",
+            "Ja sam veoma srećan čovek."
+        ],
+        [
+            "enfadado",
+            "ljut; zao",
+            "No estés tan enfadado.",
+            "Nemoj da budeš tako ljut."
+        ],
+        [
+            "amable",
+            "dobar, dobrodušan",
+            "Ella tiene un corazón amable.",
+            "Ona ima dobro srce."
+        ],
+        [
+            "inteligente",
+            "pametan",
+            "Es una chica muy inteligente.",
+            "Ovo je veoma pametna devojčica."
+        ],
+        [
+            "tonto",
+            "glup",
+            "Fue una pregunta tonta.",
+            "To je bilo glupo pitanje."
+        ],
+        [
+            "valiente",
+            "hrabar",
+            "Una persona valiente no teme a la verdad.",
+            "Hrabar čovek se ne boji istine."
+        ],
+        [
+            "tímido",
+            "plašljiv",
+            "La liebre es un animal tímido.",
+            "Zec je plašljiva životinja."
+        ],
+        [
+            "honrado",
+            "pošten, iskren",
+            "Es un hombre honrado.",
+            "On je pošten čovek."
+        ],
+        [
+            "perezoso",
+            "lenj",
+            "Mi gato es muy perezoso.",
+            "Moj mačak je veoma lenj."
+        ],
+        [
+            "trabajador",
+            "vredan, radan",
+            "Es una alumna trabajadora.",
+            "Ona je vredna učenica."
+        ],
+        [
+            "educado",
+            "učtiv, ljubazan",
+            "El camarero fue muy educado.",
+            "Konobar je bio veoma ljubazan."
+        ],
+        [
+            "grosero",
+            "grub, nepristojan",
+            "No seas grosero con la gente.",
+            "Nemoj da budeš grub prema ljudima."
+        ],
+        [
+            "modesto",
+            "skroman",
+            "Es talentoso pero modesto.",
+            "On je talentovan, ali skroman."
+        ],
+        [
+            "generoso",
+            "darežljiv",
+            "El abuelo siempre fue generoso.",
+            "Deda je uvek bio darežljiv."
+        ],
+        [
+            "tacaño",
+            "škrt, pohlepan",
+            "Una persona tacaña no tiene amigos.",
+            "Škrt čovek nema prijatelja."
+        ],
+        [
+            "tranquilo",
+            "miran",
+            "Tiene una voz tranquila.",
+            "On ima miran glas."
+        ],
+        [
+            "nervioso",
+            "nervozan",
+            "Siempre estoy nervioso antes de un viaje.",
+            "Pred put sam uvek nervozan."
+        ],
+        [
+            "serio",
+            "ozbiljan",
+            "Esta es una conversación seria.",
+            "Ovo je ozbiljan razgovor."
+        ],
+        [
+            "gracioso",
+            "smešan",
+            "Contó una historia graciosa.",
+            "Ispričao je smešnu priču."
+        ],
+        [
+            "alegrarse",
+            "radovati se",
+            "Me alegro de cada día.",
+            "Radujem se svakom danu."
+        ],
+        [
+            "entristecerse",
+            "tugovati, biti tužan",
+            "No te entristezcas, todo saldrá bien.",
+            "Ne tuguj, sve će biti dobro."
+        ],
+        [
+            "tener miedo",
+            "plašiti se",
+            "Tengo miedo de la oscuridad.",
+            "Plašim se mraka."
+        ],
+        [
+            "enfadarse",
+            "ljutiti se",
+            "No te enfades conmigo.",
+            "Ne ljuti se na mene."
+        ],
+        [
+            "reírse",
+            "smejati se",
+            "Nos reímos toda la noche.",
+            "Smejali smo se celo veče."
+        ],
+        [
+            "llorar",
+            "plakati",
+            "El niño llora sin su madre.",
+            "Dete plače bez mame."
+        ]
+    ],
+    "story": {
+        "title_es": "Dos hermanos",
+        "title_sr": "Dva brata",
+        "text": "Tengo{imam|tener} un{jednog|un} hermano{brata|hermano} mayor{starijeg|mayor}. Es{on je|ser} muy{veoma|muy} serio{ozbiljan|serio} y{i|y} tranquilo{miran|tranquilo}, pero{ali|pero} tiene{ima|tener} un{jedno|un} corazón{srce|corazón} amable{dobro|amable}. Yo{ja|yo} soy{sam|ser} más{više|más} alegre{veseo|alegre} y{i|y} gracioso{smešan|gracioso}: siempre{uvek|siempre} cuento{pričam|contar} historias{priče|historia} y{i|y} me{se|me} río{smejem|reírse}.\n\nMi{moj|mi} hermano{brat|hermano} es{je|ser} trabajador{vredan|trabajador} y{i|y} honrado{pošten|honrado}. Cuando{kada|cuando} está{je|estar} nervioso{nervozan|nervioso} antes{pre|antes} de{—|de} un{jednog|un} examen{ispita|examen}, yo{ja|yo} le{mu|le} doy{dajem|dar} ánimo{podršku|ánimo}. Él{on|él} no{ne|no} tiene{ima|tener} envidia{zavist|envidia} y{i|y} nunca{nikad|nunca} es{je|ser} grosero{grub|grosero}.\n\nA{—|a} veces{ponekad|vez} nos{se|nos} enfadamos{ljutimo|enfadarse}, pero{ali|pero} el{—|el} enfado{ljutnja|enfado} pasa{prolazi|pasar} rápido{brzo|rápido}. Entonces{tada|entonces} sentimos{osećamo|sentir} alegría{radost|alegría} y{i|y} mucho{mnogo|mucho} amor{ljubavi|amor}. ¡Somos{smo|ser} muy{veoma|muy} felices{srećni|feliz}!"
+    }
+}

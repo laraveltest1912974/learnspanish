@@ -1,0 +1,210 @@
+{
+    "name": "Hotel",
+    "description": "Booking, room and services",
+    "words": [
+        [
+            "hotel",
+            "The hotel is in the centre."
+        ],
+        [
+            "hotel (modern word)",
+            "This is a new hotel by the sea."
+        ],
+        [
+            "hostel",
+            "Students stay in a hostel."
+        ],
+        [
+            "hotel room",
+            "Our room is on the third floor."
+        ],
+        [
+            "single room",
+            "I need a single room."
+        ],
+        [
+            "double room",
+            "We booked a double room."
+        ],
+        [
+            "booking, reservation",
+            "Do you have a booking?"
+        ],
+        [
+            "reception desk",
+            "Leave the keys at reception."
+        ],
+        [
+            "receptionist",
+            "The receptionist speaks English."
+        ],
+        [
+            "chambermaid",
+            "The maid cleans the room in the morning."
+        ],
+        [
+            "porter",
+            "The porter took the suitcases to the room."
+        ],
+        [
+            "guest",
+            "Guests have breakfast from seven to ten."
+        ],
+        [
+            "key",
+            "I lost the room key."
+        ],
+        [
+            "key card",
+            "The door opens with a card."
+        ],
+        [
+            "lift, elevator",
+            "The lift is not working today."
+        ],
+        [
+            "floor, storey",
+            "The restaurant is on the ground floor."
+        ],
+        [
+            "corridor",
+            "It is quiet in the corridor."
+        ],
+        [
+            "bed",
+            "There are two beds in the room."
+        ],
+        [
+            "pillow",
+            "Could I have one more pillow?"
+        ],
+        [
+            "blanket",
+            "There is a warm blanket in the wardrobe."
+        ],
+        [
+            "towel",
+            "Please bring clean towels."
+        ],
+        [
+            "soap",
+            "There is no soap in the bathroom."
+        ],
+        [
+            "shampoo",
+            "The shampoo is by the shower."
+        ],
+        [
+            "hairdryer",
+            "Is there a hairdryer in the room?"
+        ],
+        [
+            "shower",
+            "There is no hot water in the shower."
+        ],
+        [
+            "air conditioning",
+            "The air conditioning is too loud."
+        ],
+        [
+            "heating",
+            "The heating is good here in winter."
+        ],
+        [
+            "safe",
+            "The passport is in the safe."
+        ],
+        [
+            "minibar",
+            "Drinks from the minibar are charged."
+        ],
+        [
+            "breakfast",
+            "Breakfast is included in the price."
+        ],
+        [
+            "buffet",
+            "We have a buffet for breakfast."
+        ],
+        [
+            "swimming pool",
+            "The pool is open until nine in the evening."
+        ],
+        [
+            "car park, parking",
+            "The hotel has parking."
+        ],
+        [
+            "view",
+            "There is a sea view from the window."
+        ],
+        [
+            "balcony",
+            "We drink coffee on the balcony."
+        ],
+        [
+            "luggage",
+            "Can I leave my luggage until the evening?"
+        ],
+        [
+            "suitcase",
+            "My suitcase has not arrived."
+        ],
+        [
+            "payment",
+            "Payment is on check-in."
+        ],
+        [
+            "bill",
+            "Please prepare the bill."
+        ],
+        [
+            "tip",
+            "We left the maid a tip."
+        ],
+        [
+            "review",
+            "This hotel has good reviews."
+        ],
+        [
+            "check-in",
+            "Check-in is after two in the afternoon."
+        ],
+        [
+            "check-out",
+            "Check-out is by twelve."
+        ],
+        [
+            "cleaning",
+            "The room is cleaned every day."
+        ],
+        [
+            "free, vacant",
+            "Do you have any vacant rooms?"
+        ],
+        [
+            "clean",
+            "The room is very clean."
+        ],
+        [
+            "noisy",
+            "The street under the window is noisy."
+        ],
+        [
+            "quiet",
+            "Give us a quiet room."
+        ],
+        [
+            "to book",
+            "I would like to book a room for three nights."
+        ],
+        [
+            "to stay (at a hotel)",
+            "We stayed at a hotel near the station."
+        ]
+    ],
+    "story": {
+        "title": "A room with a sea view",
+        "text": "Hemos{we have} reservado{booked} una{a} habitación{room} doble{double} con{with} vistas{a view} al{of the} mar{sea}. En{at} la{the} recepción{reception} el{the} recepcionista{receptionist} nos{us} da{gives} la{the} tarjeta{card} de{of} la{the} habitación{room}. El{the} botones{porter} lleva{carries} las{the} maletas{suitcases} al{to the} ascensor{lift}.\n\nLa{the} habitación{room} está{is} en{on} el{the} quinto{fifth} piso{floor}. Es{is} muy{very} limpia{clean} y{and} silenciosa{quiet}. Hay{there are} dos{two} camas{beds}, una{a} ducha{shower} y{and} una{a} caja{box} fuerte{—}. Desde{from} el{the} balcón{balcony} vemos{we see} la{the} piscina{swimming pool}.\n\nEl{the} desayuno{breakfast} es{is} un{a} bufé{buffet} y{and} está{is} incluido{included} en{in} el{the} precio{price}. Dejamos{we leave} una{a} propina{tip} a{for} la{the} camarera{chambermaid}. ¡Nos{us} gusta{we like} mucho{a lot} este{this} hotel{hotel}!"
+    }
+}

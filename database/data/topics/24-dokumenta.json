@@ -1,0 +1,313 @@
+{
+    "slug": "dokumenta",
+    "name_es": "Los documentos",
+    "name_sr": "Dokumenta",
+    "description": "Isprave, obrasci i šalteri",
+    "words": [
+        [
+            "el documento",
+            "dokument",
+            "Lleva contigo todos los documentos.",
+            "Ponesite sva dokumenta."
+        ],
+        [
+            "el pasaporte",
+            "pasoš",
+            "Mi pasaporte es válido hasta mayo.",
+            "Moj pasoš važi do maja."
+        ],
+        [
+            "el documento de identidad",
+            "lična karta",
+            "Enseñe su documento de identidad.",
+            "Pokažite ličnu kartu."
+        ],
+        [
+            "el visado",
+            "viza",
+            "Un visado tarda dos semanas.",
+            "Viza se čeka dve nedelje."
+        ],
+        [
+            "el apellido",
+            "prezime",
+            "Escriba su apellido en mayúsculas.",
+            "Napišite prezime velikim slovima."
+        ],
+        [
+            "el nombre",
+            "ime",
+            "¿Su nombre y apellido?",
+            "Vaše ime i prezime?"
+        ],
+        [
+            "el patronímico",
+            "ime po ocu",
+            "En Rusia todos tienen patronímico.",
+            "U Rusiji svako ima ime po ocu."
+        ],
+        [
+            "la fecha de nacimiento",
+            "datum rođenja",
+            "Indique su fecha de nacimiento.",
+            "Navedite datum rođenja."
+        ],
+        [
+            "el lugar de nacimiento",
+            "mesto rođenja",
+            "Lugar de nacimiento: Belgrado.",
+            "Mesto rođenja je Beograd."
+        ],
+        [
+            "la nacionalidad",
+            "državljanstvo",
+            "¿Cuál es su nacionalidad?",
+            "Koje državljanstvo imate?"
+        ],
+        [
+            "la dirección",
+            "adresa",
+            "Escriba su dirección.",
+            "Napišite vašu adresu."
+        ],
+        [
+            "la firma",
+            "potpis",
+            "Firme abajo.",
+            "Stavite potpis dole."
+        ],
+        [
+            "el sello",
+            "pečat",
+            "En el certificado no hay sello.",
+            "Na potvrdi nema pečata."
+        ],
+        [
+            "la copia",
+            "kopija",
+            "Haga una copia del pasaporte.",
+            "Napravite kopiju pasoša."
+        ],
+        [
+            "el original",
+            "original",
+            "Se necesita el original, no la copia.",
+            "Potreban je original, a ne kopija."
+        ],
+        [
+            "el certificado",
+            "potvrda, uverenje",
+            "Necesito un certificado del trabajo.",
+            "Treba mi potvrda sa posla."
+        ],
+        [
+            "la solicitud",
+            "zahtev, molba",
+            "Escriba una solicitud dirigida al director.",
+            "Napišite zahtev na ime direktora."
+        ],
+        [
+            "el cuestionario",
+            "upitnik, formular",
+            "Rellene el cuestionario del visado.",
+            "Popunite formular za vizu."
+        ],
+        [
+            "el formulario",
+            "obrazac",
+            "Los formularios están sobre la mesa.",
+            "Obrasci su na stolu."
+        ],
+        [
+            "el permiso",
+            "dozvola",
+            "Para trabajar hace falta un permiso.",
+            "Za rad je potrebna dozvola."
+        ],
+        [
+            "el certificado de nacimiento",
+            "izvod iz matične knjige rođenih",
+            "Traiga el certificado de nacimiento del niño.",
+            "Donesite izvod iz matične knjige rođenih za dete."
+        ],
+        [
+            "el diploma",
+            "diploma",
+            "Recibió un diploma de ingeniero.",
+            "Dobio je diplomu inženjera."
+        ],
+        [
+            "el contrato",
+            "ugovor",
+            "Ambas partes firmaron el contrato.",
+            "Ugovor su potpisale obe strane."
+        ],
+        [
+            "el poder notarial",
+            "punomoćje",
+            "Sin poder notarial no se entregan los documentos.",
+            "Bez punomoćja neće izdati dokumenta."
+        ],
+        [
+            "el seguro",
+            "osiguranje",
+            "Para el visado hace falta un seguro.",
+            "Za vizu je potrebno osiguranje."
+        ],
+        [
+            "la tasa",
+            "taksa",
+            "Pague primero la tasa.",
+            "Prvo platite taksu."
+        ],
+        [
+            "el plazo de validez",
+            "rok važenja",
+            "El visado tiene un plazo de validez de un año.",
+            "Rok važenja vize je godinu dana."
+        ],
+        [
+            "la cola",
+            "red",
+            "La cola avanza despacio.",
+            "Red ide sporo."
+        ],
+        [
+            "el turno",
+            "listić sa brojem",
+            "Coja un turno y espere.",
+            "Uzmite listić i sačekajte."
+        ],
+        [
+            "la ventanilla",
+            "šalter",
+            "Vaya a la ventanilla tres.",
+            "Priđite šalteru broj tri."
+        ],
+        [
+            "el funcionario",
+            "službenik (državni)",
+            "El funcionario revisa los documentos.",
+            "Službenik proverava dokumenta."
+        ],
+        [
+            "el consulado",
+            "konzulat",
+            "Los visados se expiden en el consulado.",
+            "Viza se izdaje u konzulatu."
+        ],
+        [
+            "la embajada",
+            "ambasada",
+            "La embajada está en el centro.",
+            "Ambasada je u centru."
+        ],
+        [
+            "la policía",
+            "policija",
+            "Denuncie la pérdida del pasaporte a la policía.",
+            "Gubitak pasoša prijavite policiji."
+        ],
+        [
+            "el empadronamiento",
+            "prijava boravka",
+            "Los extranjeros necesitan empadronamiento.",
+            "Strancima je potrebna prijava boravka."
+        ],
+        [
+            "el permiso de residencia",
+            "dozvola boravka",
+            "Recibió un permiso de residencia.",
+            "Dobio je dozvolu boravka."
+        ],
+        [
+            "la traducción",
+            "prevod",
+            "Hace falta una traducción rusa del diploma.",
+            "Potreban je prevod diplome na ruski."
+        ],
+        [
+            "el notario",
+            "notar",
+            "El notario legaliza la copia.",
+            "Kopiju overava notar."
+        ],
+        [
+            "la ley",
+            "zakon",
+            "Está prohibido por ley.",
+            "To je zabranjeno zakonom."
+        ],
+        [
+            "la norma",
+            "pravilo",
+            "Son las normas.",
+            "Takva su pravila."
+        ],
+        [
+            "la fotografía",
+            "fotografija",
+            "Hacen falta dos fotografías.",
+            "Potrebne su dve fotografije."
+        ],
+        [
+            "rellenar",
+            "popuniti",
+            "Rellene el formulario con bolígrafo.",
+            "Popunite obrazac hemijskom olovkom."
+        ],
+        [
+            "firmar",
+            "potpisati",
+            "Firme aquí y aquí.",
+            "Potpišite ovde i ovde."
+        ],
+        [
+            "presentar",
+            "predati (zahtev)",
+            "Los documentos se pueden presentar por internet.",
+            "Dokumenta mogu da se predaju onlajn."
+        ],
+        [
+            "recibir",
+            "dobiti",
+            "¿Cuándo puedo recibir el pasaporte?",
+            "Kada mogu da dobijem pasoš?"
+        ],
+        [
+            "prorrogar",
+            "produžiti",
+            "Tengo que prorrogar el visado.",
+            "Treba da produžim vizu."
+        ],
+        [
+            "mostrar",
+            "pokazati (ispravu)",
+            "Muestre el pasaporte en la entrada.",
+            "Pokažite pasoš na ulazu."
+        ],
+        [
+            "legalizar",
+            "overiti",
+            "Hay que legalizar la traducción.",
+            "Prevod treba overiti."
+        ],
+        [
+            "válido",
+            "važeći",
+            "Su pasaporte aún es válido.",
+            "Vaš pasoš još važi."
+        ],
+        [
+            "caducado",
+            "istekao",
+            "Su visado ha caducado.",
+            "Njemu je istekla viza."
+        ]
+    ],
+    "story": {
+        "title_es": "El visado",
+        "title_sr": "Viza",
+        "text": "Para{za|para} viajar{putovanje|viajar} necesito{treba mi|necesitar} un{jedan|un} visado{viza|visado}. Primero{prvo|primero} voy{idem|ir} al{u|a} consulado{konzulat|consulado} con{sa|con} mi{svojim|mi} pasaporte{pasošem|pasaporte}. Hay{ima|haber} una{jedan|un} cola{red|cola} larga{dugačak|largo}, así{zato|así} que{da|que} cojo{uzimam|coger} un{jedan|un} turno{broj|turno} y{i|y} espero{čekam|esperar}.\n\nEn{na|en} la{—|el} ventanilla{šalteru|ventanilla} el{—|el} funcionario{službenik|funcionario} me{mi|me} da{daje|dar} un{jedan|un} formulario{obrazac|formulario}. Lo{ga|lo} relleno{popunjavam|rellenar} con{sa|con} mi{svojim|mi} nombre{imenom|nombre}, mi{svojim|mi} apellido{prezimenom|apellido} y{i|y} mi{svojom|mi} dirección{adresom|dirección}. Después{posle|después} firmo{potpisujem|firmar} y{i|y} entrego{predajem|entregar} una{jednu|un} fotografía{fotografiju|fotografía} y{i|y} una{jednu|un} copia{kopiju|copia} del{—|de} documento{dokumenta|documento}.\n\nPago{plaćam|pagar} la{—|el} tasa{taksu|tasa} y{i|y} recibo{dobijam|recibir} un{jedan|un} papel{papir|papel}. El{—|el} visado{viza|visado} es{je|ser} válido{važeća|válido} por{na|por} un{godinu|un} año{dana|año}. ¡Qué{kako|qué} bien{dobro|bien}, ya{već|ya} tengo{imam|tener} todo{sve|todo}!"
+    }
+}

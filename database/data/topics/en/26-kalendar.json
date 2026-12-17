@@ -1,0 +1,210 @@
+{
+    "name": "Time and calendar",
+    "description": "Days, months and times of day",
+    "words": [
+        [
+            "time",
+            "I have no time today."
+        ],
+        [
+            "hour",
+            "The lesson lasts one hour."
+        ],
+        [
+            "minute",
+            "Wait five minutes."
+        ],
+        [
+            "second",
+            "He came back in a second."
+        ],
+        [
+            "day",
+            "Today is a nice day."
+        ],
+        [
+            "night",
+            "The night was very dark."
+        ],
+        [
+            "morning",
+            "The morning starts with coffee."
+        ],
+        [
+            "evening",
+            "We spend the evening at home."
+        ],
+        [
+            "noon",
+            "At noon the sun is high."
+        ],
+        [
+            "week",
+            "There are seven days in a week."
+        ],
+        [
+            "month",
+            "There is a lot of work this month."
+        ],
+        [
+            "year",
+            "This year was a successful one."
+        ],
+        [
+            "century",
+            "We live in the twenty-first century."
+        ],
+        [
+            "calendar",
+            "The calendar hangs on the wall."
+        ],
+        [
+            "date",
+            "What is the date today?"
+        ],
+        [
+            "Monday",
+            "On Monday I go to work."
+        ],
+        [
+            "Tuesday",
+            "On Tuesday I have a Russian lesson."
+        ],
+        [
+            "Wednesday",
+            "On Wednesday we are going to the cinema."
+        ],
+        [
+            "Thursday",
+            "Grandma is coming on Thursday."
+        ],
+        [
+            "Friday",
+            "Friday is my favourite day."
+        ],
+        [
+            "Saturday",
+            "On Saturday we clean the flat."
+        ],
+        [
+            "Sunday",
+            "On Sunday I rest."
+        ],
+        [
+            "January",
+            "January is the coldest month."
+        ],
+        [
+            "February",
+            "February has twenty-eight days."
+        ],
+        [
+            "March",
+            "Spring begins in March."
+        ],
+        [
+            "April",
+            "It often rains in April."
+        ],
+        [
+            "May",
+            "Everything is in bloom in May."
+        ],
+        [
+            "June",
+            "The holidays begin in June."
+        ],
+        [
+            "July",
+            "In July we go to the seaside."
+        ],
+        [
+            "August",
+            "August is hot this year."
+        ],
+        [
+            "September",
+            "Children go to school in September."
+        ],
+        [
+            "October",
+            "The leaves are yellow in October."
+        ],
+        [
+            "November",
+            "November is a dark and rainy month."
+        ],
+        [
+            "December",
+            "In December we wait for the New Year."
+        ],
+        [
+            "today",
+            "I have a day off today."
+        ],
+        [
+            "tomorrow",
+            "It will rain tomorrow."
+        ],
+        [
+            "yesterday",
+            "Yesterday we were at the theatre."
+        ],
+        [
+            "now",
+            "I am busy now."
+        ],
+        [
+            "early",
+            "I get up early in the morning."
+        ],
+        [
+            "late",
+            "It is already late, time for bed."
+        ],
+        [
+            "always",
+            "He always arrives on time."
+        ],
+        [
+            "never",
+            "I have never been to Siberia."
+        ],
+        [
+            "sometimes",
+            "Sometimes we have dinner at a restaurant."
+        ],
+        [
+            "often",
+            "We often walk in the park."
+        ],
+        [
+            "rarely",
+            "I rarely watch television."
+        ],
+        [
+            "soon",
+            "Summer will start soon."
+        ],
+        [
+            "long ago, for a long time",
+            "We have not seen each other for a long time."
+        ],
+        [
+            "weekdays",
+            "On weekdays I get up at six."
+        ],
+        [
+            "weekend",
+            "We go out of town for the weekend."
+        ],
+        [
+            "schedule, timetable",
+            "The timetable is posted at the entrance."
+        ]
+    ],
+    "story": {
+        "title": "My week",
+        "text": "Mi{my} semana{week} empieza{starts} el{the} lunes{on Monday}. Los{the} días{days} laborables{working} me{—} levanto{I get up} temprano{early}, a{at} las{the} seis{six}. Por{in} la{the} mañana{morning} trabajo{I work}, y{and} por{in} la{the} tarde{afternoon} estudio{I study} ruso{Russian}.\n\nEl{the} martes{on Tuesday} tengo{I have} clase{class}, el{the} miércoles{on Wednesday} voy{I go} al{to the} cine{cinema} y{and} el{the} jueves{on Thursday} viene{comes} la{the} abuela{grandmother}. El{the} viernes{on Friday} es{is} mi{my} día{day} favorito{favourite}.\n\nEl{the} sábado{on Saturday} limpiamos{we clean} el{the} piso{flat} y{and} el{the} domingo{on Sunday} descansamos{we rest}. El{the} fin{end} de{of} semana{week} salimos{we go out} de{out of} la{the} ciudad{city}. ¡Pronto{soon} empiezan{start} las{the} vacaciones{holidays}!"
+    }
+}
