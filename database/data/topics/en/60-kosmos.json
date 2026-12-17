@@ -1,0 +1,210 @@
+{
+    "name": "Space and planets",
+    "description": "Stars, planets, astronauts and space flights",
+    "words": [
+        [
+            "space",
+            "Space is very big."
+        ],
+        [
+            "universe",
+            "The universe is infinite."
+        ],
+        [
+            "planet",
+            "The Earth is our planet."
+        ],
+        [
+            "Earth",
+            "The Earth revolves around the Sun."
+        ],
+        [
+            "Moon",
+            "The Moon shines at night."
+        ],
+        [
+            "star",
+            "Many stars are visible at night."
+        ],
+        [
+            "Mercury",
+            "Mercury is the closest to the Sun."
+        ],
+        [
+            "Venus",
+            "Venus is very hot."
+        ],
+        [
+            "Mars",
+            "It is very cold on Mars."
+        ],
+        [
+            "Jupiter",
+            "Jupiter is the biggest planet."
+        ],
+        [
+            "Saturn",
+            "Saturn has rings."
+        ],
+        [
+            "Uranus",
+            "Uranus is very far from the Sun."
+        ],
+        [
+            "Neptune",
+            "Neptune is the last planet."
+        ],
+        [
+            "satellite",
+            "The Moon is a satellite of the Earth."
+        ],
+        [
+            "comet",
+            "A comet flies with a tail."
+        ],
+        [
+            "asteroid",
+            "An asteroid fell into the ocean."
+        ],
+        [
+            "galaxy",
+            "Our galaxy is very big."
+        ],
+        [
+            "constellation",
+            "I know the Ursa Major constellation."
+        ],
+        [
+            "orbit",
+            "The satellite flies in orbit."
+        ],
+        [
+            "space (adj.)",
+            "This is a spaceship."
+        ],
+        [
+            "ship",
+            "The ship is flying to the Moon."
+        ],
+        [
+            "rocket",
+            "The rocket launches in the morning."
+        ],
+        [
+            "launch",
+            "The launch is scheduled for tomorrow."
+        ],
+        [
+            "cosmonaut",
+            "Gagarin was the first cosmonaut."
+        ],
+        [
+            "astronaut",
+            "The astronaut works at the station."
+        ],
+        [
+            "station",
+            "The space station flies around the Earth."
+        ],
+        [
+            "spacesuit",
+            "The cosmonaut put on a spacesuit."
+        ],
+        [
+            "helmet",
+            "The helmet protects the head."
+        ],
+        [
+            "weightlessness",
+            "In weightlessness everything floats."
+        ],
+        [
+            "porthole",
+            "He looks through the porthole."
+        ],
+        [
+            "telescope",
+            "We look at the stars through a telescope."
+        ],
+        [
+            "astronomer",
+            "An astronomer studies the stars."
+        ],
+        [
+            "observatory",
+            "The observatory is on a mountain."
+        ],
+        [
+            "eclipse",
+            "There was a lunar eclipse yesterday."
+        ],
+        [
+            "meteor",
+            "I saw a meteor in the sky."
+        ],
+        [
+            "sky",
+            "The sky is dark at night."
+        ],
+        [
+            "hole",
+            "A black hole attracts light."
+        ],
+        [
+            "gravity",
+            "The Moon has weak gravity."
+        ],
+        [
+            "atmosphere",
+            "The Earth has an atmosphere."
+        ],
+        [
+            "oxygen",
+            "There is no oxygen in space."
+        ],
+        [
+            "distance",
+            "The distance to the Moon is large."
+        ],
+        [
+            "light",
+            "The light of a star takes years to reach us."
+        ],
+        [
+            "speed",
+            "The rocket's speed is enormous."
+        ],
+        [
+            "pilot",
+            "The pilot steers the ship."
+        ],
+        [
+            "crew",
+            "The crew is ready for the flight."
+        ],
+        [
+            "flight",
+            "The flight lasts six months."
+        ],
+        [
+            "landing",
+            "The landing was successful."
+        ],
+        [
+            "to fly",
+            "The rocket flies to Mars."
+        ],
+        [
+            "to explore",
+            "We are exploring space."
+        ],
+        [
+            "to dream",
+            "The child dreams of becoming a cosmonaut."
+        ]
+    ],
+    "story": {
+        "title": "A flight into space",
+        "text": "Mi{my} sueño{dream} es{is} ser{to be} cosmonauta{cosmonaut}. Quiero{I want} volar{to fly} en{in} un{a} cohete{rocket} hasta{to} la{the} estación{station} espacial{space}. Mi{my} traje{spacesuit} espacial{—} y{and} mi{my} casco{helmet} ya{already} están{are} listos{ready}.\n\nLa{the} nave{ship} sale{leaves} de{from} la{the} Tierra{Earth} y{and} vuela{flies} hacia{towards} la{the} Luna{Moon}. Desde{through} la{the} escotilla{porthole} veo{I see} las{the} estrellas{stars} y{and} los{the} planetas{planets}: Marte{Mars}, Júpiter{Jupiter} y{and} Saturno{Saturn}.\n\nEn{in} la{the} ingravidez{weightlessness} todo{everything} flota{floats}. El{the} espacio{space} es{is} enorme{enormous} y{and} el{the} universo{universe} es{is} infinito{infinite}. ¡Qué{what a} vuelo{flight} tan{so} bonito{beautiful}!"
+    }
+}

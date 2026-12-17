@@ -1,0 +1,313 @@
+{
+    "slug": "pticy-i-nasekomye",
+    "name_es": "Aves e insectos",
+    "name_sr": "Ptice i insekti",
+    "description": "Ptice, leptiri, pčele i sitni stanovnici parka",
+    "words": [
+        [
+            "el pájaro",
+            "ptica",
+            "Un pájaro está posado en el árbol.",
+            "Na drvetu sedi ptica."
+        ],
+        [
+            "el gorrión",
+            "vrabac",
+            "Un gorrión salta por el suelo.",
+            "Vrabac skače po zemlji."
+        ],
+        [
+            "la paloma",
+            "golub",
+            "La paloma bebe agua.",
+            "Golub pije vodu."
+        ],
+        [
+            "el cuervo",
+            "vrana",
+            "El cuervo grazna.",
+            "Vrana grakće."
+        ],
+        [
+            "la urraca",
+            "svraka",
+            "A la urraca le gustan las cosas brillantes.",
+            "Svraka voli sjajne stvari."
+        ],
+        [
+            "la golondrina",
+            "lasta",
+            "La golondrina construye un nido.",
+            "Lasta gradi gnezdo."
+        ],
+        [
+            "el ruiseñor",
+            "slavuj",
+            "El ruiseñor canta por la noche.",
+            "Slavuj peva noću."
+        ],
+        [
+            "el águila",
+            "orao",
+            "El águila vuela alto.",
+            "Orao leti visoko."
+        ],
+        [
+            "el búho",
+            "sova",
+            "El búho no duerme de noche.",
+            "Sova ne spava noću."
+        ],
+        [
+            "la cigüeña",
+            "roda",
+            "La cigüeña está en el tejado.",
+            "Roda stoji na krovu."
+        ],
+        [
+            "el cisne",
+            "labud",
+            "Un cisne nada en el lago.",
+            "Labud pliva po jezeru."
+        ],
+        [
+            "el pato",
+            "patka",
+            "El pato nada en el estanque.",
+            "Patka pliva u bari."
+        ],
+        [
+            "el ganso",
+            "guska",
+            "El ganso silba.",
+            "Guska šišti."
+        ],
+        [
+            "la gallina",
+            "kokoška",
+            "La gallina pone huevos.",
+            "Kokoška nosi jaja."
+        ],
+        [
+            "el gallo",
+            "petao",
+            "El gallo canta por la mañana.",
+            "Petao peva ujutru."
+        ],
+        [
+            "el loro",
+            "papagaj",
+            "El loro sabe hablar.",
+            "Papagaj ume da govori."
+        ],
+        [
+            "el ala",
+            "krilo",
+            "El pájaro tiene un ala grande.",
+            "Ptica ima veliko krilo."
+        ],
+        [
+            "la pluma",
+            "pero",
+            "Una pluma cayó al suelo.",
+            "Pero je palo na zemlju."
+        ],
+        [
+            "el pico",
+            "kljun",
+            "El pico del pato es plano.",
+            "Kljun patke je ravan."
+        ],
+        [
+            "el nido",
+            "gnezdo",
+            "En el nido hay huevos.",
+            "U gnezdu leže jaja."
+        ],
+        [
+            "el huevo",
+            "jaje",
+            "El huevo es pequeño.",
+            "Jaje je malo."
+        ],
+        [
+            "el polluelo",
+            "ptić",
+            "El polluelo espera a su madre.",
+            "Ptić čeka mamu."
+        ],
+        [
+            "la bandada",
+            "jato",
+            "Una bandada de pájaros vuela por el cielo.",
+            "Nebom leti jato ptica."
+        ],
+        [
+            "el canto",
+            "pevanje",
+            "Me gusta el canto de los pájaros.",
+            "Volim pevanje ptica."
+        ],
+        [
+            "el insecto",
+            "insekt",
+            "Este insecto es muy pequeño.",
+            "Ovaj insekt je veoma mali."
+        ],
+        [
+            "la mosca",
+            "muva",
+            "Una mosca está en la ventana.",
+            "Muva sedi na prozoru."
+        ],
+        [
+            "el mosquito",
+            "komarac",
+            "Un mosquito me pica.",
+            "Komarac me ujeda."
+        ],
+        [
+            "la abeja",
+            "pčela",
+            "La abeja recoge miel.",
+            "Pčela skuplja med."
+        ],
+        [
+            "la avispa",
+            "osa",
+            "Una avispa puede picar.",
+            "Osa može da ubode."
+        ],
+        [
+            "el abejorro",
+            "bumbar",
+            "Un abejorro está en una flor.",
+            "Bumbar sedi na cvetu."
+        ],
+        [
+            "la mariposa",
+            "leptir",
+            "La mariposa es preciosa.",
+            "Leptir je lep."
+        ],
+        [
+            "la hormiga",
+            "mrav",
+            "Una hormiga lleva una hoja.",
+            "Mrav nosi list."
+        ],
+        [
+            "el escarabajo",
+            "buba",
+            "Un escarabajo anda por la hierba.",
+            "Buba puzi po travi."
+        ],
+        [
+            "el saltamontes",
+            "skakavac",
+            "Un saltamontes salta en la hierba.",
+            "Skakavac skače u travi."
+        ],
+        [
+            "el grillo",
+            "cvrčak",
+            "Un grillo canta por la noche.",
+            "Cvrčak cvrči noću."
+        ],
+        [
+            "la oruga",
+            "gusenica",
+            "La oruga come hojas.",
+            "Gusenica jede lišće."
+        ],
+        [
+            "la araña",
+            "pauk",
+            "Una araña está en el rincón.",
+            "Pauk sedi u uglu."
+        ],
+        [
+            "la libélula",
+            "vilin konjic",
+            "Una libélula vuela sobre el río.",
+            "Vilin konjic leti nad rekom."
+        ],
+        [
+            "la miel",
+            "med",
+            "La miel es muy dulce.",
+            "Med je veoma sladak."
+        ],
+        [
+            "la colmena",
+            "košnica",
+            "La colmena está en el jardín.",
+            "Košnica stoji u bašti."
+        ],
+        [
+            "la telaraña",
+            "paučina",
+            "Una telaraña cuelga en el rincón.",
+            "U uglu visi paučina."
+        ],
+        [
+            "el aguijón",
+            "žaoka",
+            "Una avispa tiene un aguijón afilado.",
+            "Osa ima oštru žaoku."
+        ],
+        [
+            "picar",
+            "ujedati",
+            "Los mosquitos pican por la noche.",
+            "Komarci ujedaju noću."
+        ],
+        [
+            "volar",
+            "leteti",
+            "Los pájaros saben volar.",
+            "Ptice umeju da lete."
+        ],
+        [
+            "cantar",
+            "pevati",
+            "En primavera los pájaros cantan.",
+            "Ptice pevaju u proleće."
+        ],
+        [
+            "zumbar",
+            "zujati",
+            "Las abejas zumban sobre las flores.",
+            "Pčele zuje nad cvećem."
+        ],
+        [
+            "arrastrarse",
+            "puzati",
+            "Las hormigas se arrastran por el suelo.",
+            "Mravi puze po zemlji."
+        ],
+        [
+            "dar de comer",
+            "hraniti",
+            "Los niños dan de comer a las palomas.",
+            "Deca hrane golubove."
+        ],
+        [
+            "picotear",
+            "kljucati",
+            "Los gorriones picotean granos.",
+            "Vrapci kljucaju zrna."
+        ],
+        [
+            "el grano",
+            "zrno",
+            "La gallina come grano.",
+            "Kokoška jede zrno."
+        ]
+    ],
+    "story": {
+        "title_es": "Una mañana en el parque",
+        "title_sr": "Jutro u parku",
+        "text": "Por{ujutru|por} la{—|el} mañana{jutro|mañana} voy{idem|ir} al{u|a} parque{park|parque} con{sa|con} mi{mojim|mi} abuelo{dedom|abuelo}. Los{—|el} pájaros{ptice|pájaro} cantan{pevaju|cantar} en{na|en} los{—|el} árboles{drveću|árbol}. Un{jedan|un} ruiseñor{slavuj|ruiseñor} canta{peva|cantar} muy{veoma|muy} bonito{lepo|bonito}, y{i|y} una{jedna|un} golondrina{lasta|golondrina} vuela{leti|volar} cerca{blizu|cerca}.\n\nEn{na|en} el{—|el} lago{jezeru|lago} nadan{plivaju|nadar} un{jedan|un} cisne{labud|cisne} y{i|y} unos{nekoliko|uno} patos{pataka|pato}. Los{—|el} niños{deca|niño} dan{daju|dar} de{—|de} comer{da jedu|comer} a{—|a} las{—|el} palomas{golubovima|paloma}, y{i|y} los{—|el} gorriones{vrapci|gorrión} picotean{kljucaju|picotear} los{—|el} granos{zrna|grano}.\n\nEntre{među|entre} las{—|el} flores{cvećem|flor} zumban{zuje|zumbar} las{—|el} abejas{pčele|abeja} y{i|y} las{—|el} mariposas{leptiri|mariposa} vuelan{lete|volar}. Una{jedna|un} hormiga{mrav|hormiga} lleva{nosi|llevar} una{jedan|un} hoja{list|hoja} y{i|y} una{jedna|un} araña{pauk|araña} hace{pravi|hacer} una{jednu|un} telaraña{paučinu|telaraña}. ¡El{—|el} parque{park|parque} está{je|estar} lleno{pun|lleno} de{—|de} vida{života|vida}!"
+    }
+}

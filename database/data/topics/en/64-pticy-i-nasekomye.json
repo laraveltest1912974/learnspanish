@@ -1,0 +1,210 @@
+{
+    "name": "Birds and insects",
+    "description": "Birds, butterflies, bees and the small residents of the park",
+    "words": [
+        [
+            "bird",
+            "A bird is sitting in the tree."
+        ],
+        [
+            "sparrow",
+            "A sparrow hops on the ground."
+        ],
+        [
+            "pigeon",
+            "The pigeon is drinking water."
+        ],
+        [
+            "crow",
+            "The crow caws."
+        ],
+        [
+            "magpie",
+            "The magpie loves shiny things."
+        ],
+        [
+            "swallow",
+            "The swallow is building a nest."
+        ],
+        [
+            "nightingale",
+            "The nightingale sings at night."
+        ],
+        [
+            "eagle",
+            "The eagle flies high."
+        ],
+        [
+            "owl",
+            "The owl does not sleep at night."
+        ],
+        [
+            "stork",
+            "The stork stands on the roof."
+        ],
+        [
+            "swan",
+            "A swan swims on the lake."
+        ],
+        [
+            "duck",
+            "The duck swims in the pond."
+        ],
+        [
+            "goose",
+            "The goose hisses."
+        ],
+        [
+            "hen",
+            "The hen lays eggs."
+        ],
+        [
+            "rooster",
+            "The rooster crows in the morning."
+        ],
+        [
+            "parrot",
+            "The parrot can talk."
+        ],
+        [
+            "wing",
+            "The bird has a big wing."
+        ],
+        [
+            "feather",
+            "A feather fell to the ground."
+        ],
+        [
+            "beak",
+            "A duck's beak is flat."
+        ],
+        [
+            "nest",
+            "Eggs lie in the nest."
+        ],
+        [
+            "egg",
+            "The egg is small."
+        ],
+        [
+            "chick",
+            "The chick is waiting for its mother."
+        ],
+        [
+            "flock",
+            "A flock of birds flies in the sky."
+        ],
+        [
+            "singing",
+            "I like the singing of birds."
+        ],
+        [
+            "insect",
+            "This insect is very small."
+        ],
+        [
+            "fly",
+            "A fly sits on the window."
+        ],
+        [
+            "mosquito",
+            "A mosquito is biting me."
+        ],
+        [
+            "bee",
+            "The bee collects honey."
+        ],
+        [
+            "wasp",
+            "A wasp can sting."
+        ],
+        [
+            "bumblebee",
+            "A bumblebee sits on a flower."
+        ],
+        [
+            "butterfly",
+            "The butterfly is beautiful."
+        ],
+        [
+            "ant",
+            "An ant carries a leaf."
+        ],
+        [
+            "beetle",
+            "A beetle crawls through the grass."
+        ],
+        [
+            "grasshopper",
+            "A grasshopper jumps in the grass."
+        ],
+        [
+            "cricket",
+            "A cricket chirps at night."
+        ],
+        [
+            "caterpillar",
+            "The caterpillar eats leaves."
+        ],
+        [
+            "spider",
+            "A spider sits in the corner."
+        ],
+        [
+            "dragonfly",
+            "A dragonfly flies over the river."
+        ],
+        [
+            "honey",
+            "Honey is very sweet."
+        ],
+        [
+            "beehive",
+            "The beehive is in the garden."
+        ],
+        [
+            "spider web",
+            "A web hangs in the corner."
+        ],
+        [
+            "sting",
+            "A wasp has a sharp sting."
+        ],
+        [
+            "to bite",
+            "Mosquitoes bite at night."
+        ],
+        [
+            "to fly",
+            "Birds can fly."
+        ],
+        [
+            "to sing",
+            "Birds sing in spring."
+        ],
+        [
+            "to buzz",
+            "Bees buzz over the flowers."
+        ],
+        [
+            "to crawl",
+            "Ants crawl on the ground."
+        ],
+        [
+            "to feed",
+            "The children feed the pigeons."
+        ],
+        [
+            "to peck",
+            "Sparrows peck at grains."
+        ],
+        [
+            "grain",
+            "The hen eats grain."
+        ]
+    ],
+    "story": {
+        "title": "A morning in the park",
+        "text": "Por{in} la{the} mañana{morning} voy{I go} al{to the} parque{park} con{with} mi{my} abuelo{grandfather}. Los{the} pájaros{birds} cantan{sing} en{in} los{the} árboles{trees}. Un{a} ruiseñor{nightingale} canta{sings} muy{very} bonito{beautifully}, y{and} una{a} golondrina{swallow} vuela{flies} cerca{nearby}.\n\nEn{on} el{the} lago{lake} nadan{swim} un{a} cisne{swan} y{and} unos{some} patos{ducks}. Los{the} niños{children} dan{give} de{—} comer{to eat} a{to} las{the} palomas{pigeons}, y{and} los{the} gorriones{sparrows} picotean{peck} los{the} granos{grains}.\n\nEntre{among} las{the} flores{flowers} zumban{buzz} las{the} abejas{bees} y{and} las{the} mariposas{butterflies} vuelan{fly}. Una{a} hormiga{ant} lleva{carries} una{a} hoja{leaf} y{and} una{a} araña{spider} hace{makes} una{a} telaraña{web}. ¡El{the} parque{park} está{is} lleno{full} de{of} vida{life}!"
+    }
+}

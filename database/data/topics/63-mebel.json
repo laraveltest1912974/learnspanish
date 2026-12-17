@@ -1,0 +1,313 @@
+{
+    "slug": "mebel",
+    "name_es": "Los muebles",
+    "name_sr": "Nameštaj",
+    "description": "Stolovi, stolice, kreveti i opremanje stana",
+    "words": [
+        [
+            "los muebles",
+            "nameštaj",
+            "En la casa hay muebles nuevos.",
+            "U kući je nov nameštaj."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "La mesa está en la cocina.",
+            "Sto stoji u kuhinji."
+        ],
+        [
+            "la silla",
+            "stolica",
+            "Coge esta silla.",
+            "Uzmi ovu stolicu."
+        ],
+        [
+            "el sillón",
+            "fotelja",
+            "El abuelo se sienta en el sillón.",
+            "Deda sedi u fotelji."
+        ],
+        [
+            "el sofá",
+            "kauč",
+            "Un gato está tumbado en el sofá.",
+            "Na kauču leži mačak."
+        ],
+        [
+            "la cama",
+            "krevet",
+            "La cama es muy cómoda.",
+            "Krevet je veoma udoban."
+        ],
+        [
+            "el colchón",
+            "dušek",
+            "El colchón es duro.",
+            "Dušek je tvrd."
+        ],
+        [
+            "la almohada",
+            "jastuk",
+            "Necesito una segunda almohada.",
+            "Treba mi drugi jastuk."
+        ],
+        [
+            "la manta",
+            "ćebe",
+            "Bajo la manta hace calor.",
+            "Ispod ćebeta je toplo."
+        ],
+        [
+            "el armario",
+            "orman",
+            "La ropa está en el armario.",
+            "Odeća je u ormanu."
+        ],
+        [
+            "la cómoda",
+            "komoda",
+            "La ropa interior está en la cómoda.",
+            "U komodi je veš."
+        ],
+        [
+            "la estantería",
+            "polica",
+            "Los libros están en la estantería.",
+            "Knjige stoje na polici."
+        ],
+        [
+            "la mesilla de noche",
+            "noćni stočić",
+            "El teléfono está en la mesilla de noche.",
+            "Telefon je na noćnom stočiću."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "En el recibidor hay un espejo grande.",
+            "U hodniku je veliko ogledalo."
+        ],
+        [
+            "la lámpara",
+            "lampa",
+            "Enciende la lámpara, por favor.",
+            "Upali lampu, molim te."
+        ],
+        [
+            "la lámpara de pie",
+            "podna lampa",
+            "La lámpara de pie está junto al sofá.",
+            "Podna lampa stoji pored kauča."
+        ],
+        [
+            "la alfombra",
+            "tepih",
+            "En el suelo hay una alfombra.",
+            "Na podu leži tepih."
+        ],
+        [
+            "la cortina",
+            "zavesa",
+            "La cortina tapa la ventana.",
+            "Zavesa pokriva prozor."
+        ],
+        [
+            "el perchero",
+            "vešalica",
+            "La chaqueta cuelga del perchero.",
+            "Jakna visi na vešalici."
+        ],
+        [
+            "el taburete",
+            "tabure",
+            "Se sienta en un taburete.",
+            "On sedi na taburetu."
+        ],
+        [
+            "el banco",
+            "klupa",
+            "En el jardín hay un banco.",
+            "U bašti stoji klupa."
+        ],
+        [
+            "el cajón",
+            "fioka",
+            "El cajón no se abre.",
+            "Fioka se ne otvara."
+        ],
+        [
+            "el tirador",
+            "ručka",
+            "Se ha roto el tirador.",
+            "Ručka se slomila."
+        ],
+        [
+            "la cerradura",
+            "brava",
+            "La cerradura de la puerta es nueva.",
+            "Brava na vratima je nova."
+        ],
+        [
+            "la llave",
+            "ključ",
+            "¿Dónde está mi llave?",
+            "Gde je moj ključ?"
+        ],
+        [
+            "la vitrina",
+            "vitrina",
+            "La vajilla está en la vitrina.",
+            "U vitrini su sudovi."
+        ],
+        [
+            "el suelo",
+            "pod",
+            "El suelo está caliente.",
+            "Pod je topao."
+        ],
+        [
+            "el techo",
+            "plafon",
+            "El techo es blanco.",
+            "Plafon je beo."
+        ],
+        [
+            "la pared",
+            "zid",
+            "En la pared cuelga un cuadro.",
+            "Na zidu visi slika."
+        ],
+        [
+            "el papel pintado",
+            "tapete",
+            "Hemos elegido un papel pintado claro.",
+            "Izabrali smo svetle tapete."
+        ],
+        [
+            "el cuadro",
+            "slika",
+            "Me gusta este cuadro.",
+            "Sviđa mi se ova slika."
+        ],
+        [
+            "el jarrón",
+            "vaza",
+            "En el jarrón hay flores.",
+            "U vazi je cveće."
+        ],
+        [
+            "montar",
+            "sklapati",
+            "Papá monta el armario.",
+            "Tata sklapa orman."
+        ],
+        [
+            "colocar",
+            "raspoređivati",
+            "Colocamos los muebles.",
+            "Raspoređujemo nameštaj."
+        ],
+        [
+            "mover",
+            "pomerati",
+            "Los muebles hay que moverlos con cuidado.",
+            "Nameštaj treba pomerati pažljivo."
+        ],
+        [
+            "comprar",
+            "kupovati",
+            "Compramos un sofá nuevo.",
+            "Kupujemo nov kauč."
+        ],
+        [
+            "la entrega",
+            "dostava",
+            "La entrega es barata.",
+            "Dostava košta malo."
+        ],
+        [
+            "las instrucciones",
+            "uputstvo",
+            "Lee las instrucciones.",
+            "Čitaj uputstvo."
+        ],
+        [
+            "la comodidad",
+            "ugodnost",
+            "La lámpara crea comodidad.",
+            "Lampa stvara ugodnost."
+        ],
+        [
+            "cómodo",
+            "udoban",
+            "Es un sillón cómodo.",
+            "Ovo je udobna fotelja."
+        ],
+        [
+            "blando",
+            "mekan",
+            "El sofá es blando.",
+            "Kauč je mekan."
+        ],
+        [
+            "la madera",
+            "drvo",
+            "La mesa es de madera.",
+            "Sto je napravljen od drveta."
+        ],
+        [
+            "el interior",
+            "enterijer",
+            "El interior es claro y sencillo.",
+            "Enterijer je svetao i jednostavan."
+        ],
+        [
+            "la reforma",
+            "renoviranje",
+            "Estamos reformando nuestra casa.",
+            "Renoviramo kuću."
+        ],
+        [
+            "el puf",
+            "puf",
+            "El puf está junto al sillón.",
+            "Puf stoji kraj fotelje."
+        ],
+        [
+            "la mesita",
+            "stočić",
+            "El café está sobre la mesita.",
+            "Kafa je na stočiću."
+        ],
+        [
+            "la puerta del armario",
+            "vratanca",
+            "La puerta del armario chirría.",
+            "Vratanca ormana škripe."
+        ],
+        [
+            "colgar",
+            "kačiti",
+            "Cuelgo un cuadro.",
+            "Kačim sliku."
+        ],
+        [
+            "elegir",
+            "birati",
+            "Elegimos el color del sofá.",
+            "Biramo boju kauča."
+        ],
+        [
+            "la tienda",
+            "prodavnica",
+            "La tienda tiene mucho surtido.",
+            "U prodavnici je veliki izbor."
+        ]
+    ],
+    "story": {
+        "title_es": "El piso nuevo",
+        "title_sr": "Novi stan",
+        "text": "Nos{se|nos} hemos{smo|haber} mudado{preselili|mudarse} a{u|a} un{jedan|un} piso{stan|piso} nuevo{nov|nuevo}. Todavía{još|todavía} faltan{nedostaju|faltar} los{—|el} muebles{nameštaj|mueble}. Ayer{juče|ayer} compramos{kupili smo|comprar} un{jedan|un} sofá{kauč|sofá} blando{mekan|blando}, una{jednu|un} mesa{sto|mesa} de{od|de} madera{drveta|madera} y{i|y} cuatro{četiri|cuatro} sillas{stolice|silla}.\n\nPapá{tata|papá} monta{sklapa|montar} el{—|el} armario{orman|armario} y{i|y} la{—|el} cama{krevet|cama}. Yo{ja|yo} cuelgo{kačim|colgar} un{jednu|un} cuadro{sliku|cuadro} en{na|en} la{—|el} pared{zid|pared} y{i|y} pongo{stavljam|poner} una{jednu|un} lámpara{lampu|lámpara} junto{pored|junto} al{—|a} sillón{fotelje|sillón}. Mamá{mama|mamá} elige{bira|elegir} las{—|el} cortinas{zavese|cortina} y{i|y} la{—|el} alfombra{tepih|alfombra}.\n\nEn{u|en} el{—|el} salón{salonu|salón} hay{ima|haber} una{jedna|un} estantería{polica|estantería} con{sa|con} libros{knjigama|libro}. El{—|el} interior{enterijer|interior} es{je|ser} claro{svetao|claro} y{i|y} cómodo{udoban|cómodo}. ¡Ya{već|ya} nos{nam|nos} gusta{sviđa se|gustar} mucho{mnogo|mucho} nuestro{naš|nuestro} hogar{dom|hogar}!"
+    }
+}

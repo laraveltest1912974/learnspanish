@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b0764"/>
+      <stop offset="1" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fef9c3" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#fef9c3" stop-opacity=".05"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- spotlight -->
+  <path d="M160 0 L240 170 H80z" fill="url(#beam)"/>
+  <!-- stage floor -->
+  <rect y="164" width="320" height="36" fill="#78350f"/>
+  <path d="M0 164 H320" stroke="#fbbf24" stroke-width="3"/>
+  <!-- curtains -->
+  <path d="M0 0 H92 Q70 70 84 164 H0z" fill="#dc2626"/>
+  <path d="M320 0 H228 Q250 70 236 164 H320z" fill="#dc2626"/>
+  <g stroke="#991b1b" stroke-width="3" fill="none">
+    <path d="M24 0 Q14 80 22 164 M52 0 Q40 80 50 164"/>
+    <path d="M296 0 Q306 80 298 164 M268 0 Q280 80 270 164"/>
+  </g>
+  <rect width="320" height="14" fill="#991b1b"/>
+  <!-- masks -->
+  <g transform="translate(128 96)">
+    <circle r="22" fill="#fde68a"/>
+    <path d="M-12 -4 q4 -4 8 0 M4 -4 q4 -4 8 0" stroke="#78350f" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-10 8 q10 12 20 0" stroke="#78350f" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(192 104)">
+    <circle r="22" fill="#e2e8f0"/>
+    <path d="M-12 -4 q4 4 8 0 M4 -4 q4 4 8 0" stroke="#334155" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-10 14 q10 -10 20 0" stroke="#334155" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M120 64 l8 -10 l8 10 M184 72 l8 -10 l8 10" stroke="#fbbf24" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

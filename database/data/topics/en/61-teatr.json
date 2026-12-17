@@ -1,0 +1,210 @@
+{
+    "name": "Theatre",
+    "description": "Plays, actors, the stage and an evening at the theatre",
+    "words": [
+        [
+            "theatre",
+            "We are going to the theatre."
+        ],
+        [
+            "performance",
+            "The performance starts at seven."
+        ],
+        [
+            "play",
+            "Chekhov wrote this play."
+        ],
+        [
+            "stage",
+            "The actors come out onto the stage."
+        ],
+        [
+            "curtain",
+            "The curtain slowly rises."
+        ],
+        [
+            "hall",
+            "The hall is full of spectators."
+        ],
+        [
+            "stalls",
+            "Our seats are in the stalls."
+        ],
+        [
+            "balcony",
+            "You can see everything well from the balcony."
+        ],
+        [
+            "box",
+            "We are sitting in a box."
+        ],
+        [
+            "ticket",
+            "I bought two tickets."
+        ],
+        [
+            "seat",
+            "This is my seat."
+        ],
+        [
+            "row",
+            "We sit in the fifth row."
+        ],
+        [
+            "cloakroom",
+            "You leave your jacket in the cloakroom."
+        ],
+        [
+            "programme",
+            "The programme has three acts."
+        ],
+        [
+            "interval",
+            "We drink tea during the interval."
+        ],
+        [
+            "buffet",
+            "There are pastries in the buffet."
+        ],
+        [
+            "applause",
+            "Loud applause rings out."
+        ],
+        [
+            "actor",
+            "This actor is very famous."
+        ],
+        [
+            "actress",
+            "The actress plays the main role."
+        ],
+        [
+            "role",
+            "He has a new role."
+        ],
+        [
+            "director",
+            "The director is pleased with the rehearsal."
+        ],
+        [
+            "playwright",
+            "The playwright is writing a new play."
+        ],
+        [
+            "rehearsal",
+            "The rehearsal lasts three hours."
+        ],
+        [
+            "premiere",
+            "The premiere will be on Saturday."
+        ],
+        [
+            "costume",
+            "The costume is very beautiful."
+        ],
+        [
+            "scenery",
+            "The scenery was made in a week."
+        ],
+        [
+            "stage make-up",
+            "Before the show the actors put on stage make-up."
+        ],
+        [
+            "prompter",
+            "The prompter whispers the lines."
+        ],
+        [
+            "lighting",
+            "The lighting on the stage is bright."
+        ],
+        [
+            "orchestra",
+            "The orchestra plays in the pit."
+        ],
+        [
+            "opera",
+            "We are listening to an opera."
+        ],
+        [
+            "ballet",
+            "Ballet is beautiful."
+        ],
+        [
+            "dancer",
+            "The dancer jumps high."
+        ],
+        [
+            "comedy",
+            "The comedy made us laugh."
+        ],
+        [
+            "tragedy",
+            "This is an old tragedy."
+        ],
+        [
+            "drama",
+            "The drama makes you think."
+        ],
+        [
+            "musical",
+            "The musical has been running for a year."
+        ],
+        [
+            "audience",
+            "The audience stood up."
+        ],
+        [
+            "spectator",
+            "Every spectator received a programme."
+        ],
+        [
+            "critic",
+            "The critic wrote a good review."
+        ],
+        [
+            "poster",
+            "The poster hangs at the entrance."
+        ],
+        [
+            "company",
+            "The company is going on tour."
+        ],
+        [
+            "monologue",
+            "He delivers a long monologue."
+        ],
+        [
+            "dialogue",
+            "The dialogue between the characters is funny."
+        ],
+        [
+            "to act",
+            "He acts well in the theatre."
+        ],
+        [
+            "to applaud",
+            "The spectators applaud standing."
+        ],
+        [
+            "to rehearse",
+            "We rehearse every day."
+        ],
+        [
+            "bow",
+            "The actor takes a bow."
+        ],
+        [
+            "encore",
+            "The spectators shout: encore!"
+        ],
+        [
+            "foyer",
+            "We are waiting in the foyer."
+        ]
+    ],
+    "story": {
+        "title": "The first premiere",
+        "text": "Hoy{today} es{is} mi{my} primer{first} estreno{premiere} en{in} el{the} teatro{theatre}. Soy{I am} actor{actor} y{and} tengo{I have} un{a} papel{role} pequeño{small}. Llego{I arrive} temprano{early} y{and} ensayo{I rehearse} con{with} el{the} director{director}.\n\nEl{the} público{audience} entra{comes in} en{into} la{the} sala{hall}. Los{the} espectadores{spectators} dejan{leave} las{the} chaquetas{jackets} en{in} el{the} guardarropa{cloakroom} y{and} buscan{look for} sus{their} asientos{seats} en{in} la{the} fila{row}. El{the} telón{curtain} se{—} levanta{rises} y{and} empieza{starts} la{the} representación{performance}.\n\nSalgo{I come out} al{onto the} escenario{stage} con{with} un{a} vestuario{costume} antiguo{old}. La{the} iluminación{lighting} es{is} brillante{bright}. Al{at the} final{end} el{the} público{audience} aplaude{applauds} y{and} hago{I make} una{a} reverencia{bow}. ¡Qué{what a} noche{night}!"
+    }
+}

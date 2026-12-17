@@ -1,0 +1,313 @@
+{
+    "slug": "kosmos",
+    "name_es": "El espacio y los planetas",
+    "name_sr": "Svemir i planete",
+    "description": "Zvezde, planete, astronauti i svemirski letovi",
+    "words": [
+        [
+            "el espacio",
+            "svemir",
+            "El espacio es enorme.",
+            "Svemir je veoma velik."
+        ],
+        [
+            "el universo",
+            "vasiona",
+            "El universo es infinito.",
+            "Vasiona je beskonačna."
+        ],
+        [
+            "el planeta",
+            "planeta",
+            "La Tierra es nuestro planeta.",
+            "Zemlja je naša planeta."
+        ],
+        [
+            "la Tierra",
+            "Zemlja",
+            "La Tierra gira alrededor del Sol.",
+            "Zemlja se okreće oko Sunca."
+        ],
+        [
+            "la Luna",
+            "Mesec",
+            "La Luna brilla por la noche.",
+            "Mesec sija noću."
+        ],
+        [
+            "la estrella",
+            "zvezda",
+            "De noche se ven muchas estrellas.",
+            "Noću se vidi mnogo zvezda."
+        ],
+        [
+            "Mercurio",
+            "Merkur",
+            "Mercurio es el más cercano al Sol.",
+            "Merkur je najbliži Suncu."
+        ],
+        [
+            "Venus",
+            "Venera",
+            "Venus es muy caliente.",
+            "Venera je veoma vruća."
+        ],
+        [
+            "Marte",
+            "Mars",
+            "En Marte hace mucho frío.",
+            "Na Marsu je veoma hladno."
+        ],
+        [
+            "Júpiter",
+            "Jupiter",
+            "Júpiter es el planeta más grande.",
+            "Jupiter je najveća planeta."
+        ],
+        [
+            "Saturno",
+            "Saturn",
+            "Saturno tiene anillos.",
+            "Saturn ima prstenove."
+        ],
+        [
+            "Urano",
+            "Uran",
+            "Urano está muy lejos del Sol.",
+            "Uran je veoma daleko od Sunca."
+        ],
+        [
+            "Neptuno",
+            "Neptun",
+            "Neptuno es el último planeta.",
+            "Neptun je poslednja planeta."
+        ],
+        [
+            "el satélite",
+            "satelit",
+            "La Luna es un satélite de la Tierra.",
+            "Mesec je satelit Zemlje."
+        ],
+        [
+            "el cometa",
+            "kometa",
+            "Un cometa vuela con cola.",
+            "Kometa leti sa repom."
+        ],
+        [
+            "el asteroide",
+            "asteroid",
+            "Un asteroide cayó en el océano.",
+            "Asteroid je pao u okean."
+        ],
+        [
+            "la galaxia",
+            "galaksija",
+            "Nuestra galaxia es muy grande.",
+            "Naša galaksija je veoma velika."
+        ],
+        [
+            "la constelación",
+            "sazvežđe",
+            "Conozco la constelación de la Osa Mayor.",
+            "Znam sazvežđe Velikog medveda."
+        ],
+        [
+            "la órbita",
+            "orbita",
+            "El satélite vuela en órbita.",
+            "Satelit leti po orbiti."
+        ],
+        [
+            "espacial",
+            "svemirski",
+            "Esta es una nave espacial.",
+            "Ovo je svemirski brod."
+        ],
+        [
+            "la nave",
+            "brod",
+            "La nave vuela hacia la Luna.",
+            "Brod leti ka Mesecu."
+        ],
+        [
+            "el cohete",
+            "raketa",
+            "El cohete despega por la mañana.",
+            "Raketa kreće ujutru."
+        ],
+        [
+            "el lanzamiento",
+            "lansiranje, start",
+            "El lanzamiento está previsto para mañana.",
+            "Lansiranje je zakazano za sutra."
+        ],
+        [
+            "el cosmonauta",
+            "kosmonaut",
+            "Gagarin fue el primer cosmonauta.",
+            "Gagarin je prvi kosmonaut."
+        ],
+        [
+            "el astronauta",
+            "astronaut",
+            "El astronauta trabaja en la estación.",
+            "Astronaut radi na stanici."
+        ],
+        [
+            "la estación espacial",
+            "stanica",
+            "La estación espacial vuela alrededor de la Tierra.",
+            "Svemirska stanica leti oko Zemlje."
+        ],
+        [
+            "el traje espacial",
+            "skafander",
+            "El cosmonauta se puso el traje espacial.",
+            "Kosmonaut je obukao skafander."
+        ],
+        [
+            "el casco",
+            "šlem, kaciga",
+            "El casco protege la cabeza.",
+            "Šlem štiti glavu."
+        ],
+        [
+            "la ingravidez",
+            "bestežinsko stanje",
+            "En la ingravidez todo flota.",
+            "U bestežinskom stanju sve leti."
+        ],
+        [
+            "la escotilla",
+            "prozorčić na brodu",
+            "Mira por la escotilla.",
+            "Gleda kroz prozorčić."
+        ],
+        [
+            "el telescopio",
+            "teleskop",
+            "Miramos las estrellas con un telescopio.",
+            "Gledamo zvezde kroz teleskop."
+        ],
+        [
+            "el astrónomo",
+            "astronom",
+            "Un astrónomo estudia las estrellas.",
+            "Astronom proučava zvezde."
+        ],
+        [
+            "el observatorio",
+            "opservatorija",
+            "El observatorio está en una montaña.",
+            "Opservatorija je na planini."
+        ],
+        [
+            "el eclipse",
+            "pomračenje",
+            "Ayer hubo un eclipse de luna.",
+            "Juče je bilo pomračenje Meseca."
+        ],
+        [
+            "el meteoro",
+            "meteor",
+            "Vi un meteoro en el cielo.",
+            "Video sam meteor na nebu."
+        ],
+        [
+            "el cielo",
+            "nebo",
+            "De noche el cielo es oscuro.",
+            "Nebo je noću tamno."
+        ],
+        [
+            "el agujero negro",
+            "rupa",
+            "Un agujero negro atrae la luz.",
+            "Crna rupa privlači svetlost."
+        ],
+        [
+            "la gravedad",
+            "gravitacija",
+            "La Luna tiene poca gravedad.",
+            "Na Mesecu je slaba gravitacija."
+        ],
+        [
+            "la atmósfera",
+            "atmosfera",
+            "La Tierra tiene atmósfera.",
+            "Zemlja ima atmosferu."
+        ],
+        [
+            "el oxígeno",
+            "kiseonik",
+            "En el espacio no hay oxígeno.",
+            "U svemiru nema kiseonika."
+        ],
+        [
+            "la distancia",
+            "rastojanje",
+            "La distancia hasta la Luna es grande.",
+            "Rastojanje do Meseca je veliko."
+        ],
+        [
+            "la luz",
+            "svetlost",
+            "La luz de una estrella tarda años en llegar.",
+            "Svetlost zvezde putuje do nas godinama."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad del cohete es enorme.",
+            "Brzina rakete je ogromna."
+        ],
+        [
+            "el piloto",
+            "pilot",
+            "El piloto dirige la nave.",
+            "Pilot upravlja brodom."
+        ],
+        [
+            "la tripulación",
+            "posada",
+            "La tripulación está lista para el vuelo.",
+            "Posada je spremna za let."
+        ],
+        [
+            "el vuelo",
+            "let",
+            "El vuelo dura seis meses.",
+            "Let traje šest meseci."
+        ],
+        [
+            "el aterrizaje",
+            "sletanje",
+            "El aterrizaje fue un éxito.",
+            "Sletanje je prošlo uspešno."
+        ],
+        [
+            "volar",
+            "leteti",
+            "El cohete vuela a Marte.",
+            "Raketa leti ka Marsu."
+        ],
+        [
+            "explorar",
+            "istraživati",
+            "Exploramos el espacio.",
+            "Istražujemo svemir."
+        ],
+        [
+            "soñar",
+            "sanjariti, sanjati o",
+            "El niño sueña con ser cosmonauta.",
+            "Dete sanja da postane kosmonaut."
+        ]
+    ],
+    "story": {
+        "title_es": "Un vuelo al espacio",
+        "title_sr": "Let u svemir",
+        "text": "Mi{moj|mi} sueño{san|sueño} es{je|ser} ser{da budem|ser} cosmonauta{kosmonaut|cosmonauta}. Quiero{želim|querer} volar{da letim|volar} en{u|en} un{jednoj|un} cohete{raketi|cohete} hasta{do|hasta} la{—|el} estación{stanice|estación} espacial{svemirske|espacial}. Mi{moj|mi} traje{skafander|traje} espacial{—|espacial} y{i|y} mi{moj|mi} casco{šlem|casco} ya{već|ya} están{su|estar} listos{spremni|listo}.\n\nLa{—|el} nave{letelica|nave} sale{polazi|salir} de{iz|de} la{—|el} Tierra{Zemlje|Tierra} y{i|y} vuela{leti|volar} hacia{ka|hacia} la{—|el} Luna{Mesecu|Luna}. Desde{kroz|desde} la{—|el} escotilla{prozorčić|escotilla} veo{vidim|ver} las{—|el} estrellas{zvezde|estrella} y{i|y} los{—|el} planetas{planete|planeta}: Marte{Mars|Marte}, Júpiter{Jupiter|Júpiter} y{i|y} Saturno{Saturn|Saturno}.\n\nEn{u|en} la{—|el} ingravidez{bestežinskom stanju|ingravidez} todo{sve|todo} flota{pluta|flotar}. El{—|el} espacio{svemir|espacio} es{je|ser} enorme{ogroman|enorme} y{i|y} el{—|el} universo{vasiona|universo} es{je|ser} infinito{beskrajna|infinito}. ¡Qué{kakav|qué} vuelo{let|vuelo} tan{tako|tan} bonito{lep|bonito}!"
+    }
+}

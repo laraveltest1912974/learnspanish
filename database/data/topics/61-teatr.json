@@ -1,0 +1,313 @@
+{
+    "slug": "teatr",
+    "name_es": "El teatro",
+    "name_sr": "Pozorište",
+    "description": "Predstave, glumci, scena i večer u pozorištu",
+    "words": [
+        [
+            "el teatro",
+            "pozorište",
+            "Vamos al teatro.",
+            "Idemo u pozorište."
+        ],
+        [
+            "la representación",
+            "predstava",
+            "La representación empieza a las siete.",
+            "Predstava počinje u sedam."
+        ],
+        [
+            "la obra",
+            "komad",
+            "Chéjov escribió esta obra.",
+            "Ovaj komad je napisao Čehov."
+        ],
+        [
+            "el escenario",
+            "scena",
+            "Los actores salen al escenario.",
+            "Glumci izlaze na scenu."
+        ],
+        [
+            "el telón",
+            "zavesa",
+            "El telón se levanta despacio.",
+            "Zavesa se polako podiže."
+        ],
+        [
+            "la sala",
+            "sala",
+            "La sala está llena de espectadores.",
+            "Sala je puna gledalaca."
+        ],
+        [
+            "el patio de butacas",
+            "parter",
+            "Nuestros asientos están en el patio de butacas.",
+            "Naša mesta su u parteru."
+        ],
+        [
+            "el anfiteatro",
+            "balkon",
+            "Desde el anfiteatro se ve todo bien.",
+            "Sa balkona se sve dobro vidi."
+        ],
+        [
+            "el palco",
+            "loža",
+            "Estamos sentados en un palco.",
+            "Sedimo u loži."
+        ],
+        [
+            "la entrada",
+            "karta",
+            "He comprado dos entradas.",
+            "Kupio sam dve karte."
+        ],
+        [
+            "el asiento",
+            "mesto",
+            "Este es mi asiento.",
+            "Ovo je moje mesto."
+        ],
+        [
+            "la fila",
+            "red",
+            "Nos sentamos en la quinta fila.",
+            "Sedimo u petom redu."
+        ],
+        [
+            "el guardarropa",
+            "garderoba",
+            "La chaqueta se deja en el guardarropa.",
+            "Jakna se ostavlja u garderobu."
+        ],
+        [
+            "el programa",
+            "program",
+            "El programa tiene tres actos.",
+            "U programu su tri čina."
+        ],
+        [
+            "el intermedio",
+            "pauza",
+            "Durante el intermedio tomamos té.",
+            "U pauzi pijemo čaj."
+        ],
+        [
+            "el bar",
+            "bife",
+            "En el bar hay pasteles.",
+            "U bifeu ima kolača."
+        ],
+        [
+            "el aplauso",
+            "aplauz",
+            "Resuena un fuerte aplauso.",
+            "Čuje se glasan aplauz."
+        ],
+        [
+            "el actor",
+            "glumac",
+            "Este actor es muy famoso.",
+            "Ovaj glumac je veoma poznat."
+        ],
+        [
+            "la actriz",
+            "glumica",
+            "La actriz hace el papel principal.",
+            "Glumica igra glavnu ulogu."
+        ],
+        [
+            "el papel",
+            "uloga",
+            "Tiene un papel nuevo.",
+            "On ima novu ulogu."
+        ],
+        [
+            "el director",
+            "reditelj",
+            "El director está contento con el ensayo.",
+            "Reditelj je zadovoljan probom."
+        ],
+        [
+            "el dramaturgo",
+            "dramski pisac",
+            "El dramaturgo escribe una obra nueva.",
+            "Dramski pisac piše novi komad."
+        ],
+        [
+            "el ensayo",
+            "proba",
+            "El ensayo dura tres horas.",
+            "Proba traje tri sata."
+        ],
+        [
+            "el estreno",
+            "premijera",
+            "El estreno será el sábado.",
+            "Premijera će biti u subotu."
+        ],
+        [
+            "el vestuario",
+            "kostim",
+            "El vestuario es muy bonito.",
+            "Kostim je veoma lep."
+        ],
+        [
+            "el decorado",
+            "dekor",
+            "El decorado se hizo en una semana.",
+            "Dekor je napravljen za nedelju dana."
+        ],
+        [
+            "el maquillaje",
+            "šminka",
+            "Antes de la función los actores se maquillan.",
+            "Pre predstave glumci nanose šminku."
+        ],
+        [
+            "el apuntador",
+            "sufler",
+            "El apuntador susurra el texto.",
+            "Sufler došaptava tekst."
+        ],
+        [
+            "la iluminación",
+            "osvetljenje",
+            "La iluminación del escenario es brillante.",
+            "Osvetljenje na sceni je jako."
+        ],
+        [
+            "la orquesta",
+            "orkestar",
+            "La orquesta toca en el foso.",
+            "Orkestar svira u orkestarskoj jami."
+        ],
+        [
+            "la ópera",
+            "opera",
+            "Escuchamos una ópera.",
+            "Slušamo operu."
+        ],
+        [
+            "el ballet",
+            "balet",
+            "El ballet es precioso.",
+            "Balet je lep."
+        ],
+        [
+            "el bailarín",
+            "plesač",
+            "El bailarín salta alto.",
+            "Plesač skače visoko."
+        ],
+        [
+            "la comedia",
+            "komedija",
+            "La comedia nos hizo reír.",
+            "Komedija nas je nasmejala."
+        ],
+        [
+            "la tragedia",
+            "tragedija",
+            "Es una tragedia antigua.",
+            "Ovo je stara tragedija."
+        ],
+        [
+            "el drama",
+            "drama",
+            "El drama da que pensar.",
+            "Drama tera na razmišljanje."
+        ],
+        [
+            "el musical",
+            "mjuzikl",
+            "El musical lleva un año en cartel.",
+            "Mjuzikl se igra već godinu dana."
+        ],
+        [
+            "el público",
+            "publika",
+            "El público se puso de pie.",
+            "Publika je ustala."
+        ],
+        [
+            "el espectador",
+            "gledalac",
+            "Cada espectador recibió un programa.",
+            "Svaki gledalac je dobio program."
+        ],
+        [
+            "el crítico",
+            "kritičar",
+            "El crítico escribió una buena reseña.",
+            "Kritičar je napisao dobru recenziju."
+        ],
+        [
+            "el cartel",
+            "plakat",
+            "El cartel cuelga en la entrada.",
+            "Plakat visi kod ulaza."
+        ],
+        [
+            "la compañía",
+            "trupa",
+            "La compañía se va de gira.",
+            "Trupa ide na gostovanje."
+        ],
+        [
+            "el monólogo",
+            "monolog",
+            "Pronuncia un largo monólogo.",
+            "On govori dug monolog."
+        ],
+        [
+            "el diálogo",
+            "dijalog",
+            "El diálogo entre los personajes es gracioso.",
+            "Dijalog između junaka je smešan."
+        ],
+        [
+            "actuar",
+            "igrati",
+            "Actúa bien en el teatro.",
+            "On dobro igra u pozorištu."
+        ],
+        [
+            "aplaudir",
+            "aplaudirati",
+            "Los espectadores aplauden de pie.",
+            "Gledaoci aplaudiraju stojeći."
+        ],
+        [
+            "ensayar",
+            "uvežbavati",
+            "Ensayamos todos los días.",
+            "Probamo svaki dan."
+        ],
+        [
+            "la reverencia",
+            "naklon",
+            "El actor hace una reverencia.",
+            "Glumac se klanja."
+        ],
+        [
+            "el bis",
+            "bis",
+            "Los espectadores gritan: ¡bis!",
+            "Gledaoci viču: bis!"
+        ],
+        [
+            "el vestíbulo",
+            "foaje",
+            "Esperamos en el vestíbulo.",
+            "Čekamo u foajeu."
+        ]
+    ],
+    "story": {
+        "title_es": "El primer estreno",
+        "title_sr": "Prva premijera",
+        "text": "Hoy{danas|hoy} es{je|ser} mi{moj|mi} primer{prvi|primero} estreno{premijera|estreno} en{u|en} el{—|el} teatro{pozorištu|teatro}. Soy{ja sam|ser} actor{glumac|actor} y{i|y} tengo{imam|tener} un{jednu|un} papel{ulogu|papel} pequeño{malu|pequeño}. Llego{stižem|llegar} temprano{rano|temprano} y{i|y} ensayo{vežbam|ensayar} con{sa|con} el{—|el} director{rediteljem|director}.\n\nEl{—|el} público{publika|público} entra{ulazi|entrar} en{u|en} la{—|el} sala{salu|sala}. Los{—|el} espectadores{gledaoci|espectador} dejan{ostavljaju|dejar} las{—|el} chaquetas{jakne|chaqueta} en{u|en} el{—|el} guardarropa{garderobi|guardarropa} y{i|y} buscan{traže|buscar} sus{svoja|su} asientos{mesta|asiento} en{u|en} la{—|el} fila{redu|fila}. El{—|el} telón{zavesa|telón} se{se|se} levanta{diže|levantarse} y{i|y} empieza{počinje|empezar} la{—|el} representación{predstava|representación}.\n\nSalgo{izlazim|salir} al{na|a} escenario{scenu|escenario} con{sa|con} un{jednim|un} vestuario{kostimom|vestuario} antiguo{starim|antiguo}. La{—|el} iluminación{osvetljenje|iluminación} es{je|ser} brillante{jarko|brillante}. Al{na|a} final{kraju|final} el{—|el} público{publika|público} aplaude{aplaudira|aplaudir} y{i|y} hago{pravim|hacer} una{jedan|un} reverencia{naklon|reverencia}. ¡Qué{kakva|qué} noche{noć|noche}!"
+    }
+}

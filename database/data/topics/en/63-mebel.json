@@ -1,0 +1,210 @@
+{
+    "name": "Furniture",
+    "description": "Tables, chairs, beds and furnishing a home",
+    "words": [
+        [
+            "furniture",
+            "There is new furniture in the house."
+        ],
+        [
+            "table",
+            "The table is in the kitchen."
+        ],
+        [
+            "chair",
+            "Take this chair."
+        ],
+        [
+            "armchair",
+            "Grandpa sits in the armchair."
+        ],
+        [
+            "sofa",
+            "A cat is lying on the sofa."
+        ],
+        [
+            "bed",
+            "The bed is very comfortable."
+        ],
+        [
+            "mattress",
+            "The mattress is hard."
+        ],
+        [
+            "pillow",
+            "I need a second pillow."
+        ],
+        [
+            "blanket",
+            "It is warm under the blanket."
+        ],
+        [
+            "wardrobe",
+            "The clothes are in the wardrobe."
+        ],
+        [
+            "chest of drawers",
+            "The underwear is in the chest of drawers."
+        ],
+        [
+            "shelf",
+            "The books stand on the shelf."
+        ],
+        [
+            "bedside table",
+            "The phone is on the bedside table."
+        ],
+        [
+            "mirror",
+            "There is a big mirror in the hallway."
+        ],
+        [
+            "lamp",
+            "Turn on the lamp, please."
+        ],
+        [
+            "floor lamp",
+            "The floor lamp stands by the sofa."
+        ],
+        [
+            "carpet",
+            "A carpet lies on the floor."
+        ],
+        [
+            "curtain",
+            "The curtain covers the window."
+        ],
+        [
+            "coat rack",
+            "The jacket hangs on the coat rack."
+        ],
+        [
+            "stool",
+            "He sits on a stool."
+        ],
+        [
+            "bench",
+            "There is a bench in the garden."
+        ],
+        [
+            "drawer",
+            "The drawer won't open."
+        ],
+        [
+            "handle",
+            "The handle broke."
+        ],
+        [
+            "lock",
+            "The lock on the door is new."
+        ],
+        [
+            "key",
+            "Where is my key?"
+        ],
+        [
+            "display cabinet",
+            "The dishes are in the display cabinet."
+        ],
+        [
+            "floor",
+            "The floor is warm."
+        ],
+        [
+            "ceiling",
+            "The ceiling is white."
+        ],
+        [
+            "wall",
+            "A painting hangs on the wall."
+        ],
+        [
+            "wallpaper",
+            "We chose light wallpaper."
+        ],
+        [
+            "painting",
+            "I like this painting."
+        ],
+        [
+            "vase",
+            "There are flowers in the vase."
+        ],
+        [
+            "to assemble",
+            "Dad is assembling the wardrobe."
+        ],
+        [
+            "to arrange",
+            "We are arranging the furniture."
+        ],
+        [
+            "to move",
+            "Furniture must be moved carefully."
+        ],
+        [
+            "to buy",
+            "We are buying a new sofa."
+        ],
+        [
+            "delivery",
+            "Delivery is cheap."
+        ],
+        [
+            "instructions",
+            "Read the instructions."
+        ],
+        [
+            "coziness",
+            "The lamp creates coziness."
+        ],
+        [
+            "comfortable",
+            "This is a comfortable armchair."
+        ],
+        [
+            "soft",
+            "The sofa is soft."
+        ],
+        [
+            "wood",
+            "The table is made of wood."
+        ],
+        [
+            "interior",
+            "The interior is light and simple."
+        ],
+        [
+            "renovation",
+            "Our house is being renovated."
+        ],
+        [
+            "pouf",
+            "The pouf stands by the armchair."
+        ],
+        [
+            "small table",
+            "The coffee is on the small table."
+        ],
+        [
+            "cabinet door",
+            "The wardrobe door creaks."
+        ],
+        [
+            "to hang",
+            "I am hanging a picture."
+        ],
+        [
+            "to choose",
+            "We are choosing the sofa's colour."
+        ],
+        [
+            "shop",
+            "The shop has a wide choice."
+        ]
+    ],
+    "story": {
+        "title": "The new flat",
+        "text": "Nos{—} hemos{we have} mudado{moved} a{to} un{a} piso{flat} nuevo{new}. Todavía{still} faltan{are missing} los{the} muebles{furniture}. Ayer{yesterday} compramos{we bought} un{a} sofá{sofa} blando{soft}, una{a} mesa{table} de{of} madera{wood} y{and} cuatro{four} sillas{chairs}.\n\nPapá{Dad} monta{assembles} el{the} armario{wardrobe} y{and} la{the} cama{bed}. Yo{I} cuelgo{I hang} un{a} cuadro{picture} en{on} la{the} pared{wall} y{and} pongo{I put} una{a} lámpara{lamp} junto{next} al{to the} sillón{armchair}. Mamá{Mum} elige{chooses} las{the} cortinas{curtains} y{and} la{the} alfombra{rug}.\n\nEn{in} el{the} salón{living room} hay{there is} una{a} estantería{shelf} con{with} libros{books}. El{the} interior{interior} es{is} claro{light} y{and} cómodo{comfortable}. ¡Ya{already} nos{us} gusta{we like} mucho{a lot} nuestro{our} hogar{home}!"
+    }
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0e7ff"/>
+      <stop offset="1" stop-color="#fce7f3"/>
+    </linearGradient>
+    <radialGradient id="lens" cx=".4" cy=".35" r=".8">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset=".5" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- photos -->
+  <g transform="rotate(-10 60 150)">
+    <rect x="26" y="116" width="70" height="60" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="32" y="122" width="58" height="42" fill="#7dd3fc"/>
+    <path d="M32 164 l18 -22 l12 14 l10 -10 l18 18z" fill="#16a34a"/>
+    <circle cx="76" cy="134" r="6" fill="#fde047"/>
+  </g>
+  <g transform="rotate(8 262 150)">
+    <rect x="228" y="118" width="64" height="58" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="234" y="124" width="52" height="40" fill="#fed7aa"/>
+    <circle cx="260" cy="142" r="9" fill="#92400e"/>
+    <path d="M242 164 q18 -22 36 0z" fill="#92400e"/>
+  </g>
+  <!-- camera -->
+  <rect x="96" y="58" width="128" height="86" rx="12" fill="#1e293b"/>
+  <rect x="116" y="44" width="40" height="18" rx="4" fill="#334155"/>
+  <rect x="190" y="46" width="22" height="12" rx="3" fill="#f8fafc"/>
+  <rect x="96" y="74" width="128" height="14" fill="#475569"/>
+  <circle cx="160" cy="104" r="34" fill="#0f172a" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="160" cy="104" r="26" fill="url(#lens)"/>
+  <circle cx="150" cy="94" r="6" fill="#fff" opacity=".7"/>
+  <circle cx="204" cy="68" r="4" fill="#ef4444"/>
+  <!-- sparkle -->
+  <path d="M258 40 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z" fill="#fde047"/>
+  <path d="M50 50 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3z" fill="#fbbf24"/>
+</svg>

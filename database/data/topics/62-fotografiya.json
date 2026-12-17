@@ -1,0 +1,313 @@
+{
+    "slug": "fotografiya",
+    "name_es": "La fotografía",
+    "name_sr": "Fotografija",
+    "description": "Fotoaparat, snimci, albumi i obrada fotografija",
+    "words": [
+        [
+            "la fotografía",
+            "fotografija",
+            "Esta es mi fotografía favorita.",
+            "Ovo je moja omiljena fotografija."
+        ],
+        [
+            "el fotógrafo",
+            "fotograf",
+            "El fotógrafo trabaja en la boda.",
+            "Fotograf radi na venčanju."
+        ],
+        [
+            "la cámara",
+            "fotoaparat",
+            "Tengo una cámara nueva.",
+            "Imam nov fotoaparat."
+        ],
+        [
+            "la videocámara",
+            "kamera",
+            "La videocámara graba vídeo.",
+            "Kamera snima video."
+        ],
+        [
+            "el objetivo",
+            "objektiv",
+            "Hay que limpiar el objetivo.",
+            "Objektiv treba brisati."
+        ],
+        [
+            "el flash",
+            "blic",
+            "Aquí no hace falta flash.",
+            "Blic ovde nije potreban."
+        ],
+        [
+            "el trípode",
+            "stativ",
+            "La cámara está sobre un trípode.",
+            "Kamera stoji na stativu."
+        ],
+        [
+            "la toma",
+            "snimak",
+            "Esta toma ha quedado muy bien.",
+            "Ovo je veoma uspeo snimak."
+        ],
+        [
+            "el retrato",
+            "portret",
+            "Hace retratos.",
+            "On snima portrete."
+        ],
+        [
+            "el paisaje",
+            "pejzaž",
+            "El paisaje de montaña es maravilloso.",
+            "Planinski pejzaž je divan."
+        ],
+        [
+            "el selfi",
+            "selfi",
+            "Ella se hace un selfi.",
+            "Ona pravi selfi."
+        ],
+        [
+            "el álbum",
+            "album",
+            "Las fotografías están en el álbum.",
+            "Fotografije su u albumu."
+        ],
+        [
+            "el marco",
+            "ram",
+            "La foto está en un marco.",
+            "Fotografija stoji u ramu."
+        ],
+        [
+            "el carrete",
+            "film",
+            "Antes se fotografiaba con carrete.",
+            "Ranije su svi snimali na film."
+        ],
+        [
+            "el píxel",
+            "piksel",
+            "La foto tiene muchos píxeles.",
+            "Na slici ima mnogo piksela."
+        ],
+        [
+            "el enfoque",
+            "fokus",
+            "El enfoque está en la cara.",
+            "Fokus je naštiman na lice."
+        ],
+        [
+            "la exposición",
+            "ekspozicija",
+            "La exposición es demasiado larga.",
+            "Ekspozicija je predugačka."
+        ],
+        [
+            "la nitidez",
+            "oštrina",
+            "La nitidez es buena.",
+            "Oštrina je dobra."
+        ],
+        [
+            "el ángulo",
+            "ugao snimanja",
+            "Es un ángulo poco habitual.",
+            "Ovo je neobičan ugao snimanja."
+        ],
+        [
+            "el encuadre",
+            "kadar",
+            "Me gusta este encuadre.",
+            "Sviđa mi se ovaj kadar."
+        ],
+        [
+            "la sombra",
+            "senka",
+            "Una larga sombra cae sobre el suelo.",
+            "Duga senka leži na zemlji."
+        ],
+        [
+            "el filtro",
+            "filtar",
+            "He añadido un filtro.",
+            "Dodao sam filtar."
+        ],
+        [
+            "la edición",
+            "obrada",
+            "La edición lleva una hora.",
+            "Obrada traje sat vremena."
+        ],
+        [
+            "editar",
+            "uređivati",
+            "Edito las fotos en el portátil.",
+            "Uređujem snimke na laptopu."
+        ],
+        [
+            "imprimir",
+            "štampati",
+            "Imprimimos las fotos en papel.",
+            "Štampamo fotografije na papiru."
+        ],
+        [
+            "fotografiar",
+            "snimati",
+            "Me encanta fotografiar la naturaleza.",
+            "Volim da snimam prirodu."
+        ],
+        [
+            "hacer fotos",
+            "fotografisati",
+            "Aquí no se pueden hacer fotos.",
+            "Ovde ne sme da se fotografiše."
+        ],
+        [
+            "sonreír",
+            "osmehivati se",
+            "Todos sonríen a la cámara.",
+            "Svi se osmehuju u kameru."
+        ],
+        [
+            "posar",
+            "pozirati",
+            "A los niños les encanta posar.",
+            "Deca vole da poziraju."
+        ],
+        [
+            "hacer zoom",
+            "zumirati",
+            "Se puede hacer zoom en la cara.",
+            "Može se zumirati lice."
+        ],
+        [
+            "borrar",
+            "brisati",
+            "Borro las fotos malas.",
+            "Brišem loše snimke."
+        ],
+        [
+            "guardar",
+            "čuvati",
+            "Ella guarda las fotos en una carpeta.",
+            "Ona čuva fotografije u folder."
+        ],
+        [
+            "subir",
+            "otpremati",
+            "Subo fotos a internet.",
+            "Otpremam fotografije na internet."
+        ],
+        [
+            "la exposición de fotos",
+            "izložba",
+            "Vamos a una exposición de fotos.",
+            "Idemo na izložbu fotografija."
+        ],
+        [
+            "la tarjeta de memoria",
+            "memorija",
+            "La tarjeta de memoria está casi llena.",
+            "Memorija je skoro puna."
+        ],
+        [
+            "la batería",
+            "baterija",
+            "La batería está agotada.",
+            "Baterija je prazna."
+        ],
+        [
+            "la pantalla",
+            "ekran",
+            "En la pantalla se ve la cara.",
+            "Na ekranu se vidi lice."
+        ],
+        [
+            "el botón",
+            "dugme",
+            "Pulsa el botón.",
+            "Pritisni dugme."
+        ],
+        [
+            "el recuerdo",
+            "sećanje",
+            "Una foto es un recuerdo.",
+            "Fotografija je sećanje."
+        ],
+        [
+            "el momento",
+            "trenutak",
+            "Captó el momento justo.",
+            "Uhvatio je pravi trenutak."
+        ],
+        [
+            "el grupo",
+            "grupa",
+            "Todo el grupo mira al objetivo.",
+            "Cela grupa gleda u objektiv."
+        ],
+        [
+            "el fondo",
+            "pozadina",
+            "El fondo está desenfocado.",
+            "Pozadina je zamućena."
+        ],
+        [
+            "la silueta",
+            "silueta",
+            "Al atardecer se ven siluetas.",
+            "Na zalasku se vide siluete."
+        ],
+        [
+            "la puesta de sol",
+            "zalazak sunca",
+            "La puesta de sol es muy bonita.",
+            "Zalazak sunca je veoma lep."
+        ],
+        [
+            "el amanecer",
+            "izlazak sunca",
+            "Fotografiamos el amanecer en la montaña.",
+            "Snimamo izlazak sunca na planini."
+        ],
+        [
+            "borroso",
+            "zamućen",
+            "La toma está borrosa.",
+            "Snimak je zamućen."
+        ],
+        [
+            "vivo",
+            "jarak",
+            "Los colores son vivos.",
+            "Boje su jarke."
+        ],
+        [
+            "oscuro",
+            "taman",
+            "La toma está demasiado oscura.",
+            "Snimak je pretaman."
+        ],
+        [
+            "el color",
+            "boja",
+            "Me gusta el color del cielo.",
+            "Sviđa mi se boja neba."
+        ],
+        [
+            "el motivo",
+            "motiv",
+            "El motivo de la toma es sencillo.",
+            "Motiv snimka je jednostavan."
+        ]
+    ],
+    "story": {
+        "title_es": "Un paseo fotográfico",
+        "title_sr": "Foto-šetnja",
+        "text": "Los{—|el} domingos{nedeljom|domingo} salgo{izlazim|salir} a{na|a} pasear{šetnju|pasear} con{sa|con} mi{svojim|mi} cámara{fotoaparatom|cámara}. Me{mi|me} encanta{sviđa se|encantar} fotografiar{da fotografišem|fotografiar} la{—|el} naturaleza{prirodu|naturaleza}. Llevo{nosim|llevar} un{jedan|un} objetivo{objektiv|objetivo} y{i|y} un{jedan|un} trípode{stativ|trípode}.\n\nPor{ujutru|por} la{—|el} mañana{jutro|mañana} hago{pravim|hacer} fotos{fotografije|foto} del{—|de} amanecer{izlaska sunca|amanecer}. El{—|el} paisaje{pejzaž|paisaje} es{je|ser} precioso{prelep|precioso}. Busco{tražim|buscar} un{jedan|un} buen{dobar|bueno} ángulo{ugao|ángulo} y{i|y} un{jedan|un} encuadre{kadar|encuadre} bonito{lep|bonito}. A{ponekad|a} veces{—|vez} hago{pravim|hacer} un{jedan|un} retrato{portret|retrato} o{ili|o} un{jedan|un} selfi{selfi|selfi}.\n\nEn{kod|en} casa{kuće|casa} edito{obrađujem|editar} las{—|el} fotos{fotografije|foto} y{i|y} borro{brišem|borrar} las{—|el} malas{loše|malo}. Las{—|el} mejores{najbolje|mejor} las{ih|las} guardo{čuvam|guardar} en{u|en} un{jedan|un} álbum{album|álbum}. ¡Una{jedna|un} foto{fotografija|foto} es{je|ser} un{jedno|un} recuerdo{sećanje|recuerdo} para{za|para} siempre{uvek|siempre}!"
+    }
+}
