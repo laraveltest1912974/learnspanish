@@ -1,0 +1,313 @@
+{
+    "slug": "vypechka",
+    "name_es": "El pan y la repostería",
+    "name_sr": "Pekara i peciva",
+    "description": "Hleb, peciva, testo i domaći kolači",
+    "words": [
+        [
+            "la panadería",
+            "pekara",
+            "La panadería abre temprano.",
+            "Pekara se otvara rano."
+        ],
+        [
+            "el panadero",
+            "pekar",
+            "El panadero hornea pan.",
+            "Pekar peče hleb."
+        ],
+        [
+            "el pan",
+            "hleb",
+            "El pan fresco está muy rico.",
+            "Svež hleb je veoma ukusan."
+        ],
+        [
+            "la barra de pan",
+            "vekna (duga)",
+            "Compra una barra de pan y leche.",
+            "Kupi veknu i mleko."
+        ],
+        [
+            "la hogaza",
+            "vekna (okrugla)",
+            "He comprado una hogaza de pan moreno.",
+            "Kupio sam veknu crnog hleba."
+        ],
+        [
+            "el panecillo",
+            "lepinja, zemička",
+            "Como un panecillo con mantequilla.",
+            "Jedem zemičku sa puterom."
+        ],
+        [
+            "el bollo",
+            "slatko pecivo",
+            "Se compró un bollo dulce.",
+            "Kupila je slatko pecivo."
+        ],
+        [
+            "la tostada seca",
+            "dvopek",
+            "Las tostadas secas crujen fuerte.",
+            "Dvopek glasno hrusti."
+        ],
+        [
+            "la empanada",
+            "pita",
+            "La abuela hornea una empanada.",
+            "Baka peče pitu."
+        ],
+        [
+            "la empanadilla",
+            "pitica",
+            "Me como una empanadilla de carne.",
+            "Jedem piticu sa mesom."
+        ],
+        [
+            "los crepes",
+            "palačinke",
+            "Hacemos crepes por Maslenitsa.",
+            "Za Maslenicu pečemo palačinke."
+        ],
+        [
+            "los buñuelos",
+            "uštipci",
+            "Los buñuelos con nata agria están muy ricos.",
+            "Uštipci sa pavlakom su veoma ukusni."
+        ],
+        [
+            "el pastel",
+            "kolač",
+            "He pedido un pastel.",
+            "Naručio sam kolač."
+        ],
+        [
+            "la tarta",
+            "torta",
+            "La tarta de cumpleaños era grande.",
+            "Torta za rođendan bila je velika."
+        ],
+        [
+            "la galleta",
+            "keks",
+            "Los niños comen galletas.",
+            "Deca jedu kekse."
+        ],
+        [
+            "el pan de jengibre",
+            "medenjak",
+            "El pan de jengibre de Tula es muy famoso.",
+            "Tulski medenjak je veoma poznat."
+        ],
+        [
+            "las rosquillas",
+            "kolutić od testa",
+            "Con el té hay rosquillas.",
+            "Uz čaj ima kolutića od testa."
+        ],
+        [
+            "la masa",
+            "testo",
+            "La masa tiene que subir.",
+            "Testo mora da naraste."
+        ],
+        [
+            "la harina",
+            "brašno",
+            "Necesito harina para la empanada.",
+            "Treba mi brašno za pitu."
+        ],
+        [
+            "la levadura",
+            "kvasac",
+            "A la masa se le añade levadura.",
+            "U testo se stavlja kvasac."
+        ],
+        [
+            "el huevo",
+            "jaje",
+            "Añade dos huevos.",
+            "Dodaj dva jaja."
+        ],
+        [
+            "la mantequilla",
+            "puter",
+            "La mantequilla se ha derretido.",
+            "Puter se otopio."
+        ],
+        [
+            "la canela",
+            "cimet",
+            "Añade un poco de canela.",
+            "Dodaj malo cimeta."
+        ],
+        [
+            "la vainilla",
+            "vanila",
+            "Me encanta el olor a vainilla.",
+            "Volim miris vanile."
+        ],
+        [
+            "la amapola",
+            "mak",
+            "Un bollo con amapola está muy rico.",
+            "Zemička sa makom je veoma ukusna."
+        ],
+        [
+            "las pasas",
+            "suvo grožđe",
+            "A la tarta se le añadieron pasas.",
+            "U kolač je dodato suvo grožđe."
+        ],
+        [
+            "la mermelada",
+            "džem",
+            "Como crepes con mermelada.",
+            "Jedem palačinke sa džemom."
+        ],
+        [
+            "la miel",
+            "med",
+            "El pan de jengibre con miel está muy rico.",
+            "Medenjak sa medom je veoma ukusan."
+        ],
+        [
+            "la nata agria",
+            "pavlaka",
+            "Crepes con nata agria.",
+            "Palačinke sa pavlakom."
+        ],
+        [
+            "el requesón",
+            "sveži sir",
+            "Los syrniki se hacen con requesón.",
+            "Sirnici se prave od svežeg sira."
+        ],
+        [
+            "las tortitas de queso",
+            "sirnici",
+            "Para desayunar hay tortitas de queso.",
+            "Za doručak imamo sirnike."
+        ],
+        [
+            "hornear",
+            "peći",
+            "Mamá hornea empanadas.",
+            "Mama peče pite."
+        ],
+        [
+            "amasar",
+            "mesiti",
+            "Amaso la masa a mano.",
+            "Mesim testo rukama."
+        ],
+        [
+            "extender",
+            "razvijati (testo)",
+            "Extiende la masa con el rodillo.",
+            "Razvij testo oklagijom."
+        ],
+        [
+            "el rodillo",
+            "oklagija",
+            "El rodillo está sobre la mesa.",
+            "Oklagija je na stolu."
+        ],
+        [
+            "el horno",
+            "rerna",
+            "La empanada está en el horno.",
+            "Pita je u rerni."
+        ],
+        [
+            "la bandeja",
+            "pleh",
+            "Pon la bandeja en el horno.",
+            "Stavi pleh u rernu."
+        ],
+        [
+            "el molde",
+            "kalup",
+            "He untado el molde con mantequilla.",
+            "Podmazao sam kalup puterom."
+        ],
+        [
+            "fresco",
+            "svež",
+            "El pan todavía está fresco.",
+            "Hleb je još svež."
+        ],
+        [
+            "caliente",
+            "vruć",
+            "El panecillo todavía está caliente.",
+            "Zemička je još vruća."
+        ],
+        [
+            "blando",
+            "mekan",
+            "El panecillo es muy blando.",
+            "Zemička je veoma mekana."
+        ],
+        [
+            "crujiente",
+            "hrskav",
+            "La corteza está crujiente.",
+            "Korica je hrskava."
+        ],
+        [
+            "la corteza",
+            "kora, korica",
+            "Me gusta la corteza del pan.",
+            "Volim koricu hleba."
+        ],
+        [
+            "la rebanada",
+            "kriška",
+            "Dame una rebanada de pan.",
+            "Daj mi krišku hleba."
+        ],
+        [
+            "las migas",
+            "mrvice",
+            "Hay migas en la mesa.",
+            "Na stolu su mrvice."
+        ],
+        [
+            "el olor",
+            "miris",
+            "La panadería huele deliciosamente.",
+            "U pekari je ukusan miris."
+        ],
+        [
+            "rico",
+            "ukusan",
+            "La empanada está muy rica.",
+            "Pita je veoma ukusna."
+        ],
+        [
+            "dulce",
+            "sladak",
+            "Esta tarta es muy dulce.",
+            "Ova torta je veoma slatka."
+        ],
+        [
+            "el precio",
+            "cena",
+            "¿Cuál es el precio de la barra?",
+            "Kolika je cena vekne?"
+        ],
+        [
+            "cortar en rebanadas",
+            "iseći na kriške",
+            "Corta el pan en rebanadas, por favor.",
+            "Iseci hleb, molim te."
+        ]
+    ],
+    "story": {
+        "title_es": "En la panadería",
+        "title_sr": "U pekari",
+        "text": "Cada{svakog|cada} mañana{jutra|mañana} voy{idem|ir} a{u|a} la{—|el} panadería{pekaru|panadería}. El{—|el} panadero{pekar|panadero} ya{već|ya} ha{je|haber} horneado{ispekao|hornear} el{—|el} pan{hleb|pan} y{i|y} huele{miriše|oler} deliciosamente{divno|deliciosamente}. Compro{kupujem|comprar} una{jednu|un} barra{veknu|barra} de{—|de} pan{hleba|pan} fresco{svežeg|fresco} y{i|y} un{jedan|un} panecillo{lepinju|panecillo} caliente{vruću|caliente}.\n\nTambién{takođe|también} hay{ima|haber} bollos{kiflica|bollo}, galletas{keksa|galleta} y{i|y} una{jedna|un} tarta{torta|tarta} con{sa|con} pasas{suvim grožđem|pasa}. Los{—|el} domingos{nedeljom|domingo} mi{moja|mi} abuela{baka|abuela} hornea{peče|hornear} una{jednu|un} empanada{pitu|empanada}. Amasa{mesi|amasar} la{—|el} masa{testo|masa} con{sa|con} harina{brašnom|harina}, huevos{jajima|huevo} y{i|y} mantequilla{puterom|mantequilla}, y{i|y} la{—|el} pone{stavlja|poner} en{u|en} el{—|el} horno{rernu|horno}.\n\nDespués{posle|después} comemos{jedemo|comer} una{jednu|un} rebanada{krišku|rebanada} con{sa|con} mermelada{džemom|mermelada} o{ili|o} miel{medom|miel}. La{—|el} corteza{kora|corteza} está{je|estar} crujiente{hrskava|crujiente} y{i|y} la{—|el} masa{sredina|masa} es{je|ser} blanda{mekana|blando}. ¡Qué{kako|qué} rico{ukusno|rico}!"
+    }
+}

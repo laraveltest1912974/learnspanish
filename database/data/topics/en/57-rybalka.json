@@ -1,0 +1,210 @@
+{
+    "name": "Fishing",
+    "description": "River, rod, bait and catch",
+    "words": [
+        [
+            "fishing",
+            "Fishing is my favourite pastime."
+        ],
+        [
+            "fisherman",
+            "The fisherman sits by the river."
+        ],
+        [
+            "fish",
+            "There are many fish in the river."
+        ],
+        [
+            "fishing rod",
+            "Father bought a new fishing rod."
+        ],
+        [
+            "fishing line",
+            "The line is very thin."
+        ],
+        [
+            "hook",
+            "I bait the hook."
+        ],
+        [
+            "float",
+            "The float twitched."
+        ],
+        [
+            "bait",
+            "A worm is good bait."
+        ],
+        [
+            "worm",
+            "I dig worms in the garden."
+        ],
+        [
+            "net",
+            "The fisherman mends the net."
+        ],
+        [
+            "bucket",
+            "The fish is in the bucket."
+        ],
+        [
+            "boat",
+            "We row in a boat."
+        ],
+        [
+            "oar",
+            "He holds the oar."
+        ],
+        [
+            "river",
+            "The river is very calm."
+        ],
+        [
+            "lake",
+            "We fish on the lake."
+        ],
+        [
+            "pond",
+            "Crucian carp live in the pond."
+        ],
+        [
+            "bank, shore",
+            "We sit on the bank."
+        ],
+        [
+            "carp",
+            "I caught a big carp."
+        ],
+        [
+            "pike",
+            "The pike is a predatory fish."
+        ],
+        [
+            "perch",
+            "Perch like clean water."
+        ],
+        [
+            "trout",
+            "Trout live in mountain rivers."
+        ],
+        [
+            "catfish",
+            "The catfish is a very big fish."
+        ],
+        [
+            "bream",
+            "Bream bite on bread."
+        ],
+        [
+            "roach",
+            "Roach is a small fish."
+        ],
+        [
+            "catch",
+            "I have a good catch today."
+        ],
+        [
+            "to catch",
+            "We like to catch fish."
+        ],
+        [
+            "to catch (once)",
+            "I want to catch a big fish."
+        ],
+        [
+            "to bite",
+            "The fish are biting well today."
+        ],
+        [
+            "to cast",
+            "He cast the rod."
+        ],
+        [
+            "to pull",
+            "Pull slowly!"
+        ],
+        [
+            "to sit",
+            "We sit and wait."
+        ],
+        [
+            "to wait",
+            "The fisherman knows how to wait."
+        ],
+        [
+            "patience",
+            "Fishing needs patience."
+        ],
+        [
+            "dawn",
+            "We get up at dawn."
+        ],
+        [
+            "campfire",
+            "We light a campfire on the bank."
+        ],
+        [
+            "fish soup",
+            "We cook fish soup on the fire."
+        ],
+        [
+            "billycan",
+            "The soup cooks in a billycan."
+        ],
+        [
+            "to fry",
+            "We fry fish on the fire."
+        ],
+        [
+            "to clean",
+            "The fish needs cleaning."
+        ],
+        [
+            "scales",
+            "The scales glitter in the sun."
+        ],
+        [
+            "fin",
+            "The fish has a red fin."
+        ],
+        [
+            "gills",
+            "A fish has gills."
+        ],
+        [
+            "water",
+            "The water in the river is clean."
+        ],
+        [
+            "deep",
+            "It is very deep here."
+        ],
+        [
+            "shallow, small",
+            "The river is shallow here."
+        ],
+        [
+            "current",
+            "The current here is fast."
+        ],
+        [
+            "bridge",
+            "We fish under the bridge."
+        ],
+        [
+            "permit",
+            "You need a permit for fishing."
+        ],
+        [
+            "to release",
+            "It is better to release a small fish."
+        ],
+        [
+            "to boast",
+            "Fishermen like to boast about their catch."
+        ]
+    ],
+    "story": {
+        "title": "A morning on the river",
+        "text": "Los{the} sábados{on Saturdays} me{myself} levanto{I get up} al{at the} alba{dawn} y{and} voy{I go} a{to} pescar{fish} con{with} mi{my} padre{father}. Llevamos{we bring} las{the} cañas{rods}, un{a} cubo{bucket} y{and} gusanos{worms} como{as} cebo{bait}.\n\nNos{—} sentamos{we sit} en{on} la{the} orilla{bank} del{of the} río{river}. El{the} flotador{float} se{—} mueve{moves}: ¡un{a} pez{fish} pica{bites}! Papá{Dad} tira{pulls} despacio{slowly} y{and} atrapa{catches} una{a} carpa{carp} grande{big}. Yo{I} he{I have} pescado{caught} una{a} trucha{trout} y{and} un{a} lucio{pike}.\n\nEncendemos{we light} una{a} hoguera{campfire} y{and} hacemos{we make} sopa{soup} de{of} pescado{fish}. ¡La{the} pesca{fishing} requiere{requires} paciencia{patience}, pero{but} es{is} muy{very} divertida{fun}!"
+    }
+}

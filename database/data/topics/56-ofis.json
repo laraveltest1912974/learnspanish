@@ -1,0 +1,313 @@
+{
+    "slug": "ofis",
+    "name_es": "La oficina y el material de oficina",
+    "name_sr": "Kancelarija i pribor",
+    "description": "Kancelarija, sastanci, dokumenta i kancelarijski pribor",
+    "words": [
+        [
+            "la oficina",
+            "kancelarija",
+            "Mi oficina está en el centro.",
+            "Moja kancelarija je u centru."
+        ],
+        [
+            "el despacho",
+            "kabinet",
+            "El director está en su despacho.",
+            "Direktor sedi u kabinetu."
+        ],
+        [
+            "el director",
+            "direktor",
+            "El director celebra una reunión.",
+            "Direktor drži sastanak."
+        ],
+        [
+            "el jefe",
+            "šef",
+            "Hoy el jefe está de buen humor.",
+            "Šef je danas dobro raspoložen."
+        ],
+        [
+            "el compañero",
+            "kolega",
+            "Mi compañero me ayuda.",
+            "Moj kolega mi pomaže."
+        ],
+        [
+            "la secretaria",
+            "sekretar",
+            "La secretaria atiende las llamadas.",
+            "Sekretar prima pozive."
+        ],
+        [
+            "la reunión",
+            "sastanak",
+            "La reunión empieza a las diez.",
+            "Sastanak počinje u deset."
+        ],
+        [
+            "el proyecto",
+            "projekat",
+            "Trabajamos en un proyecto nuevo.",
+            "Radimo na novom projektu."
+        ],
+        [
+            "la tarea",
+            "zadatak",
+            "Es una tarea difícil.",
+            "Ovo je težak zadatak."
+        ],
+        [
+            "el plazo",
+            "rok",
+            "El plazo es el viernes.",
+            "Rok za predaju je petak."
+        ],
+        [
+            "el documento",
+            "dokument",
+            "Firma este documento.",
+            "Potpiši ovaj dokument."
+        ],
+        [
+            "la carpeta",
+            "fascikla",
+            "Pon los papeles en la carpeta.",
+            "Stavi papire u fasciklu."
+        ],
+        [
+            "el papel",
+            "papir",
+            "Necesito papel blanco.",
+            "Treba mi beli papir."
+        ],
+        [
+            "el bolígrafo",
+            "hemijska olovka",
+            "Dame un bolígrafo, por favor.",
+            "Daj mi hemijsku olovku, molim te."
+        ],
+        [
+            "el lápiz",
+            "olovka",
+            "Escribo con lápiz.",
+            "Pišem olovkom."
+        ],
+        [
+            "el cuaderno",
+            "beležnica",
+            "Lo apunto en un cuaderno.",
+            "Zapisujem u beležnicu."
+        ],
+        [
+            "la regla",
+            "lenjir",
+            "Necesito una regla para un dibujo.",
+            "Treba lenjir za crtež."
+        ],
+        [
+            "las tijeras",
+            "makaze",
+            "¿Dónde están mis tijeras?",
+            "Gde su moje makaze?"
+        ],
+        [
+            "la cinta adhesiva",
+            "selotejp",
+            "Cierra la caja con cinta adhesiva.",
+            "Zalepi kutiju selotejpom."
+        ],
+        [
+            "el clip",
+            "spajalica",
+            "Un clip sujeta las hojas.",
+            "Spajalica drži listove."
+        ],
+        [
+            "la grapadora",
+            "heftalica",
+            "La grapadora está rota.",
+            "Heftalica se pokvarila."
+        ],
+        [
+            "el sello",
+            "pečat",
+            "En el documento hay un sello.",
+            "Na dokumentu je pečat."
+        ],
+        [
+            "la impresora",
+            "štampač",
+            "La impresora no funciona.",
+            "Štampač ne radi."
+        ],
+        [
+            "la copia",
+            "kopija",
+            "Haga una copia, por favor.",
+            "Napravite kopiju, molim."
+        ],
+        [
+            "la fotocopiadora",
+            "fotokopir aparat",
+            "La fotocopiadora está en el pasillo.",
+            "Fotokopir aparat je u hodniku."
+        ],
+        [
+            "el ordenador",
+            "računar",
+            "Mi ordenador va muy lento.",
+            "Moj računar je veoma spor."
+        ],
+        [
+            "el monitor",
+            "monitor",
+            "El monitor tiene demasiado brillo.",
+            "Monitor je previše svetao."
+        ],
+        [
+            "el teclado",
+            "tastatura",
+            "El teclado no funciona.",
+            "Tastatura ne radi."
+        ],
+        [
+            "el ratón",
+            "miš",
+            "Compra un ratón nuevo.",
+            "Kupi novi miš."
+        ],
+        [
+            "la carta",
+            "pismo, imejl",
+            "Escribo una carta a un cliente.",
+            "Pišem pismo klijentu."
+        ],
+        [
+            "el informe",
+            "izveštaj",
+            "Estoy escribiendo un informe.",
+            "Pišem izveštaj."
+        ],
+        [
+            "el contrato",
+            "ugovor",
+            "Firmamos el contrato.",
+            "Potpisali smo ugovor."
+        ],
+        [
+            "el cliente",
+            "klijent",
+            "El cliente espera una respuesta.",
+            "Klijent čeka odgovor."
+        ],
+        [
+            "la llamada",
+            "poziv, zvonjava",
+            "He recibido una llamada.",
+            "Stigao mi je poziv."
+        ],
+        [
+            "las negociaciones",
+            "pregovori",
+            "Las negociaciones duraron dos horas.",
+            "Pregovori su trajali dva sata."
+        ],
+        [
+            "la presentación",
+            "prezentacija",
+            "Mi presentación está lista.",
+            "Moja prezentacija je gotova."
+        ],
+        [
+            "el sueldo",
+            "plata",
+            "El sueldo llega a final de mes.",
+            "Plata stiže krajem meseca."
+        ],
+        [
+            "la prima",
+            "bonus, nagrada",
+            "Recibió una prima.",
+            "Dobio je bonus."
+        ],
+        [
+            "la baja",
+            "bolovanje",
+            "Está de baja.",
+            "On je na bolovanju."
+        ],
+        [
+            "el descanso",
+            "pauza",
+            "Tenemos un descanso para comer.",
+            "Imamo pauzu za ručak."
+        ],
+        [
+            "el almuerzo",
+            "ručak",
+            "Vamos a almorzar.",
+            "Idemo na ručak."
+        ],
+        [
+            "la cafetera",
+            "aparat za kafu",
+            "La cafetera está en la cocina.",
+            "Aparat za kafu je u kuhinji."
+        ],
+        [
+            "el ascensor",
+            "lift",
+            "El ascensor no funciona.",
+            "Lift ne radi."
+        ],
+        [
+            "la planta",
+            "sprat",
+            "Mi oficina está en la quinta planta.",
+            "Moja kancelarija je na petom spratu."
+        ],
+        [
+            "el pase",
+            "propusnica",
+            "Enseñe su pase en la entrada.",
+            "Pokažite propusnicu na ulazu."
+        ],
+        [
+            "el escritorio",
+            "sto",
+            "Mi escritorio está junto a la ventana.",
+            "Moj sto je kraj prozora."
+        ],
+        [
+            "la silla",
+            "stolica",
+            "Esta silla es muy cómoda.",
+            "Ova stolica je veoma udobna."
+        ],
+        [
+            "el armario",
+            "orman",
+            "Los documentos están en el armario.",
+            "Dokumenti su u ormanu."
+        ],
+        [
+            "la llave",
+            "ključ",
+            "La secretaria tiene la llave del despacho.",
+            "Ključ od kabineta je kod sekretara."
+        ],
+        [
+            "el empleado",
+            "zaposleni",
+            "Todos los empleados están en la reunión.",
+            "Svi zaposleni su na sastanku."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día de trabajo en la oficina",
+        "title_sr": "Radni dan u kancelariji",
+        "text": "Trabajo{radim|trabajar} en{u|en} una{jednoj|un} oficina{kancelariji|oficina} en{u|en} el{—|el} centro{centru|centro}. Mi{moj|mi} escritorio{sto|escritorio} está{je|estar} junto{pored|junto} a{—|a} la{—|el} ventana{prozora|ventana}. Enciendo{palim|encender} el{—|el} ordenador{računar|ordenador} y{i|y} reviso{proveravam|revisar} los{—|el} documentos{dokumente|documento}. Tengo{imam|tener} una{jedan|un} tarea{zadatak|tarea} difícil{težak|difícil} y{i|y} un{rok|un} plazo{—|plazo} corto{kratak|corto}.\n\nA{u|a} las{—|el} diez{deset|diez} hay{ima|haber} una{jedan|un} reunión{sastanak|reunión} con{sa|con} el{—|el} director{direktorom|director} y{i|y} mis{mojim|mi} compañeros{kolegama|compañero}. Presento{predstavljam|presentar} el{—|el} proyecto{projekat|proyecto}. La{—|el} secretaria{sekretarica|secretaria} imprime{štampa|imprimir} el{—|el} informe{izveštaj|informe} en{na|en} la{—|el} impresora{štampaču|impresora}.\n\nPor{popodne|por} la{—|el} tarde{popodne|tarde} hago{pravim|hacer} una{jednu|un} copia{kopiju|copia} y{i|y} firmo{potpisujem|firmar} el{—|el} contrato{ugovor|contrato} con{sa|con} un{jednim|un} cliente{klijentom|cliente}. En{u|en} el{—|el} descanso{pauzi|descanso} bebo{pijem|beber} un{jednu|un} café{kafu|café}. ¡Un{jedan|un} día{dan|día} de{—|de} trabajo{posla|trabajo} normal{običan|normal}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "rybalka",
+    "name_es": "La pesca",
+    "name_sr": "Ribolov",
+    "description": "Reka, štap, mamac i ulov",
+    "words": [
+        [
+            "la pesca",
+            "ribolov, pecanje",
+            "La pesca es mi pasatiempo favorito.",
+            "Ribolov je moj omiljeni odmor."
+        ],
+        [
+            "el pescador",
+            "ribolovac",
+            "El pescador está sentado junto al río.",
+            "Ribolovac sedi pored reke."
+        ],
+        [
+            "el pez",
+            "riba",
+            "En el río hay muchos peces.",
+            "U reci ima mnogo ribe."
+        ],
+        [
+            "la caña de pescar",
+            "štap za pecanje",
+            "Papá compró una caña de pescar nueva.",
+            "Otac je kupio novi štap za pecanje."
+        ],
+        [
+            "el sedal",
+            "silk",
+            "El sedal es muy fino.",
+            "Silk je veoma tanak."
+        ],
+        [
+            "el anzuelo",
+            "udica",
+            "Pongo cebo en el anzuelo.",
+            "Stavljam mamac na udicu."
+        ],
+        [
+            "el flotador",
+            "plovak",
+            "El flotador se movió.",
+            "Plovak je zadrhtao."
+        ],
+        [
+            "el cebo",
+            "mamac",
+            "Un gusano es un buen cebo.",
+            "Crv je dobar mamac."
+        ],
+        [
+            "el gusano",
+            "crv",
+            "Cavo gusanos en el huerto.",
+            "Kopam crve u bašti."
+        ],
+        [
+            "la red",
+            "mreža",
+            "El pescador arregla la red.",
+            "Ribolovac krpi mrežu."
+        ],
+        [
+            "el cubo",
+            "kanta",
+            "El pez está en el cubo.",
+            "Riba je u kanti."
+        ],
+        [
+            "la barca",
+            "čamac",
+            "Remamos en una barca.",
+            "Plovimo čamcem."
+        ],
+        [
+            "el remo",
+            "veslo",
+            "Sujeta el remo.",
+            "On drži veslo."
+        ],
+        [
+            "el río",
+            "reka",
+            "El río está muy tranquilo.",
+            "Reka je veoma mirna."
+        ],
+        [
+            "el lago",
+            "jezero",
+            "Pescamos en el lago.",
+            "Pecamo ribu na jezeru."
+        ],
+        [
+            "el estanque",
+            "ribnjak, bara",
+            "En el estanque viven carpines.",
+            "U ribnjaku žive bandari."
+        ],
+        [
+            "la orilla",
+            "obala",
+            "Nos sentamos en la orilla.",
+            "Sedimo na obali."
+        ],
+        [
+            "la carpa",
+            "šaran",
+            "He pescado una carpa grande.",
+            "Upecao sam velikog šarana."
+        ],
+        [
+            "el lucio",
+            "štuka",
+            "El lucio es un pez depredador.",
+            "Štuka je grabljivica."
+        ],
+        [
+            "la perca",
+            "grgeč",
+            "A las percas les gusta el agua limpia.",
+            "Grgeč voli čistu vodu."
+        ],
+        [
+            "la trucha",
+            "pastrmka",
+            "Las truchas viven en ríos de montaña.",
+            "Pastrmka živi u planinskim rekama."
+        ],
+        [
+            "el siluro",
+            "som",
+            "El siluro es un pez muy grande.",
+            "Som je veoma velika riba."
+        ],
+        [
+            "la brema",
+            "deverika",
+            "Las bremas pican con pan.",
+            "Deverika grize na hleb."
+        ],
+        [
+            "el rutilo",
+            "bodorka",
+            "El rutilo es un pez pequeño.",
+            "Bodorka je sitna riba."
+        ],
+        [
+            "la captura",
+            "ulov",
+            "Hoy tengo una buena captura.",
+            "Danas imam dobar ulov."
+        ],
+        [
+            "pescar",
+            "loviti, pecati",
+            "Nos gusta pescar.",
+            "Volimo da pecamo ribu."
+        ],
+        [
+            "atrapar",
+            "uloviti, upecati",
+            "Quiero atrapar un pez grande.",
+            "Želim da upecam veliku ribu."
+        ],
+        [
+            "picar",
+            "grizti (o ribi)",
+            "Hoy los peces pican bien.",
+            "Danas riba dobro grize."
+        ],
+        [
+            "lanzar",
+            "baciti (udicu)",
+            "Lanzó la caña.",
+            "Bacio je štap."
+        ],
+        [
+            "tirar",
+            "vući",
+            "¡Tira despacio!",
+            "Vuci polako!"
+        ],
+        [
+            "sentarse",
+            "sedeti",
+            "Nos sentamos y esperamos.",
+            "Sedimo i čekamo."
+        ],
+        [
+            "esperar",
+            "čekati",
+            "El pescador sabe esperar.",
+            "Ribolovac zna da čeka."
+        ],
+        [
+            "la paciencia",
+            "strpljenje",
+            "La pesca requiere paciencia.",
+            "Za pecanje je potrebno strpljenje."
+        ],
+        [
+            "el alba",
+            "zora",
+            "Nos levantamos al alba.",
+            "Ustajemo u zoru."
+        ],
+        [
+            "la hoguera",
+            "logorska vatra",
+            "Encendemos una hoguera en la orilla.",
+            "Palimo logorsku vatru na obali."
+        ],
+        [
+            "la sopa de pescado",
+            "riblja čorba",
+            "Hacemos sopa de pescado en el fuego.",
+            "Kuvamo riblju čorbu na vatri."
+        ],
+        [
+            "el caldero",
+            "kotlić",
+            "La sopa se cuece en un caldero.",
+            "Riblja čorba se kuva u kotliću."
+        ],
+        [
+            "freír",
+            "peći, pržiti",
+            "Freímos pescado en el fuego.",
+            "Pečemo ribu na vatri."
+        ],
+        [
+            "limpiar",
+            "čistiti",
+            "Hay que limpiar el pescado.",
+            "Treba očistiti ribu."
+        ],
+        [
+            "las escamas",
+            "krljušt",
+            "Las escamas brillan al sol.",
+            "Krljušt sija na suncu."
+        ],
+        [
+            "la aleta",
+            "peraja",
+            "El pez tiene una aleta roja.",
+            "Riba ima crvenu peraju."
+        ],
+        [
+            "las branquias",
+            "škrge",
+            "Un pez tiene branquias.",
+            "Riba ima škrge."
+        ],
+        [
+            "el agua",
+            "voda",
+            "El agua del río está limpia.",
+            "Voda u reci je čista."
+        ],
+        [
+            "profundo",
+            "dubok",
+            "Aquí es muy profundo.",
+            "Ovde je veoma duboko."
+        ],
+        [
+            "poco profundo",
+            "plitak, sitan",
+            "Aquí el río es poco profundo.",
+            "Reka je ovde plitka."
+        ],
+        [
+            "la corriente",
+            "struja",
+            "Aquí la corriente es fuerte.",
+            "Struja je ovde brza."
+        ],
+        [
+            "el puente",
+            "most",
+            "Pescamos debajo del puente.",
+            "Pecamo ribu ispod mosta."
+        ],
+        [
+            "la licencia",
+            "dozvola",
+            "Para pescar hace falta una licencia.",
+            "Za pecanje je potrebna dozvola."
+        ],
+        [
+            "devolver al agua",
+            "pustiti nazad",
+            "Es mejor devolver al agua un pez pequeño.",
+            "Sitnu ribu je bolje pustiti."
+        ],
+        [
+            "presumir",
+            "hvaliti se",
+            "A los pescadores les gusta presumir de sus capturas.",
+            "Ribolovci vole da se hvale ulovom."
+        ]
+    ],
+    "story": {
+        "title_es": "Una mañana en el río",
+        "title_sr": "Jutro na reci",
+        "text": "Los{—|el} sábados{subotom|sábado} me{se|me} levanto{ustajem|levantarse} al{u|a} alba{zoru|alba} y{i|y} voy{idem|ir} a{na|a} pescar{pecanje|pescar} con{sa|con} mi{mojim|mi} padre{ocem|padre}. Llevamos{nosimo|llevar} las{—|el} cañas{štapove|caña}, un{jednu|un} cubo{kofu|cubo} y{i|y} gusanos{crve|gusano} como{kao|como} cebo{mamac|cebo}.\n\nNos{se|nos} sentamos{sedamo|sentarse} en{na|en} la{—|el} orilla{obali|orilla} del{—|de} río{reke|río}. El{—|el} flotador{plovak|flotador} se{se|se} mueve{miče|moverse}: ¡un{jedan|un} pez{riba|pez} pica{grize|picar}! Papá{tata|papá} tira{vuče|tirar} despacio{polako|despacio} y{i|y} atrapa{hvata|atrapar} una{jednog|un} carpa{šarana|carpa} grande{velikog|grande}. Yo{ja|yo} he{sam|haber} pescado{uhvatio|pescar} una{jednu|un} trucha{pastrmku|trucha} y{i|y} un{jednog|un} lucio{štuku|lucio}.\n\nEncendemos{palimo|encender} una{jednu|un} hoguera{logorsku vatru|hoguera} y{i|y} hacemos{pravimo|hacer} sopa{čorbu|sopa} de{od|de} pescado{ribe|pescado}. ¡La{—|el} pesca{pecanje|pesca} requiere{traži|requerir} paciencia{strpljenje|paciencia}, pero{ali|pero} es{je|ser} muy{veoma|muy} divertida{zabavno|divertido}!"
+    }
+}

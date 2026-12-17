@@ -1,0 +1,210 @@
+{
+    "name": "Office and stationery",
+    "description": "Office, meetings, documents and stationery",
+    "words": [
+        [
+            "office",
+            "My office is in the centre."
+        ],
+        [
+            "private office",
+            "The director sits in his office."
+        ],
+        [
+            "director",
+            "The director is holding a meeting."
+        ],
+        [
+            "boss",
+            "The boss is in a good mood today."
+        ],
+        [
+            "colleague",
+            "My colleague helps me."
+        ],
+        [
+            "secretary",
+            "The secretary takes calls."
+        ],
+        [
+            "meeting",
+            "The meeting starts at ten."
+        ],
+        [
+            "project",
+            "We are working on a new project."
+        ],
+        [
+            "task",
+            "This is a difficult task."
+        ],
+        [
+            "deadline",
+            "The deadline is Friday."
+        ],
+        [
+            "document",
+            "Sign this document."
+        ],
+        [
+            "folder",
+            "Put the papers in the folder."
+        ],
+        [
+            "paper",
+            "I need white paper."
+        ],
+        [
+            "pen",
+            "Give me a pen, please."
+        ],
+        [
+            "pencil",
+            "I write with a pencil."
+        ],
+        [
+            "notebook",
+            "I write it in a notebook."
+        ],
+        [
+            "ruler",
+            "I need a ruler for a drawing."
+        ],
+        [
+            "scissors",
+            "Where are my scissors?"
+        ],
+        [
+            "sticky tape",
+            "Seal the box with tape."
+        ],
+        [
+            "paper clip",
+            "A paper clip holds the sheets."
+        ],
+        [
+            "stapler",
+            "The stapler is broken."
+        ],
+        [
+            "stamp",
+            "There is a stamp on the document."
+        ],
+        [
+            "printer",
+            "The printer is not working."
+        ],
+        [
+            "copy",
+            "Please make a copy."
+        ],
+        [
+            "photocopier",
+            "The photocopier is in the corridor."
+        ],
+        [
+            "computer",
+            "My computer is very slow."
+        ],
+        [
+            "monitor",
+            "The monitor is too bright."
+        ],
+        [
+            "keyboard",
+            "The keyboard does not work."
+        ],
+        [
+            "mouse",
+            "Buy a new mouse."
+        ],
+        [
+            "letter, email",
+            "I am writing a letter to a client."
+        ],
+        [
+            "report",
+            "I am writing a report."
+        ],
+        [
+            "contract",
+            "We signed the contract."
+        ],
+        [
+            "client",
+            "The client is waiting for a reply."
+        ],
+        [
+            "call",
+            "I received a call."
+        ],
+        [
+            "negotiations",
+            "The negotiations lasted two hours."
+        ],
+        [
+            "presentation",
+            "My presentation is ready."
+        ],
+        [
+            "salary",
+            "The salary arrives at the end of the month."
+        ],
+        [
+            "bonus",
+            "He received a bonus."
+        ],
+        [
+            "sick leave",
+            "He is on sick leave."
+        ],
+        [
+            "break",
+            "We have a lunch break."
+        ],
+        [
+            "lunch",
+            "We are going to lunch."
+        ],
+        [
+            "coffee machine",
+            "The coffee machine is in the kitchen."
+        ],
+        [
+            "lift",
+            "The lift is out of order."
+        ],
+        [
+            "floor",
+            "My office is on the fifth floor."
+        ],
+        [
+            "pass",
+            "Show your pass at the entrance."
+        ],
+        [
+            "desk, table",
+            "My desk is by the window."
+        ],
+        [
+            "chair",
+            "This chair is very comfortable."
+        ],
+        [
+            "cabinet",
+            "The documents are in the cabinet."
+        ],
+        [
+            "key",
+            "The secretary has the key to the office."
+        ],
+        [
+            "employee",
+            "All employees are at the meeting."
+        ]
+    ],
+    "story": {
+        "title": "A working day in the office",
+        "text": "Trabajo{I work} en{in} una{a} oficina{office} en{in} el{the} centro{centre}. Mi{my} escritorio{desk} está{is} junto{next} a{to} la{the} ventana{window}. Enciendo{I turn on} el{the} ordenador{computer} y{and} reviso{I check} los{the} documentos{documents}. Tengo{I have} una{a} tarea{task} difícil{difficult} y{and} un{a} plazo{deadline} corto{short}.\n\nA{at} las{the} diez{ten} hay{there is} una{a} reunión{meeting} con{with} el{the} director{director} y{and} mis{my} compañeros{colleagues}. Presento{I present} el{the} proyecto{project}. La{the} secretaria{secretary} imprime{prints} el{the} informe{report} en{on} la{the} impresora{printer}.\n\nPor{in} la{the} tarde{afternoon} hago{I make} una{a} copia{copy} y{and} firmo{I sign} el{the} contrato{contract} con{with} un{a} cliente{client}. En{at} el{the} descanso{break} bebo{I drink} un{a} café{coffee}. ¡Un{a} día{day} de{of} trabajo{work} normal{ordinary}!"
+    }
+}

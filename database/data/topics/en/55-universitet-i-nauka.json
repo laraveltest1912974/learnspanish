@@ -1,0 +1,210 @@
+{
+    "name": "University and science",
+    "description": "Studies, lectures, exams and scientific work",
+    "words": [
+        [
+            "university",
+            "He studies at university."
+        ],
+        [
+            "faculty",
+            "I study at the law faculty."
+        ],
+        [
+            "student",
+            "My brother is a student."
+        ],
+        [
+            "female student",
+            "My sister is a student."
+        ],
+        [
+            "professor",
+            "The professor gives a lecture."
+        ],
+        [
+            "lecture",
+            "The lecture starts at nine."
+        ],
+        [
+            "seminar",
+            "At the seminar we discuss the topic."
+        ],
+        [
+            "lecture room",
+            "The lecture room is on the second floor."
+        ],
+        [
+            "year of study",
+            "He is in his first year."
+        ],
+        [
+            "group",
+            "There are twenty students in our group."
+        ],
+        [
+            "exam",
+            "I have an exam tomorrow."
+        ],
+        [
+            "exam session",
+            "The winter exam session starts in January."
+        ],
+        [
+            "pass/fail test",
+            "I passed the test."
+        ],
+        [
+            "scholarship",
+            "The student receives a scholarship."
+        ],
+        [
+            "diploma",
+            "He received a doctor's diploma."
+        ],
+        [
+            "master's programme",
+            "She is doing a master's."
+        ],
+        [
+            "postgraduate",
+            "My friend is a postgraduate."
+        ],
+        [
+            "dissertation",
+            "He is writing a dissertation."
+        ],
+        [
+            "science",
+            "Science helps people."
+        ],
+        [
+            "scientist",
+            "The scientist made a discovery."
+        ],
+        [
+            "research",
+            "This is interesting research."
+        ],
+        [
+            "discovery",
+            "This is a great discovery."
+        ],
+        [
+            "experiment",
+            "We carried out an experiment."
+        ],
+        [
+            "laboratory",
+            "Students work in the laboratory."
+        ],
+        [
+            "theory",
+            "This is a new theory."
+        ],
+        [
+            "practice",
+            "Practice is more important than theory."
+        ],
+        [
+            "subject",
+            "What is your favourite subject?"
+        ],
+        [
+            "mathematics",
+            "Mathematics is a hard subject."
+        ],
+        [
+            "physics",
+            "Physics explains the world."
+        ],
+        [
+            "chemistry",
+            "In chemistry we do experiments."
+        ],
+        [
+            "biology",
+            "Biology studies life."
+        ],
+        [
+            "history",
+            "I like history."
+        ],
+        [
+            "philosophy",
+            "Philosophy teaches us to think."
+        ],
+        [
+            "medicine",
+            "He studies medicine."
+        ],
+        [
+            "law",
+            "Law is a complex science."
+        ],
+        [
+            "economics",
+            "She studies economics."
+        ],
+        [
+            "engineer",
+            "My father is an engineer."
+        ],
+        [
+            "dormitory",
+            "I live in a dormitory."
+        ],
+        [
+            "canteen",
+            "We have lunch in the canteen."
+        ],
+        [
+            "lecture notes",
+            "I am writing lecture notes."
+        ],
+        [
+            "textbook",
+            "This textbook is very thick."
+        ],
+        [
+            "essay",
+            "I need to write an essay."
+        ],
+        [
+            "topic",
+            "The topic of the lecture is very interesting."
+        ],
+        [
+            "question",
+            "I have a question."
+        ],
+        [
+            "answer",
+            "The correct answer is the second one."
+        ],
+        [
+            "to study",
+            "I study at university."
+        ],
+        [
+            "to study (a subject)",
+            "We are studying history."
+        ],
+        [
+            "to take (an exam)",
+            "I take the exam in June."
+        ],
+        [
+            "to prepare",
+            "I am preparing for the exam."
+        ],
+        [
+            "to remember",
+            "It is hard to remember all the dates."
+        ]
+    ],
+    "story": {
+        "title": "The first year",
+        "text": "Mi{my} hermana{sister} está{is} en{in} primer{first} curso{year} de{of} la{the} universidad{university}. Estudia{she studies} en{at} la{the} facultad{faculty} de{of} Medicina{Medicine}. Vive{she lives} en{in} una{a} residencia{dormitory} y{and} come{eats} en{in} el{the} comedor{canteen} universitario{—}.\n\nCada{every} día{day} va{she goes} a{to} las{the} conferencias{lectures} y{and} toma{takes} apuntes{notes}. Su{her} profesor{professor} explica{explains} la{the} teoría{theory} y{and} en{in} el{the} laboratorio{laboratory} hacen{they do} un{a} experimento{experiment}.\n\nAhora{now} se{—} prepara{she prepares} para{for} el{the} examen{exam}. Tiene{she has} una{a} beca{scholarship} y{and} quiere{wants} hacer{to do} un{a} máster{master's} después{afterwards}. ¡La{the} ciencia{science} es{is} su{her} pasión{passion}!"
+    }
+}

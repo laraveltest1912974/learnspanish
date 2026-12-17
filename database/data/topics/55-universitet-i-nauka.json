@@ -1,0 +1,313 @@
+{
+    "slug": "universitet-i-nauka",
+    "name_es": "La universidad y la ciencia",
+    "name_sr": "Fakultet i nauka",
+    "description": "Studije, predavanja, ispiti i naučni rad",
+    "words": [
+        [
+            "la universidad",
+            "univerzitet",
+            "Estudia en la universidad.",
+            "On studira na univerzitetu."
+        ],
+        [
+            "la facultad",
+            "fakultet",
+            "Estudio en la facultad de Derecho.",
+            "Studiram na pravnom fakultetu."
+        ],
+        [
+            "el estudiante",
+            "student",
+            "Mi hermano es estudiante.",
+            "Moj brat je student."
+        ],
+        [
+            "la universitaria",
+            "studentkinja",
+            "Mi hermana es universitaria.",
+            "Moja sestra je studentkinja."
+        ],
+        [
+            "el profesor",
+            "profesor",
+            "El profesor da una conferencia.",
+            "Profesor drži predavanje."
+        ],
+        [
+            "la conferencia",
+            "predavanje",
+            "La conferencia empieza a las nueve.",
+            "Predavanje počinje u devet."
+        ],
+        [
+            "el seminario",
+            "seminar",
+            "En el seminario debatimos el tema.",
+            "Na seminaru razgovaramo o temi."
+        ],
+        [
+            "el aula",
+            "učionica, amfiteatar",
+            "El aula está en la segunda planta.",
+            "Učionica je na drugom spratu."
+        ],
+        [
+            "el curso",
+            "godina studija",
+            "Está en primer curso.",
+            "On je na prvoj godini."
+        ],
+        [
+            "el grupo",
+            "grupa",
+            "En nuestro grupo hay veinte estudiantes.",
+            "U našoj grupi ima dvadeset studenata."
+        ],
+        [
+            "el examen",
+            "ispit",
+            "Mañana tengo un examen.",
+            "Sutra imam ispit."
+        ],
+        [
+            "la convocatoria",
+            "ispitni rok",
+            "La convocatoria de invierno empieza en enero.",
+            "Zimski ispitni rok počinje u januaru."
+        ],
+        [
+            "la prueba parcial",
+            "kolokvijum, položen predmet",
+            "Aprobé la prueba parcial.",
+            "Položio sam kolokvijum."
+        ],
+        [
+            "la beca",
+            "stipendija",
+            "El estudiante recibe una beca.",
+            "Student dobija stipendiju."
+        ],
+        [
+            "el título",
+            "diploma",
+            "Recibió el título de doctor.",
+            "Dobio je diplomu lekara."
+        ],
+        [
+            "el máster",
+            "master studije",
+            "Ella está haciendo un máster.",
+            "Ona je na master studijama."
+        ],
+        [
+            "el doctorando",
+            "doktorand",
+            "Mi amigo es doctorando.",
+            "Moj prijatelj je doktorand."
+        ],
+        [
+            "la tesis",
+            "disertacija",
+            "Está escribiendo una tesis.",
+            "Piše disertaciju."
+        ],
+        [
+            "la ciencia",
+            "nauka",
+            "La ciencia ayuda a las personas.",
+            "Nauka pomaže ljudima."
+        ],
+        [
+            "el científico",
+            "naučnik",
+            "El científico hizo un descubrimiento.",
+            "Naučnik je napravio otkriće."
+        ],
+        [
+            "la investigación",
+            "istraživanje",
+            "Es una investigación interesante.",
+            "Ovo je zanimljivo istraživanje."
+        ],
+        [
+            "el descubrimiento",
+            "otkriće",
+            "Es un gran descubrimiento.",
+            "Ovo je veliko otkriće."
+        ],
+        [
+            "el experimento",
+            "eksperiment",
+            "Hicimos un experimento.",
+            "Sproveli smo eksperiment."
+        ],
+        [
+            "el laboratorio",
+            "laboratorija",
+            "Los estudiantes trabajan en el laboratorio.",
+            "Studenti rade u laboratoriji."
+        ],
+        [
+            "la teoría",
+            "teorija",
+            "Es una teoría nueva.",
+            "Ovo je nova teorija."
+        ],
+        [
+            "la práctica",
+            "praksa",
+            "La práctica es más importante que la teoría.",
+            "Praksa je važnija od teorije."
+        ],
+        [
+            "la asignatura",
+            "predmet",
+            "¿Cuál es tu asignatura favorita?",
+            "Koji je tvoj omiljeni predmet?"
+        ],
+        [
+            "las matemáticas",
+            "matematika",
+            "Las matemáticas son una asignatura difícil.",
+            "Matematika je težak predmet."
+        ],
+        [
+            "la física",
+            "fizika",
+            "La física explica el mundo.",
+            "Fizika objašnjava svet."
+        ],
+        [
+            "la química",
+            "hemija",
+            "En química hacemos experimentos.",
+            "Na hemiji radimo oglede."
+        ],
+        [
+            "la biología",
+            "biologija",
+            "La biología estudia la vida.",
+            "Biologija proučava život."
+        ],
+        [
+            "la historia",
+            "istorija",
+            "Me gusta la historia.",
+            "Volim istoriju."
+        ],
+        [
+            "la filosofía",
+            "filozofija",
+            "La filosofía nos enseña a pensar.",
+            "Filozofija uči da se misli."
+        ],
+        [
+            "la medicina",
+            "medicina",
+            "Estudia medicina.",
+            "On studira medicinu."
+        ],
+        [
+            "el derecho",
+            "pravo",
+            "El derecho es una ciencia compleja.",
+            "Pravo je složena nauka."
+        ],
+        [
+            "la economía",
+            "ekonomija",
+            "Ella estudia economía.",
+            "Ona studira ekonomiju."
+        ],
+        [
+            "el ingeniero",
+            "inženjer",
+            "Mi padre es ingeniero.",
+            "Moj otac je inženjer."
+        ],
+        [
+            "la residencia",
+            "studentski dom",
+            "Vivo en una residencia.",
+            "Živim u studentskom domu."
+        ],
+        [
+            "el comedor universitario",
+            "menza, trpezarija",
+            "Comemos en el comedor universitario.",
+            "Ručamo u menzi."
+        ],
+        [
+            "los apuntes",
+            "beleške sa predavanja",
+            "Tomo apuntes de la clase.",
+            "Pišem beleške sa predavanja."
+        ],
+        [
+            "el libro de texto",
+            "udžbenik",
+            "Este libro de texto es muy grueso.",
+            "Ovaj udžbenik je veoma debeo."
+        ],
+        [
+            "el trabajo escrito",
+            "seminarski rad",
+            "Tengo que escribir un trabajo escrito.",
+            "Moram da napišem seminarski rad."
+        ],
+        [
+            "el tema",
+            "tema",
+            "El tema de la conferencia es muy interesante.",
+            "Tema predavanja je veoma zanimljiva."
+        ],
+        [
+            "la pregunta",
+            "pitanje",
+            "Tengo una pregunta.",
+            "Imam pitanje."
+        ],
+        [
+            "la respuesta",
+            "odgovor",
+            "La respuesta correcta es la segunda.",
+            "Tačan odgovor je drugi."
+        ],
+        [
+            "aprender",
+            "učiti, studirati",
+            "Aprendo en la universidad.",
+            "Studiram na univerzitetu."
+        ],
+        [
+            "estudiar",
+            "proučavati",
+            "Estudiamos historia.",
+            "Proučavamo istoriju."
+        ],
+        [
+            "presentarse",
+            "polagati",
+            "Me presento al examen en junio.",
+            "Polažem ispit u junu."
+        ],
+        [
+            "prepararse",
+            "pripremati se",
+            "Me preparo para el examen.",
+            "Pripremam se za ispit."
+        ],
+        [
+            "memorizar",
+            "zapamtiti",
+            "Es difícil memorizar todas las fechas.",
+            "Teško je zapamtiti sve datume."
+        ]
+    ],
+    "story": {
+        "title_es": "El primer curso",
+        "title_sr": "Prva godina",
+        "text": "Mi{moj|mi} hermana{sestra|hermana} está{je|estar} en{na|en} primer{prvoj|primero} curso{godini|curso} de{—|de} la{—|el} universidad{univerziteta|universidad}. Estudia{studira|estudiar} en{na|en} la{—|el} facultad{fakultetu|facultad} de{—|de} Medicina{medicine|medicina}. Vive{živi|vivir} en{u|en} una{jednom|un} residencia{studentskom domu|residencia} y{i|y} come{jede|comer} en{u|en} el{—|el} comedor{menzi|comedor} universitario{—|universitario}.\n\nCada{svakog|cada} día{dana|día} va{ide|ir} a{na|a} las{—|el} conferencias{predavanja|conferencia} y{i|y} toma{beleži|tomar} apuntes{beleške|apunte}. Su{njen|su} profesor{profesor|profesor} explica{objašnjava|explicar} la{—|el} teoría{teoriju|teoría} y{i|y} en{u|en} el{—|el} laboratorio{laboratoriji|laboratorio} hacen{prave|hacer} un{jedan|un} experimento{eksperiment|experimento}.\n\nAhora{sada|ahora} se{se|se} prepara{sprema|prepararse} para{za|para} el{—|el} examen{ispit|examen}. Tiene{ima|tener} una{jednu|un} beca{stipendiju|beca} y{i|y} quiere{želi|querer} hacer{da radi|hacer} un{jedan|un} máster{master|máster} después{posle|después}. ¡La{—|el} ciencia{nauka|ciencia} es{je|ser} su{njena|su} pasión{strast|pasión}!"
+    }
+}

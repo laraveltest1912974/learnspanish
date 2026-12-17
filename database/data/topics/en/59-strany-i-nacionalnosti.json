@@ -1,0 +1,210 @@
+{
+    "name": "Countries and nationalities",
+    "description": "Countries, peoples and languages of the world",
+    "words": [
+        [
+            "country",
+            "This is a very beautiful country."
+        ],
+        [
+            "world",
+            "I want to see the whole world."
+        ],
+        [
+            "homeland",
+            "Serbia is my homeland."
+        ],
+        [
+            "nationality",
+            "What is your nationality?"
+        ],
+        [
+            "language",
+            "The Russian language is very beautiful."
+        ],
+        [
+            "Russia",
+            "Russia is the biggest country."
+        ],
+        [
+            "Serbia",
+            "Serbia is in the Balkans."
+        ],
+        [
+            "Europe",
+            "Serbia is in Europe."
+        ],
+        [
+            "Asia",
+            "China is in Asia."
+        ],
+        [
+            "America",
+            "He lives in America."
+        ],
+        [
+            "Africa",
+            "It is very hot in Africa."
+        ],
+        [
+            "Germany",
+            "My brother lives in Germany."
+        ],
+        [
+            "France",
+            "Paris is the capital of France."
+        ],
+        [
+            "Italy",
+            "We are going on holiday to Italy."
+        ],
+        [
+            "Spain",
+            "There is a lot of sun in Spain."
+        ],
+        [
+            "England",
+            "London is in England."
+        ],
+        [
+            "China",
+            "China is a very big country."
+        ],
+        [
+            "Japan",
+            "In Japan I want to see Tokyo."
+        ],
+        [
+            "Greece",
+            "Greece is a country of islands."
+        ],
+        [
+            "Turkey",
+            "Turkey is in the south."
+        ],
+        [
+            "Ukraine",
+            "Kyiv is the capital of Ukraine."
+        ],
+        [
+            "Belarus",
+            "Minsk is the capital of Belarus."
+        ],
+        [
+            "Croatia",
+            "We were in Croatia."
+        ],
+        [
+            "Bosnia",
+            "Bosnia is a neighbouring country."
+        ],
+        [
+            "capital",
+            "Belgrade is the capital of Serbia."
+        ],
+        [
+            "border",
+            "We crossed the border at night."
+        ],
+        [
+            "neighbouring",
+            "This is a neighbouring country."
+        ],
+        [
+            "foreigner",
+            "He is a foreigner, but speaks Russian well."
+        ],
+        [
+            "Russian",
+            "He is Russian, from Moscow."
+        ],
+        [
+            "Serb",
+            "My friend is a Serb."
+        ],
+        [
+            "Serbian woman",
+            "She is a Serbian woman from Belgrade."
+        ],
+        [
+            "Ukrainian",
+            "My neighbour is Ukrainian."
+        ],
+        [
+            "German",
+            "This German lives in Berlin."
+        ],
+        [
+            "Frenchman",
+            "The Frenchman likes cheese and wine."
+        ],
+        [
+            "Italian",
+            "The Italian is cooking pasta."
+        ],
+        [
+            "Spaniard",
+            "The Spaniard dances flamenco."
+        ],
+        [
+            "Englishman",
+            "The Englishman drinks tea."
+        ],
+        [
+            "American",
+            "The American speaks English."
+        ],
+        [
+            "Chinese man",
+            "The Chinese man is learning Russian."
+        ],
+        [
+            "Japanese man",
+            "The Japanese man bows politely."
+        ],
+        [
+            "Greek",
+            "The Greek lives by the sea."
+        ],
+        [
+            "Turk",
+            "The Turk sells tea."
+        ],
+        [
+            "English",
+            "I am learning English."
+        ],
+        [
+            "Serbian",
+            "Serbian is my native language."
+        ],
+        [
+            "translator",
+            "The translator knows five languages."
+        ],
+        [
+            "accent",
+            "He has a slight accent."
+        ],
+        [
+            "passport",
+            "Show your passport, please."
+        ],
+        [
+            "citizenship",
+            "I have Serbian citizenship."
+        ],
+        [
+            "custom",
+            "Every country has its own customs."
+        ],
+        [
+            "flag",
+            "A flag hangs on the building."
+        ]
+    ],
+    "story": {
+        "title": "An international meeting",
+        "text": "Hoy{today} hay{there is} un{a} encuentro{meeting} internacional{international}. Vienen{come} personas{people} de{from} muchos{many} países{countries}. Un{a} ruso{Russian} habla{speaks} con{with} un{a} alemán{German}, un{a} español{Spaniard} con{with} un{a} italiano{Italian} y{and} un{a} japonés{Japanese} con{with} un{a} francés{Frenchman}.\n\nYo{I} soy{am} serbio{Serb}. Mi{my} patria{homeland} es{is} Serbia{Serbia}, un{a} país{country} de{in} Europa{Europe}. Hablo{I speak} mi{my} idioma{language} y{and} un{a} poco{little} de{of} inglés{English}. El{the} traductor{translator} nos{us} ayuda{helps}.\n\nTodos{everyone} tenemos{we have} costumbres{customs} distintas{different}. Un{a} amigo{friend} lleva{carries} una{a} bandera{flag} de{of} su{his} país{country}. ¡El{the} mundo{world} es{is} muy{very} grande{big} y{and} muy{very} bonito{beautiful}!"
+    }
+}

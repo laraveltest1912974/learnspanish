@@ -1,0 +1,313 @@
+{
+    "slug": "strany-i-nacionalnosti",
+    "name_es": "Países y nacionalidades",
+    "name_sr": "Države i narodi",
+    "description": "Države, narodi i jezici sveta",
+    "words": [
+        [
+            "el país",
+            "zemlja, država",
+            "Es un país muy bonito.",
+            "Ovo je veoma lepa zemlja."
+        ],
+        [
+            "el mundo",
+            "svet",
+            "Quiero ver el mundo entero.",
+            "Želim da vidim ceo svet."
+        ],
+        [
+            "la patria",
+            "domovina",
+            "Serbia es mi patria.",
+            "Srbija je moja domovina."
+        ],
+        [
+            "la nacionalidad",
+            "nacionalnost",
+            "¿Cuál es tu nacionalidad?",
+            "Koje ste nacionalnosti?"
+        ],
+        [
+            "el idioma",
+            "jezik",
+            "El idioma ruso es muy bonito.",
+            "Ruski jezik je veoma lep."
+        ],
+        [
+            "Rusia",
+            "Rusija",
+            "Rusia es el país más grande.",
+            "Rusija je najveća zemlja."
+        ],
+        [
+            "Serbia",
+            "Srbija",
+            "Serbia está en los Balcanes.",
+            "Srbija se nalazi na Balkanu."
+        ],
+        [
+            "Europa",
+            "Evropa",
+            "Serbia está en Europa.",
+            "Srbija je u Evropi."
+        ],
+        [
+            "Asia",
+            "Azija",
+            "China está en Asia.",
+            "Kina se nalazi u Aziji."
+        ],
+        [
+            "América",
+            "Amerika",
+            "Vive en América.",
+            "On živi u Americi."
+        ],
+        [
+            "África",
+            "Afrika",
+            "En África hace mucho calor.",
+            "U Africi je veoma vruće."
+        ],
+        [
+            "Alemania",
+            "Nemačka",
+            "Mi hermano vive en Alemania.",
+            "Moj brat živi u Nemačkoj."
+        ],
+        [
+            "Francia",
+            "Francuska",
+            "París es la capital de Francia.",
+            "Pariz je glavni grad Francuske."
+        ],
+        [
+            "Italia",
+            "Italija",
+            "Vamos de vacaciones a Italia.",
+            "Idemo na odmor u Italiju."
+        ],
+        [
+            "España",
+            "Španija",
+            "En España hay mucho sol.",
+            "U Španiji ima mnogo sunca."
+        ],
+        [
+            "Inglaterra",
+            "Engleska",
+            "Londres está en Inglaterra.",
+            "London je u Engleskoj."
+        ],
+        [
+            "China",
+            "Kina",
+            "China es un país muy grande.",
+            "Kina je veoma velika zemlja."
+        ],
+        [
+            "Japón",
+            "Japan",
+            "En Japón quiero ver Tokio.",
+            "U Japanu želim da vidim Tokio."
+        ],
+        [
+            "Grecia",
+            "Grčka",
+            "Grecia es un país de islas.",
+            "Grčka je zemlja ostrva."
+        ],
+        [
+            "Turquía",
+            "Turska",
+            "Turquía está al sur.",
+            "Turska je na jugu."
+        ],
+        [
+            "Ucrania",
+            "Ukrajina",
+            "Kiev es la capital de Ucrania.",
+            "Kijev je glavni grad Ukrajine."
+        ],
+        [
+            "Bielorrusia",
+            "Belorusija",
+            "Minsk es la capital de Bielorrusia.",
+            "Minsk je glavni grad Belorusije."
+        ],
+        [
+            "Croacia",
+            "Hrvatska",
+            "Estuvimos en Croacia.",
+            "Bili smo u Hrvatskoj."
+        ],
+        [
+            "Bosnia",
+            "Bosna",
+            "Bosnia es un país vecino.",
+            "Bosna je susedna zemlja."
+        ],
+        [
+            "la capital",
+            "glavni grad",
+            "Belgrado es la capital de Serbia.",
+            "Beograd je glavni grad Srbije."
+        ],
+        [
+            "la frontera",
+            "granica",
+            "Cruzamos la frontera de noche.",
+            "Prešli smo granicu noću."
+        ],
+        [
+            "vecino",
+            "susedni",
+            "Es un país vecino.",
+            "Ovo je susedna zemlja."
+        ],
+        [
+            "el extranjero",
+            "stranac",
+            "Es extranjero, pero habla bien ruso.",
+            "On je stranac, ali dobro govori ruski."
+        ],
+        [
+            "el ruso",
+            "Rus; ruski",
+            "Es ruso, de Moscú.",
+            "On je Rus iz Moskve."
+        ],
+        [
+            "el serbio",
+            "Srbin",
+            "Mi amigo es serbio.",
+            "Moj prijatelj je Srbin."
+        ],
+        [
+            "la mujer serbia",
+            "Srpkinja",
+            "Es una mujer serbia de Belgrado.",
+            "Ona je Srpkinja iz Beograda."
+        ],
+        [
+            "el ucraniano",
+            "Ukrajinac",
+            "Mi vecino es ucraniano.",
+            "Moj komšija je Ukrajinac."
+        ],
+        [
+            "el alemán",
+            "Nemac",
+            "Este alemán vive en Berlín.",
+            "Taj Nemac živi u Berlinu."
+        ],
+        [
+            "el francés",
+            "Francuz",
+            "Al francés le gustan el queso y el vino.",
+            "Francuz voli sir i vino."
+        ],
+        [
+            "el italiano",
+            "Italijan",
+            "El italiano prepara pasta.",
+            "Italijan sprema pastu."
+        ],
+        [
+            "el español",
+            "Španac",
+            "El español baila flamenco.",
+            "Španac igra flamenko."
+        ],
+        [
+            "el británico",
+            "Englez",
+            "El británico bebe té.",
+            "Englez pije čaj."
+        ],
+        [
+            "el estadounidense",
+            "Amerikanac",
+            "El estadounidense habla inglés.",
+            "Amerikanac govori engleski."
+        ],
+        [
+            "el chino",
+            "Kinez",
+            "El chino aprende ruso.",
+            "Kinez uči ruski jezik."
+        ],
+        [
+            "el japonés",
+            "Japanac",
+            "El japonés hace una reverencia educada.",
+            "Japanac se učtivo klanja."
+        ],
+        [
+            "el griego",
+            "Grk",
+            "El griego vive junto al mar.",
+            "Grk živi pored mora."
+        ],
+        [
+            "el turco",
+            "Turčin",
+            "El turco vende té.",
+            "Turčin prodaje čaj."
+        ],
+        [
+            "el inglés",
+            "engleski",
+            "Estoy aprendiendo inglés.",
+            "Učim engleski."
+        ],
+        [
+            "el idioma serbio",
+            "srpski",
+            "El idioma serbio es mi lengua materna.",
+            "Srpski mi je maternji."
+        ],
+        [
+            "el traductor",
+            "prevodilac",
+            "El traductor sabe cinco idiomas.",
+            "Prevodilac zna pet jezika."
+        ],
+        [
+            "el acento",
+            "akcenat",
+            "Tiene un ligero acento.",
+            "On ima blag akcenat."
+        ],
+        [
+            "el pasaporte",
+            "pasoš",
+            "Enseñe su pasaporte, por favor.",
+            "Pokažite pasoš, molim."
+        ],
+        [
+            "la ciudadanía",
+            "državljanstvo",
+            "Tengo la ciudadanía serbia.",
+            "Imam srpsko državljanstvo."
+        ],
+        [
+            "la costumbre",
+            "običaj",
+            "Cada país tiene sus costumbres.",
+            "Svaka zemlja ima svoje običaje."
+        ],
+        [
+            "la bandera",
+            "zastava",
+            "En el edificio cuelga una bandera.",
+            "Na zgradi visi zastava."
+        ]
+    ],
+    "story": {
+        "title_es": "Un encuentro internacional",
+        "title_sr": "Međunarodni susret",
+        "text": "Hoy{danas|hoy} hay{ima|haber} un{jedan|un} encuentro{susret|encuentro} internacional{međunarodni|internacional}. Vienen{dolaze|venir} personas{ljudi|persona} de{iz|de} muchos{mnogo|mucho} países{zemalja|país}. Un{jedan|un} ruso{Rus|ruso} habla{govori|hablar} con{sa|con} un{jednim|un} alemán{Nemcem|alemán}, un{jedan|un} español{Španac|español} con{sa|con} un{jednim|un} italiano{Italijanom|italiano} y{i|y} un{jedan|un} japonés{Japanac|japonés} con{sa|con} un{jednim|un} francés{Francuzom|francés}.\n\nYo{ja|yo} soy{sam|ser} serbio{Srbin|serbio}. Mi{moja|mi} patria{domovina|patria} es{je|ser} Serbia{Srbija|Serbia}, un{jedna|un} país{zemlja|país} de{u|de} Europa{Evropi|Europa}. Hablo{govorim|hablar} mi{svoj|mi} idioma{jezik|idioma} y{i|y} un{malo|un} poco{malo|poco} de{—|de} inglés{engleski|inglés}. El{—|el} traductor{prevodilac|traductor} nos{nam|nos} ayuda{pomaže|ayudar}.\n\nTodos{svi|todo} tenemos{imamo|tener} costumbres{običaje|costumbre} distintas{različite|distinto}. Un{jedan|un} amigo{prijatelj|amigo} lleva{nosi|llevar} una{jednu|un} bandera{zastavu|bandera} de{od|de} su{svoje|su} país{zemlje|país}. ¡El{—|el} mundo{svet|mundo} es{je|ser} muy{veoma|muy} grande{veliki|grande} y{i|y} muy{veoma|muy} bonito{lep|bonito}!"
+    }
+}

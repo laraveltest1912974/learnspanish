@@ -1,0 +1,210 @@
+{
+    "name": "Bread and baking",
+    "description": "Bread, pastries, dough and home baking",
+    "words": [
+        [
+            "bakery",
+            "The bakery opens early."
+        ],
+        [
+            "baker",
+            "The baker bakes bread."
+        ],
+        [
+            "bread",
+            "Fresh bread is very tasty."
+        ],
+        [
+            "long loaf",
+            "Buy a loaf and milk."
+        ],
+        [
+            "round loaf",
+            "I bought a loaf of brown bread."
+        ],
+        [
+            "bread roll",
+            "I eat a roll with butter."
+        ],
+        [
+            "bun",
+            "She bought a sweet bun."
+        ],
+        [
+            "rusk",
+            "The rusks crunch loudly."
+        ],
+        [
+            "pie",
+            "Grandma bakes a pie."
+        ],
+        [
+            "small pie",
+            "I eat a small pie with meat."
+        ],
+        [
+            "pancakes",
+            "We bake pancakes for Maslenitsa."
+        ],
+        [
+            "fritters",
+            "Fritters with sour cream are very tasty."
+        ],
+        [
+            "pastry",
+            "I ordered a pastry."
+        ],
+        [
+            "cake",
+            "The birthday cake was big."
+        ],
+        [
+            "biscuit",
+            "The children eat biscuits."
+        ],
+        [
+            "gingerbread",
+            "Tula gingerbread is very famous."
+        ],
+        [
+            "ring-shaped roll",
+            "There are ring rolls with the tea."
+        ],
+        [
+            "dough",
+            "The dough must rise."
+        ],
+        [
+            "flour",
+            "I need flour for the pie."
+        ],
+        [
+            "yeast",
+            "Yeast is added to the dough."
+        ],
+        [
+            "egg",
+            "Add two eggs."
+        ],
+        [
+            "butter",
+            "The butter has melted."
+        ],
+        [
+            "cinnamon",
+            "Add a little cinnamon."
+        ],
+        [
+            "vanilla",
+            "I love the smell of vanilla."
+        ],
+        [
+            "poppy seed",
+            "A roll with poppy seeds is very tasty."
+        ],
+        [
+            "raisins",
+            "Raisins were added to the cake."
+        ],
+        [
+            "jam",
+            "I eat pancakes with jam."
+        ],
+        [
+            "honey",
+            "Gingerbread with honey is very tasty."
+        ],
+        [
+            "sour cream",
+            "Pancakes with sour cream."
+        ],
+        [
+            "cottage cheese",
+            "Syrniki are made from cottage cheese."
+        ],
+        [
+            "cheese pancakes",
+            "We have syrniki for breakfast."
+        ],
+        [
+            "to bake",
+            "Mum bakes pies."
+        ],
+        [
+            "to knead",
+            "I knead the dough by hand."
+        ],
+        [
+            "to roll out",
+            "Roll out the dough with a rolling pin."
+        ],
+        [
+            "rolling pin",
+            "The rolling pin is on the table."
+        ],
+        [
+            "oven",
+            "The pie is in the oven."
+        ],
+        [
+            "baking tray",
+            "Put the tray in the oven."
+        ],
+        [
+            "baking tin",
+            "I greased the tin with butter."
+        ],
+        [
+            "fresh",
+            "The bread is still fresh."
+        ],
+        [
+            "hot",
+            "The roll is still hot."
+        ],
+        [
+            "soft",
+            "The roll is very soft."
+        ],
+        [
+            "crispy",
+            "The crust is crispy."
+        ],
+        [
+            "crust",
+            "I like the bread crust."
+        ],
+        [
+            "slice",
+            "Give me a slice of bread."
+        ],
+        [
+            "crumbs",
+            "There are crumbs on the table."
+        ],
+        [
+            "smell",
+            "The bakery smells delicious."
+        ],
+        [
+            "tasty",
+            "The pie is very tasty."
+        ],
+        [
+            "sweet",
+            "This cake is very sweet."
+        ],
+        [
+            "price",
+            "What is the price of the loaf?"
+        ],
+        [
+            "to slice",
+            "Slice the bread, please."
+        ]
+    ],
+    "story": {
+        "title": "At the bakery",
+        "text": "Cada{every} mañana{morning} voy{I go} a{to} la{the} panadería{bakery}. El{the} panadero{baker} ya{already} ha{has} horneado{baked} el{the} pan{bread} y{and} huele{smells} deliciosamente{deliciously}. Compro{I buy} una{a} barra{loaf} de{of} pan{bread} fresco{fresh} y{and} un{a} panecillo{roll} caliente{hot}.\n\nTambién{also} hay{there are} bollos{buns}, galletas{biscuits} y{and} una{a} tarta{cake} con{with} pasas{raisins}. Los{the} domingos{on Sundays} mi{my} abuela{grandmother} hornea{bakes} una{a} empanada{pie}. Amasa{she kneads} la{the} masa{dough} con{with} harina{flour}, huevos{eggs} y{and} mantequilla{butter}, y{and} la{the} pone{puts} en{in} el{the} horno{oven}.\n\nDespués{then} comemos{we eat} una{a} rebanada{slice} con{with} mermelada{jam} o{or} miel{honey}. La{the} corteza{crust} está{is} crujiente{crispy} y{and} la{the} masa{inside} es{is} blanda{soft}. ¡Qué{how} rico{tasty}!"
+    }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fed7aa"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#sky)"/>
+  <circle cx="240" cy="70" r="30" fill="#fbbf24"/>
+  <path d="M0 78 l50 -26 l40 22 l50 -30 l60 34 v10 h-200z" fill="#86efac"/>
+  <rect y="86" width="320" height="114" fill="url(#water)"/>
+  <g stroke="#fff" stroke-width="3" opacity=".5" stroke-linecap="round">
+    <path d="M200 100 h40 M240 112 h30 M170 124 h36"/>
+  </g>
+  <!-- bank -->
+  <path d="M0 150 q60 -16 110 8 l-20 42 h-90z" fill="#65a30d"/>
+  <path d="M0 176 q60 -10 100 12 v12 h-100z" fill="#4d7c0f"/>
+  <!-- angler -->
+  <circle cx="54" cy="112" r="11" fill="#fcd9b6"/>
+  <path d="M44 106 q10 -16 22 0z" fill="#b45309"/>
+  <path d="M44 124 h20 l6 28 h-30z" fill="#2563eb"/>
+  <path d="M46 152 l-4 22 M64 152 l6 22" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+  <!-- rod -->
+  <path d="M60 132 L170 64" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M170 64 L196 120" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="196" cy="122" r="5" fill="#ef4444"/>
+  <rect x="193" y="119" width="6" height="3" fill="#fff"/>
+  <!-- fish -->
+  <g transform="translate(214 150)">
+    <ellipse cx="0" cy="0" rx="22" ry="11" fill="#fb923c"/>
+    <path d="M20 0 l16 -12 v24z" fill="#f97316"/>
+    <circle cx="-12" cy="-3" r="2.5" fill="#1e293b"/>
+  </g>
+  <!-- bucket -->
+  <path d="M96 164 h26 l-3 22 h-20z" fill="#94a3b8"/>
+  <ellipse cx="109" cy="164" rx="13" ry="4" fill="#cbd5e1"/>
+</svg>
