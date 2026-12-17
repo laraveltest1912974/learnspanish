@@ -1,0 +1,313 @@
+{
+    "slug": "novyj-god",
+    "name_es": "Año Nuevo",
+    "name_sr": "Nova godina",
+    "description": "Novogodišnja jelka, Deda Mraz, poklon, vatromet i porodična noć",
+    "words": [
+        [
+            "el Año Nuevo",
+            "Nova godina",
+            "El Año Nuevo es una fiesta favorita.",
+            "Nova godina je omiljeni praznik."
+        ],
+        [
+            "el abeto de Navidad",
+            "jelka",
+            "Adornamos el abeto de Navidad.",
+            "Kitimo jelku."
+        ],
+        [
+            "el adorno",
+            "ukras",
+            "En el árbol hay adornos rojos.",
+            "Na jelki su crveni ukrasi."
+        ],
+        [
+            "la guirnalda",
+            "girlanda",
+            "La guirnalda parpadea.",
+            "Girlanda treperi."
+        ],
+        [
+            "la estrella",
+            "zvezda",
+            "En lo alto del árbol hay una estrella.",
+            "Na vrhu jelke je zvezda."
+        ],
+        [
+            "el Abuelo Escarcha",
+            "Deda Mraz",
+            "El Abuelo Escarcha viene con regalos.",
+            "Deda Mraz dolazi sa poklonima."
+        ],
+        [
+            "la Doncella de las Nieves",
+            "Snežana",
+            "La Doncella de las Nieves es su nieta.",
+            "Snežana je njegova unuka."
+        ],
+        [
+            "el regalo",
+            "poklon",
+            "Bajo el árbol hay un regalo.",
+            "Ispod jelke leži poklon."
+        ],
+        [
+            "el saco",
+            "džak",
+            "El abuelo tiene un saco grande.",
+            "Deda ima veliki džak."
+        ],
+        [
+            "el abrigo de piel",
+            "bunda",
+            "Lleva un abrigo de piel rojo.",
+            "On nosi crvenu bundu."
+        ],
+        [
+            "la barba",
+            "brada",
+            "El abuelo tiene una barba blanca.",
+            "Deda ima belu bradu."
+        ],
+        [
+            "el bastón",
+            "štap",
+            "El Abuelo Escarcha lleva un bastón.",
+            "Deda Mraz ima štap."
+        ],
+        [
+            "la nieve",
+            "sneg",
+            "Fuera de la ventana cae nieve.",
+            "Iza prozora pada sneg."
+        ],
+        [
+            "el copo de nieve",
+            "pahuljica",
+            "En el cristal hay un copo de nieve.",
+            "Na staklu je pahuljica."
+        ],
+        [
+            "el muñeco de nieve",
+            "sneško Belić",
+            "Los niños hacen un muñeco de nieve.",
+            "Deca prave sneška Belića."
+        ],
+        [
+            "la ventisca",
+            "mećava",
+            "Fuera hay ventisca.",
+            "Napolju je mećava."
+        ],
+        [
+            "la helada",
+            "mraz",
+            "Hoy hay una fuerte helada.",
+            "Danas je jak mraz."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "La mesa de fiesta está puesta.",
+            "Svečani sto je postavljen."
+        ],
+        [
+            "la ensaladilla rusa",
+            "olivje salata",
+            "No hay Año Nuevo sin ensaladilla rusa.",
+            "Bez olivje salate nema Nove godine."
+        ],
+        [
+            "la mandarina",
+            "mandarina",
+            "Las mandarinas huelen a fiesta.",
+            "Mandarine mirišu na praznik."
+        ],
+        [
+            "el champán",
+            "šampanjac",
+            "A medianoche se bebe champán.",
+            "U ponoć se pije šampanjac."
+        ],
+        [
+            "la copa",
+            "čaša",
+            "La copa está sobre la mesa.",
+            "Čaša stoji na stolu."
+        ],
+        [
+            "el brindis",
+            "zdravica",
+            "Papá hace un brindis.",
+            "Tata drži zdravicu."
+        ],
+        [
+            "el deseo",
+            "želja",
+            "¡Pide un deseo!",
+            "Zaželi želju!"
+        ],
+        [
+            "la medianoche",
+            "ponoć",
+            "A medianoche suenan las campanadas.",
+            "U ponoć zvone kuranti."
+        ],
+        [
+            "las campanadas",
+            "kuranti",
+            "Las campanadas dan doce veces.",
+            "Kuranti zvone dvanaest puta."
+        ],
+        [
+            "el reloj",
+            "sat",
+            "El reloj marca las doce menos cinco.",
+            "Sat pokazuje pet do dvanaest."
+        ],
+        [
+            "la televisión",
+            "televizor",
+            "En la televisión hay un concierto.",
+            "Na televiziji ide koncert."
+        ],
+        [
+            "el tren",
+            "voz",
+            "Viajamos en tren a casa de la abuela.",
+            "Putujemo baki vozom."
+        ],
+        [
+            "los fuegos artificiales",
+            "vatromet",
+            "En la plaza hay fuegos artificiales.",
+            "Na trgu je vatromet."
+        ],
+        [
+            "la salva",
+            "plotun",
+            "La salva ilumina el cielo.",
+            "Plotun osvetljava nebo."
+        ],
+        [
+            "el petardo",
+            "petarda",
+            "El petardo estalló con fuerza.",
+            "Petarda je glasno puknula."
+        ],
+        [
+            "la alfombra",
+            "tepih",
+            "Los niños se sientan en la alfombra.",
+            "Deca sede na tepihu."
+        ],
+        [
+            "la tarjeta",
+            "čestitka",
+            "Envié una tarjeta a un amigo.",
+            "Poslao sam čestitku drugu."
+        ],
+        [
+            "la felicitación",
+            "čestitka",
+            "El presidente da una felicitación.",
+            "Predsednik izgovara čestitku."
+        ],
+        [
+            "la alegría",
+            "veselje",
+            "Reina la alegría en la casa.",
+            "U kući vlada veselje."
+        ],
+        [
+            "las vacaciones",
+            "raspust",
+            "Han empezado las vacaciones de invierno.",
+            "Zimski raspust je počeo."
+        ],
+        [
+            "adornar",
+            "kititi",
+            "Adornamos juntos el árbol.",
+            "Zajedno kitimo jelku."
+        ],
+        [
+            "regalar",
+            "poklanjati",
+            "Los padres regalan regalos.",
+            "Roditelji poklanjaju poklone."
+        ],
+        [
+            "felicitar",
+            "čestitati",
+            "Felicito a mis amigos.",
+            "Čestitam prijateljima."
+        ],
+        [
+            "desear",
+            "zaželeti",
+            "A medianoche se desea algo.",
+            "U ponoć se zaželi želja."
+        ],
+        [
+            "recibir",
+            "dočekati",
+            "Recibimos el Año Nuevo en casa.",
+            "Novu godinu dočekujemo kod kuće."
+        ],
+        [
+            "cocinar",
+            "spremati",
+            "Mamá cocina una ensalada.",
+            "Mama sprema salatu."
+        ],
+        [
+            "poner",
+            "postavljati",
+            "Ponemos la mesa.",
+            "Postavljamo sto."
+        ],
+        [
+            "bailar",
+            "plesati",
+            "Bailamos alrededor del árbol.",
+            "Plešemo oko jelke."
+        ],
+        [
+            "cantar",
+            "pevati",
+            "Los niños cantan canciones.",
+            "Deca pevaju pesme."
+        ],
+        [
+            "celebrar",
+            "slaviti",
+            "Celebramos toda la noche.",
+            "Slavimo celu noć."
+        ],
+        [
+            "de Año Nuevo",
+            "novogodišnji",
+            "Es un regalo de Año Nuevo.",
+            "Ovo je novogodišnji poklon."
+        ],
+        [
+            "festivo",
+            "svečan",
+            "Tenemos un ánimo festivo.",
+            "Imamo svečano raspoloženje."
+        ],
+        [
+            "feliz",
+            "srećan",
+            "¡Feliz Año Nuevo!",
+            "Srećna Nova godina!"
+        ]
+    ],
+    "story": {
+        "title_es": "Nochevieja",
+        "title_sr": "Novogodišnja noć",
+        "text": "Hoy{danas|hoy} es{je|ser} Nochevieja{Novogodišnja noć|nochevieja}. Toda{cela|todo} la{—|el} familia{porodica|familia} adorna{kiti|adornar} el{—|el} abeto{jelku|abeto} de{—|de} Navidad{—|Navidad}. Ponemos{stavljamo|poner} adornos{ukrase|adorno} rojos{crvene|rojo}, una{jednu|un} guirnalda{girlandu|guirnalda} y{i|y} una{jednu|un} estrella{zvezdu|estrella} en{na|en} lo{—|lo} alto{vrh|alto}.\n\nMamá{mama|mamá} cocina{kuva|cocinar} la{—|el} ensaladilla{olivje salatu|ensaladilla} rusa{—|ruso} y{i|y} pone{postavlja|poner} la{—|el} mesa{sto|mesa}. Hay{ima|haber} mandarinas{mandarina|mandarina} y{i|y} champán{šampanjac|champán}. Por{ujutru|por} la{—|el} noche{—|noche} vemos{gledamo|ver} la{—|el} televisión{televiziju|televisión}.\n\nA{u|a} medianoche{ponoć|medianoche} suenan{zvone|sonar} las{—|el} campanadas{kuranti|campanada}. Papá{tata|papá} hace{drži|hacer} un{jednu|un} brindis{zdravicu|brindis} y{i|y} todos{svi|todo} piden{poželi|pedir} un{jednu|un} deseo{želju|deseo}. En{na|en} la{—|el} plaza{trgu|plaza} hay{ima|haber} fuegos{vatrometa|fuego} artificiales{—|artificial}. ¡Feliz{srećna|feliz} Año{Nova|año} Nuevo{godina|nuevo}!"
+    }
+}

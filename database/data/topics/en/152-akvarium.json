@@ -1,0 +1,210 @@
+{
+    "name": "The aquarium and fish",
+    "description": "The aquarium, pet fish, food, the filter and caring for pets",
+    "words": [
+        [
+            "aquarium",
+            "We have a big aquarium at home."
+        ],
+        [
+            "little fish",
+            "The goldfish swims."
+        ],
+        [
+            "fish",
+            "This fish lives in fresh water."
+        ],
+        [
+            "tail",
+            "The fish has a long tail."
+        ],
+        [
+            "fin",
+            "The fish's fin is orange."
+        ],
+        [
+            "scales",
+            "The scales shine in the light."
+        ],
+        [
+            "gills",
+            "Fish breathe with gills."
+        ],
+        [
+            "eye",
+            "The fish has big eyes."
+        ],
+        [
+            "glass",
+            "The fish swims along the glass."
+        ],
+        [
+            "water",
+            "The water is changed once a week."
+        ],
+        [
+            "temperature",
+            "The water temperature is twenty-five degrees."
+        ],
+        [
+            "filter",
+            "The filter cleans the water."
+        ],
+        [
+            "air pump",
+            "The air pump supplies air."
+        ],
+        [
+            "bubble",
+            "Bubbles come out of the tube."
+        ],
+        [
+            "lamp",
+            "The lamp lights up the aquarium."
+        ],
+        [
+            "heater",
+            "The heater keeps the warmth."
+        ],
+        [
+            "sand",
+            "White sand lies on the bottom."
+        ],
+        [
+            "pebble",
+            "The fish swim between pebbles."
+        ],
+        [
+            "bottom",
+            "A catfish lives at the bottom."
+        ],
+        [
+            "seaweed",
+            "Algae grow on the stones."
+        ],
+        [
+            "plant",
+            "There are many plants in the aquarium."
+        ],
+        [
+            "castle",
+            "A toy castle stands by the wall."
+        ],
+        [
+            "fish food",
+            "The fish food is in a jar."
+        ],
+        [
+            "net",
+            "You catch a fish with a net."
+        ],
+        [
+            "bucket",
+            "The water is changed with a bucket."
+        ],
+        [
+            "jar",
+            "The fish lives in a jar."
+        ],
+        [
+            "pet shop",
+            "Fish are bought at a pet shop."
+        ],
+        [
+            "pair",
+            "We bought a pair of fish."
+        ],
+        [
+            "school",
+            "A school of fish swims together."
+        ],
+        [
+            "fry",
+            "The fry is tiny."
+        ],
+        [
+            "roe",
+            "The fish laid roe."
+        ],
+        [
+            "guppy",
+            "The guppy is the simplest fish."
+        ],
+        [
+            "neon tetra",
+            "Neon tetras glow blue."
+        ],
+        [
+            "angelfish",
+            "The angelfish looks like a star."
+        ],
+        [
+            "catfish",
+            "The catfish cleans the bottom."
+        ],
+        [
+            "snail",
+            "The snail crawls on the glass."
+        ],
+        [
+            "shrimp",
+            "A shrimp lives in the aquarium."
+        ],
+        [
+            "turtle",
+            "The turtle likes to bask."
+        ],
+        [
+            "to swim",
+            "The fish swim all day."
+        ],
+        [
+            "to feed",
+            "I feed the fish in the morning."
+        ],
+        [
+            "to clean",
+            "Once a week we clean the aquarium."
+        ],
+        [
+            "to change",
+            "You need to change the water."
+        ],
+        [
+            "to watch",
+            "I love watching the fish."
+        ],
+        [
+            "to breathe",
+            "Fish need oxygen to breathe."
+        ],
+        [
+            "to hide",
+            "The fish hides in the castle."
+        ],
+        [
+            "to swim",
+            "The fish swims to the food."
+        ],
+        [
+            "clean",
+            "The water in the aquarium is clean."
+        ],
+        [
+            "transparent",
+            "The glass is transparent."
+        ],
+        [
+            "bright",
+            "The fish is very bright."
+        ],
+        [
+            "calm",
+            "The aquarium is calming."
+        ]
+    ],
+    "story": {
+        "title": "Our aquarium",
+        "text": "En{in} casa{home} tenemos{we have} un{a} acuario{aquarium} grande{big}. Dentro{inside} viven{live} peces{fish} de{—} colores{colourful}: gupis{guppies}, neones{neon tetras} y{and} un{a} escalar{angelfish}. Un{a} siluro{catfish} limpia{cleans} el{the} fondo{bottom}.\n\nCada{every} mañana{morning} doy{I give} de{—} comer{—} a{—} los{the} peces{fish}. El{the} filtro{filter} limpia{cleans} el{the} agua{water} y{and} el{the} calentador{heater} mantiene{keeps} la{the} temperatura{temperature}. La{the} lámpara{lamp} ilumina{lights up} el{the} acuario{aquarium} por{in} la{the} noche{evening}.\n\nUna{a} vez{—} por{a} semana{—} cambiamos{we change} el{the} agua{water}. Me{me} encanta{I love} observar{to watch} los{the} peces{fish}: nadan{they swim} entre{between} las{the} plantas{plants} y{and} se{—} esconden{hide} en{in} el{the} castillo{castle}. ¡El{the} acuario{aquarium} es{is} muy{very} tranquilo{calming}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "akvarium",
+    "name_es": "El acuario y los peces",
+    "name_sr": "Akvarijum i ribice",
+    "description": "Akvarijum, ukrasne ribice, hrana, filter i briga o ljubimcima",
+    "words": [
+        [
+            "el acuario",
+            "akvarijum",
+            "Tenemos un acuario grande en casa.",
+            "Kod nas kod kuće je veliki akvarijum."
+        ],
+        [
+            "el pececito",
+            "ribica",
+            "El pececito dorado nada.",
+            "Zlatna ribica pliva."
+        ],
+        [
+            "el pez",
+            "riba",
+            "Este pez vive en agua dulce.",
+            "Ova riba živi u slatkoj vodi."
+        ],
+        [
+            "la cola",
+            "rep",
+            "El pez tiene la cola larga.",
+            "Ribica ima dugačak rep."
+        ],
+        [
+            "la aleta",
+            "peraje",
+            "La aleta del pez es naranja.",
+            "Peraje ribice je narandžasto."
+        ],
+        [
+            "las escamas",
+            "krljušt",
+            "Las escamas brillan con la luz.",
+            "Krljušt sija na svetlu."
+        ],
+        [
+            "las branquias",
+            "škrge",
+            "Los peces respiran con branquias.",
+            "Ribe dišu škrgama."
+        ],
+        [
+            "el ojo",
+            "oko",
+            "El pez tiene ojos grandes.",
+            "Ribica ima velike oči."
+        ],
+        [
+            "el cristal",
+            "staklo",
+            "El pez nada junto al cristal.",
+            "Ribica pliva uz staklo."
+        ],
+        [
+            "el agua",
+            "voda",
+            "El agua se cambia una vez por semana.",
+            "Voda se menja jednom nedeljno."
+        ],
+        [
+            "la temperatura",
+            "temperatura",
+            "La temperatura del agua es de veinticinco grados.",
+            "Temperatura vode je dvadeset pet stepeni."
+        ],
+        [
+            "el filtro",
+            "filter",
+            "El filtro limpia el agua.",
+            "Filter čisti vodu."
+        ],
+        [
+            "el compresor",
+            "kompresor",
+            "El compresor suministra aire.",
+            "Kompresor daje vazduh."
+        ],
+        [
+            "la burbuja",
+            "mehurić",
+            "Del tubo salen burbujas.",
+            "Iz cevčice izlaze mehurići."
+        ],
+        [
+            "la lámpara",
+            "lampa",
+            "La lámpara ilumina el acuario.",
+            "Lampa osvetljava akvarijum."
+        ],
+        [
+            "el calentador",
+            "grejač",
+            "El calentador mantiene el calor.",
+            "Grejač održava toplotu."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "En el fondo hay arena blanca.",
+            "Na dnu leži beli pesak."
+        ],
+        [
+            "la piedrecita",
+            "kamenčić",
+            "Los peces nadan entre piedrecitas.",
+            "Ribice plivaju među kamenčićima."
+        ],
+        [
+            "el fondo",
+            "dno",
+            "En el fondo vive un siluro.",
+            "Na dnu živi som."
+        ],
+        [
+            "el alga",
+            "alga",
+            "En las piedras crecen algas.",
+            "Alge rastu na kamenju."
+        ],
+        [
+            "la planta",
+            "biljka",
+            "En el acuario hay muchas plantas.",
+            "U akvarijumu ima mnogo biljaka."
+        ],
+        [
+            "el castillo",
+            "zamak",
+            "Junto a la pared hay un castillo de juguete.",
+            "Igračka zamak stoji uz zid."
+        ],
+        [
+            "la comida para peces",
+            "hrana",
+            "La comida para peces está en un frasco.",
+            "Hrana za ribice je u tegli."
+        ],
+        [
+            "la redecilla",
+            "mrežica",
+            "El pez se atrapa con una redecilla.",
+            "Mrežicom se hvata ribica."
+        ],
+        [
+            "el cubo",
+            "kofa",
+            "El agua se cambia con un cubo.",
+            "Voda se menja kofom."
+        ],
+        [
+            "el tarro",
+            "tegla",
+            "El pez vive en un tarro.",
+            "Ribica živi u tegli."
+        ],
+        [
+            "la tienda de mascotas",
+            "prodavnica za kućne ljubimce",
+            "Los peces se compran en una tienda de mascotas.",
+            "Ribice se kupuju u prodavnici za kućne ljubimce."
+        ],
+        [
+            "la pareja",
+            "par",
+            "Compramos una pareja de peces.",
+            "Kupili smo par ribica."
+        ],
+        [
+            "el banco de peces",
+            "jato",
+            "Un banco de peces nada junto.",
+            "Jato ribica pliva zajedno."
+        ],
+        [
+            "los alevines",
+            "mlađ",
+            "Los alevines son diminutos.",
+            "Mlađ je sasvim sitna."
+        ],
+        [
+            "las huevas",
+            "ikra",
+            "El pez puso huevas.",
+            "Ribica je položila ikru."
+        ],
+        [
+            "el gupi",
+            "gupi",
+            "El gupi es el pez más sencillo.",
+            "Gupi je najjednostavnija ribica."
+        ],
+        [
+            "el neón",
+            "neon ribica",
+            "Los neones brillan en azul.",
+            "Neon ribice sijaju plavo."
+        ],
+        [
+            "el escalar",
+            "skalar",
+            "El escalar parece una estrella.",
+            "Skalar liči na zvezdu."
+        ],
+        [
+            "el siluro",
+            "som",
+            "El siluro limpia el fondo.",
+            "Som čisti dno."
+        ],
+        [
+            "el caracol",
+            "puž",
+            "El caracol se arrastra por el cristal.",
+            "Puž puzi po staklu."
+        ],
+        [
+            "la gamba",
+            "škampi",
+            "En el acuario vive una gamba.",
+            "U akvarijumu živi škamp."
+        ],
+        [
+            "la tortuga",
+            "kornjača",
+            "A la tortuga le gusta tomar el sol.",
+            "Kornjača voli da se greje."
+        ],
+        [
+            "nadar",
+            "plivati",
+            "Los peces nadan todo el día.",
+            "Ribice plivaju ceo dan."
+        ],
+        [
+            "dar de comer",
+            "hraniti",
+            "Por la mañana doy de comer a los peces.",
+            "Hranim ribice ujutru."
+        ],
+        [
+            "limpiar",
+            "čistiti",
+            "Una vez por semana limpiamos el acuario.",
+            "Jednom nedeljno čistimo akvarijum."
+        ],
+        [
+            "cambiar",
+            "menjati",
+            "Hay que cambiar el agua.",
+            "Treba menjati vodu."
+        ],
+        [
+            "observar",
+            "posmatrati",
+            "Me encanta observar los peces.",
+            "Volim da posmatram ribice."
+        ],
+        [
+            "respirar",
+            "disati",
+            "Los peces necesitan oxígeno para respirar.",
+            "Ribama je potreban kiseonik za disanje."
+        ],
+        [
+            "esconderse",
+            "kriti se",
+            "El pez se esconde en el castillo.",
+            "Ribica se krije u zamku."
+        ],
+        [
+            "acudir",
+            "plivati",
+            "El pez acude a la comida.",
+            "Ribica pliva ka hrani."
+        ],
+        [
+            "limpio",
+            "čist",
+            "El agua del acuario está limpia.",
+            "Voda u akvarijumu je čista."
+        ],
+        [
+            "transparente",
+            "providan",
+            "El cristal es transparente.",
+            "Staklo je providno."
+        ],
+        [
+            "vistoso",
+            "jarak",
+            "El pez es muy vistoso.",
+            "Ribica je veoma jarka."
+        ],
+        [
+            "tranquilo",
+            "miran",
+            "El acuario es relajante.",
+            "Akvarijum smiruje."
+        ]
+    ],
+    "story": {
+        "title_es": "Nuestro acuario",
+        "title_sr": "Naš akvarijum",
+        "text": "En{u|en} casa{kući|casa} tenemos{imamo|tener} un{jedan|un} acuario{akvarijum|acuario} grande{veliki|grande}. Dentro{unutra|dentro} viven{žive|vivir} peces{ribe|pez} de{—|de} colores{šarene|color}: gupis{gupi|gupi}, neones{neon ribice|neón} y{i|y} un{jedan|un} escalar{skalar|escalar}. Un{jedan|un} siluro{som|siluro} limpia{čisti|limpiar} el{—|el} fondo{dno|fondo}.\n\nCada{svako|cada} mañana{jutro|mañana} doy{dajem|dar} de{—|de} comer{—|comer} a{—|a} los{—|el} peces{ribama|pez}. El{—|el} filtro{filter|filtro} limpia{čisti|limpiar} el{—|el} agua{vodu|agua} y{i|y} el{—|el} calentador{grejač|calentador} mantiene{održava|mantener} la{—|el} temperatura{temperaturu|temperatura}. La{—|el} lámpara{lampa|lámpara} ilumina{osvetljava|iluminar} el{—|el} acuario{akvarijum|acuario} por{uveče|por} la{—|el} noche{—|noche}.\n\nUna{jednom|un} vez{—|vez} por{nedeljno|por} semana{—|semana} cambiamos{menjamo|cambiar} el{—|el} agua{vodu|agua}. Me{mi|me} encanta{sviđa se|encantar} observar{da posmatram|observar} los{—|el} peces{ribe|pez}: nadan{plivaju|nadar} entre{među|entre} las{—|el} plantas{biljkama|planta} y{i|y} se{se|se} esconden{kriju|esconderse} en{u|en} el{—|el} castillo{zamku|castillo}. ¡El{—|el} acuario{akvarijum|acuario} es{je|ser} muy{veoma|muy} tranquilo{miran|tranquilo}!"
+    }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- snow -->
+  <g fill="#fff" opacity=".85">
+    <circle cx="30" cy="30" r="2.5"/><circle cx="80" cy="60" r="2"/><circle cx="250" cy="28" r="2.5"/><circle cx="290" cy="76" r="2"/><circle cx="60" cy="110" r="2"/><circle cx="270" cy="120" r="2.5"/><circle cx="110" cy="24" r="2"/>
+  </g>
+  <rect y="176" width="320" height="24" fill="#e2e8f0"/>
+  <!-- tree -->
+  <g fill="#16a34a" stroke="#14532d" stroke-width="3">
+    <path d="M160 52 L122 108 H198z"/>
+    <path d="M160 82 L112 142 H208z"/>
+    <path d="M160 112 L100 176 H220z"/>
+  </g>
+  <rect x="152" y="176" width="16" height="8" fill="#78350f"/>
+  <path d="M160 38 l4 10 l11 1 l-8 7 l3 11 l-10 -6 l-10 6 l3 -11 l-8 -7 l11 -1z" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+  <!-- ornaments -->
+  <circle cx="148" cy="100" r="5" fill="#ef4444"/><circle cx="174" cy="128" r="5" fill="#3b82f6"/><circle cx="140" cy="152" r="5" fill="#facc15"/><circle cx="182" cy="158" r="5" fill="#ef4444"/><circle cx="162" cy="102" r="5" fill="#facc15"/>
+  <!-- gifts -->
+  <rect x="236" y="148" width="40" height="30" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+  <path d="M256 148 v30 M236 160 h40" stroke="#fde047" stroke-width="4"/>
+  <rect x="44" y="156" width="34" height="22" fill="#38bdf8" stroke="#075985" stroke-width="2"/>
+  <path d="M61 156 v22" stroke="#fff" stroke-width="4"/>
+</svg>

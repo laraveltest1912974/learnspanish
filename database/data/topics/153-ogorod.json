@@ -1,0 +1,313 @@
+{
+    "slug": "ogorod",
+    "name_es": "El huerto",
+    "name_sr": "Povrtnjak i leje",
+    "description": "Povrtnjak, leje, setva, zalivanje i berba povrća",
+    "words": [
+        [
+            "el huerto",
+            "povrtnjak",
+            "La abuela tiene un huerto grande.",
+            "Baka ima veliki povrtnjak."
+        ],
+        [
+            "el bancal",
+            "leja",
+            "En el bancal crecen zanahorias.",
+            "Na leji raste šargarepa."
+        ],
+        [
+            "la tierra",
+            "zemlja",
+            "La tierra está blanda después de la lluvia.",
+            "Zemlja posle kiše je meka."
+        ],
+        [
+            "la semilla",
+            "seme",
+            "La semilla se pone en la tierra.",
+            "Seme se stavlja u zemlju."
+        ],
+        [
+            "el brote",
+            "izdanak",
+            "El primer brote apareció en mayo.",
+            "Prvi izdanak se pojavio u maju."
+        ],
+        [
+            "las plántulas",
+            "rasad",
+            "Las plántulas se crían en casa.",
+            "Rasad se gaji kod kuće."
+        ],
+        [
+            "el invernadero",
+            "staklenik",
+            "En el invernadero crecen tomates.",
+            "U stakleniku rastu paradajzi."
+        ],
+        [
+            "el tomate",
+            "paradajz",
+            "El tomate ya está rojo.",
+            "Paradajz je već crven."
+        ],
+        [
+            "el pepino",
+            "krastavac",
+            "Los pepinos crecen rápido.",
+            "Krastavci brzo rastu."
+        ],
+        [
+            "la zanahoria",
+            "šargarepa",
+            "La zanahoria es dulce y jugosa.",
+            "Šargarepa je slatka i sočna."
+        ],
+        [
+            "la remolacha",
+            "cvekla",
+            "El borsch se hace con remolacha.",
+            "Od cvekle se kuva boršč."
+        ],
+        [
+            "el repollo",
+            "kupus",
+            "El repollo crece grande.",
+            "Kupus raste veliki."
+        ],
+        [
+            "la patata",
+            "krompir",
+            "Las patatas se sacan en otoño.",
+            "Krompir se vadi na jesen."
+        ],
+        [
+            "la cebolla",
+            "luk",
+            "La cebolla crece bajo tierra.",
+            "Luk raste pod zemljom."
+        ],
+        [
+            "el ajo",
+            "beli luk",
+            "El ajo se planta en otoño.",
+            "Beli luk se sadi na jesen."
+        ],
+        [
+            "el eneldo",
+            "mirođija",
+            "El eneldo huele a verano.",
+            "Mirođija miriše na leto."
+        ],
+        [
+            "el perejil",
+            "peršun",
+            "El perejil crece junto a la valla.",
+            "Peršun raste kraj ograde."
+        ],
+        [
+            "el pimiento",
+            "paprika",
+            "Al pimiento le gusta el calor.",
+            "Paprika voli toplotu."
+        ],
+        [
+            "la calabaza",
+            "bundeva",
+            "La calabaza creció enorme.",
+            "Bundeva je izrasla ogromna."
+        ],
+        [
+            "el calabacín",
+            "tikvica",
+            "Los calabacines crecen muy rápido.",
+            "Tikvice rastu veoma brzo."
+        ],
+        [
+            "los guisantes",
+            "grašak",
+            "Los guisantes crecen por una red.",
+            "Grašak raste uz mrežu."
+        ],
+        [
+            "la pala",
+            "lopata",
+            "La tierra se cava con una pala.",
+            "Zemlja se kopa lopatom."
+        ],
+        [
+            "el rastrillo",
+            "grablje",
+            "Las hojas se recogen con un rastrillo.",
+            "Grabljama se skupljaju listovi."
+        ],
+        [
+            "la azada",
+            "motika",
+            "La tierra se afloja con una azada.",
+            "Motikom se okopava zemlja."
+        ],
+        [
+            "la regadera",
+            "kanta za zalivanje",
+            "La regadera está llena de agua.",
+            "Kanta je puna vode."
+        ],
+        [
+            "la manguera",
+            "crevo",
+            "La manguera está junto al bancal.",
+            "Crevo leži kraj leje."
+        ],
+        [
+            "el cubo",
+            "kofa",
+            "El agua se lleva en un cubo.",
+            "Voda se nosi kofom."
+        ],
+        [
+            "la carretilla",
+            "kolica",
+            "La carretilla está junto al cobertizo.",
+            "Kolica stoje kraj šupe."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Se trabaja con guantes.",
+            "Radi u rukavicama."
+        ],
+        [
+            "la maleza",
+            "korov",
+            "La maleza crece más rápido que las verduras.",
+            "Korov raste brže od povrća."
+        ],
+        [
+            "el abono",
+            "đubrivo",
+            "El abono se echa en primavera.",
+            "Đubrivo se stavlja u proleće."
+        ],
+        [
+            "el estiércol",
+            "stajnjak",
+            "El estiércol es bueno para la tierra.",
+            "Stajnjak je koristan za zemlju."
+        ],
+        [
+            "la lluvia",
+            "kiša",
+            "La lluvia riega los bancales.",
+            "Kiša zaliva leje."
+        ],
+        [
+            "el sol",
+            "sunce",
+            "Las verduras necesitan sol.",
+            "Povrću je potrebno sunce."
+        ],
+        [
+            "la cosecha",
+            "berba",
+            "Este año la cosecha es rica.",
+            "Ove godine je bogata berba."
+        ],
+        [
+            "el cobertizo",
+            "šupa",
+            "Las herramientas están en el cobertizo.",
+            "Alat leži u šupi."
+        ],
+        [
+            "la valla",
+            "ograda",
+            "La valla protege el huerto.",
+            "Ograda štiti povrtnjak."
+        ],
+        [
+            "el espantapájaros",
+            "strašilo",
+            "En medio del huerto hay un espantapájaros.",
+            "Strašilo stoji usred povrtnjaka."
+        ],
+        [
+            "el pájaro",
+            "ptica",
+            "Un pájaro picotea las semillas.",
+            "Ptica kljuca seme."
+        ],
+        [
+            "la lombriz",
+            "crv",
+            "En la tierra vive una lombriz.",
+            "U zemlji živi crv."
+        ],
+        [
+            "cavar",
+            "kopati",
+            "En primavera cavamos el huerto.",
+            "U proleće kopamo povrtnjak."
+        ],
+        [
+            "sembrar",
+            "sejati",
+            "Las zanahorias se siembran en mayo.",
+            "U maju se seje šargarepa."
+        ],
+        [
+            "plantar",
+            "saditi",
+            "Las patatas se plantan en abril.",
+            "Krompir se sadi u aprilu."
+        ],
+        [
+            "regar",
+            "zalivati",
+            "Por la tarde regamos los bancales.",
+            "Uveče zalivamo leje."
+        ],
+        [
+            "escardar",
+            "plesti",
+            "Hay que escardar cada semana.",
+            "Treba plevti svake nedelje."
+        ],
+        [
+            "aflojar",
+            "okopavati",
+            "Hay que aflojar la tierra.",
+            "Zemlju treba okopavati."
+        ],
+        [
+            "crecer",
+            "rasti",
+            "Las verduras crecen rápido.",
+            "Povrće brzo raste."
+        ],
+        [
+            "madurar",
+            "zreti",
+            "Los tomates maduran en julio.",
+            "Paradajz sazreva u julu."
+        ],
+        [
+            "recoger",
+            "brati",
+            "Recogemos pepinos por la mañana.",
+            "Beremo krastavce ujutru."
+        ],
+        [
+            "maduro",
+            "zreo",
+            "Un tomate maduro es rojo.",
+            "Zreo paradajz je crven."
+        ]
+    ],
+    "story": {
+        "title_es": "Trabajo en el huerto",
+        "title_sr": "Rad u povrtnjaku",
+        "text": "En{u|en} el{—|el} huerto{povrtnjaku|huerto} de{kod|de} mi{moje|mi} abuela{bake|abuela} siempre{uvek|siempre} hay{ima|haber} trabajo{posla|trabajo}. En{u|en} primavera{proleće|primavera} cavamos{kopamo|cavar} la{—|el} tierra{zemlju|tierra} con{sa|con} una{jednom|un} pala{lopatom|pala}, la{—|el} aflojamos{rastresamo|aflojar} con{sa|con} la{—|el} azada{motikom|azada} y{i|y} sembramos{sejemo|sembrar} zanahorias{šargarepu|zanahoria}. Plantamos{sadimo|plantar} patatas{krompir|patata}, cebollas{luk|cebolla} y{i|y} ajo{beli luk|ajo}.\n\nEn{u|en} el{—|el} invernadero{stakleniku|invernadero} crecen{rastu|crecer} tomates{paradajz|tomate} y{i|y} pepinos{krastavci|pepino}. Cada{svako|cada} tarde{veče|tarde} regamos{zalivamo|regar} los{—|el} bancales{leje|bancal} con{sa|con} la{—|el} regadera{kantom|regadera} y{i|y} escardamos{plevimo|escardar} la{—|el} maleza{korov|maleza}. En{na|en} medio{sredini|medio} del{—|de} huerto{bašte|huerto} hay{ima|haber} un{jedno|un} espantapájaros{strašilo|espantapájaros}.\n\nEn{u|en} verano{leto|verano} maduran{zru|madurar} los{—|el} tomates{paradajzi|tomate}. Recogemos{beremo|recoger} pepinos{krastavce|pepino}, calabacines{tikvice|calabacín} y{i|y} eneldo{mirođiju|eneldo}. ¡La{—|el} cosecha{žetva|cosecha} este{ove|este} año{godine|año} es{je|ser} muy{veoma|muy} rica{bogata|rico}!"
+    }
+}

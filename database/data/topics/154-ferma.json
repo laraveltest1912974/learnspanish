@@ -1,0 +1,313 @@
+{
+    "slug": "ferma",
+    "name_es": "La granja",
+    "name_sr": "Farma",
+    "description": "Farma, domaće životinje, štala, mleko, jaja i rad na imanju",
+    "words": [
+        [
+            "la granja",
+            "farma",
+            "Nuestra granja está fuera de la ciudad.",
+            "Naša farma je van grada."
+        ],
+        [
+            "el granjero",
+            "farmer",
+            "El granjero se levanta a las cinco de la mañana.",
+            "Farmer ustaje u pet ujutru."
+        ],
+        [
+            "la finca",
+            "imanje",
+            "Tienen una finca grande.",
+            "Oni imaju veliko imanje."
+        ],
+        [
+            "la vaca",
+            "krava",
+            "La vaca da leche.",
+            "Krava daje mleko."
+        ],
+        [
+            "el toro",
+            "bik",
+            "El toro está en el corral.",
+            "Bik stoji u toru."
+        ],
+        [
+            "el ternero",
+            "tele",
+            "El ternero corre por el prado.",
+            "Tele trči po livadi."
+        ],
+        [
+            "la cabra",
+            "koza",
+            "A la cabra le gusta mordisquear hierba.",
+            "Koza voli da skuplja travu."
+        ],
+        [
+            "la oveja",
+            "ovca",
+            "Las ovejas pastan en la colina.",
+            "Ovce pasu na brdu."
+        ],
+        [
+            "el cerdo",
+            "svinja",
+            "El cerdo está tumbado en el barro.",
+            "Svinja leži u blatu."
+        ],
+        [
+            "el caballo",
+            "konj",
+            "El caballo tira de un carro.",
+            "Konj vuče kola."
+        ],
+        [
+            "la gallina",
+            "kokoška",
+            "La gallina pone huevos.",
+            "Kokoška nosi jaja."
+        ],
+        [
+            "el gallo",
+            "petao",
+            "El gallo canta al amanecer.",
+            "Petao kukuriče u zoru."
+        ],
+        [
+            "el pollito",
+            "pile",
+            "El pollito es amarillo y esponjoso.",
+            "Pile je žuto i paperjasto."
+        ],
+        [
+            "el pato",
+            "patka",
+            "El pato nada en el estanque.",
+            "Patka pliva u bari."
+        ],
+        [
+            "el ganso",
+            "guska",
+            "El ganso grazna fuerte.",
+            "Guska glasno gakće."
+        ],
+        [
+            "el pavo",
+            "ćurka",
+            "El pavo anda por el patio.",
+            "Ćurka šeta po dvorištu."
+        ],
+        [
+            "el conejo",
+            "zec",
+            "El conejo come una zanahoria.",
+            "Zec jede šargarepu."
+        ],
+        [
+            "el establo",
+            "štala",
+            "La vaca duerme en el establo.",
+            "Krava spava u štali."
+        ],
+        [
+            "la cuadra",
+            "konjušnica",
+            "La cuadra está junto a la casa.",
+            "Konjušnica stoji pored kuće."
+        ],
+        [
+            "el gallinero",
+            "kokošinjac",
+            "En el gallinero hace calor.",
+            "U kokošinjcu je toplo."
+        ],
+        [
+            "el granero",
+            "ambar",
+            "En el granero hay grano.",
+            "U ambaru leži žito."
+        ],
+        [
+            "el corral",
+            "tor",
+            "Las ovejas están en el corral.",
+            "Ovce stoje u toru."
+        ],
+        [
+            "el pasto",
+            "pašnjak",
+            "En el pasto hay mucha hierba.",
+            "Na pašnjaku ima mnogo trave."
+        ],
+        [
+            "el campo",
+            "polje",
+            "El campo está sembrado de trigo.",
+            "Polje je zasejano pšenicom."
+        ],
+        [
+            "el heno",
+            "seno",
+            "El heno se guarda en el desván.",
+            "Seno se čuva na tavanu."
+        ],
+        [
+            "el grano",
+            "zrno",
+            "A las gallinas se les da grano.",
+            "Kokoškama se daje zrno."
+        ],
+        [
+            "la paja",
+            "slama",
+            "En el suelo hay paja.",
+            "Na podu leži slama."
+        ],
+        [
+            "el tractor",
+            "traktor",
+            "El tractor va por el campo.",
+            "Traktor vozi po polju."
+        ],
+        [
+            "el carro",
+            "kola",
+            "El carro está lleno de heno.",
+            "Kola su puna sena."
+        ],
+        [
+            "la leche",
+            "mleko",
+            "La leche es fresca y tibia.",
+            "Mleko je sveže i toplo."
+        ],
+        [
+            "el huevo",
+            "jaje",
+            "El huevo está en el nido.",
+            "Jaje leži u gnezdu."
+        ],
+        [
+            "la nata agria",
+            "pavlaka",
+            "La nata agria se hace de leche.",
+            "Od mleka se pravi pavlaka."
+        ],
+        [
+            "el requesón",
+            "sir",
+            "El requesón es blando y fresco.",
+            "Sir je mekan i svež."
+        ],
+        [
+            "la mantequilla",
+            "puter",
+            "La mantequilla se hace de nata.",
+            "Puter se pravi od pavlake."
+        ],
+        [
+            "la lana",
+            "vuna",
+            "Los calcetines se tejen con lana.",
+            "Od vune se pletu čarape."
+        ],
+        [
+            "el estiércol",
+            "stajnjak",
+            "El estiércol se lleva al campo.",
+            "Stajnjak se odvozi na polje."
+        ],
+        [
+            "la horca",
+            "vile",
+            "El heno se coge con una horca.",
+            "Seno se uzima vilama."
+        ],
+        [
+            "el cubo",
+            "kofa",
+            "La leche se echa en un cubo.",
+            "Mleko se sipa u kofu."
+        ],
+        [
+            "el comedero",
+            "valov",
+            "En el comedero hay pienso.",
+            "U valovu je hrana."
+        ],
+        [
+            "el perro",
+            "pas",
+            "El perro vigila el patio.",
+            "Pas čuva dvorište."
+        ],
+        [
+            "ordeñar",
+            "musti",
+            "Por la mañana el granjero ordeña la vaca.",
+            "Ujutru farmer muze kravu."
+        ],
+        [
+            "dar de comer",
+            "hraniti",
+            "Damos grano a las gallinas.",
+            "Hranimo kokoške zrnom."
+        ],
+        [
+            "pastorear",
+            "čuvati stoku",
+            "El chico pastorea las ovejas.",
+            "Dečak čuva ovce."
+        ],
+        [
+            "pastar",
+            "pasti se",
+            "Las vacas pastan en el prado.",
+            "Krave se pasu na livadi."
+        ],
+        [
+            "limpiar",
+            "čistiti",
+            "Por la mañana limpiamos el establo.",
+            "Ujutru čistimo štalu."
+        ],
+        [
+            "segar",
+            "kositi",
+            "En verano se siega la hierba.",
+            "Leti se kosi trava."
+        ],
+        [
+            "arar",
+            "orati",
+            "En primavera se ara el campo.",
+            "U proleće se ore polje."
+        ],
+        [
+            "recoger",
+            "skupljati",
+            "Recojo huevos en el nido.",
+            "Skupljam jaja u gnezdu."
+        ],
+        [
+            "trabajar",
+            "raditi",
+            "En una granja hay que trabajar mucho.",
+            "Na farmi treba mnogo raditi."
+        ],
+        [
+            "fresco",
+            "svež",
+            "La leche fresca es muy rica.",
+            "Sveže mleko je veoma ukusno."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día en la granja",
+        "title_sr": "Dan na farmi",
+        "text": "Mi{moj|mi} tío{ujak|tío} tiene{ima|tener} una{jednu|un} granja{farmu|granja}. Se{se|se} levanta{ustaje|levantarse} a{u|a} las{—|el} cinco{pet|cinco} y{i|y} ordeña{muze|ordeñar} la{—|el} vaca{kravu|vaca}. Después{posle|después} da{daje|dar} de{—|de} comer{—|comer} grano{zrno|grano} a{—|a} las{—|el} gallinas{kokoškama|gallina} y{i|y} recoge{skuplja|recoger} huevos{jaja|huevo} en{u|en} el{—|el} gallinero{kokošinjcu|gallinero}.\n\nLas{—|el} ovejas{ovce|oveja} y{i|y} las{—|el} cabras{koze|cabra} pastan{pasu|pastar} en{na|en} el{—|el} prado{livadi|prado}. Un{jedan|un} perro{pas|perro} las{ih|las} vigila{čuva|vigilar}. El{—|el} caballo{konj|caballo} tira{vuče|tirar} de{—|de} un{jedna|un} carro{kola|carro} lleno{puna|lleno} de{—|de} heno{sena|heno}. El{—|el} tractor{traktor|tractor} va{ide|ir} por{po|por} el{—|el} campo{polju|campo}.\n\nEn{u|en} la{—|el} granja{farmi|granja} hay{ima|haber} patos{pataka|pato}, gansos{gusaka|ganso} y{i|y} un{jedan|un} gallo{petao|gallo} que{koji|que} canta{peva|cantar} al{u|a} amanecer{zoru|amanecer}. La{—|el} leche{mleko|leche} es{je|ser} fresca{sveže|fresco} y{i|y} de{od|de} ella{njega|ella} se{se|se} hace{pravi|hacer} mantequilla{puter|mantequilla}. ¡En{na|en} una{jednoj|un} granja{farmi|granja} hay{treba|haber} que{—|que} trabajar{raditi|trabajar} mucho{mnogo|mucho}!"
+    }
+}

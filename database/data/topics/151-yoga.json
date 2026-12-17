@@ -1,0 +1,313 @@
+{
+    "slug": "yoga",
+    "name_es": "Yoga y meditación",
+    "name_sr": "Joga i meditacija",
+    "description": "Joga, disanje, opuštanje, položaji tela i mirni trenuci",
+    "words": [
+        [
+            "el yoga",
+            "joga",
+            "Hago yoga por las mañanas.",
+            "Ujutru vežbam jogu."
+        ],
+        [
+            "la meditación",
+            "meditacija",
+            "La meditación ayuda a calmarse.",
+            "Meditacija pomaže da se smirimo."
+        ],
+        [
+            "la esterilla",
+            "prostirka",
+            "La esterilla está en el suelo.",
+            "Prostirka leži na podu."
+        ],
+        [
+            "la postura",
+            "položaj",
+            "Esta postura es muy difícil.",
+            "Ovaj položaj je veoma težak."
+        ],
+        [
+            "la respiración",
+            "disanje",
+            "La respiración debe ser regular.",
+            "Disanje treba da bude ravnomerno."
+        ],
+        [
+            "la inspiración",
+            "udah",
+            "Haz una inspiración profunda.",
+            "Udahni duboko."
+        ],
+        [
+            "la espiración",
+            "izdah",
+            "Luego una espiración lenta.",
+            "Zatim spor izdah."
+        ],
+        [
+            "el cuerpo",
+            "telo",
+            "El cuerpo se vuelve ligero.",
+            "Telo postaje lako."
+        ],
+        [
+            "la espalda",
+            "leđa",
+            "Mantén la espalda recta.",
+            "Drži leđa uspravno."
+        ],
+        [
+            "la columna",
+            "kičma",
+            "La columna debe ser flexible.",
+            "Kičma treba da bude gipka."
+        ],
+        [
+            "el hombro",
+            "rame",
+            "Baja los hombros.",
+            "Spusti ramena naniže."
+        ],
+        [
+            "el cuello",
+            "vrat",
+            "El cuello no debe tensarse.",
+            "Vrat ne sme da se napreže."
+        ],
+        [
+            "el brazo",
+            "ruka",
+            "Levanta los brazos.",
+            "Podigni ruke uvis."
+        ],
+        [
+            "la pierna",
+            "noga",
+            "Dobla la pierna izquierda.",
+            "Savij levu nogu."
+        ],
+        [
+            "la rodilla",
+            "koleno",
+            "La rodilla apunta hacia delante.",
+            "Koleno gleda napred."
+        ],
+        [
+            "el pie",
+            "stopalo",
+            "Los pies están en el suelo.",
+            "Stopala stoje na podu."
+        ],
+        [
+            "el equilibrio",
+            "ravnoteža",
+            "Mantén el equilibrio sobre una pierna.",
+            "Drži ravnotežu na jednoj nozi."
+        ],
+        [
+            "la flexibilidad",
+            "gipkost",
+            "La flexibilidad llega con el tiempo.",
+            "Gipkost dolazi s vremenom."
+        ],
+        [
+            "la fuerza",
+            "snaga",
+            "La postura requiere fuerza.",
+            "Za položaj je potrebna snaga."
+        ],
+        [
+            "el músculo",
+            "mišić",
+            "Los músculos duelen un poco.",
+            "Mišići malo bole."
+        ],
+        [
+            "el estiramiento",
+            "istezanje",
+            "El estiramiento es bueno cada día.",
+            "Istezanje je korisno svakog dana."
+        ],
+        [
+            "la relajación",
+            "opuštanje",
+            "La relajación llega después de la clase.",
+            "Posle časa nastupa opuštanje."
+        ],
+        [
+            "la calma",
+            "mir",
+            "En la sala hay calma total.",
+            "U sali je potpuni mir."
+        ],
+        [
+            "el silencio",
+            "tišina",
+            "Me encanta el silencio por la mañana.",
+            "Volim tišinu ujutru."
+        ],
+        [
+            "la mente",
+            "um",
+            "La mente se calma.",
+            "Um postaje miran."
+        ],
+        [
+            "el pensamiento",
+            "misao",
+            "Los pensamientos sobrantes se van.",
+            "Suvišne misli odlaze."
+        ],
+        [
+            "la atención",
+            "pažnja",
+            "Presta atención a la respiración.",
+            "Obrati pažnju na disanje."
+        ],
+        [
+            "la concentración",
+            "koncentracija",
+            "Hace falta mucha concentración.",
+            "Potrebna je potpuna koncentracija."
+        ],
+        [
+            "el estrés",
+            "stres",
+            "El yoga alivia el estrés.",
+            "Joga skida stres."
+        ],
+        [
+            "el cansancio",
+            "umor",
+            "El cansancio pasa pronto.",
+            "Umor brzo prolazi."
+        ],
+        [
+            "la salud",
+            "zdravlje",
+            "El yoga es bueno para la salud.",
+            "Joga je korisna za zdravlje."
+        ],
+        [
+            "el sueño",
+            "san",
+            "Después del yoga el sueño es profundo.",
+            "Posle joge je dubok san."
+        ],
+        [
+            "el instructor",
+            "instruktor",
+            "El instructor muestra la postura.",
+            "Instruktor pokazuje položaj."
+        ],
+        [
+            "el grupo",
+            "grupa",
+            "En el grupo hay diez personas.",
+            "U grupi je deset ljudi."
+        ],
+        [
+            "la clase",
+            "čas",
+            "La clase dura una hora.",
+            "Čas traje sat vremena."
+        ],
+        [
+            "la música",
+            "muzika",
+            "En la sala suena música suave.",
+            "Tiha muzika svira u sali."
+        ],
+        [
+            "la vela",
+            "sveća",
+            "En el suelo arde una vela.",
+            "Na podu gori sveća."
+        ],
+        [
+            "el té",
+            "čaj",
+            "Después de la clase tomamos té.",
+            "Posle časa pijemo čaj."
+        ],
+        [
+            "respirar",
+            "disati",
+            "Hay que respirar hondo.",
+            "Treba disati duboko."
+        ],
+        [
+            "estirarse",
+            "istezati se",
+            "Es bueno estirarse por la mañana.",
+            "Ujutru je korisno istezati se."
+        ],
+        [
+            "inclinarse",
+            "naginjati se",
+            "Inclínate despacio hacia delante.",
+            "Naginji se polako napred."
+        ],
+        [
+            "doblar",
+            "savijati",
+            "Dobla la rodilla con cuidado.",
+            "Savijaj koleno oprezno."
+        ],
+        [
+            "sentarse",
+            "sedeti",
+            "Me siento en la esterilla.",
+            "Sedim na prostirci."
+        ],
+        [
+            "ponerse de pie",
+            "stajati",
+            "Ponte de pie sobre una pierna.",
+            "Stoj na jednoj nozi."
+        ],
+        [
+            "tumbarse",
+            "ležati",
+            "Al final nos tumbamos boca arriba.",
+            "Na kraju ležimo na leđima."
+        ],
+        [
+            "cerrar",
+            "zatvarati",
+            "Cierra los ojos y relájate.",
+            "Zatvori oči i opusti se."
+        ],
+        [
+            "relajarse",
+            "opuštati se",
+            "Es fácil relajarse en silencio.",
+            "Lako je opustiti se u tišini."
+        ],
+        [
+            "calmarse",
+            "smirivati se",
+            "La mente se calma.",
+            "Um se smiruje."
+        ],
+        [
+            "tranquilo",
+            "miran",
+            "Es una persona muy tranquila.",
+            "On je veoma miran čovek."
+        ],
+        [
+            "profundo",
+            "dubok",
+            "Respira profundo.",
+            "Udahni duboko."
+        ]
+    ],
+    "story": {
+        "title_es": "Yoga por la mañana",
+        "title_sr": "Jutarnja joga",
+        "text": "Por{ujutru|por} la{—|el} mañana{—|mañana} hago{radim|hacer} yoga{jogu|yoga} en{na|en} la{—|el} esterilla{prostirci|esterilla}. Empiezo{počinjem|empezar} con{sa|con} la{—|el} respiración{disanjem|respiración}: una{jedan|un} inspiración{udah|inspiración} profunda{dubok|profundo} y{i|y} una{jedan|un} espiración{izdah|espiración} lenta{spor|lento}. Mantengo{držim|mantener} la{—|el} espalda{leđa|espalda} recta{pravo|recto} y{i|y} bajo{spuštam|bajar} los{—|el} hombros{ramena|hombro}.\n\nLuego{zatim|luego} hago{pravim|hacer} una{jedan|un} estiramiento{istezanje|estiramiento}. Levanto{podižem|levantar} los{—|el} brazos{ruke|brazo} y{i|y} me{se|me} pongo{stavljam|poner} de{—|de} pie{—|pie} sobre{na|sobre} una{jednu|un} pierna{nogu|pierna}. Es{je|ser} difícil{teško|difícil}: hace{treba|hacer} falta{—|falta} equilibrio{ravnoteža|equilibrio} y{i|y} concentración{koncentracija|concentración}.\n\nAl{na|a} final{kraju|final} me{se|me} tumbo{ležem|tumbarse}, cierro{zatvaram|cerrar} los{—|el} ojos{oči|ojo} y{i|y} me{se|me} relajo{opuštam|relajarse}. En{u|en} el{—|el} silencio{tišini|silencio} la{—|el} mente{um|mente} se{se|se} calma{smiruje|calmarse}. ¡El{—|el} yoga{joga|yoga} es{je|ser} bueno{dobra|bueno} para{za|para} la{—|el} salud{zdravlje|salud}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "New Year",
+    "description": "The New Year tree, Grandfather Frost, gifts, fireworks and a family night",
+    "words": [
+        [
+            "New Year",
+            "New Year is a favorite holiday."
+        ],
+        [
+            "New Year tree",
+            "We decorate the tree."
+        ],
+        [
+            "ornament",
+            "There are red ornaments on the tree."
+        ],
+        [
+            "garland",
+            "The garland blinks."
+        ],
+        [
+            "star",
+            "There is a star at the top of the tree."
+        ],
+        [
+            "Grandfather Frost",
+            "Grandfather Frost comes with gifts."
+        ],
+        [
+            "Snow Maiden",
+            "The Snow Maiden is his granddaughter."
+        ],
+        [
+            "gift",
+            "A gift lies under the tree."
+        ],
+        [
+            "sack",
+            "Grandfather has a big sack."
+        ],
+        [
+            "fur coat",
+            "He wears a red fur coat."
+        ],
+        [
+            "beard",
+            "Grandfather has a white beard."
+        ],
+        [
+            "staff",
+            "Grandfather Frost has a staff."
+        ],
+        [
+            "snow",
+            "Snow is falling outside the window."
+        ],
+        [
+            "snowflake",
+            "There is a snowflake on the glass."
+        ],
+        [
+            "snowman",
+            "The children are making a snowman."
+        ],
+        [
+            "blizzard",
+            "There is a blizzard outside."
+        ],
+        [
+            "frost",
+            "There is a hard frost today."
+        ],
+        [
+            "table",
+            "The festive table is set."
+        ],
+        [
+            "Olivier salad",
+            "There is no New Year without Olivier salad."
+        ],
+        [
+            "tangerine",
+            "Tangerines smell of holiday."
+        ],
+        [
+            "champagne",
+            "At midnight people drink champagne."
+        ],
+        [
+            "glass",
+            "The glass stands on the table."
+        ],
+        [
+            "toast",
+            "Dad makes a toast."
+        ],
+        [
+            "wish",
+            "Make a wish!"
+        ],
+        [
+            "midnight",
+            "The chimes ring at midnight."
+        ],
+        [
+            "chimes",
+            "The chimes strike twelve times."
+        ],
+        [
+            "clock",
+            "The clock shows five to twelve."
+        ],
+        [
+            "television",
+            "A concert is on television."
+        ],
+        [
+            "train",
+            "We travel to Grandma by train."
+        ],
+        [
+            "fireworks",
+            "There are fireworks on the square."
+        ],
+        [
+            "salute",
+            "The salute lights up the sky."
+        ],
+        [
+            "party popper",
+            "The party popper went off loudly."
+        ],
+        [
+            "carpet",
+            "The children sit on the carpet."
+        ],
+        [
+            "card",
+            "I sent a card to a friend."
+        ],
+        [
+            "greeting",
+            "The president gives a greeting."
+        ],
+        [
+            "fun",
+            "Fun reigns in the house."
+        ],
+        [
+            "holidays",
+            "The winter holidays have begun."
+        ],
+        [
+            "to decorate",
+            "We decorate the tree together."
+        ],
+        [
+            "to give",
+            "Parents give gifts."
+        ],
+        [
+            "to congratulate",
+            "I congratulate my friends."
+        ],
+        [
+            "to wish",
+            "At midnight people make a wish."
+        ],
+        [
+            "to welcome",
+            "We welcome the New Year at home."
+        ],
+        [
+            "to cook",
+            "Mom prepares a salad."
+        ],
+        [
+            "to set",
+            "We set the table."
+        ],
+        [
+            "to dance",
+            "We dance around the tree."
+        ],
+        [
+            "to sing",
+            "The children sing songs."
+        ],
+        [
+            "to celebrate",
+            "We celebrate all night."
+        ],
+        [
+            "New Year's",
+            "This is a New Year's gift."
+        ],
+        [
+            "festive",
+            "We are in a festive mood."
+        ],
+        [
+            "happy",
+            "Happy New Year!"
+        ]
+    ],
+    "story": {
+        "title": "New Year's Eve",
+        "text": "Hoy{today} es{is} Nochevieja{New Year's Eve}. Toda{the whole} la{the} familia{family} adorna{decorates} el{the} abeto{tree} de{—} Navidad{—}. Ponemos{we put} adornos{ornaments} rojos{red}, una{a} guirnalda{garland} y{and} una{a} estrella{star} en{on} lo{—} alto{top}.\n\nMamá{Mum} cocina{cooks} la{the} ensaladilla{olivier salad} rusa{—} y{and} pone{sets} la{the} mesa{table}. Hay{there are} mandarinas{tangerines} y{and} champán{champagne}. Por{in} la{the} noche{night} vemos{we watch} la{the} televisión{television}.\n\nA{at} medianoche{midnight} suenan{ring} las{the} campanadas{chimes}. Papá{Dad} hace{makes} un{a} brindis{toast} y{and} todos{everyone} piden{make} un{a} deseo{wish}. En{in} la{the} plaza{square} hay{there are} fuegos{fire} artificiales{works}. ¡Feliz{happy} Año{New} Nuevo{Year}!"
+    }
+}

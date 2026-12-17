@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fce7f3"/>
+      <stop offset="1" stop-color="#e0e7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="250" cy="48" r="22" fill="#fde68a"/>
+  <rect y="164" width="320" height="36" fill="#a78bfa" opacity=".35"/>
+  <!-- mat -->
+  <rect x="56" y="158" width="208" height="14" rx="6" fill="#7c3aed"/>
+  <!-- person in lotus -->
+  <circle cx="160" cy="58" r="16" fill="#fcd9b6" stroke="#92400e" stroke-width="2"/>
+  <path d="M146 76 h28 l8 50 h-44z" fill="#ec4899" stroke="#9d174d" stroke-width="2.5"/>
+  <path d="M148 84 L112 112 M172 84 L208 112" stroke="#fcd9b6" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="110" cy="114" r="5" fill="#fcd9b6"/><circle cx="210" cy="114" r="5" fill="#fcd9b6"/>
+  <path d="M138 128 Q160 150 182 128 Q200 146 160 152 Q120 146 138 128z" fill="#ec4899" stroke="#9d174d" stroke-width="2.5"/>
+  <!-- aura -->
+  <circle cx="160" cy="90" r="64" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-dasharray="6 8"/>
+  <!-- lotus -->
+  <path d="M40 150 q8 -16 16 0 q8 -16 16 0 q-16 12 -32 0z" fill="#f9a8d4" stroke="#be185d" stroke-width="2"/>
+</svg>

@@ -1,0 +1,210 @@
+{
+    "name": "The farm",
+    "description": "The farm, farm animals, the barn, milk, eggs and work on the estate",
+    "words": [
+        [
+            "farm",
+            "Our farm is outside the city."
+        ],
+        [
+            "farmer",
+            "The farmer gets up at five in the morning."
+        ],
+        [
+            "estate",
+            "They have a big estate."
+        ],
+        [
+            "cow",
+            "The cow gives milk."
+        ],
+        [
+            "bull",
+            "The bull stands in the pen."
+        ],
+        [
+            "calf",
+            "The calf runs across the meadow."
+        ],
+        [
+            "goat",
+            "The goat likes to nibble grass."
+        ],
+        [
+            "sheep",
+            "The sheep graze on the hill."
+        ],
+        [
+            "pig",
+            "The pig lies in the mud."
+        ],
+        [
+            "horse",
+            "The horse pulls a cart."
+        ],
+        [
+            "hen",
+            "The hen lays eggs."
+        ],
+        [
+            "rooster",
+            "The rooster crows at dawn."
+        ],
+        [
+            "chick",
+            "The chick is yellow and fluffy."
+        ],
+        [
+            "duck",
+            "The duck swims in the pond."
+        ],
+        [
+            "goose",
+            "The goose honks loudly."
+        ],
+        [
+            "turkey",
+            "The turkey walks around the yard."
+        ],
+        [
+            "rabbit",
+            "The rabbit eats a carrot."
+        ],
+        [
+            "barn",
+            "The cow sleeps in the barn."
+        ],
+        [
+            "stable",
+            "The stable stands next to the house."
+        ],
+        [
+            "henhouse",
+            "It is warm in the henhouse."
+        ],
+        [
+            "granary",
+            "Grain lies in the granary."
+        ],
+        [
+            "pen",
+            "The sheep stand in the pen."
+        ],
+        [
+            "pasture",
+            "There is a lot of grass in the pasture."
+        ],
+        [
+            "field",
+            "The field is sown with wheat."
+        ],
+        [
+            "hay",
+            "Hay is stored in the attic."
+        ],
+        [
+            "grain",
+            "Grain is given to the hens."
+        ],
+        [
+            "straw",
+            "Straw lies on the floor."
+        ],
+        [
+            "tractor",
+            "The tractor drives across the field."
+        ],
+        [
+            "cart",
+            "The cart is full of hay."
+        ],
+        [
+            "milk",
+            "The milk is fresh and warm."
+        ],
+        [
+            "egg",
+            "The egg lies in the nest."
+        ],
+        [
+            "sour cream",
+            "Sour cream is made from milk."
+        ],
+        [
+            "curd cheese",
+            "The curd cheese is soft and fresh."
+        ],
+        [
+            "butter",
+            "Butter is made from cream."
+        ],
+        [
+            "wool",
+            "Socks are knitted from wool."
+        ],
+        [
+            "manure",
+            "Manure is taken out to the field."
+        ],
+        [
+            "pitchfork",
+            "Hay is taken with a pitchfork."
+        ],
+        [
+            "bucket",
+            "Milk is poured into a bucket."
+        ],
+        [
+            "trough",
+            "There is feed in the trough."
+        ],
+        [
+            "dog",
+            "The dog guards the yard."
+        ],
+        [
+            "to milk",
+            "In the morning the farmer milks the cow."
+        ],
+        [
+            "to feed",
+            "We feed the hens with grain."
+        ],
+        [
+            "to graze",
+            "The boy tends the sheep."
+        ],
+        [
+            "to graze",
+            "The cows graze in the meadow."
+        ],
+        [
+            "to clean",
+            "In the morning we clean the barn."
+        ],
+        [
+            "to mow",
+            "In summer the grass is mowed."
+        ],
+        [
+            "to plow",
+            "In spring the field is plowed."
+        ],
+        [
+            "to collect",
+            "I collect eggs in the nest."
+        ],
+        [
+            "to work",
+            "You have to work a lot on a farm."
+        ],
+        [
+            "fresh",
+            "Fresh milk is very tasty."
+        ]
+    ],
+    "story": {
+        "title": "A day on the farm",
+        "text": "Mi{my} tío{uncle} tiene{has} una{a} granja{farm}. Se{—} levanta{gets up} a{at} las{the} cinco{five} y{and} ordeña{milks} la{the} vaca{cow}. Después{then} da{gives} de{—} comer{—} grano{grain} a{—} las{the} gallinas{hens} y{and} recoge{collects} huevos{eggs} en{in} el{the} gallinero{henhouse}.\n\nLas{the} ovejas{sheep} y{and} las{the} cabras{goats} pastan{graze} en{in} el{the} prado{meadow}. Un{a} perro{dog} las{them} vigila{guards}. El{the} caballo{horse} tira{pulls} de{—} un{a} carro{cart} lleno{full} de{of} heno{hay}. El{the} tractor{tractor} va{goes} por{across} el{the} campo{field}.\n\nEn{in} la{the} granja{farm} hay{there are} patos{ducks}, gansos{geese} y{and} un{a} gallo{rooster} que{who} canta{crows} al{at} amanecer{dawn}. La{the} leche{milk} es{is} fresca{fresh} y{and} de{from} ella{it} se{—} hace{makes} mantequilla{butter}. ¡En{on} una{a} granja{farm} hay{one must} que{—} trabajar{work} mucho{a lot}!"
+    }
+}

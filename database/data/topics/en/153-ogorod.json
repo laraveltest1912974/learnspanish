@@ -1,0 +1,210 @@
+{
+    "name": "The vegetable garden",
+    "description": "The vegetable patch, beds, sowing, watering and harvesting vegetables",
+    "words": [
+        [
+            "vegetable garden",
+            "Grandma has a big vegetable garden."
+        ],
+        [
+            "bed",
+            "Carrots grow in the bed."
+        ],
+        [
+            "soil",
+            "The soil is soft after rain."
+        ],
+        [
+            "seed",
+            "A seed is put into the soil."
+        ],
+        [
+            "sprout",
+            "The first sprout appeared in May."
+        ],
+        [
+            "seedlings",
+            "Seedlings are grown at home."
+        ],
+        [
+            "greenhouse",
+            "Tomatoes grow in the greenhouse."
+        ],
+        [
+            "tomato",
+            "The tomato is already red."
+        ],
+        [
+            "cucumber",
+            "Cucumbers grow fast."
+        ],
+        [
+            "carrot",
+            "The carrot is sweet and juicy."
+        ],
+        [
+            "beet",
+            "Borscht is cooked from beets."
+        ],
+        [
+            "cabbage",
+            "The cabbage grows big."
+        ],
+        [
+            "potato",
+            "Potatoes are dug in autumn."
+        ],
+        [
+            "onion",
+            "The onion grows underground."
+        ],
+        [
+            "garlic",
+            "Garlic is planted in autumn."
+        ],
+        [
+            "dill",
+            "Dill smells of summer."
+        ],
+        [
+            "parsley",
+            "Parsley grows by the fence."
+        ],
+        [
+            "pepper",
+            "Pepper likes warmth."
+        ],
+        [
+            "pumpkin",
+            "The pumpkin grew huge."
+        ],
+        [
+            "zucchini",
+            "Zucchini grow very fast."
+        ],
+        [
+            "peas",
+            "Peas grow along a net."
+        ],
+        [
+            "shovel",
+            "The soil is dug with a shovel."
+        ],
+        [
+            "rake",
+            "Leaves are collected with a rake."
+        ],
+        [
+            "hoe",
+            "The soil is loosened with a hoe."
+        ],
+        [
+            "watering can",
+            "The watering can is full of water."
+        ],
+        [
+            "hose",
+            "The hose lies by the bed."
+        ],
+        [
+            "bucket",
+            "Water is carried in a bucket."
+        ],
+        [
+            "wheelbarrow",
+            "The wheelbarrow stands by the shed."
+        ],
+        [
+            "gloves",
+            "Work in gloves."
+        ],
+        [
+            "weed",
+            "Weeds grow faster than vegetables."
+        ],
+        [
+            "fertilizer",
+            "Fertilizer is applied in spring."
+        ],
+        [
+            "manure",
+            "Manure is good for the soil."
+        ],
+        [
+            "rain",
+            "Rain waters the beds."
+        ],
+        [
+            "sun",
+            "Vegetables need the sun."
+        ],
+        [
+            "harvest",
+            "This year the harvest is rich."
+        ],
+        [
+            "shed",
+            "The tools lie in the shed."
+        ],
+        [
+            "fence",
+            "The fence protects the garden."
+        ],
+        [
+            "scarecrow",
+            "A scarecrow stands in the middle of the garden."
+        ],
+        [
+            "bird",
+            "A bird pecks the seeds."
+        ],
+        [
+            "worm",
+            "A worm lives in the soil."
+        ],
+        [
+            "to dig",
+            "In spring we dig the garden."
+        ],
+        [
+            "to sow",
+            "Carrots are sown in May."
+        ],
+        [
+            "to plant",
+            "Potatoes are planted in April."
+        ],
+        [
+            "to water",
+            "In the evening we water the beds."
+        ],
+        [
+            "to weed",
+            "You need to weed every week."
+        ],
+        [
+            "to loosen",
+            "The soil needs to be loosened."
+        ],
+        [
+            "to grow",
+            "Vegetables grow fast."
+        ],
+        [
+            "to ripen",
+            "Tomatoes ripen in July."
+        ],
+        [
+            "to pick",
+            "We pick cucumbers in the morning."
+        ],
+        [
+            "ripe",
+            "A ripe tomato is red."
+        ]
+    ],
+    "story": {
+        "title": "Work in the vegetable garden",
+        "text": "En{in} el{the} huerto{vegetable garden} de{of} mi{my} abuela{grandmother} siempre{always} hay{there is} trabajo{work}. En{in} primavera{spring} cavamos{we dig} la{the} tierra{soil} con{with} una{a} pala{shovel}, la{the} aflojamos{we loosen} con{with} la{the} azada{hoe} y{and} sembramos{we sow} zanahorias{carrots}. Plantamos{we plant} patatas{potatoes}, cebollas{onions} y{and} ajo{garlic}.\n\nEn{in} el{the} invernadero{greenhouse} crecen{grow} tomates{tomatoes} y{and} pepinos{cucumbers}. Cada{every} tarde{evening} regamos{we water} los{the} bancales{beds} con{with} la{the} regadera{watering can} y{and} escardamos{we weed} la{the} maleza{weeds}. En{in} medio{middle} del{of the} huerto{garden} hay{there is} un{a} espantapájaros{scarecrow}.\n\nEn{in} verano{summer} maduran{ripen} los{the} tomates{tomatoes}. Recogemos{we pick} pepinos{cucumbers}, calabacines{zucchini} y{and} eneldo{dill}. ¡La{the} cosecha{harvest} este{this} año{year} es{is} muy{very} rica{rich}!"
+    }
+}

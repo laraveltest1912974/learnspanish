@@ -4,6 +4,7 @@ abarrotado	prepun	abarrotado	overcrowded
 abedul	breza	abedul	birch
 abedules	brezama	abedul	birches
 abejas	pčele	abeja	bees
+abeto	jelku	abeto	tree
 abetos	smrča	abeto	spruces
 abierta	otvorena	abierto	open
 abogado	advokat	abogado	lawyer
@@ -33,6 +34,7 @@ acróbata	akrobata	acróbata	acrobat
 activo	aktivan	activo	active
 actor	glumac	actor	actor
 actores	glumci	actor	actors
+acuario	akvarijum	acuario	aquarium
 acuestan	liježu	acostarse	go to bed
 acuesto	ležem	acostarse	go to bed
 acusación	optužbu	acusación	accusation
@@ -46,6 +48,7 @@ aeropuerto	aerodrom	aeropuerto	airport
 afeita	brije	afeitarse	shaves
 aficionados	navijača	aficionado	fans
 afilado	oštar	afilado	sharp
+aflojamos	rastresamo	aflojar	we loosen
 afuera	napolju	afuera	outside
 agosto	avgustu	agosto	August
 agradable	prijatan	agradable	pleasant
@@ -59,6 +62,7 @@ ahorrar	štedeti	ahorrar	to save
 ahorros	ušteđevinu	ahorro	savings
 aire	vazduh	aire	air
 ajedrez	šah	ajedrez	chess
+ajo	beli luk	ajo	garlic
 al	na	a	onto the
 alameda	aleji	alameda	alley
 alba	zoru	alba	dawn
@@ -188,6 +192,7 @@ ayuda	pomoć	ayuda	help
 ayudan	pomažu	ayudar	help
 ayudante	pomoćnik	ayudante	helper
 ayudó	pomogla je	ayudar	helped
+azada	motikom	azada	hoe
 azafata	stjuardesa	azafata	flight attendant
 azules	plave	azul	blue
 azúcar	šećerom	azúcar	sugar
@@ -337,6 +342,7 @@ caja	kasi	caja	till
 cajas	kutije	caja	boxes
 cajero	blagajnik	cajero	cashier
 cajón	peskovniku	cajón	sandpit
+calabacines	tikvice	calabacín	zucchini
 calabaza	bundeva	calabaza	pumpkin
 calabazas	bundeve	calabaza	pumpkins
 calcetines	čarape	calcetín	socks
@@ -344,6 +350,7 @@ calcula	računa	calcular	she calculates
 calculadora	kalkulator	calculadora	calculator
 caldo	čorbu	caldo	broth
 calendario	kalendar	calendario	calendar
+calentador	grejač	calentador	heater
 calentamiento	zagrevanje	calentamiento	warm-up
 calentamos	grejemo	calentarse	we warm up
 calidad	kvalitetna	calidad	—
@@ -360,6 +367,7 @@ camarero	konobar	camarero	waiter
 camarotes	kabine	camarote	cabins
 camas	kreveta	cama	beds
 cambia	menja	cambiar	changes
+cambiamos	menjamo	cambiar	we change
 cambio	kusur	cambio	change
 camellos	kamilama	camello	camels
 camina	hoda	caminar	walks
@@ -368,6 +376,7 @@ camisa	košulju	camisa	shirt
 camisas	košulje	camisa	shirts
 camisetas	majice	camiseta	T-shirts
 camión	kamion	camión	truck
+campanadas	kuranti	campanada	chimes
 campanillas	visibabe	campanilla	snowdrops
 campaña	—	campaña	—
 camping	u kamp	camping	camping
@@ -413,6 +422,7 @@ carretera	put	carretera	road
 carretillas	kolicima	carretilla	wheelbarrows
 carril	biciklističkoj	carril	lane
 carrito	kolica	carrito	trolley
+carro	kola	carro	cart
 carta	jelovnik	carta	menu
 cartas	pisama	carta	letters
 cartera	novčanik	cartera	wallet
@@ -552,6 +562,7 @@ compras	u kupovinu	compra	shopping
 compro	kupujem	comprar	I buy
 compás	šestar	compás	compass
 con	sa	con	with
+concentración	koncentracija	concentración	concentration
 concha	školjku	concha	shell
 conchas	školjke	concha	shells
 concierto	koncert	concierto	concert
@@ -917,14 +928,18 @@ enviarle	da joj pošaljem	enviar	to send her
 envidia	zavist	envidia	envy
 envuelvo	pakujem	envolver	I wrap
 envío	šaljem	enviar	I send
+equilibrio	ravnoteža	equilibrio	balance
 equipo	timom	equipo	team
 era	bila je	ser	was
 es	je	ser	is
+escalar	skalar	escalar	angelfish
 escalera	stepenište	escalera	staircase
 escaparate	izlogu	escaparate	window
 escarcha	inje	escarcha	hoarfrost
+escardamos	plevimo	escardar	we weed
 escenario	scenu	escenario	stage
 esconde	krije	esconder	hides
+esconden	kriju	esconderse	hide
 escondite	žmurke	escondite	hide-and-seek
 escorpión	škorpiona	escorpión	scorpion
 escotilla	prozorčić	escotilla	porthole
@@ -946,6 +961,7 @@ espacial	svemirske	espacial	space
 espacio	svemir	espacio	space
 espada	mač	espada	sword
 espalda	leđima	espalda	back
+espantapájaros	strašilo	espantapájaros	scarecrow
 españa	Španiju	España	Spain
 español	španski	español	Spanish
 especias	začinima	especia	spices
@@ -955,6 +971,7 @@ espejo	ogledalo	espejo	mirror
 espera	čeka	esperar	waits for
 espero	čekam	esperar	I wait
 espeso	gusta	espeso	thick
+espiración	izdah	espiración	exhale
 espuma	penom	espuma	foam
 esqueleto	skelet	esqueleto	skeleton
 esquiadores	skijaši	esquiador	skiers
@@ -975,8 +992,10 @@ estaré	biću	estar	I will be
 estatua	statua	estatua	statue
 este	ovog	este	this
 estepa	stepu	estepa	steppe
+esterilla	prostirci	esterilla	mat
 estilo	stil	estilo	style
 estilos	stilove	estilo	styles
+estiramiento	istezanje	estiramiento	stretch
 estiro	istežem	estirar	I stretch
 estorninos	čvorci	estornino	starlings
 estos	ove	este	these
@@ -1038,6 +1057,7 @@ fiebre	temperaturu	fiebre	a fever
 fiel	veran	fiel	loyal
 fiesta	proslava	fiesta	celebration
 fila	redu	fila	row
+filtro	filter	filtro	filter
 fin	kraj	fin	end
 final	kraju	final	end
 fines	vikende	fin	at weekends
@@ -1100,10 +1120,14 @@ gachas	kašu	gacha	porridge
 gafas	naočarima	gafa	glasses
 galería	galeriju	galería	gallery
 galletas	keksa	galleta	biscuits
+gallinas	kokoškama	gallina	hens
+gallinero	kokošinjcu	gallinero	henhouse
+gallo	petao	gallo	rooster
 gambas	škampe	gamba	shrimp
 gana	pobeđuje	ganar	wins
 ganamos	pobeđujemo	ganar	we win
 gano	pobeđujem	ganar	I win
+gansos	gusaka	ganso	geese
 gané	pobedio sam	ganar	I won
 garantía	garancija	garantía	warranty
 garganta	grlo	garganta	throat
@@ -1148,6 +1172,7 @@ grande	velika	grande	big
 grandes	velike	grande	big
 granito	granitom	granito	granite
 granja	farmi	granja	farm
+grano	zrno	grano	grain
 granos	zrna	grano	grains
 gratuito	besplatna	gratuito	free
 grifo	slavinu	grifo	tap
@@ -1171,6 +1196,7 @@ guarnición	prilog	guarnición	side dish
 guerra	rat	guerra	war
 guirnalda	girlanda	guirnalda	garland
 guitarra	gitaru	guitarra	guitar
+gupis	gupi	gupi	guppies
 gusanos	crve	gusano	worms
 gusta	sviđa se	gustar	likes
 gustan	sviđaju	gustar	I like
@@ -1207,6 +1233,7 @@ heladas	mrazeva	helada	frosts
 helado	sladoled	helado	ice cream
 helecho	paprat	helecho	fern
 hemos	smo	haber	we have
+heno	sena	heno	hay
 herida	ranu	herida	wound
 herido	povređen	herido	injured
 hermana	sestra	hermana	sister
@@ -1271,6 +1298,7 @@ húmeda	—	húmedo	—
 húmedo	vlažan	húmedo	humid
 idioma	jezik	idioma	language
 iglesia	crkvi	iglesia	church
+ilumina	osvetljava	iluminar	lights up
 iluminación	osvetljenje	iluminación	lighting
 impermeable	kabanicu	impermeable	raincoat
 importante	važno	importante	important
@@ -1295,6 +1323,7 @@ ingravidez	bestežinskom stanju	ingravidez	weightlessness
 ingresos	prihode	ingreso	income
 inicio	prijavljujem se	iniciar	I log in
 inocente	nevin	inocente	innocent
+inspiración	udah	inspiración	inhale
 instrucciones	uputstvo	instrucción	instructions
 instructor	instruktor	instructor	instructor
 interesante	zanimljiv	interesante	interesting
@@ -1387,6 +1416,7 @@ leemos	čitamos	leer	we read
 leen	čitaju	leer	read
 leer	da čitam	leer	to read
 lejos	daleko	lejos	far
+lenta	spor	lento	slow
 lento	spor	lento	slow
 leo	čitam	leer	I read
 les	im	les	them
@@ -1469,6 +1499,7 @@ madera	drveta	madera	wood
 madre	majkom	madre	mother
 madrid	Madrida	Madrid	Madrid
 madura	zrelu	maduro	ripe
+maduran	zru	madurar	ripen
 maduras	zrele	maduro	ripe
 maestra	remek	maestro	masterpiece
 maestro	učitelj	maestro	teacher
@@ -1479,8 +1510,10 @@ mala	loša	malo	bad
 malas	loše	malo	bad
 maleta	kofer	maleta	suitcase
 maletas	kofere	maleta	suitcases
+maleza	korov	maleza	weeds
 mamá	mama	mamá	Mum
 mancuerna	tegove	mancuerna	dumbbell
+mandarinas	mandarina	mandarina	tangerines
 mando	daljinskim	mando	remote
 mano	ruke	mano	hand
 manojo	venikom	manojo	bundle
@@ -1488,7 +1521,9 @@ manoplas	rukavice	manopla	mittens
 manos	ruke	mano	hands
 manta	ćebetu	manta	blanket
 mantel	stolnjak	mantel	tablecloth
+mantengo	držim	mantener	I keep
 mantequilla	puterom	mantequilla	butter
+mantiene	održava	mantener	keeps
 manuscrito	rukopis	manuscrito	manuscript
 manzana	jabuka	manzana	apple
 manzanas	jabuke	manzana	apples
@@ -1542,6 +1577,7 @@ memoria	—	memoria	—
 menos	—	menos	—
 mensaje	poruku	mensaje	message
 mensajes	poruke	mensaje	messages
+mente	um	mente	mind
 menudo	često	menudo	often
 mercado	pijacu	mercado	market
 mermelada	džemom	mermelada	jam
@@ -1636,6 +1672,7 @@ navidad	Božić	Navidad	Christmas
 necesita	treba	necesitar	needs
 necesito	treba mi	necesitar	I need
 negativa	odbijanje	negativa	refusal
+neones	neon ribice	neón	neon tetras
 nervioso	nervozan	nervioso	nervous
 neumáticos	gume	neumático	tyres
 nevera	frižider	nevera	fridge
@@ -1682,6 +1719,7 @@ objeto	predmeta	objeto	object
 obra	delo	obra	work
 obras	delima	obra	works
 obreros	radnici	obrero	workers
+observar	da posmatram	observar	to watch
 ochenta	osamdeset	ochenta	eighty
 ocho	osam	ocho	eight
 ocupada	zauzetu	ocupado	busy
@@ -1851,12 +1889,14 @@ pica	grize	picar	bites
 picnic	piknik	picnic	picnic
 picotean	kljucaju	picotear	peck
 pide	naručuje	pedir	orders
+piden	poželi	pedir	make
 pido	naručujem	pedir	order
 pie	pešice	ir a pie	on foot
 piedra	kamena	piedra	stone
 piedras	kamenje	piedra	stones
 piel	kožu	piel	skin
 piensa	misli	pensar	thinks
+pierna	nogu	pierna	leg
 pies	nogama	pie	feet
 piezas	figure	pieza	pieces
 pijama	pidžamu	pijama	pyjamas
@@ -1883,6 +1923,7 @@ planetas	planete	planeta	planets
 planifica	planira	planificar	plans
 plano	nacrt	plano	plan
 planta	spratu	planta	floor
+plantamos	sadimo	plantar	we plant
 plantas	biljaka	planta	plants
 plantó	posadio je	plantar	planted
 plato	tanjir	plato	plate
@@ -2027,6 +2068,7 @@ recibe	prima	recibir	receives
 recibo	dobijam	recibir	I receive
 recinto	obor	recinto	enclosure
 recién	mladenci	recién	newly
+recoge	skuplja	recoger	collects
 recogemos	skupljamo	recoger	we collect
 recogen	skupljaju	recoger	collect
 recoger	beremo	recoger	pick
@@ -2046,6 +2088,7 @@ regadera	kantom	regadera	watering can
 regalar	da poklonim	regalar	to give
 regalo	poklon	regalo	present
 regalos	pokloni	regalo	presents
+regamos	zalivamo	regar	we water
 regateo	cenkam se	regatear	I haggle
 registro	prijavi	registro	check-in
 regla	lenjirom	regla	ruler
@@ -2053,6 +2096,7 @@ reglas	pravila	regla	rules
 regreso	vraćam se	regresar	I return
 reina	kraljicu	reina	queen
 reino	kraljevstvo	reino	kingdom
+relajo	opuštam	relajarse	I relax
 relleno	popunjavam	rellenar	I fill in
 remitente	pošiljaoca	remitente	sender
 remo	veslo	remo	oar
@@ -2079,6 +2123,7 @@ resolver	rešiti	resolver	solve
 respetan	poštuju	respetar	respect
 respetar	poštovati	respetar	observe
 respeto	poštovanje	respeto	respect
+respiración	disanjem	respiración	breathing
 respiramos	dišemo	respirar	we breathe
 respiro	dišem	respirar	I breathe
 respondo	odgovaram	responder	I reply
@@ -2111,6 +2156,7 @@ rodaja	koru	rodaja	slice
 rodillo	valjkom	rodillo	roller
 rojas	crveno	rojo	red
 rojo	crven	rojo	red
+rojos	crvene	rojo	red
 romántica	romantičnu	romántico	romantic
 ropa	odeću	ropa	clothes
 rosas	ruža	rosa	roses
@@ -2185,6 +2231,7 @@ selfi	selfi	selfi	selfie
 selva	džunglu	selva	jungle
 semana	nedelja	semana	week
 semanas	nedelje	semana	weeks
+sembramos	sejemo	sembrar	we sow
 semáforo	semafor	semáforo	traffic light
 sencillas	jednostavna	sencillo	simple
 sendero	stazi	sendero	path
@@ -2223,6 +2270,7 @@ silenciosa	tiha	silencioso	quiet
 silencioso	tih	silencioso	quiet
 sillas	stolice	silla	chairs
 sillón	fotelje	sillón	armchair
+siluro	som	siluro	catfish
 sin	bez	sin	without
 sinceridad	iskrenošću	sinceridad	honesty
 sirena	sirenom	sirena	siren
@@ -2270,6 +2318,7 @@ sueldo	platu	sueldo	salary
 suelo	podu	suelo	floor
 suelto	rastresit	suelto	crumbly
 suena	zvuči	sonar	sounds
+suenan	zvone	sonar	ring
 suerte	—	suerte	luck
 sueño	san	sueño	dream
 sueños	snovima	sueño	dreams
@@ -2381,7 +2430,9 @@ tos	kašalj	tos	a cough
 tostadora	toster	tostadora	toaster
 trabaja	radi	trabajar	she works
 trabajador	vredan	trabajador	hard-working
+trabajar	raditi	trabajar	work
 trabajo	radim	trabajar	I work
+tractor	traktor	tractor	tractor
 tradicionales	tradicionalnih	tradicional	traditional
 traductor	prevodilac	traductor	translator
 trae	donosi	traer	brings
@@ -2415,6 +2466,7 @@ tubería	cev	tubería	pipe
 tubo	tuba	tubo	tube
 tulipanes	lale	tulipán	tulips
 tumban	leže	tumbarse	lie
+tumbo	ležem	tumbarse	I lie down
 tundra	tundru	tundra	tundra
 turca	—	turco	—
 turista	turista	turista	tourist
@@ -2513,6 +2565,7 @@ vienen	dolaze	venir	come
 viento	vetar	viento	wind
 viernes	u petak	viernes	on Friday
 vigas	grede	viga	beams
+vigila	čuva	vigilar	guards
 vino	vino	vino	wine
 violín	violina	violín	violin
 virus	virus	virus	virus
@@ -2560,6 +2613,7 @@ ya	već	ya	already
 yate	jahta	yate	yacht
 yeso	gipsa	yeso	plaster
 yo	ja	yo	I
+yoga	jogu	yoga	yoga
 yogur	jogurt	yogur	yoghurt
 zanahoria	šargarepu	zanahoria	carrot
 zanahorias	šargarepe	zanahoria	carrots
