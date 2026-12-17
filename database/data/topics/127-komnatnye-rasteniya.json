@@ -1,0 +1,313 @@
+{
+    "slug": "komnatnye-rasteniya",
+    "name_es": "Las plantas de interior",
+    "name_sr": "Sobne biljke",
+    "description": "Cveće u saksijama, zalivanje i briga o biljkama",
+    "words": [
+        [
+            "la planta",
+            "biljka",
+            "Es una planta de interior.",
+            "Ovo je sobna biljka."
+        ],
+        [
+            "la flor",
+            "cvet",
+            "La flor se abrió por la mañana.",
+            "Cvet je procvetao ujutru."
+        ],
+        [
+            "la maceta",
+            "saksija",
+            "La planta está en una maceta.",
+            "Biljka stoji u saksiji."
+        ],
+        [
+            "la tierra",
+            "zemlja",
+            "La tierra de la maceta está seca.",
+            "Zemlja u saksiji je suva."
+        ],
+        [
+            "el agua",
+            "voda",
+            "La planta necesita agua.",
+            "Biljci je potrebna voda."
+        ],
+        [
+            "la regadera",
+            "kanta za zalivanje",
+            "La regadera está en el alféizar.",
+            "Kanta za zalivanje stoji na prozorskoj dasci."
+        ],
+        [
+            "el platillo",
+            "podmetač",
+            "La maceta está sobre un platillo.",
+            "Saksija stoji na podmetaču."
+        ],
+        [
+            "el abono",
+            "đubrivo",
+            "El abono da fuerza a la planta.",
+            "Đubrivo daje biljci snagu."
+        ],
+        [
+            "la luz",
+            "svetlost",
+            "La planta necesita luz.",
+            "Biljci je potrebna svetlost."
+        ],
+        [
+            "el sol",
+            "sunce",
+            "El sol brilla en el alféizar.",
+            "Sunce sija na prozorsku dasku."
+        ],
+        [
+            "el alféizar",
+            "prozorska daska",
+            "Las flores están en el alféizar.",
+            "Na prozorskoj dasci stoji cveće."
+        ],
+        [
+            "el cactus",
+            "kaktus",
+            "Al cactus no le gusta mucha agua.",
+            "Kaktus ne voli mnogo vode."
+        ],
+        [
+            "el ficus",
+            "fikus",
+            "El ficus crece en el rincón.",
+            "Fikus raste u uglu."
+        ],
+        [
+            "la palmera",
+            "palma",
+            "La palmera de interior es muy alta.",
+            "Kućna palma je veoma visoka."
+        ],
+        [
+            "el geranio",
+            "muškatla",
+            "El geranio florece en rojo.",
+            "Muškatla cveta crveno."
+        ],
+        [
+            "la orquídea",
+            "orhideja",
+            "La orquídea es muy delicada.",
+            "Orhideja je veoma nežna."
+        ],
+        [
+            "la violeta",
+            "ljubičica",
+            "A la violeta le gusta la luz suave.",
+            "Ljubičica voli mekanu svetlost."
+        ],
+        [
+            "el aloe",
+            "alvira",
+            "El aloe cura las heridas.",
+            "Alvira leči rane."
+        ],
+        [
+            "el helecho",
+            "paprat",
+            "Al helecho le gusta la humedad.",
+            "Paprat voli vlagu."
+        ],
+        [
+            "la monstera",
+            "monstera",
+            "La monstera tiene hojas grandes.",
+            "Monstera ima velike listove."
+        ],
+        [
+            "la begonia",
+            "begonija",
+            "La begonia florece todo el verano.",
+            "Begonija cveta celo leto."
+        ],
+        [
+            "el lirio",
+            "ljiljan",
+            "El lirio huele fuerte.",
+            "Ljiljan jako miriše."
+        ],
+        [
+            "la rosa",
+            "ruža",
+            "La rosa de interior es pequeña.",
+            "Sobna ruža je mala."
+        ],
+        [
+            "el limonero",
+            "limun",
+            "El limonero de casa da frutos.",
+            "Kućni limun daje plodove."
+        ],
+        [
+            "la suculenta",
+            "sukulent",
+            "La suculenta guarda agua en las hojas.",
+            "Sukulent čuva vodu u listovima."
+        ],
+        [
+            "la hoja",
+            "list",
+            "La hoja está amarilla.",
+            "List je žut."
+        ],
+        [
+            "el tallo",
+            "stabljika",
+            "El tallo es fino.",
+            "Stabljika je tanka."
+        ],
+        [
+            "la raíz",
+            "koren",
+            "La raíz crece en la tierra.",
+            "Koren raste u zemlji."
+        ],
+        [
+            "el brote",
+            "izdanak",
+            "Ha salido un brote nuevo.",
+            "Pojavio se nov izdanak."
+        ],
+        [
+            "el capullo",
+            "pupoljak",
+            "El capullo se abrirá pronto.",
+            "Pupoljak će se uskoro otvoriti."
+        ],
+        [
+            "la semilla",
+            "seme",
+            "La semilla está en la tierra.",
+            "Seme leži u zemlji."
+        ],
+        [
+            "el esqueje",
+            "reznica",
+            "De un esqueje nace una planta nueva.",
+            "Iz reznice će izrasti nova biljka."
+        ],
+        [
+            "el trasplante",
+            "presađivanje",
+            "El trasplante se hace en primavera.",
+            "Presađivanje treba u proleće."
+        ],
+        [
+            "el riego",
+            "zalivanje",
+            "El riego es dos veces por semana.",
+            "Zalivanje je potrebno dva puta nedeljno."
+        ],
+        [
+            "el crecimiento",
+            "rast",
+            "El crecimiento de la planta es rápido.",
+            "Rast biljke je brz."
+        ],
+        [
+            "la sombra",
+            "senka",
+            "Al helecho le gusta la sombra.",
+            "Paprat voli senku."
+        ],
+        [
+            "la humedad",
+            "vlažnost",
+            "La humedad de la habitación es baja.",
+            "Vlažnost u sobi je niska."
+        ],
+        [
+            "la corriente de aire",
+            "promaja",
+            "La corriente de aire perjudica a las flores.",
+            "Promaja šteti cveću."
+        ],
+        [
+            "seco",
+            "suv",
+            "El aire está demasiado seco.",
+            "Vazduh je previše suv."
+        ],
+        [
+            "húmedo",
+            "vlažan",
+            "La tierra está húmeda.",
+            "Zemlja je vlažna."
+        ],
+        [
+            "verde",
+            "zelen",
+            "Las hojas son verdes.",
+            "Listovi su zeleni."
+        ],
+        [
+            "frondoso",
+            "bujan",
+            "El arbusto es frondoso.",
+            "Žbun je bujan."
+        ],
+        [
+            "espinoso",
+            "bodljikav",
+            "El cactus es espinoso.",
+            "Kaktus je bodljikav."
+        ],
+        [
+            "florido",
+            "cvetajući",
+            "Un geranio florido es muy hermoso.",
+            "Cvetajuća muškatla je veoma lepa."
+        ],
+        [
+            "crecer",
+            "rasti",
+            "La flor crece con la luz.",
+            "Cvet raste na svetlosti."
+        ],
+        [
+            "regar",
+            "zalivati",
+            "Riego las flores por la mañana.",
+            "Zalivam cveće ujutru."
+        ],
+        [
+            "trasplantar",
+            "presađivati",
+            "Las plantas se trasplantan en primavera.",
+            "U proleće se biljke presađuju."
+        ],
+        [
+            "podar",
+            "orezivati",
+            "Hay que podar las hojas secas.",
+            "Suve listove treba orezati."
+        ],
+        [
+            "pulverizar",
+            "prskati",
+            "Al helecho se le pulveriza agua.",
+            "Paprat se prska vodom."
+        ],
+        [
+            "cuidar",
+            "negovati",
+            "Me gusta cuidar las flores.",
+            "Volim da negujem cveće."
+        ]
+    ],
+    "story": {
+        "title_es": "Mi rincón verde",
+        "title_sr": "Moj zeleni kutak",
+        "text": "En{u|en} mi{mojoj|mi} habitación{sobi|habitación} tengo{imam|tener} un{jedan|un} rincón{ugao|rincón} verde{zeleni|verde}. Junto{na|junto} al{—|a} alféizar{prozorskoj dasci|alféizar} hay{ima|haber} muchas{mnogo|mucho} plantas{biljaka|planta}: un{jedan|un} cactus{kaktus|cactus}, un{jedan|un} ficus{fikus|ficus}, un{jedan|un} geranio{muškatla|geranio} y{i|y} un{jedan|un} helecho{paprat|helecho}.\n\nCada{svako|cada} mañana{jutro|mañana} riego{zalivam|regar} las{—|el} flores{cveće|flor} con{sa|con} la{—|el} regadera{kantom|regadera}. El{—|el} cactus{kaktus|cactus} necesita{treba|necesitar} poca{malo|poco} agua{vode|agua}, pero{ali|pero} el{—|el} helecho{paprat|helecho} necesita{treba|necesitar} humedad{vlažnost|humedad}. Pulverizo{prskam|pulverizar} agua{vodu|agua} sobre{na|sobre} sus{njegove|su} hojas{listove|hoja}.\n\nEn{u|en} primavera{proleće|primavera} trasplanto{presađujem|trasplantar} las{—|el} plantas{biljke|planta} en{u|en} macetas{saksije|maceta} nuevas{nove|nuevo} con{sa|con} tierra{zemljom|tierra} fresca{svežom|fresco}. Poda{orezujem|podar} las{—|el} hojas{listove|hoja} secas{suve|seco}. ¡Me{mi|me} gusta{sviđa se|gustar} cuidar{da negujem|cuidar} mis{svoje|mi} plantas{biljke|planta}!"
+    }
+}

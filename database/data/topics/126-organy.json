@@ -1,0 +1,313 @@
+{
+    "slug": "organy",
+    "name_es": "Los órganos internos",
+    "name_sr": "Unutrašnji organi",
+    "description": "Srce, pluća, kosti i drugi delovi tela iznutra",
+    "words": [
+        [
+            "el órgano",
+            "organ",
+            "El corazón es un órgano importante.",
+            "Srce je važan organ."
+        ],
+        [
+            "el corazón",
+            "srce",
+            "El corazón late rápido.",
+            "Srce brzo kuca."
+        ],
+        [
+            "los pulmones",
+            "pluća",
+            "Los pulmones nos dan aire.",
+            "Pluća nam daju vazduh."
+        ],
+        [
+            "el hígado",
+            "jetra",
+            "El hígado limpia la sangre.",
+            "Jetra čisti krv."
+        ],
+        [
+            "los riñones",
+            "bubrezi",
+            "Los riñones eliminan el agua.",
+            "Bubrezi izbacuju vodu."
+        ],
+        [
+            "el estómago",
+            "stomak",
+            "El estómago digiere la comida.",
+            "Stomak vari hranu."
+        ],
+        [
+            "los intestinos",
+            "creva",
+            "Los intestinos son muy largos.",
+            "Creva su veoma duga."
+        ],
+        [
+            "el cerebro",
+            "mozak",
+            "El cerebro controla el cuerpo.",
+            "Mozak upravlja telom."
+        ],
+        [
+            "la sangre",
+            "krv",
+            "La sangre fluye por las venas.",
+            "Krv teče kroz vene."
+        ],
+        [
+            "la vena",
+            "vena",
+            "La vena es azul.",
+            "Vena je plave boje."
+        ],
+        [
+            "la arteria",
+            "arterija",
+            "La arteria lleva la sangre desde el corazón.",
+            "Arterija nosi krv od srca."
+        ],
+        [
+            "el vaso sanguíneo",
+            "krvni sud",
+            "Los vasos sanguíneos deben estar sanos.",
+            "Krvni sudovi moraju biti zdravi."
+        ],
+        [
+            "el pulso",
+            "puls",
+            "El médico comprueba el pulso.",
+            "Lekar proverava puls."
+        ],
+        [
+            "el hueso",
+            "kost",
+            "Se rompió el hueso.",
+            "Kost se slomila."
+        ],
+        [
+            "el esqueleto",
+            "skelet",
+            "El esqueleto sostiene el cuerpo.",
+            "Skelet drži telo."
+        ],
+        [
+            "el cráneo",
+            "lobanja",
+            "El cráneo protege el cerebro.",
+            "Lobanja štiti mozak."
+        ],
+        [
+            "la columna vertebral",
+            "kičma",
+            "La columna vertebral debe estar recta.",
+            "Kičma treba da bude prava."
+        ],
+        [
+            "la costilla",
+            "rebro",
+            "La costilla protege el corazón.",
+            "Rebro štiti srce."
+        ],
+        [
+            "la articulación",
+            "zglob",
+            "Me duele la articulación.",
+            "Zglob boli."
+        ],
+        [
+            "el músculo",
+            "mišić",
+            "El músculo es fuerte.",
+            "Mišić je jak."
+        ],
+        [
+            "el tendón",
+            "tetiva",
+            "El tendón une el músculo con el hueso.",
+            "Tetiva povezuje mišić sa kosti."
+        ],
+        [
+            "la piel",
+            "koža",
+            "La piel protege el cuerpo.",
+            "Koža štiti telo."
+        ],
+        [
+            "el nervio",
+            "nerv",
+            "El nervio transmite una señal.",
+            "Nerv prenosi signal."
+        ],
+        [
+            "la garganta",
+            "grlo",
+            "Me duele la garganta.",
+            "Boli me grlo."
+        ],
+        [
+            "el esófago",
+            "jednjak",
+            "La comida baja por el esófago.",
+            "Hrana ide kroz jednjak."
+        ],
+        [
+            "la bilis",
+            "žuč",
+            "El hígado produce bilis.",
+            "Jetra proizvodi žuč."
+        ],
+        [
+            "el bazo",
+            "slezina",
+            "El bazo está a la izquierda.",
+            "Slezina je sa leve strane."
+        ],
+        [
+            "el diente",
+            "zub",
+            "El diente es la parte más dura del cuerpo.",
+            "Zub je najtvrđi deo tela."
+        ],
+        [
+            "la lengua",
+            "jezik",
+            "La lengua siente el sabor.",
+            "Jezik oseća ukus."
+        ],
+        [
+            "la inspiración",
+            "udah",
+            "Haz una inspiración profunda.",
+            "Udahni duboko."
+        ],
+        [
+            "la espiración",
+            "izdah",
+            "Ahora haz la espiración.",
+            "Sada izdahni."
+        ],
+        [
+            "la respiración",
+            "disanje",
+            "La respiración se hizo regular.",
+            "Disanje je postalo ravnomerno."
+        ],
+        [
+            "la alimentación",
+            "ishrana",
+            "La alimentación sana es importante para los órganos.",
+            "Zdrava ishrana je važna za organe."
+        ],
+        [
+            "la inmunidad",
+            "imunitet",
+            "Una inmunidad fuerte protege de las enfermedades.",
+            "Jak imunitet štiti od bolesti."
+        ],
+        [
+            "la enfermedad",
+            "bolest",
+            "La enfermedad afecta al hígado.",
+            "Bolest pogađa jetru."
+        ],
+        [
+            "sano",
+            "zdrav",
+            "Tiene el corazón sano.",
+            "On ima zdravo srce."
+        ],
+        [
+            "funcionar",
+            "raditi",
+            "El corazón funciona sin descanso.",
+            "Srce radi bez odmora."
+        ],
+        [
+            "latir",
+            "kucati",
+            "El corazón late fuerte.",
+            "Srce glasno kuca."
+        ],
+        [
+            "respirar",
+            "disati",
+            "Respiramos con los pulmones.",
+            "Dišemo plućima."
+        ],
+        [
+            "digerir",
+            "variti",
+            "El estómago digiere la comida.",
+            "Stomak vari hranu."
+        ],
+        [
+            "bombear",
+            "pumpati",
+            "El corazón bombea sangre.",
+            "Srce pumpa krv."
+        ],
+        [
+            "proteger",
+            "štititi",
+            "La piel protege del frío.",
+            "Koža štiti od hladnoće."
+        ],
+        [
+            "sentir",
+            "osećati",
+            "Siento dolor.",
+            "Osećam bol."
+        ],
+        [
+            "el pecho",
+            "grudi",
+            "El corazón está en el pecho.",
+            "Srce je u grudima."
+        ],
+        [
+            "el abdomen",
+            "stomak (trbuh)",
+            "Me duele el abdomen.",
+            "Boli me stomak."
+        ],
+        [
+            "la espalda",
+            "leđa",
+            "La espalda debe estar recta.",
+            "Leđa treba da su prava."
+        ],
+        [
+            "el cuello",
+            "vrat",
+            "El cuello une la cabeza con el cuerpo.",
+            "Vrat spaja glavu sa telom."
+        ],
+        [
+            "la temperatura",
+            "temperatura",
+            "El paciente tiene la temperatura alta.",
+            "Bolesnik ima visoku temperaturu."
+        ],
+        [
+            "el dolor",
+            "bol",
+            "El dolor ha pasado.",
+            "Bol je prošao."
+        ],
+        [
+            "el médico",
+            "lekar",
+            "El médico lo sabe todo sobre el cuerpo humano.",
+            "Lekar sve zna o čoveku."
+        ]
+    ],
+    "story": {
+        "title_es": "Qué hay dentro de una persona",
+        "title_sr": "Šta je u čoveku",
+        "text": "¿Qué{šta|qué} hay{ima|haber} dentro{unutra|dentro} de{—|de} una{jednog|un} persona{čoveka|persona}? En{u|en} el{—|el} pecho{grudima|pecho} está{je|estar} el{—|el} corazón{srce|corazón}. Late{kuca|latir} día{dan|día} y{i|y} noche{noć|noche} y{i|y} bombea{pumpa|bombear} la{—|el} sangre{krv|sangre} por{kroz|por} las{—|el} venas{vene|vena} y{i|y} las{—|el} arterias{arterije|arteria}.\n\nRespiramos{dišemo|respirar} con{sa|con} los{—|el} pulmones{plućima|pulmón}. El{—|el} estómago{stomak|estómago} digiere{vari|digerir} la{—|el} comida{hranu|comida}, y{i|y} el{—|el} hígado{jetra|hígado} limpia{čisti|limpiar} la{—|el} sangre{krv|sangre}. El{—|el} cerebro{mozak|cerebro} controla{upravlja|controlar} todo{svim|todo} el{—|el} cuerpo{telom|cuerpo}.\n\nEl{—|el} esqueleto{skelet|esqueleto} sostiene{drži|sostener} el{—|el} cuerpo{telo|cuerpo}. Los{—|el} huesos{kosti|hueso} son{su|ser} duros{tvrde|duro} y{i|y} los{—|el} músculos{mišići|músculo} son{su|ser} fuertes{jaki|fuerte}. La{—|el} piel{koža|piel} protege{štiti|proteger} el{—|el} cuerpo{telo|cuerpo}. ¡El{—|el} cuerpo{telo|cuerpo} humano{ljudsko|humano} es{je|ser} asombroso{neverovatno|asombroso}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Job hunting",
+    "description": "Vacancies, CVs, interviews and getting hired",
+    "words": [
+        [
+            "job",
+            "I am looking for a new job."
+        ],
+        [
+            "vacancy",
+            "The company has a vacancy."
+        ],
+        [
+            "CV",
+            "I sent my CV."
+        ],
+        [
+            "interview",
+            "Tomorrow I have an interview."
+        ],
+        [
+            "employer",
+            "The employer asks questions."
+        ],
+        [
+            "candidate",
+            "The candidate arrived on time."
+        ],
+        [
+            "employee",
+            "Forty employees work at the firm."
+        ],
+        [
+            "colleague",
+            "The new colleagues are friendly."
+        ],
+        [
+            "boss",
+            "The boss signed the contract."
+        ],
+        [
+            "manager",
+            "The head of the department is experienced."
+        ],
+        [
+            "department",
+            "I work in the sales department."
+        ],
+        [
+            "company",
+            "This is a big company."
+        ],
+        [
+            "firm",
+            "Our firm is small."
+        ],
+        [
+            "office",
+            "The office is in the centre."
+        ],
+        [
+            "experience",
+            "I have a lot of experience."
+        ],
+        [
+            "education",
+            "He has a higher education."
+        ],
+        [
+            "diploma",
+            "The diploma is in the folder."
+        ],
+        [
+            "skill",
+            "This skill is very useful."
+        ],
+        [
+            "ability",
+            "The ability to work in a team is important."
+        ],
+        [
+            "knowledge",
+            "Knowledge of languages is needed."
+        ],
+        [
+            "specialty",
+            "My specialty is engineering."
+        ],
+        [
+            "profession",
+            "The profession of doctor is respected."
+        ],
+        [
+            "position",
+            "His position is manager."
+        ],
+        [
+            "salary",
+            "The salary arrives once a month."
+        ],
+        [
+            "basic salary",
+            "The basic salary is small."
+        ],
+        [
+            "bonus",
+            "A bonus is given at the end of the year."
+        ],
+        [
+            "leave",
+            "The leave lasts a month."
+        ],
+        [
+            "schedule",
+            "The work schedule is convenient."
+        ],
+        [
+            "contract",
+            "The contract is signed."
+        ],
+        [
+            "recommendation",
+            "I have a recommendation."
+        ],
+        [
+            "letter",
+            "I wrote a cover letter."
+        ],
+        [
+            "form",
+            "You need to fill in the form."
+        ],
+        [
+            "advert",
+            "I read a job advert."
+        ],
+        [
+            "website",
+            "Vacancies are on the company website."
+        ],
+        [
+            "call",
+            "I got a call from work."
+        ],
+        [
+            "meeting",
+            "The meeting starts at ten."
+        ],
+        [
+            "question",
+            "The question was difficult."
+        ],
+        [
+            "answer",
+            "The answer must be given quickly."
+        ],
+        [
+            "success",
+            "I wish you success!"
+        ],
+        [
+            "to look for",
+            "He is looking for a job."
+        ],
+        [
+            "to send",
+            "I send my CV by email."
+        ],
+        [
+            "to invite",
+            "They invite us to an interview."
+        ],
+        [
+            "to answer",
+            "You must answer honestly."
+        ],
+        [
+            "to tell",
+            "Tell us about yourself."
+        ],
+        [
+            "to hire",
+            "The firm is hiring new employees."
+        ],
+        [
+            "to dismiss",
+            "Nobody wants to dismiss anyone."
+        ],
+        [
+            "to sign",
+            "Both sign the contract."
+        ],
+        [
+            "to be nervous",
+            "I am a little nervous."
+        ],
+        [
+            "mistake",
+            "There is a mistake in the CV."
+        ],
+        [
+            "competition",
+            "There is great competition for this job."
+        ]
+    ],
+    "story": {
+        "title": "The interview",
+        "text": "Estoy{I am} buscando{looking for} un{a} trabajo{job} nuevo{new}. Leí{I read} un{a} anuncio{advert} en{on} el{the} sitio{website} web{—} de{of} una{a} empresa{company}. Hay{there is} una{a} vacante{vacancy} en{in} el{the} departamento{department} de{of} ventas{sales}.\n\nEnvío{I send} mi{my} currículum{CV} y{and} una{a} carta{letter}. Dos{two} días{days} después{later} recibo{I get} una{a} llamada{call}: me{me} invitan{they invite} a{to} una{a} entrevista{interview}. Estoy{I am} un{a} poco{—} nervioso{nervous}.\n\nEn{in} la{the} oficina{office} el{the} jefe{boss} me{me} hace{asks} preguntas{questions}. Hablo{I talk} de{about} mi{my} experiencia{experience} y{and} mi{my} título{degree}. Respondo{I answer} con{with} sinceridad{honesty}. Al{at the} final{end} firmo{I sign} el{the} contrato{contract}. ¡Tengo{I have} un{a} trabajo{job} nuevo{new}!"
+    }
+}

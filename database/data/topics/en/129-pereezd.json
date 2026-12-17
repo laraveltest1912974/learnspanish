@@ -1,0 +1,210 @@
+{
+    "name": "Moving house",
+    "description": "Packing, transporting things and moving into a new flat",
+    "words": [
+        [
+            "move",
+            "Tomorrow we are moving."
+        ],
+        [
+            "flat",
+            "The new flat is big."
+        ],
+        [
+            "house",
+            "This is an old house."
+        ],
+        [
+            "address",
+            "Write down the new address."
+        ],
+        [
+            "housewarming",
+            "We are having a housewarming."
+        ],
+        [
+            "rent",
+            "The rent is cheap."
+        ],
+        [
+            "landlord",
+            "The flat's owner lives nearby."
+        ],
+        [
+            "tenant",
+            "The new tenant has already arrived."
+        ],
+        [
+            "neighbour",
+            "The new neighbour is very polite."
+        ],
+        [
+            "key",
+            "The landlord gave me the key."
+        ],
+        [
+            "lock",
+            "The lock must be changed."
+        ],
+        [
+            "box",
+            "The box is very heavy."
+        ],
+        [
+            "suitcase",
+            "The suitcase is by the door."
+        ],
+        [
+            "bag",
+            "The books are in a bag."
+        ],
+        [
+            "tape",
+            "We need tape for the boxes."
+        ],
+        [
+            "paper",
+            "Dishes are wrapped in paper."
+        ],
+        [
+            "film",
+            "Furniture is covered with film."
+        ],
+        [
+            "loader",
+            "The loader carries the sofa."
+        ],
+        [
+            "lorry",
+            "The lorry waits by the entrance."
+        ],
+        [
+            "van",
+            "The things fitted into the van."
+        ],
+        [
+            "furniture",
+            "We are moving the furniture tomorrow."
+        ],
+        [
+            "wardrobe",
+            "The wardrobe must be taken apart."
+        ],
+        [
+            "sofa",
+            "The sofa doesn't fit through the door."
+        ],
+        [
+            "bed",
+            "The bed stands by the window."
+        ],
+        [
+            "fridge",
+            "The fridge is moved last."
+        ],
+        [
+            "dishes",
+            "The dishes are in the box."
+        ],
+        [
+            "things",
+            "All the things are packed."
+        ],
+        [
+            "clothes",
+            "The clothes are in the suitcase."
+        ],
+        [
+            "book",
+            "Books are the heaviest."
+        ],
+        [
+            "painting",
+            "The painting must be protected."
+        ],
+        [
+            "carpet",
+            "The carpet was rolled up."
+        ],
+        [
+            "lamp",
+            "The lamp stands on the chest of drawers."
+        ],
+        [
+            "curtain",
+            "The curtain hangs in the new room."
+        ],
+        [
+            "arrangement",
+            "The furniture arrangement is done."
+        ],
+        [
+            "mess",
+            "The room is a mess."
+        ],
+        [
+            "order",
+            "At last everything is in order."
+        ],
+        [
+            "cleaning",
+            "Cleaning is needed after the move."
+        ],
+        [
+            "rubbish",
+            "The rubbish is taken to the bin."
+        ],
+        [
+            "contract",
+            "The rental contract is signed."
+        ],
+        [
+            "registration",
+            "You need registration at the new address."
+        ],
+        [
+            "bill",
+            "The electricity bill arrives every month."
+        ],
+        [
+            "to pack",
+            "We are packing the dishes."
+        ],
+        [
+            "to gather",
+            "I gather things into boxes."
+        ],
+        [
+            "to load",
+            "The loaders load the furniture."
+        ],
+        [
+            "to transport",
+            "The lorry carries the furniture."
+        ],
+        [
+            "to take apart",
+            "Dad takes the wardrobe apart."
+        ],
+        [
+            "to unpack",
+            "We unpack the boxes."
+        ],
+        [
+            "to arrange",
+            "Mom arranges the furniture."
+        ],
+        [
+            "to move",
+            "We are moving to a new house."
+        ],
+        [
+            "to rent",
+            "We rent a flat."
+        ]
+    ],
+    "story": {
+        "title": "We are moving",
+        "text": "Mañana{tomorrow} nos{ourselves} mudamos{we move}. Ya{already} hemos{we have} comprado{bought} cajas{boxes} y{and} cinta{tape} adhesiva{—}. Empaquetamos{we pack} la{the} vajilla{dishes} en{in} papel{paper}, y{and} recogemos{we gather} los{the} libros{books} y{and} la{the} ropa{clothes}.\n\nPapá{Dad} desmonta{takes apart} el{the} armario{wardrobe} y{and} la{the} cama{bed}. Un{a} camión{lorry} llega{arrives} por{in} la{the} mañana{morning}, y{and} los{the} mozos{loaders} cargan{load} los{the} muebles{furniture}. El{the} sofá{sofa} no{does not} cabe{fit} por{through} la{the} puerta{door}.\n\nEn{in} el{the} piso{flat} nuevo{new} desembalamos{we unpack} las{the} cajas{boxes} y{and} colocamos{we arrange} los{the} muebles{furniture}. Al{at the} principio{first} hay{there is} desorden{a mess}, pero{but} luego{then} todo{everything} está{is} en{in} orden{order}. ¡Hacemos{we have} una{a} fiesta{party} de{—} inauguración{—}!"
+    }
+}

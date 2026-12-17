@@ -1,0 +1,210 @@
+{
+    "name": "Sight and hearing",
+    "description": "Eyes, ears, glasses and the senses of sight and hearing",
+    "words": [
+        [
+            "eye",
+            "My eye hurts."
+        ],
+        [
+            "eyesight",
+            "Grandpa has poor eyesight."
+        ],
+        [
+            "hearing",
+            "She has good hearing."
+        ],
+        [
+            "ear",
+            "My ear aches after the cold."
+        ],
+        [
+            "eyebrow",
+            "He has a thick eyebrow."
+        ],
+        [
+            "eyelash",
+            "An eyelash fell on the cheek."
+        ],
+        [
+            "eyelid",
+            "The eyelid turned red."
+        ],
+        [
+            "pupil",
+            "The pupil reacts to light."
+        ],
+        [
+            "tear",
+            "A tear runs down the cheek."
+        ],
+        [
+            "glasses",
+            "I wear glasses for reading."
+        ],
+        [
+            "contact lenses",
+            "She wears contact lenses."
+        ],
+        [
+            "magnifying glass",
+            "The magnifying glass enlarges letters."
+        ],
+        [
+            "binoculars",
+            "A bird is visible through binoculars."
+        ],
+        [
+            "microscope",
+            "The microscope shows cells."
+        ],
+        [
+            "device",
+            "The hearing aid helps Grandpa."
+        ],
+        [
+            "headphones",
+            "The headphones are on the table."
+        ],
+        [
+            "sound",
+            "I hear a strange sound."
+        ],
+        [
+            "noise",
+            "There is noise outside."
+        ],
+        [
+            "silence",
+            "There is silence in the room."
+        ],
+        [
+            "echo",
+            "An echo can be heard in the mountains."
+        ],
+        [
+            "volume",
+            "Turn up the volume."
+        ],
+        [
+            "music",
+            "The music plays quietly."
+        ],
+        [
+            "voice",
+            "She has a pleasant voice."
+        ],
+        [
+            "whisper",
+            "I hear a whisper."
+        ],
+        [
+            "shout",
+            "A loud shout rang out."
+        ],
+        [
+            "light",
+            "There is a lot of light in the room."
+        ],
+        [
+            "shadow",
+            "A shadow lies on the wall."
+        ],
+        [
+            "colour",
+            "What colour is this?"
+        ],
+        [
+            "brightness",
+            "The screen brightness is too high."
+        ],
+        [
+            "contrast",
+            "The contrast of the picture is good."
+        ],
+        [
+            "distance",
+            "I see well at a distance."
+        ],
+        [
+            "to see",
+            "I can see far."
+        ],
+        [
+            "to look",
+            "Don't look at the sun."
+        ],
+        [
+            "to gaze",
+            "He gazes out of the window."
+        ],
+        [
+            "to hear",
+            "I can't hear you."
+        ],
+        [
+            "to listen",
+            "We listen to music."
+        ],
+        [
+            "to observe",
+            "The scientist observes the stars."
+        ],
+        [
+            "to blink",
+            "Don't forget to blink."
+        ],
+        [
+            "to squint",
+            "He squints from the bright light."
+        ],
+        [
+            "to wink",
+            "My brother winks at me."
+        ],
+        [
+            "poor",
+            "I have poor eyesight."
+        ],
+        [
+            "sharp",
+            "An eagle has sharp eyesight."
+        ],
+        [
+            "short-sighted",
+            "My brother is short-sighted."
+        ],
+        [
+            "long-sighted",
+            "Grandpa is long-sighted."
+        ],
+        [
+            "blind",
+            "A blind person hears very well."
+        ],
+        [
+            "deaf",
+            "A deaf person lip-reads."
+        ],
+        [
+            "doctor",
+            "The doctor checks the eyes."
+        ],
+        [
+            "check",
+            "The eye test is free."
+        ],
+        [
+            "health",
+            "Eye health is very important."
+        ],
+        [
+            "clear",
+            "Now I can see clearly."
+        ]
+    ],
+    "story": {
+        "title": "At the doctor's",
+        "text": "Voy{I go} al{to the} médico{doctor}. Veo{I see} mal{badly} de{—} lejos{far}, y{and} mamá{Mum} dice{says} que{that} necesito{I need} gafas{glasses}. En{in} la{the} consulta{surgery} hay{there is} un{a} microscopio{microscope} y{and} una{a} lupa{magnifying glass}.\n\nEl{the} médico{doctor} me{me} revisa{checks} la{the} vista{eyesight}. Miro{I look} las{the} letras{letters} en{on} la{the} pared{wall}: no{not} las{them} veo{I see} claro{clearly}. Después{then} mide{he checks} mi{my} oído{hearing}. Me{me} pone{puts} unos{some} auriculares{headphones} y{and} escucho{I listen} un{a} sonido{sound} suave{quiet}.\n\nMi{my} oído{hearing} es{is} bueno{good}, pero{but} soy{I am} miope{short-sighted}. El{the} médico{doctor} me{me} receta{prescribes} unas{some} gafas{glasses}. ¡La{the} salud{health} de{of} los{the} ojos{eyes} es{is} muy{very} importante{important}!"
+    }
+}

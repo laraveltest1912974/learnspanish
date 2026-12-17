@@ -1,0 +1,313 @@
+{
+    "slug": "poisk-raboty",
+    "name_es": "Buscar trabajo",
+    "name_sr": "Traženje posla",
+    "description": "Konkurs, biografija, razgovor za posao i zapošljavanje",
+    "words": [
+        [
+            "el trabajo",
+            "posao",
+            "Busco un trabajo nuevo.",
+            "Tražim nov posao."
+        ],
+        [
+            "la vacante",
+            "slobodno radno mesto",
+            "La empresa tiene una vacante.",
+            "U firmi ima slobodno radno mesto."
+        ],
+        [
+            "el currículum",
+            "biografija (CV)",
+            "He enviado mi currículum.",
+            "Poslao sam biografiju."
+        ],
+        [
+            "la entrevista",
+            "razgovor za posao",
+            "Mañana tengo una entrevista.",
+            "Sutra imam razgovor za posao."
+        ],
+        [
+            "el empleador",
+            "poslodavac",
+            "El empleador hace preguntas.",
+            "Poslodavac postavlja pitanja."
+        ],
+        [
+            "el candidato",
+            "kandidat",
+            "El candidato llegó puntual.",
+            "Kandidat je došao na vreme."
+        ],
+        [
+            "el empleado",
+            "zaposleni",
+            "En la firma trabajan cuarenta empleados.",
+            "U firmi radi četrdeset zaposlenih."
+        ],
+        [
+            "el compañero",
+            "kolega",
+            "Los nuevos compañeros son amables.",
+            "Novi kolege su prijateljski."
+        ],
+        [
+            "el jefe",
+            "šef",
+            "El jefe firmó el contrato.",
+            "Šef je potpisao ugovor."
+        ],
+        [
+            "el gerente",
+            "rukovodilac",
+            "El gerente del departamento tiene experiencia.",
+            "Rukovodilac odeljenja je iskusan."
+        ],
+        [
+            "el departamento",
+            "odeljenje",
+            "Trabajo en el departamento de ventas.",
+            "Radim u odeljenju prodaje."
+        ],
+        [
+            "la empresa",
+            "kompanija",
+            "Es una empresa grande.",
+            "Ovo je velika kompanija."
+        ],
+        [
+            "la firma",
+            "firma",
+            "Nuestra firma es pequeña.",
+            "Naša firma je mala."
+        ],
+        [
+            "la oficina",
+            "kancelarija",
+            "La oficina está en el centro.",
+            "Kancelarija je u centru."
+        ],
+        [
+            "la experiencia",
+            "iskustvo",
+            "Tengo mucha experiencia.",
+            "Imam veliko iskustvo."
+        ],
+        [
+            "la formación",
+            "obrazovanje",
+            "Tiene formación superior.",
+            "On ima visoko obrazovanje."
+        ],
+        [
+            "el título",
+            "diploma",
+            "El título está en la carpeta.",
+            "Diploma je u fascikli."
+        ],
+        [
+            "la habilidad",
+            "veština",
+            "Esta habilidad es muy útil.",
+            "Ova veština je veoma korisna."
+        ],
+        [
+            "la capacidad",
+            "sposobnost",
+            "La capacidad de trabajar en equipo es importante.",
+            "Sposobnost rada u timu je važna."
+        ],
+        [
+            "el conocimiento",
+            "znanje",
+            "Hace falta conocimiento de idiomas.",
+            "Znanje jezika je potrebno."
+        ],
+        [
+            "la especialidad",
+            "struka",
+            "Mi especialidad es la ingeniería.",
+            "Moja struka je inženjer."
+        ],
+        [
+            "la profesión",
+            "zanimanje",
+            "La profesión de médico es respetada.",
+            "Zanimanje lekara je cenjeno."
+        ],
+        [
+            "el puesto",
+            "radno mesto (pozicija)",
+            "Su puesto es de gerente.",
+            "Njegova pozicija je menadžer."
+        ],
+        [
+            "el sueldo",
+            "plata",
+            "El sueldo llega una vez al mes.",
+            "Plata stiže jednom mesečno."
+        ],
+        [
+            "el salario base",
+            "osnovna plata",
+            "El salario base es pequeño.",
+            "Osnovna plata je mala."
+        ],
+        [
+            "la prima",
+            "bonus",
+            "A fin de año se da una prima.",
+            "Na kraju godine daju bonus."
+        ],
+        [
+            "las vacaciones",
+            "odmor",
+            "Las vacaciones duran un mes.",
+            "Odmor traje mesec dana."
+        ],
+        [
+            "el horario",
+            "raspored",
+            "El horario de trabajo es cómodo.",
+            "Radno vreme je udobno."
+        ],
+        [
+            "el contrato",
+            "ugovor",
+            "El contrato está firmado.",
+            "Ugovor je potpisan."
+        ],
+        [
+            "la recomendación",
+            "preporuka",
+            "Tengo una recomendación.",
+            "Imam preporuku."
+        ],
+        [
+            "la carta",
+            "pismo",
+            "Escribí una carta de presentación.",
+            "Napisao sam propratno pismo."
+        ],
+        [
+            "el cuestionario",
+            "upitnik",
+            "Hay que rellenar el cuestionario.",
+            "Treba popuniti upitnik."
+        ],
+        [
+            "el anuncio",
+            "oglas",
+            "Leí un anuncio de trabajo.",
+            "Pročitao sam oglas za posao."
+        ],
+        [
+            "el sitio web",
+            "sajt",
+            "Las vacantes están en el sitio web de la empresa.",
+            "Slobodna mesta su na sajtu kompanije."
+        ],
+        [
+            "la llamada",
+            "poziv",
+            "Recibí una llamada del trabajo.",
+            "Zvali su me sa posla."
+        ],
+        [
+            "la reunión",
+            "sastanak",
+            "La reunión empieza a las diez.",
+            "Sastanak počinje u deset."
+        ],
+        [
+            "la pregunta",
+            "pitanje",
+            "La pregunta fue difícil.",
+            "Pitanje je bilo teško."
+        ],
+        [
+            "la respuesta",
+            "odgovor",
+            "La respuesta hay que darla rápido.",
+            "Odgovor treba dati brzo."
+        ],
+        [
+            "el éxito",
+            "uspeh",
+            "¡Te deseo éxito!",
+            "Želim ti uspeh!"
+        ],
+        [
+            "buscar",
+            "tražiti",
+            "Está buscando trabajo.",
+            "On traži posao."
+        ],
+        [
+            "enviar",
+            "slati",
+            "Envío mi currículum por correo.",
+            "Šaljem biografiju mejlom."
+        ],
+        [
+            "invitar",
+            "pozivati",
+            "Nos invitan a una entrevista.",
+            "Pozivaju nas na razgovor za posao."
+        ],
+        [
+            "responder",
+            "odgovarati",
+            "Hay que responder con sinceridad.",
+            "Treba odgovarati iskreno."
+        ],
+        [
+            "contar",
+            "pričati",
+            "Cuéntanos algo sobre ti.",
+            "Ispričajte nešto o sebi."
+        ],
+        [
+            "contratar",
+            "primati",
+            "La firma contrata nuevos empleados.",
+            "Firma prima nove zaposlene."
+        ],
+        [
+            "despedir",
+            "otpuštati",
+            "Nadie quiere despedir a nadie.",
+            "Niko ne želi da otpušta."
+        ],
+        [
+            "firmar",
+            "potpisivati",
+            "Ambos firman el contrato.",
+            "Ugovor potpisuju obojica."
+        ],
+        [
+            "ponerse nervioso",
+            "uzbuđivati se",
+            "Me pongo un poco nervioso.",
+            "Malo se uzbuđujem."
+        ],
+        [
+            "el error",
+            "greška",
+            "Hay un error en el currículum.",
+            "U biografiji ima greška."
+        ],
+        [
+            "la competencia",
+            "konkurencija",
+            "Hay mucha competencia para este puesto.",
+            "Za ovaj posao je velika konkurencija."
+        ]
+    ],
+    "story": {
+        "title_es": "La entrevista",
+        "title_sr": "Razgovor za posao",
+        "text": "Estoy{sam|estar} buscando{tražim|buscar} un{jedan|un} trabajo{posao|trabajo} nuevo{nov|nuevo}. Leí{pročitao sam|leer} un{jedan|un} anuncio{oglas|anuncio} en{na|en} el{—|el} sitio{sajtu|sitio} web{—|web} de{—|de} una{jedne|un} empresa{kompanije|empresa}. Hay{ima|haber} una{jedno|un} vacante{slobodno mesto|vacante} en{u|en} el{—|el} departamento{odeljenju|departamento} de{—|de} ventas{prodaje|venta}.\n\nEnvío{šaljem|enviar} mi{svoju|mi} currículum{biografiju|currículum} y{i|y} una{jedno|un} carta{pismo|carta}. Dos{dva|dos} días{dana|día} después{posle|después} recibo{dobijam|recibir} una{jedan|un} llamada{poziv|llamada}: me{me|me} invitan{pozivaju|invitar} a{na|a} una{jedan|un} entrevista{razgovor|entrevista}. Estoy{sam|estar} un{malo|un} poco{—|poco} nervioso{uzbuđen|nervioso}.\n\nEn{u|en} la{—|el} oficina{kancelariji|oficina} el{—|el} jefe{šef|jefe} me{mi|me} hace{postavlja|hacer} preguntas{pitanja|pregunta}. Hablo{pričam|hablar} de{o|de} mi{svom|mi} experiencia{iskustvu|experiencia} y{i|y} mi{svom|mi} título{obrazovanju|título}. Respondo{odgovaram|responder} con{sa|con} sinceridad{iskrenošću|sinceridad}. Al{na|a} final{kraju|final} firmo{potpisujem|firmar} el{—|el} contrato{ugovor|contrato}. ¡Tengo{imam|tener} un{jedan|un} trabajo{posao|trabajo} nuevo{novi|nuevo}!"
+    }
+}

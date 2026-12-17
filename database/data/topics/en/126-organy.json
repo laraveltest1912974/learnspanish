@@ -1,0 +1,210 @@
+{
+    "name": "Internal organs",
+    "description": "The heart, lungs, bones and other parts of the body inside",
+    "words": [
+        [
+            "organ",
+            "The heart is an important organ."
+        ],
+        [
+            "heart",
+            "The heart beats fast."
+        ],
+        [
+            "lungs",
+            "The lungs give us air."
+        ],
+        [
+            "liver",
+            "The liver cleans the blood."
+        ],
+        [
+            "kidneys",
+            "The kidneys remove water."
+        ],
+        [
+            "stomach",
+            "The stomach digests food."
+        ],
+        [
+            "intestines",
+            "The intestines are very long."
+        ],
+        [
+            "brain",
+            "The brain controls the body."
+        ],
+        [
+            "blood",
+            "Blood flows through the veins."
+        ],
+        [
+            "vein",
+            "The vein is blue."
+        ],
+        [
+            "artery",
+            "The artery carries blood from the heart."
+        ],
+        [
+            "vessel",
+            "Blood vessels must be healthy."
+        ],
+        [
+            "pulse",
+            "The doctor checks the pulse."
+        ],
+        [
+            "bone",
+            "The bone broke."
+        ],
+        [
+            "skeleton",
+            "The skeleton holds the body."
+        ],
+        [
+            "skull",
+            "The skull protects the brain."
+        ],
+        [
+            "spine",
+            "The spine must be straight."
+        ],
+        [
+            "rib",
+            "A rib protects the heart."
+        ],
+        [
+            "joint",
+            "The joint hurts."
+        ],
+        [
+            "muscle",
+            "The muscle is strong."
+        ],
+        [
+            "tendon",
+            "A tendon joins muscle to bone."
+        ],
+        [
+            "skin",
+            "The skin protects the body."
+        ],
+        [
+            "nerve",
+            "A nerve carries a signal."
+        ],
+        [
+            "throat",
+            "I have a sore throat."
+        ],
+        [
+            "oesophagus",
+            "Food goes down the oesophagus."
+        ],
+        [
+            "bile",
+            "The liver produces bile."
+        ],
+        [
+            "spleen",
+            "The spleen is on the left."
+        ],
+        [
+            "tooth",
+            "A tooth is the hardest part of the body."
+        ],
+        [
+            "tongue",
+            "The tongue senses taste."
+        ],
+        [
+            "inhalation",
+            "Take a deep breath in."
+        ],
+        [
+            "exhalation",
+            "Now breathe out."
+        ],
+        [
+            "breathing",
+            "The breathing became even."
+        ],
+        [
+            "nutrition",
+            "Healthy nutrition matters for the organs."
+        ],
+        [
+            "immunity",
+            "Strong immunity protects against disease."
+        ],
+        [
+            "illness",
+            "The illness affects the liver."
+        ],
+        [
+            "healthy",
+            "He has a healthy heart."
+        ],
+        [
+            "to work",
+            "The heart works without rest."
+        ],
+        [
+            "to beat",
+            "The heart beats loudly."
+        ],
+        [
+            "to breathe",
+            "We breathe with our lungs."
+        ],
+        [
+            "to digest",
+            "The stomach digests food."
+        ],
+        [
+            "to pump",
+            "The heart pumps blood."
+        ],
+        [
+            "to protect",
+            "Skin protects from the cold."
+        ],
+        [
+            "to feel",
+            "I feel pain."
+        ],
+        [
+            "chest",
+            "The heart is in the chest."
+        ],
+        [
+            "abdomen",
+            "I have a stomach ache."
+        ],
+        [
+            "back",
+            "The back should be straight."
+        ],
+        [
+            "neck",
+            "The neck joins the head to the body."
+        ],
+        [
+            "temperature",
+            "The patient has a high temperature."
+        ],
+        [
+            "pain",
+            "The pain has gone."
+        ],
+        [
+            "doctor",
+            "The doctor knows everything about the human body."
+        ]
+    ],
+    "story": {
+        "title": "What is inside a person",
+        "text": "¿Qué{what} hay{is there} dentro{inside} de{—} una{a} persona{person}? En{in} el{the} pecho{chest} está{is} el{the} corazón{heart}. Late{beats} día{day} y{and} noche{night} y{and} bombea{pumps} la{the} sangre{blood} por{through} las{the} venas{veins} y{and} las{the} arterias{arteries}.\n\nRespiramos{we breathe} con{with} los{the} pulmones{lungs}. El{the} estómago{stomach} digiere{digests} la{the} comida{food}, y{and} el{the} hígado{liver} limpia{cleans} la{the} sangre{blood}. El{the} cerebro{brain} controla{controls} todo{everything} el{the} cuerpo{body}.\n\nEl{the} esqueleto{skeleton} sostiene{holds} el{the} cuerpo{body}. Los{the} huesos{bones} son{are} duros{hard} y{and} los{the} músculos{muscles} son{are} fuertes{strong}. La{the} piel{skin} protege{protects} el{the} cuerpo{body}. ¡El{the} cuerpo{body} humano{human} es{is} asombroso{amazing}!"
+    }
+}

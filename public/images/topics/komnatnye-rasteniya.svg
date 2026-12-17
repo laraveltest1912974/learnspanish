@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#f0fdf4"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- window -->
+  <rect x="190" y="14" width="110" height="100" fill="#bae6fd" stroke="#a16207" stroke-width="6"/>
+  <path d="M245 14 V114 M190 64 H300" stroke="#a16207" stroke-width="4"/>
+  <circle cx="270" cy="40" r="14" fill="#fde047"/>
+  <rect x="180" y="114" width="130" height="10" fill="#d6a56a"/>
+  <rect y="170" width="320" height="30" fill="#a16207" opacity=".35"/>
+  <!-- monstera -->
+  <g transform="translate(70 170)">
+    <path d="M-26 0 h52 l-6 -34 h-40z" fill="#c2410c"/><rect x="-30" y="-40" width="60" height="8" rx="3" fill="#ea580c"/>
+    <path d="M0 -40 q-4 -40 -30 -56 M0 -40 q4 -50 28 -64 M0 -40 q-2 -30 16 -50" stroke="#15803d" stroke-width="4" fill="none"/>
+    <g fill="#16a34a" stroke="#15803d" stroke-width="2">
+      <path d="M-30 -96 q-26 -2 -30 -26 q24 -6 40 12 q0 8 -10 14z"/>
+      <path d="M28 -104 q24 -8 34 -30 q-26 -8 -42 12 q-2 10 8 18z"/>
+      <path d="M16 -90 q22 -6 26 -26 q-22 -4 -34 10 q0 10 8 16z"/>
+    </g>
+    <g fill="#052e16"><circle cx="-44" cy="-114" r="3"/><circle cx="44" cy="-120" r="3"/></g>
+  </g>
+  <!-- cactus -->
+  <g transform="translate(150 114)">
+    <path d="M-16 0 h32 l-4 -22 h-24z" fill="#ea580c"/>
+    <rect x="-8" y="-60" width="16" height="42" rx="8" fill="#15803d"/><rect x="-24" y="-48" width="9" height="22" rx="4" fill="#15803d"/><rect x="-24" y="-32" width="18" height="8" rx="3" fill="#15803d"/>
+    <circle cx="0" cy="-64" r="4" fill="#f472b6"/>
+  </g>
+  <!-- flowers in pot on windowsill -->
+  <g transform="translate(240 114)">
+    <path d="M-18 0 h36 l-4 -20 h-28z" fill="#ef4444"/>
+    <path d="M-8 -20 v-28 M6 -20 v-36 M0 -20 v-22" stroke="#16a34a" stroke-width="3"/>
+    <circle cx="-8" cy="-52" r="9" fill="#f472b6"/><circle cx="6" cy="-60" r="10" fill="#f9a8d4"/><circle cx="0" cy="-44" r="8" fill="#fb7185"/>
+    <circle cx="-8" cy="-52" r="3" fill="#fde047"/><circle cx="6" cy="-60" r="3" fill="#fde047"/>
+  </g>
+  <!-- watering can -->
+  <g transform="translate(268 176)">
+    <path d="M-20 -22 h34 l-4 22 h-26z" fill="#38bdf8"/><path d="M14 -16 l22 -14 v8 l-20 12" fill="#0ea5e9"/><path d="M-20 -18 q-14 -12 -2 -20 h14" fill="none" stroke="#0ea5e9" stroke-width="4"/>
+    <g fill="#7dd3fc"><circle cx="40" cy="-14" r="2"/><circle cx="44" cy="-6" r="2"/><circle cx="38" cy="0" r="2"/></g>
+  </g>
+</svg>

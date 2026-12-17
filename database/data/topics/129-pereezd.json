@@ -1,0 +1,313 @@
+{
+    "slug": "pereezd",
+    "name_es": "La mudanza",
+    "name_sr": "Selidba",
+    "description": "Pakovanje, prevoz stvari i useljenje u novi stan",
+    "words": [
+        [
+            "la mudanza",
+            "selidba",
+            "Mañana es la mudanza.",
+            "Sutra imamo selidbu."
+        ],
+        [
+            "el piso",
+            "stan",
+            "El piso nuevo es grande.",
+            "Novi stan je veliki."
+        ],
+        [
+            "la casa",
+            "kuća",
+            "Esta es una casa antigua.",
+            "Ovo je stara kuća."
+        ],
+        [
+            "la dirección",
+            "adresa",
+            "Apunta la nueva dirección.",
+            "Zapiši novu adresu."
+        ],
+        [
+            "la fiesta de inauguración",
+            "useljenje (slavlje)",
+            "Hacemos una fiesta de inauguración.",
+            "Pravimo slavlje zbog useljenja."
+        ],
+        [
+            "el alquiler",
+            "zakup",
+            "El alquiler es barato.",
+            "Zakup nije skup."
+        ],
+        [
+            "el propietario",
+            "vlasnik",
+            "El propietario del piso vive cerca.",
+            "Vlasnik stana živi blizu."
+        ],
+        [
+            "el inquilino",
+            "stanar",
+            "El nuevo inquilino ya ha llegado.",
+            "Novi stanar je već stigao."
+        ],
+        [
+            "el vecino",
+            "komšija",
+            "El nuevo vecino es muy educado.",
+            "Novi komšija je veoma učtiv."
+        ],
+        [
+            "la llave",
+            "ključ",
+            "El propietario me dio la llave.",
+            "Vlasnik mi je dao ključ."
+        ],
+        [
+            "la cerradura",
+            "brava",
+            "Hay que cambiar la cerradura.",
+            "Bravu treba promeniti."
+        ],
+        [
+            "la caja",
+            "kutija",
+            "La caja pesa mucho.",
+            "Kutija je veoma teška."
+        ],
+        [
+            "la maleta",
+            "kofer",
+            "La maleta está junto a la puerta.",
+            "Kofer stoji kod vrata."
+        ],
+        [
+            "la bolsa",
+            "kesa",
+            "Los libros están en una bolsa.",
+            "U kesi su knjige."
+        ],
+        [
+            "la cinta adhesiva",
+            "selotejp",
+            "Hace falta cinta adhesiva para las cajas.",
+            "Treba selotejp za kutije."
+        ],
+        [
+            "el papel",
+            "papir",
+            "La vajilla se envuelve en papel.",
+            "Sudovi se zamotavaju u papir."
+        ],
+        [
+            "el film",
+            "folija",
+            "Los muebles se cubren con film.",
+            "Nameštaj se pokriva folijom."
+        ],
+        [
+            "el mozo",
+            "nosač",
+            "El mozo carga el sofá.",
+            "Nosač nosi kauč."
+        ],
+        [
+            "el camión",
+            "kamion",
+            "El camión espera en la entrada.",
+            "Kamion čeka ispred ulaza."
+        ],
+        [
+            "la furgoneta",
+            "kombi",
+            "Las cosas cupieron en la furgoneta.",
+            "Stvari su stale u kombi."
+        ],
+        [
+            "los muebles",
+            "nameštaj",
+            "Mañana trasladamos los muebles.",
+            "Nameštaj prevozimo sutra."
+        ],
+        [
+            "el armario",
+            "orman",
+            "Hay que desmontar el armario.",
+            "Orman treba rasklopiti."
+        ],
+        [
+            "el sofá",
+            "kauč",
+            "El sofá no cabe por la puerta.",
+            "Kauč ne prolazi kroz vrata."
+        ],
+        [
+            "la cama",
+            "krevet",
+            "La cama está junto a la ventana.",
+            "Krevet stoji kraj prozora."
+        ],
+        [
+            "el frigorífico",
+            "frižider",
+            "El frigorífico se traslada el último.",
+            "Frižider se prevozi poslednji."
+        ],
+        [
+            "la vajilla",
+            "sudovi",
+            "La vajilla está en la caja.",
+            "Sudovi su u kutiji."
+        ],
+        [
+            "las cosas",
+            "stvari",
+            "Todas las cosas están empaquetadas.",
+            "Sve stvari su spakovane."
+        ],
+        [
+            "la ropa",
+            "odeća",
+            "La ropa está en la maleta.",
+            "Odeća je u koferu."
+        ],
+        [
+            "el libro",
+            "knjiga",
+            "Los libros pesan más.",
+            "Knjige su najteže."
+        ],
+        [
+            "el cuadro",
+            "slika",
+            "El cuadro hay que protegerlo.",
+            "Sliku treba čuvati."
+        ],
+        [
+            "la alfombra",
+            "tepih",
+            "La alfombra estaba enrollada.",
+            "Tepih je smotan u rolnu."
+        ],
+        [
+            "la lámpara",
+            "lampa",
+            "La lámpara está sobre la cómoda.",
+            "Lampa stoji na komodi."
+        ],
+        [
+            "la cortina",
+            "zavesa",
+            "La cortina cuelga en la nueva habitación.",
+            "Zavesa visi u novoj sobi."
+        ],
+        [
+            "la disposición",
+            "raspored",
+            "La disposición de los muebles está hecha.",
+            "Raspored nameštaja je gotov."
+        ],
+        [
+            "el desorden",
+            "nered",
+            "En la habitación hay desorden.",
+            "U sobi je nered."
+        ],
+        [
+            "el orden",
+            "red",
+            "Por fin todo está en orden.",
+            "Konačno je svuda red."
+        ],
+        [
+            "la limpieza",
+            "čišćenje",
+            "Después de la mudanza hace falta limpieza.",
+            "Posle selidbe treba čišćenje."
+        ],
+        [
+            "la basura",
+            "đubre",
+            "La basura se lleva al contenedor.",
+            "Đubre se iznosi u kontejner."
+        ],
+        [
+            "el contrato",
+            "ugovor",
+            "El contrato de alquiler está firmado.",
+            "Ugovor o zakupu je potpisan."
+        ],
+        [
+            "el empadronamiento",
+            "prijava boravka",
+            "Hace falta el empadronamiento en la nueva dirección.",
+            "Potrebna je prijava boravka na novoj adresi."
+        ],
+        [
+            "la factura",
+            "račun",
+            "La factura de la luz llega cada mes.",
+            "Račun za struju stiže svakog meseca."
+        ],
+        [
+            "empaquetar",
+            "pakovati",
+            "Empaquetamos la vajilla.",
+            "Pakujemo sudove."
+        ],
+        [
+            "recoger",
+            "spakovati (skupljati)",
+            "Recojo las cosas en cajas.",
+            "Skupljam stvari u kutije."
+        ],
+        [
+            "cargar",
+            "utovarivati",
+            "Los mozos cargan los muebles.",
+            "Nosači utovaruju nameštaj."
+        ],
+        [
+            "transportar",
+            "prevoziti",
+            "El camión transporta los muebles.",
+            "Kamion prevozi nameštaj."
+        ],
+        [
+            "desmontar",
+            "rasklapati",
+            "Papá desmonta el armario.",
+            "Tata rasklapa orman."
+        ],
+        [
+            "desembalar",
+            "raspakovati",
+            "Desembalamos las cajas.",
+            "Raspakujemo kutije."
+        ],
+        [
+            "colocar",
+            "raspoređivati",
+            "Mamá coloca los muebles.",
+            "Mama raspoređuje nameštaj."
+        ],
+        [
+            "mudarse",
+            "seliti se",
+            "Nos mudamos a una casa nueva.",
+            "Selimo se u novu kuću."
+        ],
+        [
+            "alquilar",
+            "iznajmljivati",
+            "Alquilamos un piso.",
+            "Iznajmljujemo stan."
+        ]
+    ],
+    "story": {
+        "title_es": "Nos mudamos",
+        "title_sr": "Selimo se",
+        "text": "Mañana{sutra|mañana} nos{se|nos} mudamos{selimo|mudarse}. Ya{već|ya} hemos{smo|haber} comprado{kupili|comprar} cajas{kutije|caja} y{i|y} cinta{selotejp|cinta} adhesiva{—|adhesivo}. Empaquetamos{pakujemo|empaquetar} la{—|el} vajilla{sudove|vajilla} en{u|en} papel{papir|papel}, y{i|y} recogemos{skupljamo|recoger} los{—|el} libros{knjige|libro} y{i|y} la{—|el} ropa{odeću|ropa}.\n\nPapá{tata|papá} desmonta{rasklapa|desmontar} el{—|el} armario{orman|armario} y{i|y} la{—|el} cama{krevet|cama}. Un{jedan|un} camión{kamion|camión} llega{stiže|llegar} por{ujutru|por} la{—|el} mañana{—|mañana}, y{i|y} los{—|el} mozos{nosači|mozo} cargan{utovaruju|cargar} los{—|el} muebles{nameštaj|mueble}. El{—|el} sofá{kauč|sofá} no{ne|no} cabe{staje|caber} por{kroz|por} la{—|el} puerta{vrata|puerta}.\n\nEn{u|en} el{—|el} piso{stanu|piso} nuevo{novom|nuevo} desembalamos{raspakujemo|desembalar} las{—|el} cajas{kutije|caja} y{i|y} colocamos{raspoređujemo|colocar} los{—|el} muebles{nameštaj|mueble}. Al{na|a} principio{početku|principio} hay{ima|haber} desorden{nered|desorden}, pero{ali|pero} luego{posle|luego} todo{sve|todo} está{je|estar} en{u|en} orden{redu|orden}. ¡Hacemos{pravimo|hacer} una{jednu|un} fiesta{slavlje|fiesta} de{—|de} inauguración{useljenja|inauguración}!"
+    }
+}

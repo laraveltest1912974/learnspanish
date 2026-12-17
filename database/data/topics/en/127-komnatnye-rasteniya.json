@@ -1,0 +1,210 @@
+{
+    "name": "Houseplants",
+    "description": "Potted plants, watering and caring for plants",
+    "words": [
+        [
+            "plant",
+            "This is a houseplant."
+        ],
+        [
+            "flower",
+            "The flower opened in the morning."
+        ],
+        [
+            "pot",
+            "The plant stands in a pot."
+        ],
+        [
+            "soil",
+            "The soil in the pot is dry."
+        ],
+        [
+            "water",
+            "The plant needs water."
+        ],
+        [
+            "watering can",
+            "The watering can stands on the windowsill."
+        ],
+        [
+            "saucer",
+            "The pot stands on a saucer."
+        ],
+        [
+            "fertiliser",
+            "Fertiliser gives the plant strength."
+        ],
+        [
+            "light",
+            "The plant needs light."
+        ],
+        [
+            "sun",
+            "The sun shines on the windowsill."
+        ],
+        [
+            "windowsill",
+            "Flowers stand on the windowsill."
+        ],
+        [
+            "cactus",
+            "A cactus doesn't like much water."
+        ],
+        [
+            "ficus",
+            "The ficus grows in the corner."
+        ],
+        [
+            "palm",
+            "The house palm is very tall."
+        ],
+        [
+            "geranium",
+            "The geranium blooms red."
+        ],
+        [
+            "orchid",
+            "The orchid is very delicate."
+        ],
+        [
+            "violet",
+            "The violet likes soft light."
+        ],
+        [
+            "aloe",
+            "Aloe heals wounds."
+        ],
+        [
+            "fern",
+            "A fern likes moisture."
+        ],
+        [
+            "monstera",
+            "A monstera has big leaves."
+        ],
+        [
+            "begonia",
+            "The begonia blooms all summer."
+        ],
+        [
+            "lily",
+            "The lily smells strong."
+        ],
+        [
+            "rose",
+            "The indoor rose is small."
+        ],
+        [
+            "lemon tree",
+            "The home lemon tree bears fruit."
+        ],
+        [
+            "succulent",
+            "A succulent stores water in its leaves."
+        ],
+        [
+            "leaf",
+            "The leaf is yellow."
+        ],
+        [
+            "stem",
+            "The stem is thin."
+        ],
+        [
+            "root",
+            "The root grows in the soil."
+        ],
+        [
+            "shoot",
+            "A new shoot appeared."
+        ],
+        [
+            "bud",
+            "The bud will open soon."
+        ],
+        [
+            "seed",
+            "The seed lies in the soil."
+        ],
+        [
+            "cutting",
+            "A new plant will grow from a cutting."
+        ],
+        [
+            "repotting",
+            "Repotting is needed in spring."
+        ],
+        [
+            "watering",
+            "Watering is needed twice a week."
+        ],
+        [
+            "growth",
+            "The plant's growth is fast."
+        ],
+        [
+            "shade",
+            "A fern likes shade."
+        ],
+        [
+            "humidity",
+            "The humidity in the room is low."
+        ],
+        [
+            "draught",
+            "A draught harms flowers."
+        ],
+        [
+            "dry",
+            "The air is too dry."
+        ],
+        [
+            "damp",
+            "The soil is damp."
+        ],
+        [
+            "green",
+            "The leaves are green."
+        ],
+        [
+            "lush",
+            "The bush is lush."
+        ],
+        [
+            "prickly",
+            "The cactus is prickly."
+        ],
+        [
+            "flowering",
+            "A flowering geranium is very beautiful."
+        ],
+        [
+            "to grow",
+            "The flower grows in the light."
+        ],
+        [
+            "to water",
+            "I water the flowers in the morning."
+        ],
+        [
+            "to repot",
+            "Plants are repotted in spring."
+        ],
+        [
+            "to trim",
+            "Dry leaves must be trimmed."
+        ],
+        [
+            "to spray",
+            "A fern is sprayed with water."
+        ],
+        [
+            "to care for",
+            "I like caring for flowers."
+        ]
+    ],
+    "story": {
+        "title": "My green corner",
+        "text": "En{in} mi{my} habitación{room} tengo{I have} un{a} rincón{corner} verde{green}. Junto{on} al{the} alféizar{windowsill} hay{there are} muchas{many} plantas{plants}: un{a} cactus{cactus}, un{a} ficus{ficus}, un{a} geranio{geranium} y{and} un{a} helecho{fern}.\n\nCada{every} mañana{morning} riego{I water} las{the} flores{flowers} con{with} la{the} regadera{watering can}. El{the} cactus{cactus} necesita{needs} poca{little} agua{water}, pero{but} el{the} helecho{fern} necesita{needs} humedad{humidity}. Pulverizo{I spray} agua{water} sobre{on} sus{its} hojas{leaves}.\n\nEn{in} primavera{spring} trasplanto{I repot} las{the} plantas{plants} en{into} macetas{pots} nuevas{new} con{with} tierra{soil} fresca{fresh}. Poda{I trim} las{the} hojas{leaves} secas{dry}. ¡Me{me} gusta{I like} cuidar{to care for} mis{my} plantas{plants}!"
+    }
+}

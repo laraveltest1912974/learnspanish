@@ -1,0 +1,313 @@
+{
+    "slug": "zrenie-i-sluh",
+    "name_es": "La vista y el oído",
+    "name_sr": "Vid i sluh",
+    "description": "Oči, uši, naočare i čula vida i sluha",
+    "words": [
+        [
+            "el ojo",
+            "oko",
+            "Me duele el ojo.",
+            "Boli me oko."
+        ],
+        [
+            "la vista",
+            "vid",
+            "El abuelo tiene mala vista.",
+            "Deda ima loš vid."
+        ],
+        [
+            "el oído",
+            "sluh",
+            "Ella tiene buen oído.",
+            "Ona ima dobar sluh."
+        ],
+        [
+            "la oreja",
+            "uho",
+            "Me duele la oreja después del resfriado.",
+            "Uho boli posle hladnoće."
+        ],
+        [
+            "la ceja",
+            "obrva",
+            "Tiene una ceja espesa.",
+            "On ima gustu obrvu."
+        ],
+        [
+            "la pestaña",
+            "trepavica",
+            "Una pestaña cayó en la mejilla.",
+            "Trepavica je pala na obraz."
+        ],
+        [
+            "el párpado",
+            "kapak",
+            "El párpado se puso rojo.",
+            "Kapak je pocrveneo."
+        ],
+        [
+            "la pupila",
+            "zenica",
+            "La pupila reacciona a la luz.",
+            "Zenica reaguje na svetlost."
+        ],
+        [
+            "la lágrima",
+            "suza",
+            "Una lágrima rueda por la mejilla.",
+            "Niz obraz teče suza."
+        ],
+        [
+            "las gafas",
+            "naočare",
+            "Llevo gafas para leer.",
+            "Nosim naočare za čitanje."
+        ],
+        [
+            "las lentillas",
+            "sočiva",
+            "Ella lleva lentillas.",
+            "Ona nosi kontaktna sočiva."
+        ],
+        [
+            "la lupa",
+            "lupa",
+            "La lupa agranda las letras.",
+            "Lupa uvećava slova."
+        ],
+        [
+            "los prismáticos",
+            "dvogled",
+            "Con los prismáticos se ve un pájaro.",
+            "Kroz dvogled se vidi ptica."
+        ],
+        [
+            "el microscopio",
+            "mikroskop",
+            "El microscopio muestra las células.",
+            "Mikroskop pokazuje ćelije."
+        ],
+        [
+            "el audífono",
+            "aparat",
+            "El audífono ayuda al abuelo.",
+            "Slušni aparat pomaže dedi."
+        ],
+        [
+            "los auriculares",
+            "slušalice",
+            "Los auriculares están sobre la mesa.",
+            "Slušalice su na stolu."
+        ],
+        [
+            "el sonido",
+            "zvuk",
+            "Oigo un sonido extraño.",
+            "Čujem čudan zvuk."
+        ],
+        [
+            "el ruido",
+            "buka",
+            "Fuera hay ruido.",
+            "Napolju je buka."
+        ],
+        [
+            "el silencio",
+            "tišina",
+            "En la habitación hay silencio.",
+            "U sobi je tišina."
+        ],
+        [
+            "el eco",
+            "jeka",
+            "En las montañas se oye el eco.",
+            "U planinama se čuje jeka."
+        ],
+        [
+            "el volumen",
+            "jačina zvuka",
+            "Sube el volumen.",
+            "Pojačaj jačinu zvuka."
+        ],
+        [
+            "la música",
+            "muzika",
+            "La música suena bajito.",
+            "Muzika svira tiho."
+        ],
+        [
+            "la voz",
+            "glas",
+            "Ella tiene una voz agradable.",
+            "Ona ima prijatan glas."
+        ],
+        [
+            "el susurro",
+            "šapat",
+            "Oigo un susurro.",
+            "Čujem šapat."
+        ],
+        [
+            "el grito",
+            "vika",
+            "Se oyó un fuerte grito.",
+            "Začula se glasna vika."
+        ],
+        [
+            "la luz",
+            "svetlost",
+            "En la habitación hay mucha luz.",
+            "U sobi ima mnogo svetlosti."
+        ],
+        [
+            "la sombra",
+            "senka",
+            "En la pared hay una sombra.",
+            "Senka leži na zidu."
+        ],
+        [
+            "el color",
+            "boja",
+            "¿De qué color es esto?",
+            "Koja je ovo boja?"
+        ],
+        [
+            "el brillo",
+            "jarkost",
+            "El brillo de la pantalla es demasiado alto.",
+            "Jarkost ekrana je previsoka."
+        ],
+        [
+            "el contraste",
+            "kontrast",
+            "El contraste de la imagen es bueno.",
+            "Kontrast slike je dobar."
+        ],
+        [
+            "la distancia",
+            "rastojanje",
+            "De lejos veo bien.",
+            "Dobro vidim na rastojanju."
+        ],
+        [
+            "ver",
+            "videti",
+            "Veo lejos.",
+            "Vidim daleko."
+        ],
+        [
+            "mirar",
+            "gledati",
+            "No mires al sol.",
+            "Ne gledaj u sunce."
+        ],
+        [
+            "contemplar",
+            "gledati (pogledati)",
+            "Contempla por la ventana.",
+            "On gleda kroz prozor."
+        ],
+        [
+            "oír",
+            "čuti",
+            "No te oigo.",
+            "Ne čujem te."
+        ],
+        [
+            "escuchar",
+            "slušati",
+            "Escuchamos música.",
+            "Slušamo muziku."
+        ],
+        [
+            "observar",
+            "posmatrati",
+            "El científico observa las estrellas.",
+            "Naučnik posmatra zvezde."
+        ],
+        [
+            "parpadear",
+            "treptati",
+            "No olvides parpadear.",
+            "Ne zaboravi da trepćeš."
+        ],
+        [
+            "entornar los ojos",
+            "škiljiti",
+            "Entorna los ojos por la luz fuerte.",
+            "On škilji od jakog svetla."
+        ],
+        [
+            "guiñar",
+            "namigivati",
+            "Mi hermano me guiña un ojo.",
+            "Brat mi namiguje."
+        ],
+        [
+            "malo",
+            "loš",
+            "Tengo mala vista.",
+            "Imam loš vid."
+        ],
+        [
+            "agudo",
+            "oštar",
+            "El águila tiene la vista aguda.",
+            "Orao ima oštar vid."
+        ],
+        [
+            "miope",
+            "kratkovid",
+            "Mi hermano es miope.",
+            "Moj brat je kratkovid."
+        ],
+        [
+            "hipermétrope",
+            "dalekovid",
+            "El abuelo es hipermétrope.",
+            "Deda je dalekovid."
+        ],
+        [
+            "ciego",
+            "slep",
+            "Una persona ciega oye muy bien.",
+            "Slep čovek veoma dobro čuje."
+        ],
+        [
+            "sordo",
+            "gluv",
+            "Una persona sorda lee los labios.",
+            "Gluv čovek čita sa usana."
+        ],
+        [
+            "el médico",
+            "lekar",
+            "El médico revisa los ojos.",
+            "Lekar proverava oči."
+        ],
+        [
+            "la revisión",
+            "provera",
+            "La revisión de la vista es gratuita.",
+            "Provera vida je besplatna."
+        ],
+        [
+            "la salud",
+            "zdravlje",
+            "La salud de los ojos es muy importante.",
+            "Zdravlje očiju je veoma važno."
+        ],
+        [
+            "claro",
+            "jasan",
+            "Ahora veo claro.",
+            "Sada vidim jasno."
+        ]
+    ],
+    "story": {
+        "title_es": "En el médico",
+        "title_sr": "Kod lekara",
+        "text": "Voy{idem|ir} al{kod|a} médico{lekara|médico}. Veo{vidim|ver} mal{loše|mal} de{—|de} lejos{daleka|lejos}, y{i|y} mamá{mama|mamá} dice{kaže|decir} que{da|que} necesito{trebaju mi|necesitar} gafas{naočare|gafas}. En{u|en} la{—|el} consulta{ordinaciji|consulta} hay{ima|haber} un{jedan|un} microscopio{mikroskop|microscopio} y{i|y} una{jedna|un} lupa{lupa|lupa}.\n\nEl{—|el} médico{lekar|médico} me{mi|me} revisa{proverava|revisar} la{—|el} vista{vid|vista}. Miro{gledam|mirar} las{—|el} letras{slova|letra} en{na|en} la{—|el} pared{zidu|pared}: no{ne|no} las{ih|las} veo{vidim|ver} claro{jasno|claro}. Después{posle|después} mide{proverava|medir} mi{moj|mi} oído{sluh|oído}. Me{mi|me} pone{stavlja|poner} unos{jedne|uno} auriculares{slušalice|auricular} y{i|y} escucho{slušam|escuchar} un{jedan|un} sonido{zvuk|sonido} suave{tih|suave}.\n\nMi{moj|mi} oído{sluh|oído} es{je|ser} bueno{dobar|bueno}, pero{ali|pero} soy{ja sam|ser} miope{kratkovid|miope}. El{—|el} médico{lekar|médico} me{mi|me} receta{propisuje|recetar} unas{jedne|uno} gafas{naočare|gafas}. ¡La{—|el} salud{zdravlje|salud} de{—|de} los{—|el} ojos{očiju|ojo} es{je|ser} muy{veoma|muy} importante{važno|importante}!"
+    }
+}
