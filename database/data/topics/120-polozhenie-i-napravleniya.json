@@ -1,0 +1,313 @@
+{
+    "slug": "polozhenie-i-napravleniya",
+    "name_es": "Posición y dirección",
+    "name_sr": "Položaj i pravci",
+    "description": "Gore, dole, levo, desno i gde se šta nalazi",
+    "words": [
+        [
+            "arriba",
+            "gore",
+            "Mira arriba.",
+            "Pogledaj gore."
+        ],
+        [
+            "abajo",
+            "dole",
+            "El ascensor baja.",
+            "Lift ide dole."
+        ],
+        [
+            "adelante",
+            "napred",
+            "Ve adelante.",
+            "Idi napred."
+        ],
+        [
+            "atrás",
+            "nazad",
+            "Da un paso atrás.",
+            "Napravi korak nazad."
+        ],
+        [
+            "a la izquierda",
+            "ulevo",
+            "Gira a la izquierda.",
+            "Skreni ulevo."
+        ],
+        [
+            "a la derecha",
+            "udesno",
+            "Gira a la derecha.",
+            "Skreni udesno."
+        ],
+        [
+            "recto",
+            "pravo",
+            "Ve recto hasta la esquina.",
+            "Idi pravo do ugla."
+        ],
+        [
+            "por la izquierda",
+            "sleva",
+            "Por la izquierda hay un armario.",
+            "Sleva stoji orman."
+        ],
+        [
+            "por la derecha",
+            "zdesna",
+            "Por la derecha está la ventana.",
+            "Zdesna je prozor."
+        ],
+        [
+            "desde arriba",
+            "odozgo",
+            "La nieve cae desde arriba.",
+            "Odozgo pada sneg."
+        ],
+        [
+            "desde abajo",
+            "odozdo",
+            "Se oye ruido desde abajo.",
+            "Odozdo se čuje buka."
+        ],
+        [
+            "delante",
+            "sprijeda",
+            "El conductor va delante.",
+            "Sprijeda sedi vozač."
+        ],
+        [
+            "detrás",
+            "pozadi",
+            "Los niños van detrás.",
+            "Pozadi idu deca."
+        ],
+        [
+            "dentro",
+            "unutra",
+            "Dentro hace calor.",
+            "Unutra je toplo."
+        ],
+        [
+            "fuera",
+            "spolja",
+            "Fuera hace frío.",
+            "Spolja je hladno."
+        ],
+        [
+            "al lado",
+            "pored",
+            "La tienda está al lado.",
+            "Prodavnica je pored."
+        ],
+        [
+            "cerca de",
+            "oko",
+            "Un árbol crece cerca de la casa.",
+            "Kraj kuće raste drvo."
+        ],
+        [
+            "alrededor",
+            "okolo",
+            "Alrededor de la casa hay un jardín.",
+            "Okolo kuće je bašta."
+        ],
+        [
+            "lejos",
+            "daleko",
+            "La escuela está lejos.",
+            "Škola je daleko."
+        ],
+        [
+            "cerca",
+            "blizu",
+            "La parada está cerca.",
+            "Stanica je blizu."
+        ],
+        [
+            "aquí",
+            "ovde",
+            "Mi abuela vive aquí.",
+            "Ovde živi moja baka."
+        ],
+        [
+            "allí",
+            "tamo",
+            "El parque está allí.",
+            "Tamo je park."
+        ],
+        [
+            "acá",
+            "ovde",
+            "La llave está aquí mismo.",
+            "Ovde leži ključ."
+        ],
+        [
+            "por todas partes",
+            "svuda",
+            "Por todas partes hay limpieza.",
+            "Svuda je čisto."
+        ],
+        [
+            "en ninguna parte",
+            "nigde",
+            "La llave no está en ninguna parte.",
+            "Ključa nigde nema."
+        ],
+        [
+            "dónde",
+            "gde",
+            "¿Dónde está la estación?",
+            "Gde je stanica?"
+        ],
+        [
+            "adónde",
+            "kuda",
+            "¿Adónde vas?",
+            "Kuda ideš?"
+        ],
+        [
+            "de dónde",
+            "odakle",
+            "¿De dónde has venido?",
+            "Odakle si došao?"
+        ],
+        [
+            "el centro",
+            "centar",
+            "Vivimos en el centro de la ciudad.",
+            "Živimo u centru grada."
+        ],
+        [
+            "el medio",
+            "sredina",
+            "La mesa está en el medio de la habitación.",
+            "Sto stoji u sredini sobe."
+        ],
+        [
+            "el borde",
+            "ivica",
+            "No te pongas en el borde.",
+            "Ne stoj na ivici."
+        ],
+        [
+            "la esquina",
+            "ugao",
+            "En la esquina hay una lámpara.",
+            "U uglu stoji lampa."
+        ],
+        [
+            "el lado",
+            "strana",
+            "La farmacia está al otro lado de la calle.",
+            "Sa druge strane ulice je apoteka."
+        ],
+        [
+            "izquierdo",
+            "levi",
+            "Me duele la mano izquierda.",
+            "Leva ruka boli."
+        ],
+        [
+            "derecho",
+            "desni",
+            "Tengo cansada la pierna derecha.",
+            "Desna noga je umorna."
+        ],
+        [
+            "superior",
+            "gornji",
+            "El estante superior está vacío.",
+            "Gornja polica je prazna."
+        ],
+        [
+            "inferior",
+            "donji",
+            "La planta inferior es una tienda.",
+            "Donji sprat je prodavnica."
+        ],
+        [
+            "delantero",
+            "prednji",
+            "La puerta delantera está abierta.",
+            "Prednja vrata su otvorena."
+        ],
+        [
+            "trasero",
+            "zadnji",
+            "El patio trasero es grande.",
+            "Zadnje dvorište je veliko."
+        ],
+        [
+            "central",
+            "srednji",
+            "El cajón central está cerrado.",
+            "Srednja fioka je zatvorena."
+        ],
+        [
+            "lejano",
+            "dalek",
+            "El bosque lejano es oscuro.",
+            "Daleka šuma je mračna."
+        ],
+        [
+            "primero",
+            "prvi",
+            "La primera calle a la derecha.",
+            "Prva ulica udesno."
+        ],
+        [
+            "último",
+            "poslednji",
+            "La última casa está en la esquina.",
+            "Poslednja kuća je na uglu."
+        ],
+        [
+            "entre",
+            "između",
+            "El libro está entre los cuadernos.",
+            "Knjiga leži između svezaka."
+        ],
+        [
+            "delante de",
+            "ispred",
+            "Un coche está delante de la casa.",
+            "Ispred kuće stoji auto."
+        ],
+        [
+            "encima de",
+            "iznad",
+            "Una lámpara cuelga encima de la mesa.",
+            "Iznad stola visi lampa."
+        ],
+        [
+            "debajo de",
+            "ispod",
+            "El gato duerme debajo de la mesa.",
+            "Mačak spava ispod stola."
+        ],
+        [
+            "enfrente",
+            "preko",
+            "La tienda está enfrente, al otro lado de la carretera.",
+            "Preko puta je prodavnica."
+        ],
+        [
+            "en medio de",
+            "usred",
+            "En medio del patio crece un roble.",
+            "Usred dvorišta raste hrast."
+        ],
+        [
+            "frente a",
+            "naspram",
+            "Frente a la escuela hay un parque.",
+            "Naspram škole je park."
+        ]
+    ],
+    "story": {
+        "title_es": "¿Dónde está el libro?",
+        "title_sr": "Gde je knjiga?",
+        "text": "¿Dónde{gde|dónde} está{je|estar} mi{moja|mi} libro{knjiga|libro}? Lo{je|lo} busco{tražim|buscar} por{svuda|por todas partes} todas{—|todo} partes{—|parte}. Miro{gledam|mirar} arriba{gore|arriba} y{i|y} abajo{dole|abajo}, pero{ali|pero} no{ne|no} está{je|estar} en{nigde|en ninguna parte} ninguna{—|ninguno} parte{—|parte}.\n\nMi{moj|mi} hermano{brat|hermano} dice{kaže|decir}: «Mira{pogledaj|mirar} debajo{ispod|debajo de} de{—|de} la{—|el} mesa{stola|mesa}». Miro{gledam|mirar}: no{ne|no} está{je|estar} allí{tamo|allí}. «Mira{pogledaj|mirar} detrás{iza|detrás} del{—|de} sofá{kauča|sofá}», dice{kaže|decir} mamá{mama|mamá}. Tampoco{ni|tampoco} está{je|estar} allí{tamo|allí}. El{—|el} libro{knjiga|libro} no{nije|no} está{—|estar} ni{ni|ni} cerca{blizu|cerca} ni{ni|ni} lejos{daleko|lejos}.\n\nDe{iznenada|de} repente{—|repente} papá{tata|papá} dice{kaže|decir}: «Mira{pogledaj|mirar} en{u|en} el{—|el} medio{sredinu|medio} de{—|de} la{—|el} estantería{police|estantería}». El{—|el} libro{knjiga|libro} está{je|estar} entre{među|entre} dos{dva|dos} cuadernos{sveske|cuaderno}. ¡Aquí{ovde|aquí} está{je|estar}!"
+    }
+}

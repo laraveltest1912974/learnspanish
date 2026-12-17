@@ -1,0 +1,313 @@
+{
+    "slug": "russkaya-kuhnya",
+    "name_es": "La cocina rusa",
+    "name_sr": "Ruska kuhinja",
+    "description": "Tradicionalna jela, napici i gostoprimstvo",
+    "words": [
+        [
+            "el borsch",
+            "boršč",
+            "El borsch es una sopa roja de remolacha.",
+            "Boršč je crvena supa od cvekle."
+        ],
+        [
+            "la sopa de col",
+            "kupus-čorba",
+            "La sopa de col se hace con repollo.",
+            "Kupus-čorba se kuva od kupusa."
+        ],
+        [
+            "los pelmeni",
+            "pelmeni",
+            "Los pelmeni se cuecen en agua.",
+            "Pelmeni se kuvaju u vodi."
+        ],
+        [
+            "las crepes",
+            "palačinke",
+            "Las crepes se comen con nata agria.",
+            "Palačinke se jedu sa pavlakom."
+        ],
+        [
+            "los pirozhki",
+            "pirošće",
+            "La abuela hornea pirozhki.",
+            "Baka peče pirošće."
+        ],
+        [
+            "la kulebiaka",
+            "kulebjaka",
+            "La kulebiaka es un pastel grande.",
+            "Kulebjaka je velika pita."
+        ],
+        [
+            "el rasstegai",
+            "rastegaj",
+            "El rasstegai es un pastel de pescado.",
+            "Rastegaj je pirošće sa ribom."
+        ],
+        [
+            "los rollitos de col",
+            "sarma",
+            "Los rollitos de col se hacen con repollo.",
+            "Sarma se sprema od kupusa."
+        ],
+        [
+            "las hamburguesas",
+            "pljeskavice",
+            "Las hamburguesas se sirven con puré.",
+            "Pljeskavice se služe sa pireom."
+        ],
+        [
+            "el strogonoff",
+            "bef stroganov",
+            "El strogonoff es carne en salsa.",
+            "Bef stroganov je meso u sosu."
+        ],
+        [
+            "el pilaf",
+            "pilav",
+            "El pilaf se cocina con carne.",
+            "Pilav se sprema sa mesom."
+        ],
+        [
+            "el trigo sarraceno",
+            "heljda",
+            "El trigo sarraceno es unas gachas favoritas.",
+            "Heljda je omiljena kaša."
+        ],
+        [
+            "las gachas",
+            "kaša",
+            "Las gachas con leche están ricas.",
+            "Kaša na mleku je ukusna."
+        ],
+        [
+            "la ensalada de remolacha",
+            "vinegret",
+            "La ensalada de remolacha lleva patata.",
+            "Vinegret se pravi od cvekle."
+        ],
+        [
+            "la ensaladilla rusa",
+            "olivje salata",
+            "La ensaladilla rusa se sirve en Año Nuevo.",
+            "Olivje salata se služi za Novu godinu."
+        ],
+        [
+            "el arenque",
+            "haringa",
+            "El arenque con cebolla es un aperitivo.",
+            "Haringa sa lukom je predjelo."
+        ],
+        [
+            "el caviar",
+            "ikra",
+            "El caviar rojo es comida de fiesta.",
+            "Crvena ikra je svečano jelo."
+        ],
+        [
+            "la gelatina de carne",
+            "žele od mesa",
+            "La gelatina de carne se come con rábano picante.",
+            "Žele od mesa se jede sa renom."
+        ],
+        [
+            "la sopa fría",
+            "okroška",
+            "En verano comemos sopa fría.",
+            "Leti jedemo okrošku."
+        ],
+        [
+            "la sopa de pescado",
+            "riblja čorba",
+            "La sopa de pescado se cocina al fuego.",
+            "Riblja čorba se kuva na vatri."
+        ],
+        [
+            "la solyanka",
+            "soljanka",
+            "La solyanka es picante y ácida.",
+            "Soljanka je ljuta i kisela."
+        ],
+        [
+            "las tortitas de requesón",
+            "sirnice",
+            "Las tortitas de requesón se fríen en la sartén.",
+            "Sirnice se prže u tiganju."
+        ],
+        [
+            "los buñuelos",
+            "uštipci",
+            "Los buñuelos se comen con mermelada.",
+            "Uštipci se jedu sa džemom."
+        ],
+        [
+            "el requesón",
+            "svež sir",
+            "El requesón se añade a las tortitas.",
+            "Svež sir se dodaje u sirnice."
+        ],
+        [
+            "la nata agria",
+            "kisela pavlaka",
+            "Con el borsch la nata agria es obligatoria.",
+            "Kisela pavlaka uz boršč je obavezna."
+        ],
+        [
+            "el kvas",
+            "kvas",
+            "El kvas se bebe frío.",
+            "Kvas se pije hladan."
+        ],
+        [
+            "el zumo de frutos rojos",
+            "sok od bobica",
+            "El zumo de frutos rojos se hace con arándanos.",
+            "Sok od bobica se pravi od žuravine."
+        ],
+        [
+            "la compota",
+            "kompot",
+            "La compota de manzana es dulce.",
+            "Kompot od jabuka je sladak."
+        ],
+        [
+            "el kissel",
+            "kisel",
+            "El kissel es espeso y dulce.",
+            "Kisel je gust i sladak."
+        ],
+        [
+            "el pan de especias",
+            "medenjak",
+            "El pan de especias huele a miel.",
+            "Medenjak miriše na med."
+        ],
+        [
+            "la mermelada",
+            "džem",
+            "La mermelada se hace en verano.",
+            "Džem se kuva leti."
+        ],
+        [
+            "la miel",
+            "med",
+            "Con el té se sirve miel.",
+            "Med se služi uz čaj."
+        ],
+        [
+            "el pan",
+            "hleb",
+            "El pan es lo principal en la mesa.",
+            "Hleb je glavno na stolu."
+        ],
+        [
+            "los bizcochos secos",
+            "dvopek",
+            "Los bizcochos secos se comen con té.",
+            "Dvopek se jede sa čajem."
+        ],
+        [
+            "el repollo",
+            "kupus",
+            "El repollo fermentado es muy sano.",
+            "Kiseli kupus je veoma zdrav."
+        ],
+        [
+            "el pepino",
+            "krastavac",
+            "Un pepino en vinagre es un aperitivo.",
+            "Kiseli krastavac je predjelo."
+        ],
+        [
+            "las setas",
+            "pečurke",
+            "Las setas se recogen en el bosque.",
+            "Pečurke se beru u šumi."
+        ],
+        [
+            "el rábano picante",
+            "ren",
+            "El rábano picante pica mucho.",
+            "Ren je veoma ljut."
+        ],
+        [
+            "la mostaza",
+            "senf",
+            "La mostaza se come con carne.",
+            "Senf se jede sa mesom."
+        ],
+        [
+            "la estufa",
+            "peć",
+            "Los pasteles se hornean en la estufa.",
+            "Pite se peku u peći."
+        ],
+        [
+            "el samovar",
+            "samovar",
+            "El samovar hierve en la mesa.",
+            "Samovar ključa na stolu."
+        ],
+        [
+            "el mantel",
+            "stolnjak",
+            "El mantel de la mesa es blanco.",
+            "Stolnjak na stolu je beo."
+        ],
+        [
+            "la hospitalidad",
+            "gostoprimstvo",
+            "La hospitalidad rusa es muy conocida.",
+            "Rusko gostoprimstvo je poznato."
+        ],
+        [
+            "hospitalario",
+            "gostoljubiv",
+            "La anfitriona hospitalaria pone la mesa.",
+            "Gostoljubiva domaćica postavlja sto."
+        ],
+        [
+            "tradicional",
+            "tradicionalan",
+            "Es un plato tradicional.",
+            "Ovo je tradicionalno jelo."
+        ],
+        [
+            "casero",
+            "domaći",
+            "El pastel casero es más rico.",
+            "Domaća pita je ukusnija."
+        ],
+        [
+            "sustancioso",
+            "sitan",
+            "La sopa de col es una sopa sustanciosa.",
+            "Kupus-čorba je sitna supa."
+        ],
+        [
+            "preparar",
+            "spremati",
+            "A la abuela le encanta preparar comida.",
+            "Baka voli da kuva."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "La mesa de fiesta está puesta.",
+            "Svečani sto je postavljen."
+        ],
+        [
+            "el plato",
+            "jelo",
+            "En la mesa hay muchos platos.",
+            "Na stolu ima mnogo jela."
+        ]
+    ],
+    "story": {
+        "title_es": "Una mesa de fiesta",
+        "title_sr": "Svečani sto",
+        "text": "Hoy{danas|hoy} es{je|ser} un{jedan|un} día{dan|día} de{—|de} fiesta{praznika|fiesta}. La{—|el} abuela{baka|abuela} prepara{priprema|preparar} una{jednu|un} mesa{sto|mesa} grande{veliki|grande}. Pone{stavlja|poner} un{jedan|un} mantel{stolnjak|mantel} blanco{beli|blanco} y{i|y} el{—|el} samovar{samovar|samovar}. La{—|el} hospitalidad{gostoprimstvo|hospitalidad} rusa{rusko|ruso} es{je|ser} muy{veoma|muy} conocida{poznato|conocido}.\n\nEn{na|en} la{—|el} mesa{stolu|mesa} hay{ima|haber} muchos{mnogo|mucho} platos{jela|plato} tradicionales{tradicionalnih|tradicional}: borsch{boršč|borsch} con{sa|con} nata{pavlakom|nata} agria{kiselom|agrio}, pelmeni{pelmeni|pelmeni}, crepes{palačinke|crepe} y{i|y} pirozhki{pirošće|pirozhki}. También{takođe|también} hay{ima|haber} ensaladilla{olivje salata|ensaladilla} rusa{—|ruso} y{i|y} arenque{haringa|arenque} con{sa|con} cebolla{lukom|cebolla}.\n\nPara{za|para} beber{piće|beber} hay{ima|haber} kvas{kvas|kvas} y{i|y} compota{kompot|compota}. De{za|de} postre{desert|postre} hay{ima|haber} pan{medenjak|pan} de{—|de} especias{—|especia}, mermelada{džem|mermelada} y{i|y} miel{med|miel}. ¡Todo{sve|todo} es{je|ser} casero{domaće|casero} y{i|y} muy{veoma|muy} sabroso{ukusno|sabroso}!"
+    }
+}

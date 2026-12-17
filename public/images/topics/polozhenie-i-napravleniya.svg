@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#fce7f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- arrows cross -->
+  <g fill="#6366f1">
+    <path d="M160 20 l24 30 h-16 v28 h-16 v-28 h-16z"/>
+    <path d="M160 180 l-24 -30 h16 v-28 h16 v28 h16z"/>
+    <path d="M70 100 l30 -24 v16 h28 v16 h-28 v16z"/>
+    <path d="M250 100 l-30 24 v-16 h-28 v-16 h28 v-16z"/>
+  </g>
+  <circle cx="160" cy="100" r="18" fill="#fff" stroke="#6366f1" stroke-width="4"/>
+  <circle cx="160" cy="100" r="6" fill="#ec4899"/>
+  <!-- small things: box and ball around the center -->
+  <g transform="translate(48 46)"><rect width="30" height="30" rx="5" fill="#f59e0b"/><path d="M0 12 h30" stroke="#b45309" stroke-width="3"/></g>
+  <circle cx="276" cy="56" r="16" fill="#22c55e"/>
+  <g transform="translate(46 144)"><path d="M0 0 l16 -26 l16 26z" fill="#ef4444"/></g>
+  <g transform="translate(260 150)"><rect width="32" height="24" rx="4" fill="#38bdf8"/><circle cx="16" cy="12" r="5" fill="#fff"/></g>
+</svg>

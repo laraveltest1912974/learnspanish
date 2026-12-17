@@ -1,0 +1,313 @@
+{
+    "slug": "goroda-rossii",
+    "name_es": "Ciudades de Rusia",
+    "name_sr": "Gradovi Rusije",
+    "description": "Poznati ruski gradovi, reke i znamenitosti",
+    "words": [
+        [
+            "Moscú",
+            "Moskva",
+            "Moscú es la capital de Rusia.",
+            "Moskva je glavni grad Rusije."
+        ],
+        [
+            "San Petersburgo",
+            "Sankt Peterburg",
+            "San Petersburgo está en el Nevá.",
+            "Sankt Peterburg stoji na Nevi."
+        ],
+        [
+            "Kazán",
+            "Kazanj",
+            "Kazán está en el Volga.",
+            "Kazanj se nalazi na Volgi."
+        ],
+        [
+            "Nóvgorod",
+            "Novgorod",
+            "Nóvgorod es una ciudad muy antigua.",
+            "Novgorod je veoma drevan grad."
+        ],
+        [
+            "Sochi",
+            "Soči",
+            "Sochi está en la costa del mar.",
+            "Soči je na obali mora."
+        ],
+        [
+            "Ekaterimburgo",
+            "Jekaterinburg",
+            "Ekaterimburgo está en los Urales.",
+            "Jekaterinburg se nalazi na Uralu."
+        ],
+        [
+            "Novosibirsk",
+            "Novosibirsk",
+            "Novosibirsk es una gran ciudad de Siberia.",
+            "Novosibirsk je veliki grad Sibira."
+        ],
+        [
+            "Vladivostok",
+            "Vladivostok",
+            "Vladivostok está lejos, en el este.",
+            "Vladivostok je daleko na istoku."
+        ],
+        [
+            "Kaliningrado",
+            "Kalinjingrad",
+            "Kaliningrado está en el oeste.",
+            "Kalinjingrad je na zapadu."
+        ],
+        [
+            "Volgogrado",
+            "Volgograd",
+            "Volgogrado está en el Volga.",
+            "Volgograd leži na reci Volgi."
+        ],
+        [
+            "Samara",
+            "Samara",
+            "Samara es una ciudad del Volga.",
+            "Samara je grad na Volgi."
+        ],
+        [
+            "Omsk",
+            "Omsk",
+            "Omsk está en Siberia.",
+            "Omsk je u Sibiru."
+        ],
+        [
+            "Irkutsk",
+            "Irkutsk",
+            "Irkutsk está cerca del Baikal.",
+            "Irkutsk je blizu Bajkala."
+        ],
+        [
+            "Múrmansk",
+            "Murmansk",
+            "Múrmansk está lejos, en el norte.",
+            "Murmansk je daleko na severu."
+        ],
+        [
+            "Pskov",
+            "Pskov",
+            "Pskov es una ciudad antigua.",
+            "Pskov je star grad."
+        ],
+        [
+            "Tula",
+            "Tula",
+            "Tula es famosa por su pan de especias.",
+            "Tula je poznata po medenjacima."
+        ],
+        [
+            "Yaroslavl",
+            "Jaroslavlj",
+            "Yaroslavl está en el Volga.",
+            "Jaroslavlj stoji na Volgi."
+        ],
+        [
+            "Súzdal",
+            "Suzdalj",
+            "Súzdal es una ciudad pequeña y hermosa.",
+            "Suzdalj je mali lep grad."
+        ],
+        [
+            "la capital",
+            "glavni grad",
+            "La capital del país es Moscú.",
+            "Glavni grad zemlje je Moskva."
+        ],
+        [
+            "la ciudad",
+            "grad",
+            "Cada ciudad tiene su historia.",
+            "Svaki grad ima svoju istoriju."
+        ],
+        [
+            "el centro",
+            "centar",
+            "Vamos al centro de la ciudad.",
+            "Idemo u centar grada."
+        ],
+        [
+            "el kremlin",
+            "kremlj",
+            "El kremlin está en una colina.",
+            "Kremlj stoji na brdu."
+        ],
+        [
+            "la plaza",
+            "trg",
+            "En la plaza hay muchos turistas.",
+            "Na trgu ima mnogo turista."
+        ],
+        [
+            "la catedral",
+            "sabor",
+            "La catedral es muy antigua.",
+            "Sabor je veoma star."
+        ],
+        [
+            "el metro",
+            "metro",
+            "Moscú tiene un metro precioso.",
+            "U Moskvi je lepo metro."
+        ],
+        [
+            "la estación",
+            "stanica",
+            "El tren sale de la estación.",
+            "Voz polazi sa stanice."
+        ],
+        [
+            "el tren",
+            "voz",
+            "El tren va a Siberia.",
+            "Voz ide u Sibir."
+        ],
+        [
+            "el río",
+            "reka",
+            "Por la ciudad pasa un río.",
+            "Kroz grad teče reka."
+        ],
+        [
+            "el Volga",
+            "Volga",
+            "El Volga es el río más largo de Europa.",
+            "Volga je najduža reka Evrope."
+        ],
+        [
+            "el Nevá",
+            "Neva",
+            "El Nevá pasa por San Petersburgo.",
+            "Neva teče kroz Sankt Peterburg."
+        ],
+        [
+            "el Baikal",
+            "Bajkal",
+            "El Baikal es el lago más profundo.",
+            "Bajkal je najdublje jezero."
+        ],
+        [
+            "los Urales",
+            "Ural",
+            "Los Urales separan Europa de Asia.",
+            "Ural razdvaja Evropu od Azije."
+        ],
+        [
+            "Siberia",
+            "Sibir",
+            "Siberia es muy grande.",
+            "Sibir je veoma velik."
+        ],
+        [
+            "el norte",
+            "sever",
+            "En el norte hace frío.",
+            "Na severu je hladno."
+        ],
+        [
+            "el sur",
+            "jug",
+            "En el sur hace calor.",
+            "Na jugu je toplo."
+        ],
+        [
+            "el oeste",
+            "zapad",
+            "Kaliningrado está en el oeste.",
+            "Kalinjingrad je na zapadu."
+        ],
+        [
+            "el este",
+            "istok",
+            "Vladivostok está en el este.",
+            "Vladivostok je na istoku."
+        ],
+        [
+            "la población",
+            "stanovništvo",
+            "La población de Moscú es enorme.",
+            "Stanovništvo Moskve je ogromno."
+        ],
+        [
+            "la distancia",
+            "rastojanje",
+            "La distancia entre las ciudades es grande.",
+            "Rastojanje između gradova je veliko."
+        ],
+        [
+            "el viaje",
+            "putovanje",
+            "El viaje dura una semana.",
+            "Putovanje traje nedelju dana."
+        ],
+        [
+            "la atracción",
+            "znamenitost",
+            "Aquí hay muchas atracciones.",
+            "Ovde ima mnogo znamenitosti."
+        ],
+        [
+            "el turista",
+            "turista",
+            "El turista fotografía la catedral.",
+            "Turista fotografiše sabor."
+        ],
+        [
+            "el hotel",
+            "hotel",
+            "El hotel está en el centro.",
+            "Hotel je u centru."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "En el museo hay muchos cuadros.",
+            "U muzeju ima mnogo slika."
+        ],
+        [
+            "antiguo",
+            "star",
+            "Es una ciudad antigua.",
+            "Ovo je stari grad."
+        ],
+        [
+            "enorme",
+            "ogroman",
+            "Rusia es un país enorme.",
+            "Rusija je ogromna zemlja."
+        ],
+        [
+            "septentrional",
+            "severni",
+            "La ciudad septentrional es muy fría.",
+            "Severni grad je veoma hladan."
+        ],
+        [
+            "meridional",
+            "južni",
+            "La ciudad meridional es muy cálida.",
+            "Južni grad je veoma topao."
+        ],
+        [
+            "lejano",
+            "dalek",
+            "Es un camino lejano.",
+            "Ovo je dalek put."
+        ],
+        [
+            "hermoso",
+            "lep",
+            "Una ciudad hermosa atrae a los turistas.",
+            "Lep grad privlači turiste."
+        ]
+    ],
+    "story": {
+        "title_es": "Un viaje por Rusia",
+        "title_sr": "Putovanje po Rusiji",
+        "text": "Este{ovog|este} verano{leta|verano} viajamos{putujemo|viajar} por{po|por} Rusia{Rusiji|Rusia}. Empezamos{počinjemo|empezar} en{u|en} Moscú{Moskvi|Moscú}, la{—|el} capital{glavnom gradu|capital}. Vemos{vidimo|ver} el{—|el} kremlin{kremlj|kremlin}, la{—|el} plaza{trg|plaza} y{i|y} una{jednu|un} catedral{sabor|catedral} muy{veoma|muy} antigua{staru|antiguo}. Viajamos{putujemo|viajar} en{u|en} el{—|el} metro{metrou|metro}.\n\nDespués{posle|después} vamos{idemo|ir} en{u|en} tren{voz|tren} a{u|a} San{Sankt|san} Petersburgo{Peterburg|Petersburgo}, que{koji|que} está{je|estar} en{na|en} el{—|el} norte{severu|norte}. Visitamos{posećujemo|visitar} un{jedan|un} museo{muzej|museo} y{i|y} paseamos{šetamo|pasear} junto{pored|junto} el{—|el} río{reke|río}. Más{dalje|más} lejos{—|lejos}, en{u|en} Kazán{Kazanju|Kazán}, vemos{vidimo|ver} el{—|el} Volga{Volgu|Volga}.\n\nEl{—|el} viaje{putovanje|viaje} es{je|ser} largo{dugo|largo}: la{—|el} distancia{rastojanje|distancia} entre{između|entre} las{—|el} ciudades{gradova|ciudad} es{je|ser} grande{veliko|grande}. Llegamos{stižemo|llegar} hasta{do|hasta} Siberia{Sibira|Siberia} y{i|y} el{—|el} Baikal{Bajkala|Baikal}. ¡Rusia{Rusija|Rusia} es{je|ser} un{jedna|un} país{zemlja|país} enorme{ogromna|enorme}!"
+    }
+}

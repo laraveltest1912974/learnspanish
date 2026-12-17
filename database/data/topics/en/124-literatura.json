@@ -1,0 +1,210 @@
+{
+    "name": "Literature",
+    "description": "Books, writers, poems and reading",
+    "words": [
+        [
+            "literature",
+            "I love Russian literature."
+        ],
+        [
+            "book",
+            "The book lies on the table."
+        ],
+        [
+            "novel",
+            "This is a long novel."
+        ],
+        [
+            "short story",
+            "The short story is very short."
+        ],
+        [
+            "novella",
+            "This novella is known to everyone."
+        ],
+        [
+            "poem",
+            "I learned the poem by heart."
+        ],
+        [
+            "long poem",
+            "The long poem consists of chapters."
+        ],
+        [
+            "fairy tale",
+            "A fairy tale for children."
+        ],
+        [
+            "fable",
+            "Animals speak in a fable."
+        ],
+        [
+            "play",
+            "The play is staged in the theatre."
+        ],
+        [
+            "poet",
+            "The poet writes verses."
+        ],
+        [
+            "writer",
+            "The writer works on a novel."
+        ],
+        [
+            "author",
+            "The author of the book is famous."
+        ],
+        [
+            "hero",
+            "The hero of the novel is brave."
+        ],
+        [
+            "heroine",
+            "The heroine is very kind."
+        ],
+        [
+            "character",
+            "There are many characters in the book."
+        ],
+        [
+            "plot",
+            "The plot is very interesting."
+        ],
+        [
+            "theme",
+            "The theme of the book is love."
+        ],
+        [
+            "chapter",
+            "I read the first chapter."
+        ],
+        [
+            "page",
+            "There is a picture on the page."
+        ],
+        [
+            "line",
+            "I like this line."
+        ],
+        [
+            "rhyme",
+            "There is rhyme in verse."
+        ],
+        [
+            "rhythm",
+            "The poem has a beautiful rhythm."
+        ],
+        [
+            "prose",
+            "He writes prose."
+        ],
+        [
+            "publisher",
+            "The publisher released a new book."
+        ],
+        [
+            "library",
+            "We borrow books from the library."
+        ],
+        [
+            "reader",
+            "The reader likes detective stories."
+        ],
+        [
+            "critic",
+            "The critic wrote a review."
+        ],
+        [
+            "translation",
+            "The translation of the novel was difficult."
+        ],
+        [
+            "quote",
+            "This quote is famous."
+        ],
+        [
+            "title",
+            "The title of the book is short."
+        ],
+        [
+            "cover",
+            "The cover is beautiful."
+        ],
+        [
+            "bookmark",
+            "The bookmark lies between the pages."
+        ],
+        [
+            "classic author",
+            "Pushkin is a Russian classic."
+        ],
+        [
+            "classics",
+            "I like reading the classics."
+        ],
+        [
+            "bestseller",
+            "This book became a bestseller."
+        ],
+        [
+            "to read",
+            "In the evening I like to read."
+        ],
+        [
+            "to write",
+            "He likes writing short stories."
+        ],
+        [
+            "to compose",
+            "She composes poems."
+        ],
+        [
+            "to publish",
+            "The publisher publishes books."
+        ],
+        [
+            "to translate",
+            "He translates a novel."
+        ],
+        [
+            "to quote",
+            "Don't forget to quote the author."
+        ],
+        [
+            "to tell",
+            "Grandma tells fairy tales."
+        ],
+        [
+            "gripping",
+            "The novel is very gripping."
+        ],
+        [
+            "sad",
+            "The ending was sad."
+        ],
+        [
+            "funny",
+            "The story is very funny."
+        ],
+        [
+            "verse",
+            "I know this verse."
+        ],
+        [
+            "poetry",
+            "Poetry is my hobby."
+        ],
+        [
+            "inspiration",
+            "Inspiration came to the poet."
+        ],
+        [
+            "monument",
+            "A monument was erected to the poet."
+        ]
+    ],
+    "story": {
+        "title": "An evening with a book",
+        "text": "Por{in} la{the} tarde{evening} me{myself} siento{I sit} con{with} un{a} libro{book}. Me{me} encanta{I love} la{the} literatura{literature} rusa{Russian}. Leo{I read} una{a} novela{novel} larga{long} de{by} un{a} escritor{writer} famoso{famous}.\n\nEl{the} héroe{hero} de{of} la{the} novela{novel} es{is} valiente{brave}, y{and} la{the} heroína{heroine} es{is} muy{very} buena{good}. La{the} trama{plot} es{is} apasionante{gripping}. Leo{I read} un{a} capítulo{chapter} cada{every} noche{night} y{and} dejo{I put} el{the} marcapáginas{bookmark} entre{between} las{the} páginas{pages}.\n\nA{—} veces{—} leo{I read} poesía{poetry}. Me{me} gusta{I like} el{the} ritmo{rhythm} de{of} un{a} poema{poem} y{and} aprendo{I learn} un{a} verso{verse} de{by} memoria{—}. Los{the} clásicos{classics} son{are} mis{my} favoritos{favourites}. ¡Un{a} buen{good} libro{book} es{is} un{a} tesoro{treasure}!"
+    }
+}

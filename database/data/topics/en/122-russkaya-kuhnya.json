@@ -1,0 +1,210 @@
+{
+    "name": "Russian cuisine",
+    "description": "Traditional dishes, drinks and hospitality",
+    "words": [
+        [
+            "borscht",
+            "Borscht is a red beetroot soup."
+        ],
+        [
+            "shchi",
+            "Shchi is made from cabbage."
+        ],
+        [
+            "pelmeni",
+            "Pelmeni are boiled in water."
+        ],
+        [
+            "pancakes",
+            "Pancakes are eaten with sour cream."
+        ],
+        [
+            "pirozhki",
+            "Grandma bakes pirozhki."
+        ],
+        [
+            "kulebyaka",
+            "Kulebyaka is a big pie."
+        ],
+        [
+            "rasstegai",
+            "A rasstegai is a pie with fish."
+        ],
+        [
+            "stuffed cabbage",
+            "Stuffed cabbage is made from cabbage."
+        ],
+        [
+            "cutlets",
+            "Cutlets are served with mash."
+        ],
+        [
+            "beef stroganoff",
+            "Beef stroganoff is meat in sauce."
+        ],
+        [
+            "pilaf",
+            "Pilaf is cooked with meat."
+        ],
+        [
+            "buckwheat",
+            "Buckwheat is a favourite porridge."
+        ],
+        [
+            "porridge",
+            "Porridge made with milk is tasty."
+        ],
+        [
+            "vinaigrette",
+            "Vinaigrette is made from beetroot."
+        ],
+        [
+            "olivier salad",
+            "Olivier salad is served at New Year."
+        ],
+        [
+            "herring",
+            "Herring with onion is a starter."
+        ],
+        [
+            "caviar",
+            "Red caviar is festive food."
+        ],
+        [
+            "aspic",
+            "Aspic is eaten with horseradish."
+        ],
+        [
+            "okroshka",
+            "In summer we eat okroshka."
+        ],
+        [
+            "fish soup",
+            "Fish soup is cooked over a fire."
+        ],
+        [
+            "solyanka",
+            "Solyanka is spicy and sour."
+        ],
+        [
+            "cheese pancakes",
+            "Cheese pancakes are fried in a pan."
+        ],
+        [
+            "fritters",
+            "Fritters are eaten with jam."
+        ],
+        [
+            "curd",
+            "Curd is added to cheese pancakes."
+        ],
+        [
+            "sour cream",
+            "Sour cream with borscht is a must."
+        ],
+        [
+            "kvass",
+            "Kvass is drunk cold."
+        ],
+        [
+            "berry drink",
+            "Berry drink is made from cranberries."
+        ],
+        [
+            "compote",
+            "Apple compote is sweet."
+        ],
+        [
+            "kissel",
+            "Kissel is thick and sweet."
+        ],
+        [
+            "gingerbread",
+            "Gingerbread smells of honey."
+        ],
+        [
+            "jam",
+            "Jam is made in summer."
+        ],
+        [
+            "honey",
+            "Honey is served with tea."
+        ],
+        [
+            "bread",
+            "Bread is the main thing on the table."
+        ],
+        [
+            "rusks",
+            "Rusks are eaten with tea."
+        ],
+        [
+            "cabbage",
+            "Sauerkraut is very healthy."
+        ],
+        [
+            "cucumber",
+            "A pickled cucumber is a snack."
+        ],
+        [
+            "mushrooms",
+            "Mushrooms are picked in the forest."
+        ],
+        [
+            "horseradish",
+            "Horseradish is very hot."
+        ],
+        [
+            "mustard",
+            "Mustard is eaten with meat."
+        ],
+        [
+            "stove",
+            "Pies are baked in the stove."
+        ],
+        [
+            "samovar",
+            "The samovar boils on the table."
+        ],
+        [
+            "tablecloth",
+            "The tablecloth on the table is white."
+        ],
+        [
+            "hospitality",
+            "Russian hospitality is well known."
+        ],
+        [
+            "hospitable",
+            "The hospitable hostess lays the table."
+        ],
+        [
+            "traditional",
+            "This is a traditional dish."
+        ],
+        [
+            "homemade",
+            "Homemade pie is tastier."
+        ],
+        [
+            "filling",
+            "Shchi is a filling soup."
+        ],
+        [
+            "to cook",
+            "Grandma loves to cook."
+        ],
+        [
+            "table",
+            "The festive table is laid."
+        ],
+        [
+            "dish",
+            "There are many dishes on the table."
+        ]
+    ],
+    "story": {
+        "title": "A festive table",
+        "text": "Hoy{today} es{is} un{a} día{day} de{of} fiesta{holiday}. La{the} abuela{grandmother} prepara{prepares} una{a} mesa{table} grande{big}. Pone{puts} un{a} mantel{tablecloth} blanco{white} y{and} el{the} samovar{samovar}. La{the} hospitalidad{hospitality} rusa{Russian} es{is} muy{very} conocida{well known}.\n\nEn{on} la{the} mesa{table} hay{there are} muchos{many} platos{dishes} tradicionales{traditional}: borsch{borscht} con{with} nata{cream} agria{sour}, pelmeni{pelmeni}, crepes{pancakes} y{and} pirozhki{pirozhki}. También{also} hay{there is} ensaladilla{olivier} rusa{—} y{and} arenque{herring} con{with} cebolla{onion}.\n\nPara{for} beber{drink} hay{there is} kvas{kvass} y{and} compota{compote}. De{for} postre{dessert} hay{there is} pan{gingerbread} de{—} especias{—}, mermelada{jam} y{and} miel{honey}. ¡Todo{everything} es{is} casero{homemade} y{and} muy{very} sabroso{tasty}!"
+    }
+}

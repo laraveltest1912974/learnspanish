@@ -1,0 +1,210 @@
+{
+    "name": "Cities of Russia",
+    "description": "Famous Russian cities, rivers and sights",
+    "words": [
+        [
+            "Moscow",
+            "Moscow is the capital of Russia."
+        ],
+        [
+            "Saint Petersburg",
+            "Saint Petersburg stands on the Neva."
+        ],
+        [
+            "Kazan",
+            "Kazan is on the Volga."
+        ],
+        [
+            "Novgorod",
+            "Novgorod is a very ancient city."
+        ],
+        [
+            "Sochi",
+            "Sochi is on the sea coast."
+        ],
+        [
+            "Yekaterinburg",
+            "Yekaterinburg is in the Urals."
+        ],
+        [
+            "Novosibirsk",
+            "Novosibirsk is a big city of Siberia."
+        ],
+        [
+            "Vladivostok",
+            "Vladivostok is far in the east."
+        ],
+        [
+            "Kaliningrad",
+            "Kaliningrad is in the west."
+        ],
+        [
+            "Volgograd",
+            "Volgograd lies on the Volga."
+        ],
+        [
+            "Samara",
+            "Samara is a city on the Volga."
+        ],
+        [
+            "Omsk",
+            "Omsk is in Siberia."
+        ],
+        [
+            "Irkutsk",
+            "Irkutsk is near Baikal."
+        ],
+        [
+            "Murmansk",
+            "Murmansk is far in the north."
+        ],
+        [
+            "Pskov",
+            "Pskov is an old city."
+        ],
+        [
+            "Tula",
+            "Tula is known for its gingerbread."
+        ],
+        [
+            "Yaroslavl",
+            "Yaroslavl stands on the Volga."
+        ],
+        [
+            "Suzdal",
+            "Suzdal is a small beautiful town."
+        ],
+        [
+            "capital",
+            "The capital of the country is Moscow."
+        ],
+        [
+            "city",
+            "Every city has its own history."
+        ],
+        [
+            "centre",
+            "We go to the city centre."
+        ],
+        [
+            "kremlin",
+            "The kremlin stands on a hill."
+        ],
+        [
+            "square",
+            "There are many tourists in the square."
+        ],
+        [
+            "cathedral",
+            "The cathedral is very old."
+        ],
+        [
+            "metro",
+            "Moscow has a beautiful metro."
+        ],
+        [
+            "station",
+            "The train leaves from the station."
+        ],
+        [
+            "train",
+            "The train goes to Siberia."
+        ],
+        [
+            "river",
+            "A river flows through the city."
+        ],
+        [
+            "Volga",
+            "The Volga is Europe's longest river."
+        ],
+        [
+            "Neva",
+            "The Neva flows through Saint Petersburg."
+        ],
+        [
+            "Baikal",
+            "Baikal is the deepest lake."
+        ],
+        [
+            "the Urals",
+            "The Urals separate Europe from Asia."
+        ],
+        [
+            "Siberia",
+            "Siberia is very big."
+        ],
+        [
+            "north",
+            "It is cold in the north."
+        ],
+        [
+            "south",
+            "It is warm in the south."
+        ],
+        [
+            "west",
+            "Kaliningrad is in the west."
+        ],
+        [
+            "east",
+            "Vladivostok is in the east."
+        ],
+        [
+            "population",
+            "The population of Moscow is huge."
+        ],
+        [
+            "distance",
+            "The distance between the cities is large."
+        ],
+        [
+            "journey",
+            "The journey lasts a week."
+        ],
+        [
+            "sight",
+            "There are many sights here."
+        ],
+        [
+            "tourist",
+            "The tourist photographs the cathedral."
+        ],
+        [
+            "hotel",
+            "The hotel is in the centre."
+        ],
+        [
+            "museum",
+            "There are many paintings in the museum."
+        ],
+        [
+            "old",
+            "This is an old city."
+        ],
+        [
+            "huge",
+            "Russia is a huge country."
+        ],
+        [
+            "northern",
+            "The northern city is very cold."
+        ],
+        [
+            "southern",
+            "The southern city is very warm."
+        ],
+        [
+            "distant",
+            "This is a long way."
+        ],
+        [
+            "beautiful",
+            "A beautiful city attracts tourists."
+        ]
+    ],
+    "story": {
+        "title": "A trip across Russia",
+        "text": "Este{this} verano{summer} viajamos{we travel} por{across} Rusia{Russia}. Empezamos{we start} en{in} Moscú{Moscow}, la{the} capital{capital}. Vemos{we see} el{the} kremlin{kremlin}, la{the} plaza{square} y{and} una{a} catedral{cathedral} muy{very} antigua{old}. Viajamos{we travel} en{by} el{the} metro{metro}.\n\nDespués{then} vamos{we go} en{by} tren{train} a{to} San{Saint} Petersburgo{Petersburg}, que{which} está{is} en{on} el{the} norte{north}. Visitamos{we visit} un{a} museo{museum} y{and} paseamos{we walk} junto{by} el{the} río{river}. Más{further} lejos{—}, en{in} Kazán{Kazan}, vemos{we see} el{the} Volga{Volga}.\n\nEl{the} viaje{journey} es{is} largo{long}: la{the} distancia{distance} entre{between} las{the} ciudades{cities} es{is} grande{big}. Llegamos{we reach} hasta{as far as} Siberia{Siberia} y{and} el{the} Baikal{Baikal}. ¡Rusia{Russia} es{is} un{a} país{country} enorme{huge}!"
+    }
+}

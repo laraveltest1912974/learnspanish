@@ -1,0 +1,313 @@
+{
+    "slug": "literatura",
+    "name_es": "La literatura",
+    "name_sr": "Književnost",
+    "description": "Knjige, pisci, pesme i čitanje",
+    "words": [
+        [
+            "la literatura",
+            "književnost",
+            "Me encanta la literatura.",
+            "Volim rusku književnost."
+        ],
+        [
+            "el libro",
+            "knjiga",
+            "El libro está sobre la mesa.",
+            "Knjiga leži na stolu."
+        ],
+        [
+            "la novela",
+            "roman",
+            "Es una novela larga.",
+            "Ovo je dugačak roman."
+        ],
+        [
+            "el cuento",
+            "pripovetka",
+            "El cuento es muy corto.",
+            "Pripovetka je veoma kratka."
+        ],
+        [
+            "la novela corta",
+            "novela",
+            "Esta novela corta la conoce todo el mundo.",
+            "Ova novela je poznata svima."
+        ],
+        [
+            "el poema",
+            "pesma",
+            "Aprendí el poema de memoria.",
+            "Naučio sam pesmu napamet."
+        ],
+        [
+            "el poema épico",
+            "poema",
+            "El poema épico consta de capítulos.",
+            "Poema se sastoji od poglavlja."
+        ],
+        [
+            "el cuento de hadas",
+            "bajka",
+            "Un cuento de hadas para niños.",
+            "Bajka za decu."
+        ],
+        [
+            "la fábula",
+            "basna",
+            "En la fábula hablan los animales.",
+            "U basni govore životinje."
+        ],
+        [
+            "la obra de teatro",
+            "drama",
+            "La obra de teatro se representa en el teatro.",
+            "Dramu postavljaju u pozorištu."
+        ],
+        [
+            "el poeta",
+            "pesnik",
+            "El poeta escribe versos.",
+            "Pesnik piše stihove."
+        ],
+        [
+            "el escritor",
+            "pisac",
+            "El escritor trabaja en una novela.",
+            "Pisac radi na romanu."
+        ],
+        [
+            "el autor",
+            "autor",
+            "El autor del libro es famoso.",
+            "Autor knjige je poznat."
+        ],
+        [
+            "el héroe",
+            "junak",
+            "El héroe de la novela es valiente.",
+            "Junak romana je hrabar."
+        ],
+        [
+            "la heroína",
+            "junakinja",
+            "La heroína es muy buena.",
+            "Junakinja je veoma dobra."
+        ],
+        [
+            "el personaje",
+            "lik",
+            "En el libro hay muchos personajes.",
+            "U knjizi ima mnogo likova."
+        ],
+        [
+            "la trama",
+            "zaplet",
+            "La trama es muy interesante.",
+            "Zaplet je veoma zanimljiv."
+        ],
+        [
+            "el tema",
+            "tema",
+            "El tema del libro es el amor.",
+            "Tema knjige je ljubav."
+        ],
+        [
+            "el capítulo",
+            "poglavlje",
+            "Leí el primer capítulo.",
+            "Pročitao sam prvo poglavlje."
+        ],
+        [
+            "la página",
+            "stranica",
+            "En la página hay un dibujo.",
+            "Na stranici ima slika."
+        ],
+        [
+            "el verso",
+            "red (teksta)",
+            "Me gusta este verso.",
+            "Ovaj red mi se sviđa."
+        ],
+        [
+            "la rima",
+            "rima",
+            "En el verso hay rima.",
+            "U stihovima ima rime."
+        ],
+        [
+            "el ritmo",
+            "ritam",
+            "El poema tiene un ritmo precioso.",
+            "Poema ima lep ritam."
+        ],
+        [
+            "la prosa",
+            "proza",
+            "Escribe prosa.",
+            "On piše prozu."
+        ],
+        [
+            "la editorial",
+            "izdavačka kuća",
+            "La editorial publicó un libro nuevo.",
+            "Izdavačka kuća je izdala novu knjigu."
+        ],
+        [
+            "la biblioteca",
+            "biblioteka",
+            "Sacamos libros de la biblioteca.",
+            "Uzimamo knjige u biblioteci."
+        ],
+        [
+            "el lector",
+            "čitalac",
+            "Al lector le gustan las novelas policíacas.",
+            "Čitalac voli detektivske romane."
+        ],
+        [
+            "el crítico",
+            "kritičar",
+            "El crítico escribió una reseña.",
+            "Kritičar je napisao recenziju."
+        ],
+        [
+            "la traducción",
+            "prevod",
+            "La traducción de la novela fue difícil.",
+            "Prevod romana je bio težak."
+        ],
+        [
+            "la cita",
+            "citat",
+            "Esta cita es famosa.",
+            "Ovaj citat je poznat."
+        ],
+        [
+            "el título",
+            "naslov",
+            "El título del libro es corto.",
+            "Naslov knjige je kratak."
+        ],
+        [
+            "la cubierta",
+            "korice",
+            "La cubierta es bonita.",
+            "Korice su lepe."
+        ],
+        [
+            "el marcapáginas",
+            "obeleživač",
+            "El marcapáginas está entre las páginas.",
+            "Obeleživač je između stranica."
+        ],
+        [
+            "el clásico",
+            "klasik",
+            "Pushkin es un clásico ruso.",
+            "Puškin je ruski klasik."
+        ],
+        [
+            "los clásicos",
+            "klasika",
+            "Me gusta leer a los clásicos.",
+            "Volim da čitam klasiku."
+        ],
+        [
+            "el superventas",
+            "bestseler",
+            "Este libro se convirtió en un superventas.",
+            "Ova knjiga je postala bestseler."
+        ],
+        [
+            "leer",
+            "čitati",
+            "Por la noche me gusta leer.",
+            "Uveče volim da čitam."
+        ],
+        [
+            "escribir",
+            "pisati",
+            "Le gusta escribir cuentos.",
+            "On voli da piše pripovetke."
+        ],
+        [
+            "componer",
+            "smišljati",
+            "Ella compone poemas.",
+            "Ona smišlja stihove."
+        ],
+        [
+            "publicar",
+            "izdavati",
+            "La editorial publica libros.",
+            "Izdavačka kuća izdaje knjige."
+        ],
+        [
+            "traducir",
+            "prevoditi",
+            "Él traduce una novela.",
+            "On prevodi roman."
+        ],
+        [
+            "citar",
+            "citirati",
+            "No olvides citar al autor.",
+            "Ne zaboravi da citiraš autora."
+        ],
+        [
+            "contar",
+            "pričati",
+            "La abuela cuenta cuentos de hadas.",
+            "Baka priča bajke."
+        ],
+        [
+            "apasionante",
+            "zanimljiv",
+            "La novela es muy apasionante.",
+            "Roman je veoma zanimljiv."
+        ],
+        [
+            "triste",
+            "tužan",
+            "El final fue triste.",
+            "Kraj je bio tužan."
+        ],
+        [
+            "gracioso",
+            "smešan",
+            "El cuento es muy gracioso.",
+            "Pripovetka je veoma smešna."
+        ],
+        [
+            "la estrofa",
+            "stih",
+            "Conozco esta estrofa.",
+            "Ovaj stih znam."
+        ],
+        [
+            "la poesía",
+            "poezija",
+            "La poesía es mi afición.",
+            "Poezija je moje interesovanje."
+        ],
+        [
+            "la inspiración",
+            "inspiracija",
+            "Le llegó la inspiración al poeta.",
+            "Pesniku je došla inspiracija."
+        ],
+        [
+            "el monumento",
+            "spomenik",
+            "Al poeta le erigieron un monumento.",
+            "Pesniku su podigli spomenik."
+        ]
+    ],
+    "story": {
+        "title_es": "Una tarde con un libro",
+        "title_sr": "Veče uz knjigu",
+        "text": "Por{uveče|por} la{—|el} tarde{veče|tarde} me{se|me} siento{sedam|sentarse} con{sa|con} un{jednom|un} libro{knjigom|libro}. Me{mi|me} encanta{sviđa se|encantar} la{—|el} literatura{književnost|literatura} rusa{rusku|ruso}. Leo{čitam|leer} una{jedan|un} novela{roman|novela} larga{dug|largo} de{—|de} un{jednog|un} escritor{pisca|escritor} famoso{poznatog|famoso}.\n\nEl{—|el} héroe{junak|héroe} de{—|de} la{—|el} novela{romana|novela} es{je|ser} valiente{hrabar|valiente}, y{i|y} la{—|el} heroína{junakinja|heroína} es{je|ser} muy{veoma|muy} buena{dobra|bueno}. La{—|el} trama{zaplet|trama} es{je|ser} apasionante{zanimljiv|apasionante}. Leo{čitam|leer} un{jedno|un} capítulo{poglavlje|capítulo} cada{svake|cada} noche{noći|noche} y{i|y} dejo{stavljam|dejar} el{—|el} marcapáginas{obeleživač|marcapáginas} entre{među|entre} las{—|el} páginas{stranice|página}.\n\nA{ponekad|a} veces{—|vez} leo{čitam|leer} poesía{poeziju|poesía}. Me{mi|me} gusta{sviđa|gustar} el{—|el} ritmo{ritam|ritmo} de{—|de} un{jednog|un} poema{pesme|poema} y{i|y} aprendo{učim|aprender} un{jedan|un} verso{stih|verso} de{napamet|de} memoria{—|memoria}. Los{—|el} clásicos{klasici|clásico} son{su|ser} mis{moji|mi} favoritos{omiljeni|favorito}. ¡Un{jedna|un} buen{dobra|bueno} libro{knjiga|libro} es{je|ser} un{jedno|un} tesoro{blago|tesoro}!"
+    }
+}

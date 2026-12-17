@@ -1,0 +1,210 @@
+{
+    "name": "Tea and coffee",
+    "description": "Tea, coffee, extras and drinking hot drinks",
+    "words": [
+        [
+            "tea",
+            "I drink tea with lemon."
+        ],
+        [
+            "coffee",
+            "Coffee smells very pleasant."
+        ],
+        [
+            "strong tea concentrate",
+            "The tea concentrate is in a small teapot."
+        ],
+        [
+            "teapot",
+            "The kettle is already boiling."
+        ],
+        [
+            "cup",
+            "The cup is hot."
+        ],
+        [
+            "saucer",
+            "The cup stands on a saucer."
+        ],
+        [
+            "spoon",
+            "The spoon lies next to the cup."
+        ],
+        [
+            "sugar",
+            "I need two spoons of sugar."
+        ],
+        [
+            "cream",
+            "He adds cream to his coffee."
+        ],
+        [
+            "milk",
+            "I like coffee with milk."
+        ],
+        [
+            "lemon",
+            "The lemon is sour."
+        ],
+        [
+            "honey",
+            "Tea with honey is healthy."
+        ],
+        [
+            "jam",
+            "Jam is served with tea."
+        ],
+        [
+            "biscuit",
+            "The biscuits are on the plate."
+        ],
+        [
+            "bagel",
+            "A poppy-seed bagel is tasty."
+        ],
+        [
+            "ring roll",
+            "The ring roll is hard and crunchy."
+        ],
+        [
+            "dry ring",
+            "Dry rings were served with the tea."
+        ],
+        [
+            "samovar",
+            "The samovar stands on the table."
+        ],
+        [
+            "Turkish pot",
+            "Coffee is brewed in a Turkish pot."
+        ],
+        [
+            "coffee maker",
+            "The coffee maker brews coffee."
+        ],
+        [
+            "coffee grinder",
+            "The coffee grinder hums."
+        ],
+        [
+            "beans",
+            "Coffee beans are dark."
+        ],
+        [
+            "ground",
+            "I bought ground coffee."
+        ],
+        [
+            "instant",
+            "Instant coffee is made quickly."
+        ],
+        [
+            "espresso",
+            "Espresso is very strong."
+        ],
+        [
+            "cappuccino",
+            "A cappuccino with foam."
+        ],
+        [
+            "latte",
+            "A latte is soft and gentle."
+        ],
+        [
+            "black",
+            "I drink black tea."
+        ],
+        [
+            "green",
+            "Green tea is healthy."
+        ],
+        [
+            "herbal",
+            "Herbal tea is calming."
+        ],
+        [
+            "mint",
+            "Mint tea is refreshing."
+        ],
+        [
+            "fragrant",
+            "Fragrant tea is on the table."
+        ],
+        [
+            "strong",
+            "Strong coffee wakes you up."
+        ],
+        [
+            "weak",
+            "The tea turned out weak."
+        ],
+        [
+            "hot",
+            "Careful, the tea is hot!"
+        ],
+        [
+            "sweet",
+            "The tea is too sweet."
+        ],
+        [
+            "bitter",
+            "Coffee is bitter without sugar."
+        ],
+        [
+            "to drink",
+            "We love drinking tea in the evening."
+        ],
+        [
+            "to brew",
+            "Tea must be brewed for five minutes."
+        ],
+        [
+            "to pour",
+            "Mom pours tea into the cups."
+        ],
+        [
+            "to stir",
+            "Stir the sugar with a spoon."
+        ],
+        [
+            "to taste",
+            "Try this coffee."
+        ],
+        [
+            "to blow",
+            "Blow on the hot tea."
+        ],
+        [
+            "to cool down",
+            "The tea cools quickly."
+        ],
+        [
+            "to invigorate",
+            "Coffee invigorates in the morning."
+        ],
+        [
+            "tea party",
+            "In the evening we have tea."
+        ],
+        [
+            "break",
+            "We drink coffee during the break."
+        ],
+        [
+            "café",
+            "We met in a café."
+        ],
+        [
+            "barista",
+            "The barista makes a cappuccino."
+        ],
+        [
+            "foam",
+            "The foam on the coffee is delicate."
+        ]
+    ],
+    "story": {
+        "title": "Morning coffee",
+        "text": "Por{in} la{the} mañana{morning} bebo{I drink} café{coffee}. Muelo{I grind} los{the} granos{beans} en{in} el{the} molinillo{grinder} de{—} café{—} y{and} preparo{I make} el{the} café{coffee} en{in} una{a} cafetera{pot} turca{—}. Huele{it smells} muy{very} bien{good}.\n\nMamá{Mum} prefiere{prefers} el{the} té{tea}. Pone{puts} la{the} tetera{teapot} sobre{on} la{the} mesa{table} y{and} sirve{pours} el{the} té{tea} caliente{hot} en{into} las{the} tazas{cups}. Echa{puts in} una{a} rodaja{slice} de{of} limón{lemon} y{and} miel{honey}. Remueve{stirs} con{with} la{the} cucharilla{spoon}.\n\nPapá{Dad} toma{drinks} el{the} café{coffee} con{with} leche{milk}, nata{cream} y{and} azúcar{sugar}. Comemos{we eat} galletas{biscuits} con{with} mermelada{jam}. ¡Un{a} buen{good} café{coffee} despeja{invigorates} por{in} la{the} mañana{morning}!"
+    }
+}

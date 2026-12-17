@@ -1,0 +1,313 @@
+{
+    "slug": "chay-i-kofe",
+    "name_es": "Té y café",
+    "name_sr": "Čaj i kafa",
+    "description": "Čaj, kafa, dodaci i ispijanje toplih napitaka",
+    "words": [
+        [
+            "el té",
+            "čaj",
+            "Bebo té con limón.",
+            "Pijem čaj sa limunom."
+        ],
+        [
+            "el café",
+            "kafa",
+            "El café huele muy bien.",
+            "Kafa veoma prijatno miriše."
+        ],
+        [
+            "el té concentrado",
+            "jak čaj za razređivanje",
+            "El té concentrado está en una tetera pequeña.",
+            "Jak čaj stoji u malom čajniku."
+        ],
+        [
+            "la tetera",
+            "čajnik",
+            "La tetera ya está hirviendo.",
+            "Čajnik već ključa."
+        ],
+        [
+            "la taza",
+            "šolja",
+            "La taza está caliente.",
+            "Šolja je vruća."
+        ],
+        [
+            "el platillo",
+            "tanjirić",
+            "La taza está sobre un platillo.",
+            "Šolja stoji na tanjiriću."
+        ],
+        [
+            "la cucharilla",
+            "kašičica",
+            "La cucharilla está junto a la taza.",
+            "Kašičica leži pored šolje."
+        ],
+        [
+            "el azúcar",
+            "šećer",
+            "Necesito dos cucharadas de azúcar.",
+            "Trebaju mi dve kašičice šećera."
+        ],
+        [
+            "la nata",
+            "pavlaka",
+            "Él echa nata al café.",
+            "On dodaje pavlaku u kafu."
+        ],
+        [
+            "la leche",
+            "mleko",
+            "Me gusta el café con leche.",
+            "Volim kafu sa mlekom."
+        ],
+        [
+            "el limón",
+            "limun",
+            "El limón es ácido.",
+            "Limun je kiseo."
+        ],
+        [
+            "la miel",
+            "med",
+            "El té con miel es sano.",
+            "Čaj sa medom je zdrav."
+        ],
+        [
+            "la mermelada",
+            "džem",
+            "Con el té se sirve mermelada.",
+            "Uz čaj se služi džem."
+        ],
+        [
+            "la galleta",
+            "keks",
+            "Las galletas están en el plato.",
+            "Keks je na tanjiru."
+        ],
+        [
+            "el rosco",
+            "bublik",
+            "Un rosco con amapola está rico.",
+            "Bublik sa makom je ukusan."
+        ],
+        [
+            "la rosquilla",
+            "baranka",
+            "La rosquilla es dura y crujiente.",
+            "Baranka je tvrda i hrskava."
+        ],
+        [
+            "el rosquete",
+            "sušica",
+            "Con el té sirvieron rosquetes secos.",
+            "Uz čaj su dali sušice."
+        ],
+        [
+            "el samovar",
+            "samovar",
+            "El samovar está sobre la mesa.",
+            "Samovar stoji na stolu."
+        ],
+        [
+            "la cafetera turca",
+            "džezva",
+            "El café se prepara en una cafetera turca.",
+            "Kafa se kuva u džezvi."
+        ],
+        [
+            "la cafetera automática",
+            "aparat za kafu",
+            "La cafetera automática prepara el café.",
+            "Aparat za kafu kuva kafu."
+        ],
+        [
+            "el molinillo de café",
+            "mlin za kafu",
+            "El molinillo de café zumba.",
+            "Mlin za kafu zuji."
+        ],
+        [
+            "los granos",
+            "zrna",
+            "Los granos de café son oscuros.",
+            "Zrna kafe su tamna."
+        ],
+        [
+            "molido",
+            "mleven",
+            "He comprado café molido.",
+            "Kupio sam mlevenu kafu."
+        ],
+        [
+            "instantáneo",
+            "instant",
+            "El café instantáneo se hace rápido.",
+            "Instant kafa se brzo pravi."
+        ],
+        [
+            "el espresso",
+            "espreso",
+            "El espresso es muy fuerte.",
+            "Espreso je veoma jak."
+        ],
+        [
+            "el capuchino",
+            "kapučino",
+            "Un capuchino con espuma.",
+            "Kapučino sa penom."
+        ],
+        [
+            "el latte",
+            "late",
+            "El latte es suave y delicado.",
+            "Late je mek i nežan."
+        ],
+        [
+            "negro",
+            "crn",
+            "Bebo té negro.",
+            "Pijem crni čaj."
+        ],
+        [
+            "verde",
+            "zelen",
+            "El té verde es sano.",
+            "Zeleni čaj je zdrav."
+        ],
+        [
+            "de hierbas",
+            "biljni",
+            "El té de hierbas calma.",
+            "Biljni čaj smiruje."
+        ],
+        [
+            "la menta",
+            "mentol",
+            "El té de menta refresca.",
+            "Čaj od mente osvežava."
+        ],
+        [
+            "aromático",
+            "mirisan",
+            "Hay un té aromático sobre la mesa.",
+            "Mirisan čaj stoji na stolu."
+        ],
+        [
+            "fuerte",
+            "jak",
+            "El café fuerte despierta.",
+            "Jaka kafa razbuđuje."
+        ],
+        [
+            "flojo",
+            "slab",
+            "El té salió flojo.",
+            "Čaj je ispao slab."
+        ],
+        [
+            "caliente",
+            "vruć",
+            "¡Cuidado, el té está caliente!",
+            "Pažnja, čaj je vruć!"
+        ],
+        [
+            "dulce",
+            "sladak",
+            "El té está demasiado dulce.",
+            "Čaj je previše sladak."
+        ],
+        [
+            "amargo",
+            "gorak",
+            "El café sin azúcar es amargo.",
+            "Kafa je gorka bez šećera."
+        ],
+        [
+            "beber",
+            "piti",
+            "Nos gusta beber té por la noche.",
+            "Volimo da pijemo čaj uveče."
+        ],
+        [
+            "infusionar",
+            "kuvati čaj",
+            "El té hay que infusionarlo cinco minutos.",
+            "Čaj treba kuvati pet minuta."
+        ],
+        [
+            "servir",
+            "sipati",
+            "Mamá sirve el té en las tazas.",
+            "Mama sipa čaj u šolje."
+        ],
+        [
+            "remover",
+            "mešati",
+            "Remueve el azúcar con la cuchara.",
+            "Promešaj šećer kašičicom."
+        ],
+        [
+            "probar",
+            "probati",
+            "Prueba este café.",
+            "Probaj ovu kafu."
+        ],
+        [
+            "soplar",
+            "duvati",
+            "Sopla el té caliente.",
+            "Duni na vruć čaj."
+        ],
+        [
+            "enfriarse",
+            "hladiti se",
+            "El té se enfría rápido.",
+            "Čaj se brzo hladi."
+        ],
+        [
+            "despejar",
+            "razbuđivati",
+            "El café despeja por la mañana.",
+            "Kafa razbuđuje ujutru."
+        ],
+        [
+            "la hora del té",
+            "ispijanje čaja",
+            "Por la noche tomamos la hora del té.",
+            "Uveče imamo ispijanje čaja."
+        ],
+        [
+            "la pausa",
+            "pauza",
+            "Bebemos café durante la pausa.",
+            "U pauzi pijemo kafu."
+        ],
+        [
+            "la cafetería",
+            "kafić",
+            "Nos encontramos en una cafetería.",
+            "Sreli smo se u kafiću."
+        ],
+        [
+            "el barista",
+            "barista",
+            "El barista prepara un capuchino.",
+            "Barista pravi kapučino."
+        ],
+        [
+            "la espuma",
+            "pena",
+            "La espuma del café es delicada.",
+            "Pena na kafi je nežna."
+        ]
+    ],
+    "story": {
+        "title_es": "El café de la mañana",
+        "title_sr": "Jutarnja kafa",
+        "text": "Por{ujutru|por} la{—|el} mañana{jutro|mañana} bebo{pijem|beber} café{kafu|café}. Muelo{mlevem|moler} los{—|el} granos{zrna|grano} en{u|en} el{—|el} molinillo{mlinu|molinillo} de{—|de} café{—|café} y{i|y} preparo{pripremam|preparar} el{—|el} café{kafu|café} en{u|en} una{jednoj|un} cafetera{džezvi|cafetera} turca{—|turco}. Huele{miriše|oler} muy{veoma|muy} bien{lepo|bien}.\n\nMamá{mama|mamá} prefiere{voli|preferir} el{—|el} té{čaj|té}. Pone{stavlja|poner} la{—|el} tetera{čajnik|tetera} sobre{na|sobre} la{—|el} mesa{sto|mesa} y{i|y} sirve{sipa|servir} el{—|el} té{čaj|té} caliente{vruć|caliente} en{u|en} las{—|el} tazas{šolje|taza}. Echa{stavlja|echar} una{jednu|un} rodaja{koru|rodaja} de{—|de} limón{limuna|limón} y{i|y} miel{med|miel}. Remueve{meša|remover} con{sa|con} la{—|el} cucharilla{kašičicom|cucharilla}.\n\nPapá{tata|papá} toma{pije|tomar} el{—|el} café{kafu|café} con{sa|con} leche{mlekom|leche}, nata{pavlakom|nata} y{i|y} azúcar{šećerom|azúcar}. Comemos{jedemo|comer} galletas{kekse|galleta} con{sa|con} mermelada{džemom|mermelada}. ¡Un{jedno|un} buen{dobro|bueno} café{kafa|café} despeja{razbuđuje|despejar} por{ujutru|por} la{—|el} mañana{—|mañana}!"
+    }
+}

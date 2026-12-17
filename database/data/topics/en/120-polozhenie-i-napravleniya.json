@@ -1,0 +1,210 @@
+{
+    "name": "Position and direction",
+    "description": "Up, down, left, right and where things are",
+    "words": [
+        [
+            "up",
+            "Look up."
+        ],
+        [
+            "down",
+            "The lift goes down."
+        ],
+        [
+            "forward",
+            "Go forward."
+        ],
+        [
+            "back",
+            "Take a step back."
+        ],
+        [
+            "to the left",
+            "Turn left."
+        ],
+        [
+            "to the right",
+            "Turn right."
+        ],
+        [
+            "straight",
+            "Go straight to the corner."
+        ],
+        [
+            "on the left",
+            "A wardrobe stands on the left."
+        ],
+        [
+            "on the right",
+            "The window is on the right."
+        ],
+        [
+            "from above",
+            "Snow falls from above."
+        ],
+        [
+            "from below",
+            "Noise can be heard from below."
+        ],
+        [
+            "in front",
+            "The driver sits at the front."
+        ],
+        [
+            "behind",
+            "The children walk behind."
+        ],
+        [
+            "inside",
+            "It is warm inside."
+        ],
+        [
+            "outside",
+            "It is cold outside."
+        ],
+        [
+            "nearby",
+            "The shop is nearby."
+        ],
+        [
+            "near",
+            "A tree grows near the house."
+        ],
+        [
+            "around",
+            "There is a garden around the house."
+        ],
+        [
+            "far",
+            "The school is far."
+        ],
+        [
+            "close",
+            "The stop is close."
+        ],
+        [
+            "here",
+            "My grandmother lives here."
+        ],
+        [
+            "there",
+            "The park is there."
+        ],
+        [
+            "right here",
+            "The key lies right here."
+        ],
+        [
+            "everywhere",
+            "It is clean everywhere."
+        ],
+        [
+            "nowhere",
+            "The key is nowhere."
+        ],
+        [
+            "where",
+            "Where is the station?"
+        ],
+        [
+            "where to",
+            "Where are you going?"
+        ],
+        [
+            "from where",
+            "Where did you come from?"
+        ],
+        [
+            "centre",
+            "We live in the city centre."
+        ],
+        [
+            "middle",
+            "The table is in the middle of the room."
+        ],
+        [
+            "edge",
+            "Don't stand on the edge."
+        ],
+        [
+            "corner",
+            "A lamp stands in the corner."
+        ],
+        [
+            "side",
+            "The pharmacy is on the other side of the street."
+        ],
+        [
+            "left",
+            "My left hand hurts."
+        ],
+        [
+            "right",
+            "My right leg is tired."
+        ],
+        [
+            "upper",
+            "The top shelf is empty."
+        ],
+        [
+            "lower",
+            "The lower floor is a shop."
+        ],
+        [
+            "front",
+            "The front door is open."
+        ],
+        [
+            "back",
+            "The back yard is big."
+        ],
+        [
+            "middle",
+            "The middle drawer is closed."
+        ],
+        [
+            "distant",
+            "The distant forest is dark."
+        ],
+        [
+            "first",
+            "The first street on the right."
+        ],
+        [
+            "last",
+            "The last house is on the corner."
+        ],
+        [
+            "between",
+            "The book lies between the notebooks."
+        ],
+        [
+            "in front of",
+            "A car stands in front of the house."
+        ],
+        [
+            "above",
+            "A lamp hangs above the table."
+        ],
+        [
+            "under",
+            "The cat sleeps under the table."
+        ],
+        [
+            "across",
+            "The shop is across the road."
+        ],
+        [
+            "in the middle of",
+            "An oak grows in the middle of the yard."
+        ],
+        [
+            "opposite",
+            "There is a park opposite the school."
+        ]
+    ],
+    "story": {
+        "title": "Where is the book?",
+        "text": "¿Dónde{where} está{is} mi{my} libro{book}? Lo{it} busco{I look for} por{everywhere} todas{—} partes{—}. Miro{I look} arriba{up} y{and} abajo{down}, pero{but} no{not} está{is} en{nowhere} ninguna{—} parte{—}.\n\nMi{my} hermano{brother} dice{says}: «Mira{look} debajo{under} de{—} la{the} mesa{table}». Miro{I look}: no{not} está{is} allí{there}. «Mira{look} detrás{behind} del{of the} sofá{sofa}», dice{says} mamá{Mum}. Tampoco{neither} está{is} allí{there}. El{the} libro{book} no{is not} está{—} ni{neither} cerca{near} ni{nor} lejos{far}.\n\nDe{suddenly} repente{—} papá{Dad} dice{says}: «Mira{look} en{in} el{the} medio{middle} de{of} la{the} estantería{shelf}». El{the} libro{book} está{is} entre{between} dos{two} cuadernos{notebooks}. ¡Aquí{here} está{is}!"
+    }
+}
