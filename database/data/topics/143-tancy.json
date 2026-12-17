@@ -1,0 +1,313 @@
+{
+    "slug": "tancy",
+    "name_es": "El baile",
+    "name_sr": "Ples",
+    "description": "Plesovi, ritam, scena, balet i vežbanje u plesnoj školi",
+    "words": [
+        [
+            "el baile",
+            "ples",
+            "Es un baile precioso.",
+            "To je lep ples."
+        ],
+        [
+            "el bailarín",
+            "plesač",
+            "El bailarín es muy flexible.",
+            "Plesač je veoma gibak."
+        ],
+        [
+            "la bailarina",
+            "plesačica",
+            "La bailarina salió al escenario.",
+            "Plesačica je izašla na scenu."
+        ],
+        [
+            "la música",
+            "muzika",
+            "La música suena fuerte.",
+            "Muzika svira glasno."
+        ],
+        [
+            "el ritmo",
+            "ritam",
+            "Esta canción tiene un ritmo rápido.",
+            "Ova pesma ima brz ritam."
+        ],
+        [
+            "la pareja",
+            "par",
+            "Una pareja joven baila un vals.",
+            "Mladi par pleše valcer."
+        ],
+        [
+            "el vals",
+            "valcer",
+            "Bailan un vals.",
+            "Oni plešu valcer."
+        ],
+        [
+            "el tango",
+            "tango",
+            "El tango es un baile apasionado.",
+            "Tango je strastven ples."
+        ],
+        [
+            "el ballet",
+            "balet",
+            "Vamos al ballet.",
+            "Idemo na balet."
+        ],
+        [
+            "la primera bailarina",
+            "balerina",
+            "La primera bailarina está de puntillas.",
+            "Balerina stoji na prstima."
+        ],
+        [
+            "la discoteca",
+            "diskoteka",
+            "El sábado habrá discoteca.",
+            "U subotu će biti diskoteka."
+        ],
+        [
+            "el club",
+            "klub",
+            "Bailamos en el club.",
+            "Plešemo u klubu."
+        ],
+        [
+            "el escenario",
+            "scena",
+            "En el escenario hay mucha luz.",
+            "Na sceni ima mnogo svetla."
+        ],
+        [
+            "el vestuario",
+            "kostim",
+            "El vestuario de la bailarina es rojo.",
+            "Kostim plesača je crven."
+        ],
+        [
+            "el vestido",
+            "haljina",
+            "Su vestido es largo.",
+            "Njena haljina je duga."
+        ],
+        [
+            "los zapatos",
+            "cipele",
+            "Los zapatos de baile son ligeros.",
+            "Plesne cipele su lagane."
+        ],
+        [
+            "el tacón",
+            "štikla",
+            "El tacón es demasiado alto.",
+            "Štikla je previsoka."
+        ],
+        [
+            "la pierna",
+            "noga",
+            "La bailarina tiene las piernas fuertes.",
+            "Plesač ima jake noge."
+        ],
+        [
+            "la mano",
+            "ruka",
+            "Levantó la mano.",
+            "Podigla je ruku uvis."
+        ],
+        [
+            "la espalda",
+            "leđa",
+            "La espalda debe estar recta.",
+            "Leđa moraju biti prava."
+        ],
+        [
+            "el paso",
+            "korak",
+            "Da un paso adelante.",
+            "Napravi korak napred."
+        ],
+        [
+            "el giro",
+            "okret",
+            "El giro salió precioso.",
+            "Okret je ispao lep."
+        ],
+        [
+            "el salto",
+            "skok",
+            "El salto fue muy alto.",
+            "Skok je bio veoma visok."
+        ],
+        [
+            "el movimiento",
+            "pokret",
+            "Cada movimiento es importante.",
+            "Svaki pokret je važan."
+        ],
+        [
+            "el coreógrafo",
+            "koreograf",
+            "El coreógrafo ideó un baile nuevo.",
+            "Koreograf je smislio nov ples."
+        ],
+        [
+            "el ensayo",
+            "proba",
+            "El ensayo empieza a las seis.",
+            "Proba počinje u šest."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "En la sala hay un espejo grande.",
+            "U sali je veliko ogledalo."
+        ],
+        [
+            "el profesor",
+            "učitelj",
+            "El profesor muestra los movimientos.",
+            "Učitelj pokazuje pokrete."
+        ],
+        [
+            "el estudio",
+            "studio",
+            "Nuestro estudio está en la segunda planta.",
+            "Naš studio je na drugom spratu."
+        ],
+        [
+            "el concurso",
+            "takmičenje",
+            "Mañana tenemos un concurso.",
+            "Sutra imamo takmičenje."
+        ],
+        [
+            "bailar",
+            "plesati",
+            "Me encanta bailar.",
+            "Volim da plešem."
+        ],
+        [
+            "invitar",
+            "pozivati",
+            "Él la invita a bailar.",
+            "On je poziva na ples."
+        ],
+        [
+            "moverse",
+            "kretati se",
+            "Hay que moverse al compás.",
+            "Treba se kretati u taktu."
+        ],
+        [
+            "girar",
+            "vrteti se",
+            "La bailarina gira rápido.",
+            "Balerina se brzo vrti."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "Los niños saltan al ritmo de la música.",
+            "Deca skaču uz muziku."
+        ],
+        [
+            "aplaudir",
+            "tleskati",
+            "El público aplaude.",
+            "Gledaoci tleskaju rukama."
+        ],
+        [
+            "aprender",
+            "učiti",
+            "Ella aprende a bailar.",
+            "Ona uči da pleše."
+        ],
+        [
+            "ensayar",
+            "probati",
+            "Ensayamos todos los días.",
+            "Probamo svaki dan."
+        ],
+        [
+            "actuar",
+            "nastupati",
+            "Mañana actuamos en el escenario.",
+            "Sutra nastupamo na sceni."
+        ],
+        [
+            "dar vueltas",
+            "vrteti se u krug",
+            "Las parejas dan vueltas por la sala.",
+            "Parovi se vrte po sali."
+        ],
+        [
+            "escuchar",
+            "slušati",
+            "Hay que escuchar la música.",
+            "Treba slušati muziku."
+        ],
+        [
+            "repetir",
+            "ponavljati",
+            "Repite los movimientos después de mí.",
+            "Ponavljajte pokrete za mnom."
+        ],
+        [
+            "grácil",
+            "graciozan",
+            "Ella es muy grácil.",
+            "Ona je veoma graciozna."
+        ],
+        [
+            "rápido",
+            "brz",
+            "Es un baile rápido.",
+            "Ovo je brz ples."
+        ],
+        [
+            "lento",
+            "spor",
+            "El vals lento es muy bonito.",
+            "Spori valcer je veoma lep."
+        ],
+        [
+            "fácil",
+            "lak",
+            "Este paso es fácil.",
+            "Ovaj korak je lak."
+        ],
+        [
+            "folclórico",
+            "narodni",
+            "El baile folclórico es alegre.",
+            "Narodni ples je veseo."
+        ],
+        [
+            "moderno",
+            "savremeni",
+            "El baile moderno es libre.",
+            "Savremeni ples je slobodan."
+        ],
+        [
+            "clásico",
+            "klasični",
+            "El ballet clásico es estricto.",
+            "Klasični balet je strog."
+        ],
+        [
+            "alegre",
+            "veseo",
+            "La clase fue muy alegre.",
+            "Čas je bio veoma veseo."
+        ]
+    ],
+    "story": {
+        "title_es": "Una clase de baile",
+        "title_sr": "Čas plesa",
+        "text": "Hoy{danas|hoy} tengo{imam|tener} una{jedan|un} clase{čas|clase} de{—|de} baile{plesa|baile}. En{u|en} el{—|el} estudio{studiju|estudio} hay{ima|haber} un{jedno|un} espejo{ogledalo|espejo} grande{veliko|grande}. El{—|el} profesor{učitelj|profesor} pone{uključuje|poner} la{—|el} música{muziku|música} y{i|y} nos{nam|nos} muestra{pokazuje|mostrar} los{—|el} pasos{korake|paso}.\n\nPrimero{prvo|primero} bailamos{plešemo|bailar} un{jedan|un} vals{valcer|vals} lento{spor|lento}. Después{posle|después} un{jedan|un} baile{ples|baile} rápido{brz|rápido} con{sa|con} mucho{mnogo|mucho} ritmo{ritma|ritmo}. Doy{pravim|dar} un{jedan|un} giro{okret|giro} y{i|y} un{jedan|un} salto{skok|salto}. Mi{moja|mi} pareja{partnerka|pareja} es{je|ser} muy{veoma|muy} grácil{graciozna|grácil}.\n\nRepetimos{ponavljamo|repetir} los{—|el} movimientos{pokrete|movimiento} hasta{dok|hasta} que{—|que} salen{ne ispadnu|salir} bien{dobro|bien}. Mañana{sutra|mañana} tenemos{imamo|tener} un{jedno|un} concurso{takmičenje|concurso}. Ensayamos{vežbamo|ensayar} todos{svaki|todo} los{—|el} días{dan|día}. ¡Me{mi|me} encanta{sviđa se|encantar} bailar{da plešem|bailar}!"
+    }
+}

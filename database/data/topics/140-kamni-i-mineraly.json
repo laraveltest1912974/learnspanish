@@ -1,0 +1,313 @@
+{
+    "slug": "kamni-i-mineraly",
+    "name_es": "Piedras y minerales",
+    "name_sr": "Kamenje i minerali",
+    "description": "Stene, dragulji, ruda i skupljanje kamenja",
+    "words": [
+        [
+            "la piedra",
+            "kamen",
+            "La piedra pesa mucho.",
+            "Kamen je težak."
+        ],
+        [
+            "el mineral",
+            "mineral",
+            "Es un mineral raro.",
+            "Ovo je redak mineral."
+        ],
+        [
+            "la roca",
+            "stena (vrsta)",
+            "La roca de la montaña es muy dura.",
+            "Planinska stena je veoma tvrda."
+        ],
+        [
+            "el granito",
+            "granit",
+            "El granito es gris.",
+            "Granit je siv."
+        ],
+        [
+            "el mármol",
+            "mermer",
+            "El mármol es blanco y liso.",
+            "Mermer je beo i gladak."
+        ],
+        [
+            "la caliza",
+            "krečnjak",
+            "Las casas se construyen con caliza.",
+            "Od krečnjaka se grade kuće."
+        ],
+        [
+            "la arenisca",
+            "peščar",
+            "La arenisca es amarilla.",
+            "Peščar je žute boje."
+        ],
+        [
+            "el basalto",
+            "bazalt",
+            "El basalto es negro.",
+            "Bazalt je crn."
+        ],
+        [
+            "el cuarzo",
+            "kvarc",
+            "El cuarzo es transparente.",
+            "Kvarc je providan."
+        ],
+        [
+            "el carbón",
+            "ugalj",
+            "El carbón se extrae en una mina.",
+            "Ugalj se vadi u rudniku."
+        ],
+        [
+            "la sal",
+            "so",
+            "La sal se extrae de la tierra.",
+            "So se vadi iz zemlje."
+        ],
+        [
+            "el diamante",
+            "dijamant",
+            "El diamante es la piedra más dura.",
+            "Dijamant je najtvrđi kamen."
+        ],
+        [
+            "la esmeralda",
+            "smaragd",
+            "La esmeralda es verde.",
+            "Smaragd je zelen."
+        ],
+        [
+            "el rubí",
+            "rubin",
+            "El rubí es rojo.",
+            "Rubin je crven."
+        ],
+        [
+            "el zafiro",
+            "safir",
+            "El zafiro es azul.",
+            "Safir je plav."
+        ],
+        [
+            "el ámbar",
+            "ćilibar",
+            "El ámbar es de un amarillo cálido.",
+            "Ćilibar je tople žute boje."
+        ],
+        [
+            "la perla",
+            "biser",
+            "La perla crece en una concha.",
+            "Biser raste u školjki."
+        ],
+        [
+            "el oro",
+            "zlato",
+            "El oro brilla.",
+            "Zlato sija."
+        ],
+        [
+            "la plata",
+            "srebro",
+            "La plata es blanca.",
+            "Srebro je belo."
+        ],
+        [
+            "el cobre",
+            "bakar",
+            "El cobre es rojizo.",
+            "Bakar je crvenkast."
+        ],
+        [
+            "el hierro",
+            "gvožđe",
+            "El hierro se extrae del mineral.",
+            "Gvožđe se vadi iz rude."
+        ],
+        [
+            "la mena",
+            "ruda",
+            "La mena se lleva a la fábrica.",
+            "Ruda se vozi u fabriku."
+        ],
+        [
+            "la mina",
+            "rudnik",
+            "La mina es muy profunda.",
+            "Rudnik je veoma dubok."
+        ],
+        [
+            "el yacimiento",
+            "nalazište",
+            "Aquí hay un gran yacimiento de carbón.",
+            "Ovde je veliko nalazište uglja."
+        ],
+        [
+            "la cueva",
+            "pećina",
+            "En la cueva crecen cristales.",
+            "U pećini rastu kristali."
+        ],
+        [
+            "la montaña",
+            "planina",
+            "En las montañas hay muchas piedras.",
+            "U planinama ima mnogo kamenja."
+        ],
+        [
+            "el peñasco",
+            "stena",
+            "El peñasco es empinado.",
+            "Stena je strma."
+        ],
+        [
+            "la grava",
+            "šljunak",
+            "La grava está en la orilla.",
+            "Na obali leži šljunak."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "La arena se hace de piedras pequeñas.",
+            "Pesak je od sitnog kamenja."
+        ],
+        [
+            "la arcilla",
+            "glina",
+            "Los ladrillos se hacen de arcilla.",
+            "Od gline se prave cigle."
+        ],
+        [
+            "el cristal",
+            "kristal",
+            "El cristal brilla con la luz.",
+            "Kristal sija na svetlosti."
+        ],
+        [
+            "el brillo",
+            "sjaj",
+            "La piedra tiene un brillo precioso.",
+            "Kamen ima lep sjaj."
+        ],
+        [
+            "el color",
+            "boja",
+            "El color de la piedra es verde.",
+            "Boja kamena je zelena."
+        ],
+        [
+            "la forma",
+            "oblik",
+            "La piedra tiene una forma regular.",
+            "Kamen je pravilnog oblika."
+        ],
+        [
+            "el peso",
+            "težina",
+            "La piedra pesa un kilo.",
+            "Težina kamena je kilogram."
+        ],
+        [
+            "la dureza",
+            "tvrdoća",
+            "La dureza del diamante es alta.",
+            "Tvrdoća dijamanta je visoka."
+        ],
+        [
+            "la colección",
+            "zbirka",
+            "Mi hermano tiene una colección de piedras.",
+            "Brat ima zbirku kamenja."
+        ],
+        [
+            "el geólogo",
+            "geolog",
+            "El geólogo estudia las rocas.",
+            "Geolog proučava stene."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "En el museo se exponen minerales.",
+            "U muzeju su izloženi minerali."
+        ],
+        [
+            "las joyas",
+            "nakit",
+            "Las joyas con piedras son caras.",
+            "Nakit sa kamenom je skup."
+        ],
+        [
+            "el anillo",
+            "prsten",
+            "Un anillo con un rubí es precioso.",
+            "Prsten sa rubinom je lep."
+        ],
+        [
+            "el collar",
+            "ogrlica",
+            "El collar de perlas es blanco.",
+            "Ogrlica od bisera je bela."
+        ],
+        [
+            "extraer",
+            "vaditi",
+            "El carbón se extrae en la mina.",
+            "U rudniku se vadi ugalj."
+        ],
+        [
+            "buscar",
+            "tražiti",
+            "Buscamos piedras bonitas.",
+            "Tražimo lepo kamenje."
+        ],
+        [
+            "encontrar",
+            "nalaziti",
+            "Encontré una piedra poco común.",
+            "Našao sam neobičan kamen."
+        ],
+        [
+            "coleccionar",
+            "skupljati",
+            "Mi hermano colecciona piedras.",
+            "Brat skuplja kamenje."
+        ],
+        [
+            "pulir",
+            "brusiti",
+            "Los diamantes se pulen.",
+            "Dijamanti se bruse."
+        ],
+        [
+            "brillar",
+            "sijati",
+            "La piedra brilla al sol.",
+            "Kamen sija na suncu."
+        ],
+        [
+            "duro",
+            "tvrd",
+            "La piedra es dura.",
+            "Kamen je tvrd."
+        ],
+        [
+            "raro",
+            "redak",
+            "Es una piedra rara.",
+            "Ovo je redak kamen."
+        ]
+    ],
+    "story": {
+        "title_es": "Una colección de piedras",
+        "title_sr": "Zbirka kamenja",
+        "text": "Mi{moj|mi} hermano{brat|hermano} colecciona{skuplja|coleccionar} piedras{kamenje|piedra}. Tiene{ima|tener} una{jednu|un} colección{zbirku|colección} grande{veliku|grande} con{sa|con} granito{granitom|granito}, mármol{mermerom|mármol}, cuarzo{kvarcom|cuarzo} y{i|y} basalto{bazaltom|basalto}. Cada{svaki|cada} mineral{mineral|mineral} tiene{ima|tener} su{svoju|su} forma{oblik|forma} y{i|y} su{svoju|su} dureza{tvrdoću|dureza}.\n\nLos{—|el} fines{vikendom|fin} de{—|de} semana{—|semana} buscamos{tražimo|buscar} piedras{kamenje|piedra} en{na|en} la{—|el} orilla{obali|orilla} y{i|y} en{u|en} la{—|el} montaña{planini|montaña}. Una{jednom|un} vez{—|vez} encontré{našao sam|encontrar} una{jedan|un} cristal{kristal|cristal} de{—|de} cuarzo{kvarca|cuarzo} transparente{providnog|transparente}. ¡Brilla{sija|brillar} al{na|a} sol{suncu|sol}!\n\nEn{u|en} el{—|el} museo{muzeju|museo} vemos{vidimo|ver} un{jedan|un} diamante{dijamant|diamante}, una{jedan|un} esmeralda{smaragd|esmeralda} y{i|y} un{jedan|un} rubí{rubin|rubí}. Son{su|ser} piedras{kamenje|piedra} raras{retko|raro} y{i|y} caras{skupo|caro}. ¡Qué{kakve|qué} piedras{kamenje|piedra} tan{tako|tan} bonitas{lepo|bonito}!"
+    }
+}

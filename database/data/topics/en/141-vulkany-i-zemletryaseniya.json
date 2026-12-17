@@ -1,0 +1,210 @@
+{
+    "name": "Volcanoes and earthquakes",
+    "description": "Eruptions, lava, tectonic plates, earthquakes and natural dangers",
+    "words": [
+        [
+            "volcano",
+            "The volcano stands on an island."
+        ],
+        [
+            "eruption",
+            "The eruption began at night."
+        ],
+        [
+            "lava",
+            "Lava flows down the slope."
+        ],
+        [
+            "crater",
+            "Smoke comes out of the crater."
+        ],
+        [
+            "ash",
+            "Ash covered the city."
+        ],
+        [
+            "smoke",
+            "There is black smoke above the mountain."
+        ],
+        [
+            "mountain",
+            "This mountain is very high."
+        ],
+        [
+            "summit",
+            "Snow lies on the summit."
+        ],
+        [
+            "slope",
+            "The slope is very steep."
+        ],
+        [
+            "foot of a mountain",
+            "A forest grows at the foot of the mountain."
+        ],
+        [
+            "earthquake",
+            "The earthquake was strong."
+        ],
+        [
+            "tremor",
+            "There was a small tremor at night."
+        ],
+        [
+            "crack",
+            "A crack appeared in the wall."
+        ],
+        [
+            "fault",
+            "A fault runs beneath the city."
+        ],
+        [
+            "plate",
+            "Two plates shifted."
+        ],
+        [
+            "crust",
+            "The earth's crust consists of plates."
+        ],
+        [
+            "mantle",
+            "The mantle lies beneath the crust."
+        ],
+        [
+            "magma",
+            "Magma rises upward."
+        ],
+        [
+            "gas",
+            "Gas comes out of the ground."
+        ],
+        [
+            "steam",
+            "Steam comes out of the crack."
+        ],
+        [
+            "geyser",
+            "The geyser erupts every hour."
+        ],
+        [
+            "spring",
+            "The spring is very hot."
+        ],
+        [
+            "sulfur",
+            "It smells of sulfur here."
+        ],
+        [
+            "stone",
+            "A hot stone lies on the ground."
+        ],
+        [
+            "rock",
+            "A rock fell onto the road."
+        ],
+        [
+            "island",
+            "The island appeared from a volcano."
+        ],
+        [
+            "ocean",
+            "The volcano is in the ocean."
+        ],
+        [
+            "tsunami",
+            "The tsunami reached the coast."
+        ],
+        [
+            "wave",
+            "The wave was very high."
+        ],
+        [
+            "seismograph",
+            "The seismograph recorded the tremor."
+        ],
+        [
+            "scientist",
+            "The scientist studies volcanoes."
+        ],
+        [
+            "volcanologist",
+            "The volcanologist climbed the mountain."
+        ],
+        [
+            "danger",
+            "The danger is very great."
+        ],
+        [
+            "evacuation",
+            "The evacuation began in the morning."
+        ],
+        [
+            "village",
+            "The village is next to the volcano."
+        ],
+        [
+            "resident",
+            "All the residents left."
+        ],
+        [
+            "destruction",
+            "The destruction was great."
+        ],
+        [
+            "fire",
+            "A fire started after the eruption."
+        ],
+        [
+            "soil",
+            "Volcanic soil is very fertile."
+        ],
+        [
+            "fertile",
+            "The land here is fertile."
+        ],
+        [
+            "to erupt",
+            "The volcano has been erupting for a week."
+        ],
+        [
+            "to tremble",
+            "The ground trembles underfoot."
+        ],
+        [
+            "to shake",
+            "The house shakes from the tremors."
+        ],
+        [
+            "to flow",
+            "Lava flows slowly downward."
+        ],
+        [
+            "to cool",
+            "Lava cools for several years."
+        ],
+        [
+            "to harden",
+            "Lava hardens and becomes stone."
+        ],
+        [
+            "to warn",
+            "Scientists warn the residents."
+        ],
+        [
+            "to rescue",
+            "Rescuers save people."
+        ],
+        [
+            "active",
+            "This volcano is active."
+        ],
+        [
+            "extinct",
+            "That volcano is extinct."
+        ]
+    ],
+    "story": {
+        "title": "At the foot of a volcano",
+        "text": "Estamos{we are} a{at} los{the} pies{foot} de{of} un{a} volcán{volcano}. Es{is} una{a} montaña{mountain} alta{high} y{and} de{from} su{its} cráter{crater} sale{comes out} humo{smoke}. Los{the} científicos{scientists} dicen{say} que{that} el{the} volcán{volcano} está{is} activo{active}.\n\nAyer{yesterday} hubo{there was} un{a} temblor{tremor} y{and} la{the} tierra{ground} tembló{trembled}. Hay{there is} un{a} peligro{danger} grande{big}: la{the} lava{lava} puede{can} bajar{come down} por{down} la{the} ladera{slope}. Los{the} habitantes{residents} del{of the} pueblo{village} empiezan{begin} la{the} evacuación{evacuation}.\n\nLos{the} vulcanólogos{volcanologists} miden{measure} el{the} magma{magma} y{and} el{the} gas{gas}. El{the} suelo{soil} volcánico{volcanic} es{is} fértil{fertile}, por{so} eso{—} la{the} gente{people} vive{live} aquí{here}. ¡La{the} naturaleza{nature} es{is} poderosa{powerful}!"
+    }
+}

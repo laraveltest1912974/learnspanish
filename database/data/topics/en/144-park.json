@@ -1,0 +1,210 @@
+{
+    "name": "The park and the playground",
+    "description": "Walks in the park, benches, fountains, swings and play in the fresh air",
+    "words": [
+        [
+            "park",
+            "We walk in the park."
+        ],
+        [
+            "alley",
+            "The alley leads to the lake."
+        ],
+        [
+            "path",
+            "The path is covered with sand."
+        ],
+        [
+            "bench",
+            "We sit on the bench."
+        ],
+        [
+            "fountain",
+            "The fountain works in summer."
+        ],
+        [
+            "pond",
+            "Ducks swim in the pond."
+        ],
+        [
+            "duck",
+            "The duck looks for bread."
+        ],
+        [
+            "swan",
+            "The swan is white and beautiful."
+        ],
+        [
+            "squirrel",
+            "The squirrel jumps along the tree."
+        ],
+        [
+            "pigeon",
+            "Pigeons eat crumbs."
+        ],
+        [
+            "tree",
+            "This tree is very old."
+        ],
+        [
+            "bush",
+            "A cat hid behind the bush."
+        ],
+        [
+            "lawn",
+            "You may not walk on the lawn."
+        ],
+        [
+            "flower bed",
+            "Roses grow in the flower bed."
+        ],
+        [
+            "playground",
+            "The playground is nearby."
+        ],
+        [
+            "swing",
+            "The girl sits on a swing."
+        ],
+        [
+            "slide",
+            "The boy slides down the slide."
+        ],
+        [
+            "sandbox",
+            "Little kids play in the sandbox."
+        ],
+        [
+            "little bucket",
+            "She has a red little bucket."
+        ],
+        [
+            "little shovel",
+            "You dig sand with a little shovel."
+        ],
+        [
+            "carousel",
+            "The carousel spins fast."
+        ],
+        [
+            "ball",
+            "The children play with a ball."
+        ],
+        [
+            "jump rope",
+            "She has a new jump rope."
+        ],
+        [
+            "bicycle",
+            "He rides a bicycle."
+        ],
+        [
+            "scooter",
+            "The scooter stands by the bench."
+        ],
+        [
+            "stroller",
+            "Mom pushes the stroller."
+        ],
+        [
+            "ice cream",
+            "We buy ice cream."
+        ],
+        [
+            "kiosk",
+            "The kiosk is at the entrance."
+        ],
+        [
+            "entrance",
+            "Entrance to the park is free."
+        ],
+        [
+            "fence",
+            "The playground is behind a fence."
+        ],
+        [
+            "street lamp",
+            "Street lamps are lit in the evening."
+        ],
+        [
+            "bin",
+            "Throw the paper in the bin."
+        ],
+        [
+            "picnic",
+            "We have a picnic on Sunday."
+        ],
+        [
+            "blanket",
+            "We sit on a blanket."
+        ],
+        [
+            "to walk",
+            "We like to walk in the evening."
+        ],
+        [
+            "to play",
+            "The children play in the yard."
+        ],
+        [
+            "to swing",
+            "The little one loves to swing."
+        ],
+        [
+            "to ride",
+            "We ride bicycles."
+        ],
+        [
+            "to run",
+            "He jogs in the park in the morning."
+        ],
+        [
+            "to feed",
+            "The children feed the ducks bread."
+        ],
+        [
+            "to rest",
+            "The adults rest on the bench."
+        ],
+        [
+            "to breathe",
+            "It is easy to breathe in the park."
+        ],
+        [
+            "to sit",
+            "Grandma sits under a tree."
+        ],
+        [
+            "shady",
+            "There is a shady alley here."
+        ],
+        [
+            "green",
+            "The grass in the park is green."
+        ],
+        [
+            "clean",
+            "The air here is clean."
+        ],
+        [
+            "fresh",
+            "The air is very fresh in the morning."
+        ],
+        [
+            "safe",
+            "The playground is safe."
+        ],
+        [
+            "noisy",
+            "It is noisy on the playground."
+        ],
+        [
+            "quiet",
+            "By the pond is a quiet place."
+        ]
+    ],
+    "story": {
+        "title": "In the park",
+        "text": "Los{the} domingos{on Sundays} vamos{we go} al{to the} parque{park}. Paseamos{we walk} por{along} la{the} alameda{alley} sombreada{shady} y{and} nos{ourselves} sentamos{we sit} en{on} un{a} banco{bench}. En{in} el{the} estanque{pond} nadan{swim} patos{ducks} y{and} un{a} cisne{swan}. Los{the} niños{children} les{them} dan{give} de{—} comer{—} pan{bread}.\n\nUna{a} ardilla{squirrel} salta{jumps} por{along} el{the} árbol{tree} y{and} las{the} palomas{pigeons} comen{eat} migas{crumbs}. En{in} el{the} parque{playground} infantil{—} hay{there are} columpios{swings}, un{a} tobogán{slide} y{and} un{a} arenero{sandbox}. Mi{my} hermano{brother} va{rides} en{—} bici{bicycle}.\n\nPapá{Dad} compra{buys} helado{ice cream} en{at} el{the} quiosco{kiosk}. Después{then} hacemos{we have} un{a} picnic{picnic} sobre{on} una{a} manta{blanket}. El{the} aire{air} del{of the} parque{park} es{is} limpio{clean} y{and} fresco{fresh}. ¡Es{is} un{a} lugar{place} tranquilo{quiet}!"
+    }
+}

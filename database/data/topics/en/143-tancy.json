@@ -1,0 +1,210 @@
+{
+    "name": "Dancing",
+    "description": "Dances, rhythm, the stage, ballet and practice at a dance school",
+    "words": [
+        [
+            "dance",
+            "This is a beautiful dance."
+        ],
+        [
+            "dancer",
+            "The dancer is very flexible."
+        ],
+        [
+            "female dancer",
+            "The dancer came out onto the stage."
+        ],
+        [
+            "music",
+            "The music is playing loudly."
+        ],
+        [
+            "rhythm",
+            "This song has a fast rhythm."
+        ],
+        [
+            "pair",
+            "A young couple is dancing a waltz."
+        ],
+        [
+            "waltz",
+            "They are dancing a waltz."
+        ],
+        [
+            "tango",
+            "The tango is a passionate dance."
+        ],
+        [
+            "ballet",
+            "We are going to the ballet."
+        ],
+        [
+            "ballerina",
+            "The ballerina stands on her toes."
+        ],
+        [
+            "disco",
+            "There will be a disco on Saturday."
+        ],
+        [
+            "club",
+            "We dance at the club."
+        ],
+        [
+            "stage",
+            "There is a lot of light on the stage."
+        ],
+        [
+            "costume",
+            "The dancer's costume is red."
+        ],
+        [
+            "dress",
+            "Her dress is long."
+        ],
+        [
+            "shoes",
+            "Dance shoes are light."
+        ],
+        [
+            "heel",
+            "The heel is too high."
+        ],
+        [
+            "leg",
+            "The dancer has strong legs."
+        ],
+        [
+            "hand",
+            "She raised her hand up."
+        ],
+        [
+            "back",
+            "The back must be straight."
+        ],
+        [
+            "step",
+            "Take a step forward."
+        ],
+        [
+            "turn",
+            "The turn came out beautifully."
+        ],
+        [
+            "jump",
+            "The jump was very high."
+        ],
+        [
+            "movement",
+            "Every movement is important."
+        ],
+        [
+            "choreographer",
+            "The choreographer came up with a new dance."
+        ],
+        [
+            "rehearsal",
+            "The rehearsal starts at six."
+        ],
+        [
+            "mirror",
+            "There is a big mirror in the hall."
+        ],
+        [
+            "teacher",
+            "The teacher shows the movements."
+        ],
+        [
+            "studio",
+            "Our studio is on the second floor."
+        ],
+        [
+            "competition",
+            "We have a competition tomorrow."
+        ],
+        [
+            "to dance",
+            "I love to dance."
+        ],
+        [
+            "to invite",
+            "He invites her to dance."
+        ],
+        [
+            "to move",
+            "You need to move in time."
+        ],
+        [
+            "to rotate",
+            "The ballerina spins quickly."
+        ],
+        [
+            "to jump",
+            "The children jump to the music."
+        ],
+        [
+            "to clap",
+            "The audience claps."
+        ],
+        [
+            "to learn",
+            "She is learning to dance."
+        ],
+        [
+            "to rehearse",
+            "We rehearse every day."
+        ],
+        [
+            "to perform",
+            "Tomorrow we perform on the stage."
+        ],
+        [
+            "to whirl",
+            "The couples whirl around the hall."
+        ],
+        [
+            "to listen",
+            "You need to listen to the music."
+        ],
+        [
+            "to repeat",
+            "Repeat the movements after me."
+        ],
+        [
+            "graceful",
+            "She is very graceful."
+        ],
+        [
+            "fast",
+            "This is a fast dance."
+        ],
+        [
+            "slow",
+            "The slow waltz is very beautiful."
+        ],
+        [
+            "easy",
+            "This step is easy."
+        ],
+        [
+            "folk",
+            "The folk dance is cheerful."
+        ],
+        [
+            "modern",
+            "Modern dance is free."
+        ],
+        [
+            "classical",
+            "Classical ballet is strict."
+        ],
+        [
+            "cheerful",
+            "The lesson was very cheerful."
+        ]
+    ],
+    "story": {
+        "title": "A dance lesson",
+        "text": "Hoy{today} tengo{I have} una{a} clase{lesson} de{of} baile{dance}. En{in} el{the} estudio{studio} hay{there is} un{a} espejo{mirror} grande{big}. El{the} profesor{teacher} pone{puts on} la{the} música{music} y{and} nos{us} muestra{shows} los{the} pasos{steps}.\n\nPrimero{first} bailamos{we dance} un{a} vals{waltz} lento{slow}. Después{then} un{a} baile{dance} rápido{fast} con{with} mucho{a lot of} ritmo{rhythm}. Doy{I do} un{a} giro{turn} y{and} un{a} salto{jump}. Mi{my} pareja{partner} es{is} muy{very} grácil{graceful}.\n\nRepetimos{we repeat} los{the} movimientos{movements} hasta{until} que{—} salen{come out} bien{well}. Mañana{tomorrow} tenemos{we have} un{a} concurso{competition}. Ensayamos{we rehearse} todos{every} los{the} días{day}. ¡Me{me} encanta{I love} bailar{to dance}!"
+    }
+}

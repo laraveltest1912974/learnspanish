@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f5f9"/>
+      <stop offset="1" stop-color="#e7e5e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="164" width="320" height="36" fill="#78716c" opacity=".4"/>
+  <!-- big grey rock -->
+  <path d="M10 172 l16 -46 l34 -18 l40 14 l20 50z" fill="#a8a29e" stroke="#57534e" stroke-width="3"/>
+  <path d="M26 126 l20 20 M60 108 l-8 40 M100 122 l-24 28" stroke="#78716c" stroke-width="2"/>
+  <!-- crystal cluster -->
+  <g transform="translate(166 172)">
+    <path d="M-34 0 l8 -52 l10 -16 l10 16 l-4 52z" fill="#c4b5fd" stroke="#7c3aed" stroke-width="2"/>
+    <path d="M-10 0 l10 -78 l12 -22 l12 22 l2 78z" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+    <path d="M16 0 l8 -44 l10 -14 l10 14 l4 44z" fill="#c4b5fd" stroke="#7c3aed" stroke-width="2"/>
+    <path d="M2 -70 l8 -14 M-22 -40 l4 -10 M34 -36 l6 -10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- gems -->
+  <g transform="translate(250 90)">
+    <path d="M0 -26 l22 14 l-8 28 h-28 l-8 -28z" fill="#ef4444" stroke="#991b1b" stroke-width="2"/><path d="M-22 -12 h44 M-14 16 l14 -42 l14 42" stroke="#fecaca" stroke-width="2" fill="none"/>
+  </g>
+  <g transform="translate(284 142)">
+    <path d="M0 -22 l16 10 l-6 22 h-20 l-6 -22z" fill="#22c55e" stroke="#166534" stroke-width="2"/><path d="M-16 -12 h32 M-10 10 l10 -32 l10 32" stroke="#bbf7d0" stroke-width="2" fill="none"/>
+  </g>
+  <g transform="translate(226 148)">
+    <path d="M0 -20 l14 8 l-6 20 h-16 l-6 -20z" fill="#3b82f6" stroke="#1e40af" stroke-width="2"/><path d="M-14 -12 h28" stroke="#bfdbfe" stroke-width="2"/>
+  </g>
+  <!-- diamond -->
+  <g transform="translate(250 38)"><path d="M-18 0 l8 -12 h20 l8 12 l-18 24z" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><path d="M-18 0 h36 M-10 -12 l6 12 l6 -12 M-4 0 l4 24 l4 -24" stroke="#fff" stroke-width="1.5" fill="none"/></g>
+  <!-- amber and gold nugget -->
+  <ellipse cx="120" cy="84" rx="18" ry="14" fill="#f59e0b" stroke="#b45309" stroke-width="2"/><circle cx="114" cy="80" r="4" fill="#fde68a" opacity=".8"/>
+  <path d="M60 70 q10 -16 24 -6 q10 14 -4 20 q-18 4 -20 -14z" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+  <path d="M30 40 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z" fill="#f59e0b"/>
+</svg>

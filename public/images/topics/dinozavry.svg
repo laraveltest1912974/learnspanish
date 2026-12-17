@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f99d"/>
+      <stop offset="1" stop-color="#fef9c3"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="270" cy="38" r="20" fill="#fde047"/>
+  <rect y="168" width="320" height="32" fill="#a16207" opacity=".6"/>
+  <!-- dinosaur body -->
+  <ellipse cx="150" cy="128" rx="62" ry="32" fill="#65a30d" stroke="#365314" stroke-width="3"/>
+  <path d="M90 124 Q40 130 18 150 Q54 142 92 142z" fill="#65a30d" stroke="#365314" stroke-width="3"/>
+  <path d="M190 112 Q214 70 226 44 Q250 38 262 52 Q262 66 244 68 Q232 92 214 128z" fill="#65a30d" stroke="#365314" stroke-width="3"/>
+  <circle cx="246" cy="52" r="3.5" fill="#1c1917"/>
+  <path d="M252 62 l10 -2" stroke="#365314" stroke-width="2"/>
+  <!-- legs -->
+  <path d="M120 152 v22 h-14 M176 152 v22 h14" stroke="#365314" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- back plates -->
+  <path d="M110 100 l8 -14 l10 14 M132 96 l8 -16 l10 16 M154 96 l8 -16 l10 16" fill="#84cc16" stroke="#365314" stroke-width="2"/>
+  <!-- bones -->
+  <path d="M30 186 h30 M24 182 l6 4 l-6 4 M66 182 l-6 4 l6 4" stroke="#fafaf9" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>

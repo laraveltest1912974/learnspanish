@@ -1,0 +1,313 @@
+{
+    "slug": "dinozavry",
+    "name_es": "Los dinosaurios y el mundo antiguo",
+    "name_sr": "Dinosaurusi i davni svet",
+    "description": "Dinosaurusi, fosili, iskopavanja i život pre miliona godina",
+    "words": [
+        [
+            "el dinosaurio",
+            "dinosaurus",
+            "El dinosaurio era enorme.",
+            "Dinosaurus je bio ogroman."
+        ],
+        [
+            "el esqueleto",
+            "skelet",
+            "En el museo hay un esqueleto de dinosaurio.",
+            "U muzeju stoji skelet dinosaurusa."
+        ],
+        [
+            "el hueso",
+            "kost",
+            "Encontramos un hueso viejo.",
+            "Našli smo staru kost."
+        ],
+        [
+            "el cráneo",
+            "lobanja",
+            "El cráneo es muy grande.",
+            "Lobanja je veoma velika."
+        ],
+        [
+            "el diente",
+            "zub",
+            "El diente es afilado como un cuchillo.",
+            "Zub je oštar kao nož."
+        ],
+        [
+            "la garra",
+            "kandža",
+            "La garra mide treinta centímetros.",
+            "Kandža je duga trideset centimetara."
+        ],
+        [
+            "la cola",
+            "rep",
+            "El dinosaurio tiene una cola larga.",
+            "Dinosaurus ima dugačak rep."
+        ],
+        [
+            "el cuello",
+            "vrat",
+            "Su cuello es muy largo.",
+            "Vrat mu je veoma dugačak."
+        ],
+        [
+            "la pluma",
+            "pero",
+            "Algunos dinosaurios tenían plumas.",
+            "Neki dinosaurusi su imali perje."
+        ],
+        [
+            "el huevo",
+            "jaje",
+            "En el nido hay un huevo.",
+            "U gnezdu leži jaje."
+        ],
+        [
+            "la huella",
+            "trag",
+            "En la piedra se ve una huella.",
+            "Na kamenu se vidi trag."
+        ],
+        [
+            "el fósil",
+            "fosil",
+            "El fósil lleva millones de años en la tierra.",
+            "Fosil leži u zemlji milionima godina."
+        ],
+        [
+            "la excavación",
+            "iskopavanja",
+            "La excavación dura un mes.",
+            "Iskopavanja traju već mesec dana."
+        ],
+        [
+            "el paleontólogo",
+            "paleontolog",
+            "El paleontólogo estudia los huesos.",
+            "Paleontolog proučava kosti."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "En el museo hay muchos huesos.",
+            "U muzeju ima mnogo kostiju."
+        ],
+        [
+            "la era",
+            "era",
+            "Era otra era.",
+            "To je bila druga era."
+        ],
+        [
+            "el millón",
+            "milion",
+            "Han pasado sesenta millones de años.",
+            "Prošlo je šezdeset miliona godina."
+        ],
+        [
+            "el clima",
+            "klima",
+            "Entonces el clima era cálido.",
+            "Tada je bila topla klima."
+        ],
+        [
+            "el glaciar",
+            "lednik",
+            "Luego llegó el glaciar.",
+            "Posle je došao lednik."
+        ],
+        [
+            "el meteorito",
+            "meteorit",
+            "Un meteorito cayó a la Tierra.",
+            "Meteorit je pao na zemlju."
+        ],
+        [
+            "la extinción",
+            "izumiranje",
+            "La extinción fue rápida.",
+            "Izumiranje se dogodilo brzo."
+        ],
+        [
+            "el depredador",
+            "grabljivica",
+            "El depredador caza a otros.",
+            "Grabljivica lovi druge."
+        ],
+        [
+            "el herbívoro",
+            "biljojed",
+            "Un herbívoro come solo hierba.",
+            "Biljojed jede samo travu."
+        ],
+        [
+            "la hierba",
+            "trava",
+            "Los dinosaurios comían hierba y hojas.",
+            "Dinosaurusi su jeli travu i lišće."
+        ],
+        [
+            "el pantano",
+            "močvara",
+            "Antes aquí había un pantano.",
+            "Ranije je ovde bila močvara."
+        ],
+        [
+            "el pájaro",
+            "ptica",
+            "Los pájaros descienden de los dinosaurios.",
+            "Ptice potiču od dinosaurusa."
+        ],
+        [
+            "la lagartija",
+            "gušter",
+            "La lagartija es pequeña y rápida.",
+            "Gušter je mali i brz."
+        ],
+        [
+            "la capa",
+            "sloj",
+            "El hueso estaba en la capa inferior.",
+            "Kost je ležala u donjem sloju."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "El esqueleto estaba bajo la arena.",
+            "Skelet je bio ispod peska."
+        ],
+        [
+            "la arcilla",
+            "glina",
+            "Las huellas quedaron en la arcilla.",
+            "Tragovi su ostali u glini."
+        ],
+        [
+            "la pala",
+            "lopata",
+            "Cava con una pala.",
+            "On kopa lopatom."
+        ],
+        [
+            "el pincel",
+            "četkica",
+            "El hueso se limpia de arena con un pincel.",
+            "Četkicom se kost čisti od peska."
+        ],
+        [
+            "el hallazgo",
+            "nalaz",
+            "Es un hallazgo muy raro.",
+            "To je veoma redak nalaz."
+        ],
+        [
+            "la maqueta",
+            "model",
+            "En el museo hay una maqueta de dinosaurio.",
+            "U muzeju stoji model dinosaurusa."
+        ],
+        [
+            "la reconstrucción",
+            "rekonstrukcija",
+            "El dibujo muestra una reconstrucción de un dinosaurio.",
+            "Na slici je rekonstrukcija dinosaurusa."
+        ],
+        [
+            "vivir",
+            "živeti",
+            "Los dinosaurios vivieron en la Tierra hace mucho.",
+            "Dinosaurusi su živeli na zemlji davno."
+        ],
+        [
+            "extinguirse",
+            "izumirati",
+            "Muchos animales se extinguieron.",
+            "Mnoge životinje su izumrle."
+        ],
+        [
+            "cazar",
+            "loviti",
+            "Los depredadores cazaban de noche.",
+            "Grabljivice su lovile noću."
+        ],
+        [
+            "encontrar",
+            "nalaziti",
+            "Los científicos encuentran huesos nuevos.",
+            "Naučnici nalaze nove kosti."
+        ],
+        [
+            "cavar",
+            "kopati",
+            "Cavamos desde la mañana.",
+            "Kopamo od jutra."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Los dinosaurios pequeños corrían rápido.",
+            "Mali dinosaurusi su brzo trčali."
+        ],
+        [
+            "nadar",
+            "plivati",
+            "Algunos reptiles nadaban en el mar.",
+            "Neki gmizavci su plivali u moru."
+        ],
+        [
+            "volar",
+            "leteti",
+            "Las aves antiguas podían volar.",
+            "Drevne ptice su umele da lete."
+        ],
+        [
+            "enorme",
+            "ogroman",
+            "El dinosaurio tiene patas enormes.",
+            "Dinosaurus ima ogromne noge."
+        ],
+        [
+            "terrible",
+            "strašan",
+            "En el bosque vivía una bestia terrible.",
+            "Strašna zver je živela u šumi."
+        ],
+        [
+            "antiguo",
+            "drevni",
+            "Es un mundo antiguo.",
+            "Ovo je drevni svet."
+        ],
+        [
+            "largo",
+            "dugačak",
+            "Un cuello largo ayudaba a alcanzar las hojas.",
+            "Dugačak vrat je pomagao da se dohvati lišće."
+        ],
+        [
+            "pesado",
+            "težak",
+            "El dinosaurio era muy pesado.",
+            "Dinosaurus je bio veoma težak."
+        ],
+        [
+            "afilado",
+            "oštar",
+            "El depredador tiene dientes afilados.",
+            "Grabljivica ima oštre zube."
+        ],
+        [
+            "el gigante",
+            "div",
+            "Este dinosaurio era un verdadero gigante.",
+            "Ovaj dinosaurus je bio pravi div."
+        ]
+    ],
+    "story": {
+        "title_es": "En la excavación",
+        "title_sr": "Na iskopavanjima",
+        "text": "Estoy{sam|estar} en{u|en} una{jednom|un} excavación{iskopavanju|excavación} con{sa|con} un{jednim|un} paleontólogo{paleontologom|paleontólogo}. Cavamos{kopamo|cavar} desde{od|desde} la{—|el} mañana{jutra|mañana} con{sa|con} una{jednom|un} pala{lopatom|pala} y{i|y} un{jednom|un} pincel{četkicom|pincel}. Bajo{ispod|bajo} la{—|el} arena{peska|arena} hay{ima|haber} una{jedna|un} capa{sloj|capa} de{od|de} arcilla{gline|arcilla}.\n\n¡De{iznenada|de} repente{—|repente} encontramos{nalazimo|encontrar} un{jednu|un} hueso{kost|hueso} grande{veliku|grande}! Es{je|ser} un{jedan|un} hallazgo{nalaz|hallazgo} muy{veoma|muy} raro{redak|raro}: un{jedna|un} diente{zub|diente} afilado{oštar|afilado} de{od|de} un{jednog|un} depredador{grabljivice|depredador}. El{—|el} dinosaurio{dinosaurus|dinosaurio} vivió{živeo je|vivir} hace{pre|hacer} millones{miliona|millón} de{—|de} años{godina|año}.\n\nEn{u|en} el{—|el} museo{muzeju|museo} hay{ima|haber} un{jedan|un} esqueleto{skelet|esqueleto} enorme{ogroman|enorme} y{i|y} una{jedna|un} maqueta{maketa|maqueta}. Los{—|el} dinosaurios{dinosaurusi|dinosaurio} se{se|se} extinguieron{izumrli su|extinguirse}, pero{ali|pero} los{—|el} pájaros{ptice|pájaro} descienden{potiču|descender} de{od|de} ellos{njih|ellos}. ¡Qué{kakav|qué} mundo{svet|mundo} antiguo{drevni|antiguo}!"
+    }
+}

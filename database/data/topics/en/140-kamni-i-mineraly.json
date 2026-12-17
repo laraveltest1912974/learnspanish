@@ -1,0 +1,210 @@
+{
+    "name": "Stones and minerals",
+    "description": "Rocks, gems, ore and collecting stones",
+    "words": [
+        [
+            "stone",
+            "The stone is heavy."
+        ],
+        [
+            "mineral",
+            "This is a rare mineral."
+        ],
+        [
+            "rock",
+            "The mountain rock is very hard."
+        ],
+        [
+            "granite",
+            "Granite is grey."
+        ],
+        [
+            "marble",
+            "Marble is white and smooth."
+        ],
+        [
+            "limestone",
+            "Houses are built from limestone."
+        ],
+        [
+            "sandstone",
+            "Sandstone is yellow."
+        ],
+        [
+            "basalt",
+            "Basalt is black."
+        ],
+        [
+            "quartz",
+            "Quartz is transparent."
+        ],
+        [
+            "coal",
+            "Coal is mined in a mine."
+        ],
+        [
+            "salt",
+            "Salt is extracted from the ground."
+        ],
+        [
+            "diamond",
+            "A diamond is the hardest stone."
+        ],
+        [
+            "emerald",
+            "An emerald is green."
+        ],
+        [
+            "ruby",
+            "A ruby is red."
+        ],
+        [
+            "sapphire",
+            "A sapphire is blue."
+        ],
+        [
+            "amber",
+            "Amber is a warm yellow."
+        ],
+        [
+            "pearl",
+            "A pearl grows in a shell."
+        ],
+        [
+            "gold",
+            "Gold shines."
+        ],
+        [
+            "silver",
+            "Silver is white."
+        ],
+        [
+            "copper",
+            "Copper is reddish."
+        ],
+        [
+            "iron",
+            "Iron is extracted from ore."
+        ],
+        [
+            "ore",
+            "The ore is taken to the factory."
+        ],
+        [
+            "mine",
+            "The mine is very deep."
+        ],
+        [
+            "deposit",
+            "There is a big coal deposit here."
+        ],
+        [
+            "cave",
+            "Crystals grow in the cave."
+        ],
+        [
+            "mountain",
+            "There are many stones in the mountains."
+        ],
+        [
+            "cliff",
+            "The cliff is steep."
+        ],
+        [
+            "pebble",
+            "Pebbles lie on the shore."
+        ],
+        [
+            "sand",
+            "Sand is made of small stones."
+        ],
+        [
+            "clay",
+            "Bricks are made from clay."
+        ],
+        [
+            "crystal",
+            "The crystal sparkles in the light."
+        ],
+        [
+            "shine",
+            "The stone has a lovely shine."
+        ],
+        [
+            "colour",
+            "The colour of the stone is green."
+        ],
+        [
+            "shape",
+            "The stone has a regular shape."
+        ],
+        [
+            "weight",
+            "The stone weighs a kilogram."
+        ],
+        [
+            "hardness",
+            "The hardness of a diamond is high."
+        ],
+        [
+            "collection",
+            "My brother has a stone collection."
+        ],
+        [
+            "geologist",
+            "The geologist studies rocks."
+        ],
+        [
+            "museum",
+            "Minerals are on display in the museum."
+        ],
+        [
+            "jewellery",
+            "Jewellery with a stone is expensive."
+        ],
+        [
+            "ring",
+            "A ring with a ruby is beautiful."
+        ],
+        [
+            "necklace",
+            "The pearl necklace is white."
+        ],
+        [
+            "to mine",
+            "Coal is mined in the mine."
+        ],
+        [
+            "to look for",
+            "We look for beautiful stones."
+        ],
+        [
+            "to find",
+            "I found an unusual stone."
+        ],
+        [
+            "to collect",
+            "My brother collects stones."
+        ],
+        [
+            "to polish",
+            "Diamonds are polished."
+        ],
+        [
+            "to shine",
+            "The stone shines in the sun."
+        ],
+        [
+            "hard",
+            "The stone is hard."
+        ],
+        [
+            "rare",
+            "This is a rare stone."
+        ]
+    ],
+    "story": {
+        "title": "A stone collection",
+        "text": "Mi{my} hermano{brother} colecciona{collects} piedras{stones}. Tiene{he has} una{a} colección{collection} grande{big} con{with} granito{granite}, mármol{marble}, cuarzo{quartz} y{and} basalto{basalt}. Cada{every} mineral{mineral} tiene{has} su{its} forma{shape} y{and} su{its} dureza{hardness}.\n\nLos{the} fines{at weekends} de{—} semana{—} buscamos{we look for} piedras{stones} en{on} la{the} orilla{shore} y{and} en{in} la{the} montaña{mountain}. Una{a} vez{—} encontré{I found} una{a} cristal{crystal} de{of} cuarzo{quartz} transparente{transparent}. ¡Brilla{It shines} al{in the} sol{sun}!\n\nEn{in} el{the} museo{museum} vemos{we see} un{a} diamante{diamond}, una{a} esmeralda{emerald} y{and} un{a} rubí{ruby}. Son{are} piedras{stones} raras{rare} y{and} caras{expensive}. ¡Qué{what} piedras{stones} tan{so} bonitas{beautiful}!"
+    }
+}

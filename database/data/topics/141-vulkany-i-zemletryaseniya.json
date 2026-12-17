@@ -1,0 +1,313 @@
+{
+    "slug": "vulkany-i-zemletryaseniya",
+    "name_es": "Volcanes y terremotos",
+    "name_sr": "Vulkani i zemljotresi",
+    "description": "Erupcije, lava, tektonske ploče, zemljotresi i opasnosti od prirode",
+    "words": [
+        [
+            "el volcán",
+            "vulkan",
+            "El volcán está en una isla.",
+            "Vulkan stoji na ostrvu."
+        ],
+        [
+            "la erupción",
+            "erupcija",
+            "La erupción empezó por la noche.",
+            "Erupcija je počela noću."
+        ],
+        [
+            "la lava",
+            "lava",
+            "La lava baja por la ladera.",
+            "Lava teče niz padinu."
+        ],
+        [
+            "el cráter",
+            "krater",
+            "Sale humo del cráter.",
+            "Iz kratera izlazi dim."
+        ],
+        [
+            "la ceniza",
+            "pepeo",
+            "La ceniza cubrió la ciudad.",
+            "Pepeo je prekrio grad."
+        ],
+        [
+            "el humo",
+            "dim",
+            "Sobre la montaña hay humo negro.",
+            "Nad planinom je crn dim."
+        ],
+        [
+            "la montaña",
+            "planina",
+            "Esta montaña es muy alta.",
+            "Ova planina je veoma visoka."
+        ],
+        [
+            "la cima",
+            "vrh",
+            "En la cima hay nieve.",
+            "Na vrhu leži sneg."
+        ],
+        [
+            "la ladera",
+            "padina",
+            "La ladera es muy empinada.",
+            "Padina je veoma strma."
+        ],
+        [
+            "la falda",
+            "podnožje",
+            "En la falda de la montaña crece un bosque.",
+            "U podnožju raste šuma."
+        ],
+        [
+            "el terremoto",
+            "zemljotres",
+            "El terremoto fue fuerte.",
+            "Zemljotres je bio jak."
+        ],
+        [
+            "el temblor",
+            "potres",
+            "Por la noche hubo un pequeño temblor.",
+            "Noću je bio mali potres."
+        ],
+        [
+            "la grieta",
+            "pukotina",
+            "Apareció una grieta en la pared.",
+            "Na zidu se pojavila pukotina."
+        ],
+        [
+            "la falla",
+            "rased",
+            "Bajo la ciudad pasa una falla.",
+            "Ispod grada prolazi rased."
+        ],
+        [
+            "la placa",
+            "ploča",
+            "Se desplazaron dos placas.",
+            "Dve ploče su se pomerile."
+        ],
+        [
+            "la corteza",
+            "kora",
+            "La corteza terrestre se compone de placas.",
+            "Zemljina kora se sastoji od ploča."
+        ],
+        [
+            "el manto",
+            "omotač",
+            "El manto está bajo la corteza.",
+            "Ispod kore se nalazi omotač."
+        ],
+        [
+            "el magma",
+            "magma",
+            "El magma sube hacia arriba.",
+            "Magma se diže naviše."
+        ],
+        [
+            "el gas",
+            "gas",
+            "Sale gas de la tierra.",
+            "Iz zemlje izlazi gas."
+        ],
+        [
+            "el vapor",
+            "para",
+            "Sale vapor de la grieta.",
+            "Iz pukotine izlazi para."
+        ],
+        [
+            "el géiser",
+            "gejzir",
+            "El géiser hace erupción cada hora.",
+            "Gejzir izbija svakog sata."
+        ],
+        [
+            "el manantial",
+            "izvor",
+            "El manantial está muy caliente.",
+            "Izvor je veoma vruć."
+        ],
+        [
+            "el azufre",
+            "sumpor",
+            "Aquí huele a azufre.",
+            "Ovde miriše na sumpor."
+        ],
+        [
+            "la piedra",
+            "kamen",
+            "En el suelo hay una piedra caliente.",
+            "Vruć kamen leži na zemlji."
+        ],
+        [
+            "la roca",
+            "stena",
+            "Una roca cayó a la carretera.",
+            "Stena je pala na put."
+        ],
+        [
+            "la isla",
+            "ostrvo",
+            "La isla surgió de un volcán.",
+            "Ostrvo je nastalo iz vulkana."
+        ],
+        [
+            "el océano",
+            "okean",
+            "El volcán está en el océano.",
+            "Vulkan se nalazi u okeanu."
+        ],
+        [
+            "el tsunami",
+            "cunami",
+            "El tsunami llegó a la costa.",
+            "Cunami je stigao do obale."
+        ],
+        [
+            "la ola",
+            "talas",
+            "La ola era muy alta.",
+            "Talas je bio veoma visok."
+        ],
+        [
+            "el sismógrafo",
+            "seizmograf",
+            "El sismógrafo registró el temblor.",
+            "Seizmograf je zabeležio potres."
+        ],
+        [
+            "el científico",
+            "naučnik",
+            "El científico estudia los volcanes.",
+            "Naučnik proučava vulkane."
+        ],
+        [
+            "el vulcanólogo",
+            "vulkanolog",
+            "El vulcanólogo subió a la montaña.",
+            "Vulkanolog se popeo na planinu."
+        ],
+        [
+            "el peligro",
+            "opasnost",
+            "El peligro es muy grande.",
+            "Opasnost je veoma velika."
+        ],
+        [
+            "la evacuación",
+            "evakuacija",
+            "La evacuación empezó por la mañana.",
+            "Evakuacija je počela ujutru."
+        ],
+        [
+            "el pueblo",
+            "selo",
+            "El pueblo está junto al volcán.",
+            "Selo se nalazi pored vulkana."
+        ],
+        [
+            "el habitante",
+            "stanovnik",
+            "Todos los habitantes se marcharon.",
+            "Svi stanovnici su otišli."
+        ],
+        [
+            "la destrucción",
+            "razaranje",
+            "La destrucción fue grande.",
+            "Razaranja su bila velika."
+        ],
+        [
+            "el incendio",
+            "požar",
+            "Tras la erupción hubo un incendio.",
+            "Posle erupcije je izbio požar."
+        ],
+        [
+            "el suelo",
+            "zemljište",
+            "El suelo volcánico es muy fértil.",
+            "Vulkansko zemljište je veoma plodno."
+        ],
+        [
+            "fértil",
+            "plodan",
+            "La tierra aquí es fértil.",
+            "Ovde je plodna zemlja."
+        ],
+        [
+            "hacer erupción",
+            "izbacivati lavu",
+            "El volcán lleva una semana haciendo erupción.",
+            "Vulkan eruptira već nedelju dana."
+        ],
+        [
+            "temblar",
+            "drhtati",
+            "El suelo tiembla bajo los pies.",
+            "Zemlja drhti pod nogama."
+        ],
+        [
+            "sacudirse",
+            "tresti se",
+            "La casa se sacude con los temblores.",
+            "Kuća se trese od potresa."
+        ],
+        [
+            "fluir",
+            "teći",
+            "La lava fluye despacio hacia abajo.",
+            "Lava polako teče nadole."
+        ],
+        [
+            "enfriarse",
+            "hladiti se",
+            "La lava se enfría varios años.",
+            "Lava se hladi nekoliko godina."
+        ],
+        [
+            "endurecerse",
+            "stvrdnjavati se",
+            "La lava se endurece y se convierte en piedra.",
+            "Lava se stvrdnjava i postaje kamen."
+        ],
+        [
+            "advertir",
+            "upozoravati",
+            "Los científicos advierten a los habitantes.",
+            "Naučnici upozoravaju stanovnike."
+        ],
+        [
+            "rescatar",
+            "spasavati",
+            "Los rescatadores salvan a las personas.",
+            "Spasioci spasavaju ljude."
+        ],
+        [
+            "activo",
+            "aktivan",
+            "Este volcán está activo.",
+            "Ovaj vulkan je aktivan."
+        ],
+        [
+            "extinto",
+            "ugašen",
+            "Aquel volcán está extinto.",
+            "Taj vulkan je ugašen."
+        ]
+    ],
+    "story": {
+        "title_es": "A los pies de un volcán",
+        "title_sr": "Pod vulkanom",
+        "text": "Estamos{smo|estar} a{u|a} los{—|el} pies{podnožju|pie} de{—|de} un{jednog|un} volcán{vulkana|volcán}. Es{je|ser} una{jedna|un} montaña{planina|montaña} alta{visoka|alto} y{i|y} de{iz|de} su{njenog|su} cráter{kratera|cráter} sale{izlazi|salir} humo{dim|humo}. Los{—|el} científicos{naučnici|científico} dicen{kažu|decir} que{da|que} el{—|el} volcán{vulkan|volcán} está{je|estar} activo{aktivan|activo}.\n\nAyer{juče|ayer} hubo{bio je|haber} un{jedan|un} temblor{potres|temblor} y{i|y} la{—|el} tierra{zemlja|tierra} tembló{se tresla|temblar}. Hay{ima|haber} un{jedan|un} peligro{opasnost|peligro} grande{veliki|grande}: la{—|el} lava{lava|lava} puede{može|poder} bajar{da se spusti|bajar} por{niz|por} la{—|el} ladera{padinu|ladera}. Los{—|el} habitantes{stanovnici|habitante} del{—|de} pueblo{sela|pueblo} empiezan{počinju|empezar} la{—|el} evacuación{evakuaciju|evacuación}.\n\nLos{—|el} vulcanólogos{vulkanolozi|vulcanólogo} miden{mere|medir} el{—|el} magma{magmu|magma} y{i|y} el{—|el} gas{gas|gas}. El{—|el} suelo{zemljište|suelo} volcánico{vulkansko|volcánico} es{je|ser} fértil{plodno|fértil}, por{zato|por} eso{—|eso} la{—|el} gente{ljudi|gente} vive{žive|vivir} aquí{ovde|aquí}. ¡La{—|el} naturaleza{priroda|naturaleza} es{je|ser} poderosa{moćna|poderoso}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "park",
+    "name_es": "El parque y el parque infantil",
+    "name_sr": "Park i dečje igralište",
+    "description": "Šetnja po parku, klupe, fontane, ljuljaške i igra na svežem vazduhu",
+    "words": [
+        [
+            "el parque",
+            "park",
+            "Paseamos por el parque.",
+            "Šetamo u parku."
+        ],
+        [
+            "la alameda",
+            "aleja",
+            "La alameda lleva al lago.",
+            "Aleja vodi do jezera."
+        ],
+        [
+            "el sendero",
+            "staza",
+            "El sendero está cubierto de arena.",
+            "Staza je posuta peskom."
+        ],
+        [
+            "el banco",
+            "klupa",
+            "Nos sentamos en el banco.",
+            "Sedimo na klupi."
+        ],
+        [
+            "la fuente",
+            "fontana",
+            "La fuente funciona en verano.",
+            "Fontana radi leti."
+        ],
+        [
+            "el estanque",
+            "bara",
+            "Los patos nadan en el estanque.",
+            "U bari plivaju patke."
+        ],
+        [
+            "el pato",
+            "patka",
+            "El pato busca pan.",
+            "Patka traži hleb."
+        ],
+        [
+            "el cisne",
+            "labud",
+            "El cisne es blanco y hermoso.",
+            "Labud je beo i lep."
+        ],
+        [
+            "la ardilla",
+            "veverica",
+            "La ardilla salta por el árbol.",
+            "Veverica skače po drvetu."
+        ],
+        [
+            "la paloma",
+            "golub",
+            "Las palomas comen migas.",
+            "Golubovi jedu mrvice."
+        ],
+        [
+            "el árbol",
+            "drvo",
+            "Este árbol es muy viejo.",
+            "Ovo drvo je veoma staro."
+        ],
+        [
+            "el arbusto",
+            "žbun",
+            "Un gato se escondió detrás del arbusto.",
+            "Iza žbuna se sakrila mačka."
+        ],
+        [
+            "el césped",
+            "travnjak",
+            "No se puede pisar el césped.",
+            "Po travnjaku se ne sme hodati."
+        ],
+        [
+            "el parterre",
+            "cvetnjak",
+            "En el parterre crecen rosas.",
+            "Na cvetnjaku rastu ruže."
+        ],
+        [
+            "el parque infantil",
+            "igralište",
+            "El parque infantil está cerca.",
+            "Dečje igralište je blizu."
+        ],
+        [
+            "el columpio",
+            "ljuljaška",
+            "La niña está en un columpio.",
+            "Devojčica sedi na ljuljašci."
+        ],
+        [
+            "el tobogán",
+            "tobogan",
+            "El niño se desliza por el tobogán.",
+            "Dečak se spušta niz tobogan."
+        ],
+        [
+            "el arenero",
+            "peskovnik",
+            "Los pequeños juegan en el arenero.",
+            "U peskovniku se igraju mališani."
+        ],
+        [
+            "el cubito",
+            "kantica",
+            "Ella tiene un cubito rojo.",
+            "Ona ima crvenu kanticu."
+        ],
+        [
+            "la palita",
+            "lopatica",
+            "Con la palita se cava arena.",
+            "Lopaticom se kopa pesak."
+        ],
+        [
+            "el tiovivo",
+            "vrtuška",
+            "El tiovivo gira rápido.",
+            "Vrtuška se brzo okreće."
+        ],
+        [
+            "el balón",
+            "lopta",
+            "Los niños juegan con un balón.",
+            "Deca se igraju lopte."
+        ],
+        [
+            "la comba",
+            "vijača",
+            "Ella tiene una comba nueva.",
+            "Ona ima novu vijaču."
+        ],
+        [
+            "la bicicleta",
+            "bicikl",
+            "Él va en bicicleta.",
+            "On vozi bicikl."
+        ],
+        [
+            "el patinete",
+            "trotinet",
+            "El patinete está junto al banco.",
+            "Trotinet stoji kraj klupe."
+        ],
+        [
+            "el cochecito",
+            "kolica",
+            "Mamá empuja el cochecito.",
+            "Mama gura kolica."
+        ],
+        [
+            "el helado",
+            "sladoled",
+            "Compramos helado.",
+            "Kupujemo sladoled."
+        ],
+        [
+            "el quiosco",
+            "kiosk",
+            "El quiosco está en la entrada.",
+            "Kiosk je kod ulaza."
+        ],
+        [
+            "la entrada",
+            "ulaz",
+            "La entrada al parque es gratuita.",
+            "Ulaz u park je besplatan."
+        ],
+        [
+            "la valla",
+            "ograda",
+            "El parque infantil está tras una valla.",
+            "Igralište je iza ograde."
+        ],
+        [
+            "la farola",
+            "fenjer",
+            "Por la noche se encienden las farolas.",
+            "Uveče gore fenjeri."
+        ],
+        [
+            "la papelera",
+            "kanta za smeće",
+            "Tira el papel a la papelera.",
+            "Baci papir u kantu."
+        ],
+        [
+            "el picnic",
+            "piknik",
+            "El domingo hacemos un picnic.",
+            "U nedelju imamo piknik."
+        ],
+        [
+            "la manta",
+            "ćebe",
+            "Nos sentamos en una manta.",
+            "Sedimo na ćebetu."
+        ],
+        [
+            "pasear",
+            "šetati",
+            "Nos gusta pasear por la tarde.",
+            "Volimo da šetamo uveče."
+        ],
+        [
+            "jugar",
+            "igrati se",
+            "Los niños juegan en el patio.",
+            "Deca se igraju u dvorištu."
+        ],
+        [
+            "columpiarse",
+            "ljuljati se",
+            "Al pequeño le encanta columpiarse.",
+            "Mališan voli da se ljulja."
+        ],
+        [
+            "ir en bici",
+            "voziti se",
+            "Vamos en bici.",
+            "Vozimo se na biciklima."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Por la mañana corre por el parque.",
+            "Ujutru on trči u parku."
+        ],
+        [
+            "dar de comer",
+            "hraniti",
+            "Los niños dan pan a los patos.",
+            "Deca hrane patke hlebom."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Los adultos descansan en el banco.",
+            "Odrasli se odmaraju na klupi."
+        ],
+        [
+            "respirar",
+            "disati",
+            "En el parque se respira bien.",
+            "U parku se lako diše."
+        ],
+        [
+            "sentarse",
+            "sedeti",
+            "La abuela se sienta bajo un árbol.",
+            "Baka sedi pod drvetom."
+        ],
+        [
+            "sombreado",
+            "hladovit",
+            "Aquí hay una alameda sombreada.",
+            "Ovde je hladovita aleja."
+        ],
+        [
+            "verde",
+            "zelen",
+            "La hierba del parque es verde.",
+            "Trava u parku je zelena."
+        ],
+        [
+            "limpio",
+            "čist",
+            "El aire aquí es limpio.",
+            "Vazduh je ovde čist."
+        ],
+        [
+            "fresco",
+            "svež",
+            "Por la mañana el aire es muy fresco.",
+            "Ujutru je vazduh veoma svež."
+        ],
+        [
+            "seguro",
+            "bezbedan",
+            "El parque infantil es seguro.",
+            "Igralište je bezbedno."
+        ],
+        [
+            "ruidoso",
+            "bučan",
+            "En el parque infantil hay ruido.",
+            "Na igralištu je bučno."
+        ],
+        [
+            "tranquilo",
+            "tih",
+            "Junto al estanque hay un lugar tranquilo.",
+            "Kraj bare je tiho mesto."
+        ]
+    ],
+    "story": {
+        "title_es": "En el parque",
+        "title_sr": "U parku",
+        "text": "Los{—|el} domingos{nedeljom|domingo} vamos{idemo|ir} al{u|a} parque{park|parque}. Paseamos{šetamo|pasear} por{po|por} la{—|el} alameda{aleji|alameda} sombreada{hladovitoj|sombreado} y{i|y} nos{se|nos} sentamos{sedamo|sentarse} en{na|en} un{jednu|un} banco{klupu|banco}. En{u|en} el{—|el} estanque{bari|estanque} nadan{plivaju|nadar} patos{patke|pato} y{i|y} un{jedan|un} cisne{labud|cisne}. Los{—|el} niños{deca|niño} les{im|les} dan{daju|dar} de{—|de} comer{—|comer} pan{hleb|pan}.\n\nUna{jedna|un} ardilla{veverica|ardilla} salta{skače|saltar} por{po|por} el{—|el} árbol{drvetu|árbol} y{i|y} las{—|el} palomas{golubovi|paloma} comen{jedu|comer} migas{mrvice|miga}. En{u|en} el{—|el} parque{igralištu|parque} infantil{—|infantil} hay{ima|haber} columpios{ljuljaške|columpio}, un{jedan|un} tobogán{tobogan|tobogán} y{i|y} un{jedan|un} arenero{peskovnik|arenero}. Mi{moj|mi} hermano{brat|hermano} va{vozi|ir} en{—|en} bici{bicikl|bici}.\n\nPapá{tata|papá} compra{kupuje|comprar} helado{sladoled|helado} en{na|en} el{—|el} quiosco{kiosku|quiosco}. Después{posle|después} hacemos{pravimo|hacer} un{jedan|un} picnic{piknik|picnic} sobre{na|sobre} una{jednom|un} manta{ćebetu|manta}. El{—|el} aire{vazduh|aire} del{—|de} parque{parka|parque} es{je|ser} limpio{čist|limpio} y{i|y} fresco{svež|fresco}. ¡Es{je|ser} un{jedan|un} lugar{mesto|lugar} tranquilo{miran|tranquilo}!"
+    }
+}
