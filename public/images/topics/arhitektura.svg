@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fed7aa"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="156" width="320" height="44" fill="#0284c7"/>
+  <!-- bridge -->
+  <path d="M0 150 H320" stroke="#57534e" stroke-width="8"/>
+  <path d="M20 150 q50 -50 100 0 M120 150 q50 -50 100 0 M220 150 q50 -50 100 0" stroke="#78716c" stroke-width="6" fill="none"/>
+  <g stroke="#78716c" stroke-width="5"><path d="M20 150 v26 M120 150 v26 M220 150 v26 M320 150 v26"/></g>
+  <!-- building 1 -->
+  <rect x="40" y="70" width="70" height="80" fill="#fef3c7" stroke="#a16207" stroke-width="3"/>
+  <path d="M40 70 L75 44 L110 70z" fill="#dc2626" stroke="#7f1d1d" stroke-width="3"/>
+  <g fill="#bae6fd" stroke="#a16207" stroke-width="2"><rect x="52" y="88" width="14" height="20"/><rect x="84" y="88" width="14" height="20"/><rect x="52" y="120" width="14" height="20"/><rect x="84" y="120" width="14" height="20"/></g>
+  <!-- cathedral -->
+  <rect x="150" y="84" width="60" height="66" fill="#fafaf9" stroke="#57534e" stroke-width="3"/>
+  <path d="M158 84 q22 -48 44 0z" fill="#facc15" stroke="#a16207" stroke-width="3"/>
+  <path d="M180 48 v-18 M174 38 h12" stroke="#a16207" stroke-width="3"/>
+  <path d="M170 150 v-20 a10 10 0 0 1 20 0 v20z" fill="#92400e"/>
+  <!-- tower -->
+  <rect x="240" y="60" width="34" height="90" fill="#d6d3d1" stroke="#57534e" stroke-width="3"/>
+  <path d="M236 60 L257 24 L278 60z" fill="#3b82f6" stroke="#1e3a8a" stroke-width="3"/>
+  <circle cx="257" cy="84" r="8" fill="#fff" stroke="#57534e" stroke-width="2"/>
+</svg>

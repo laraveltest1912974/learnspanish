@@ -1,0 +1,313 @@
+{
+    "slug": "konnyj-sport",
+    "name_es": "Los caballos y la equitación",
+    "name_sr": "Jahanje i konjički sport",
+    "description": "Konji, sedlo, jahanje, konjušnica, prepone i briga o konju",
+    "words": [
+        [
+            "el caballo",
+            "konj",
+            "El caballo es muy hermoso.",
+            "Konj je veoma lep."
+        ],
+        [
+            "el semental",
+            "pastuv",
+            "El semental es fuerte y rápido.",
+            "Pastuv je jak i brz."
+        ],
+        [
+            "la yegua",
+            "kobila",
+            "La yegua camina con su potro.",
+            "Kobila hoda sa ždrebetom."
+        ],
+        [
+            "el potro",
+            "ždrebe",
+            "El potro corre por el prado.",
+            "Ždrebe trči po livadi."
+        ],
+        [
+            "el poni",
+            "poni",
+            "El poni es pequeño.",
+            "Poni je mali."
+        ],
+        [
+            "la crin",
+            "griva",
+            "El caballo tiene una crin larga.",
+            "Konj ima dugu grivu."
+        ],
+        [
+            "la cola",
+            "rep",
+            "La cola del caballo es esponjosa.",
+            "Rep konja je pahuljast."
+        ],
+        [
+            "el casco",
+            "kopito",
+            "Los cascos resuenan en la carretera.",
+            "Kopita kuckaju po putu."
+        ],
+        [
+            "la herradura",
+            "potkovica",
+            "Una herradura trae suerte.",
+            "Potkovica donosi sreću."
+        ],
+        [
+            "el color del pelaje",
+            "boja dlake",
+            "¿De qué color es el pelaje del caballo?",
+            "Koje je boje dlaka konja?"
+        ],
+        [
+            "la silla de montar",
+            "sedlo",
+            "La silla de montar está en el lomo.",
+            "Sedlo leži na leđima."
+        ],
+        [
+            "la brida",
+            "uzde",
+            "La brida cuelga de un clavo.",
+            "Uzde vise na ekseru."
+        ],
+        [
+            "el estribo",
+            "uzengija",
+            "El pie está en el estribo.",
+            "Noga stoji u uzengiji."
+        ],
+        [
+            "las riendas",
+            "uzde",
+            "El jinete sujeta las riendas.",
+            "Jahač drži uzde."
+        ],
+        [
+            "el jinete",
+            "jahač",
+            "El jinete va erguido.",
+            "Jahač sedi uspravno."
+        ],
+        [
+            "el caballista",
+            "konjanik",
+            "El caballista galopa a caballo.",
+            "Konjanik galopira na konju."
+        ],
+        [
+            "el casco de equitación",
+            "kaciga",
+            "El casco de equitación protege la cabeza.",
+            "Kaciga štiti glavu."
+        ],
+        [
+            "las botas",
+            "čizme",
+            "Para montar hacen falta botas.",
+            "Za jahanje su potrebne čizme."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Los guantes protegen las manos.",
+            "Rukavice štite ruke."
+        ],
+        [
+            "la cuadra",
+            "konjušnica",
+            "La cuadra es grande y limpia.",
+            "Konjušnica je velika i čista."
+        ],
+        [
+            "el box",
+            "boks",
+            "El caballo está en el box.",
+            "Konj stoji u boksu."
+        ],
+        [
+            "el heno",
+            "seno",
+            "El caballo come heno.",
+            "Konj jede seno."
+        ],
+        [
+            "la avena",
+            "ovas",
+            "La avena es la comida favorita del caballo.",
+            "Ovas je omiljena hrana konja."
+        ],
+        [
+            "la zanahoria",
+            "šargarepa",
+            "Al caballo le encantan las zanahorias.",
+            "Konj voli šargarepu."
+        ],
+        [
+            "el azúcar",
+            "šećer",
+            "Doy al caballo un terrón de azúcar.",
+            "Dajem konju komadić šećera."
+        ],
+        [
+            "el agua",
+            "voda",
+            "El caballo bebe agua.",
+            "Konj pije vodu."
+        ],
+        [
+            "el cepillo",
+            "četka",
+            "El caballo se limpia con un cepillo.",
+            "Konj se čisti četkom."
+        ],
+        [
+            "el picadero",
+            "manjež",
+            "La clase es en el picadero.",
+            "Čas se održava u manježu."
+        ],
+        [
+            "el campo",
+            "polje",
+            "Galopamos por el campo.",
+            "Galopiramo po polju."
+        ],
+        [
+            "el sendero",
+            "staza",
+            "El sendero lleva al bosque.",
+            "Staza vodi u šumu."
+        ],
+        [
+            "el trote",
+            "kas",
+            "El caballo va al trote.",
+            "Konj trči kasom."
+        ],
+        [
+            "el galope",
+            "galop",
+            "El caballo va al galope.",
+            "Konj galopira."
+        ],
+        [
+            "el salto",
+            "skok",
+            "El caballo salta.",
+            "Konj skače."
+        ],
+        [
+            "el obstáculo",
+            "prepona",
+            "El obstáculo es muy alto.",
+            "Prepona je veoma visoka."
+        ],
+        [
+            "las carreras",
+            "trke",
+            "Las carreras de caballos son en verano.",
+            "Trke se održavaju leti."
+        ],
+        [
+            "el hipódromo",
+            "hipodrom",
+            "El hipódromo está lleno de espectadores.",
+            "Hipodrom je pun gledalaca."
+        ],
+        [
+            "el concurso",
+            "takmičenje",
+            "El concurso de saltos es mañana.",
+            "Takmičenje u preponskom jahanju je sutra."
+        ],
+        [
+            "el instructor",
+            "instruktor",
+            "El instructor enseña a los niños.",
+            "Instruktor uči decu."
+        ],
+        [
+            "el veterinario",
+            "veterinar",
+            "El veterinario examina al caballo.",
+            "Veterinar pregleda konja."
+        ],
+        [
+            "el herrador",
+            "kovač",
+            "El herrador pone herraduras.",
+            "Kovač stavlja potkovice."
+        ],
+        [
+            "montar",
+            "jahati",
+            "Estoy aprendiendo a montar.",
+            "Učim da jašem."
+        ],
+        [
+            "galopar",
+            "galopirati",
+            "El caballo galopa por el campo.",
+            "Konj galopira po polju."
+        ],
+        [
+            "montarse",
+            "sedati",
+            "El jinete se monta en la silla.",
+            "Jahač seda u sedlo."
+        ],
+        [
+            "desmontar",
+            "silaziti",
+            "El jinete desmonta.",
+            "Jahač silazi sa konja."
+        ],
+        [
+            "cepillar",
+            "čistiti",
+            "Cepillo al caballo cada día.",
+            "Čistim konja svakog dana."
+        ],
+        [
+            "dar de comer",
+            "hraniti",
+            "A los caballos se les da de comer por la mañana.",
+            "Ujutru se konji hrane."
+        ],
+        [
+            "ensillar",
+            "sedlati",
+            "El caballo se ensilla antes de montar.",
+            "Konj se sedla pre jahanja."
+        ],
+        [
+            "relinchar",
+            "njištati",
+            "El caballo relincha fuerte.",
+            "Konj glasno njišti."
+        ],
+        [
+            "obediente",
+            "poslušan",
+            "Este caballo es muy obediente.",
+            "Ovaj konj je veoma poslušan."
+        ],
+        [
+            "rápido",
+            "brz",
+            "El semental es muy rápido.",
+            "Pastuv je veoma brz."
+        ]
+    ],
+    "story": {
+        "title_es": "Una clase de equitación",
+        "title_sr": "Čas jahanja",
+        "text": "Hoy{danas|hoy} tengo{imam|tener} una{jedan|un} clase{čas|clase} de{—|de} equitación{jahanja|equitación}. En{u|en} la{—|el} cuadra{konjušnici|cuadra} está{je|estar} mi{moj|mi} caballo{konj|caballo}. Lo{ga|lo} cepillo{čistim|cepillar}, le{mu|le} doy{dajem|dar} de{—|de} comer{—|comer} heno{seno|heno} y{i|y} le{mu|le} pongo{stavljam|poner} la{—|el} silla{sedlo|silla} de{—|de} montar{—|montar} y{i|y} la{—|el} brida{uzde|brida}.\n\nMe{mi|me} pongo{stavljam|poner} el{—|el} casco{kacigu|casco} de{—|de} equitación{—|equitación}, las{—|el} botas{čizme|bota} y{i|y} los{—|el} guantes{rukavice|guante}. Pongo{stavljam|poner} el{—|el} pie{nogu|pie} en{u|en} el{—|el} estribo{uzengiju|estribo}, me{se|me} monto{penjem|montarse} y{i|y} sujeto{držim|sujetar} las{—|el} riendas{uzde|rienda}. El{—|el} instructor{instruktor|instructor} dice{kaže|decir}: «¡Al{u|a} trote{kas|trote}!» Luego{zatim|luego} vamos{idemo|ir} al{u|a} galope{galop|galope} por{po|por} el{—|el} campo{polju|campo}.\n\nEl{—|el} caballo{konj|caballo} salta{skače|saltar} un{jednu|un} obstáculo{prepona|obstáculo} y{i|y} relincha{njišti|relinchar} fuerte{glasno|fuerte}. Es{je|ser} muy{veoma|muy} obediente{poslušan|obediente}. Al{na|a} final{kraju|final} desmonto{silazim|desmontar} y{i|y} le{mu|le} doy{dajem|dar} una{jednu|un} zanahoria{šargarepu|zanahoria} y{i|y} un{jedan|un} terrón{komad|terrón} de{—|de} azúcar{šećera|azúcar}. ¡Me{mi|me} encantan{sviđaju se|encantar} los{—|el} caballos{konji|caballo}!"
+    }
+}

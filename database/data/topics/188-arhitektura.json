@@ -1,0 +1,313 @@
+{
+    "slug": "arhitektura",
+    "name_es": "Arquitectura y puentes",
+    "name_sr": "Arhitektura i mostovi",
+    "description": "Zgrade, stilovi, kupole, mostovi, projekti i čuvene građevine",
+    "words": [
+        [
+            "la arquitectura",
+            "arhitektura",
+            "La arquitectura de la ciudad es muy hermosa.",
+            "Arhitektura grada je veoma lepa."
+        ],
+        [
+            "el arquitecto",
+            "arhitekta",
+            "El arquitecto dibujó el proyecto.",
+            "Arhitekta je nacrtao projekat."
+        ],
+        [
+            "el proyecto",
+            "projekat",
+            "El proyecto se aprobó ayer.",
+            "Projekat je odobren juče."
+        ],
+        [
+            "el plano",
+            "nacrt",
+            "El plano está sobre la mesa.",
+            "Nacrt leži na stolu."
+        ],
+        [
+            "el edificio",
+            "zgrada",
+            "Este edificio es muy antiguo.",
+            "Ova zgrada je veoma stara."
+        ],
+        [
+            "la fachada",
+            "fasada",
+            "La fachada está decorada con estuco.",
+            "Fasada je ukrašena štukom."
+        ],
+        [
+            "la columna",
+            "stub",
+            "Las columnas sostienen el tejado.",
+            "Stubovi drže krov."
+        ],
+        [
+            "el arco",
+            "luk",
+            "Una calle pasa bajo el arco.",
+            "Ispod luka prolazi ulica."
+        ],
+        [
+            "la cúpula",
+            "kupola",
+            "La cúpula dorada brilla.",
+            "Zlatna kupola sija."
+        ],
+        [
+            "la aguja",
+            "šiljak",
+            "La aguja llega hasta el cielo.",
+            "Šiljak se gubi u nebu."
+        ],
+        [
+            "la torre",
+            "kula",
+            "La torre es muy alta.",
+            "Kula je veoma visoka."
+        ],
+        [
+            "el tejado",
+            "krov",
+            "El tejado está cubierto de tejas.",
+            "Krov je prekriven crepom."
+        ],
+        [
+            "la ventana",
+            "prozor",
+            "Las ventanas del edificio son estrechas.",
+            "Prozori zgrade su uski."
+        ],
+        [
+            "el balcón",
+            "balkon",
+            "Desde el balcón se ve la ciudad.",
+            "Sa balkona se vidi grad."
+        ],
+        [
+            "la escalera",
+            "stepenice",
+            "La escalera lleva a la segunda planta.",
+            "Stepenice vode na drugi sprat."
+        ],
+        [
+            "el palacio",
+            "palata",
+            "El palacio se construyó hace tres siglos.",
+            "Palata je sagrađena pre tri veka."
+        ],
+        [
+            "la catedral",
+            "sabor",
+            "La catedral se ve desde lejos.",
+            "Sabor se vidi izdaleka."
+        ],
+        [
+            "el rascacielos",
+            "neboder",
+            "El rascacielos llega a las nubes.",
+            "Neboder dostiže oblake."
+        ],
+        [
+            "la estación",
+            "stanica",
+            "El edificio de la estación es muy hermoso.",
+            "Zgrada stanice je veoma lepa."
+        ],
+        [
+            "el estilo",
+            "stil",
+            "Este estilo se llama barroco.",
+            "Ovaj stil se zove barok."
+        ],
+        [
+            "el barroco",
+            "barok",
+            "Al barroco le encantan las decoraciones lujosas.",
+            "Barok voli raskošne ukrase."
+        ],
+        [
+            "el gótico",
+            "gotika",
+            "El gótico son arcos altos.",
+            "Gotika su visoki lukovi."
+        ],
+        [
+            "el modernismo",
+            "moderna",
+            "Al modernismo le encantan las líneas curvas.",
+            "Moderna voli glatke linije."
+        ],
+        [
+            "la piedra",
+            "kamen",
+            "La casa es de piedra.",
+            "Kuća je sagrađena od kamena."
+        ],
+        [
+            "el ladrillo",
+            "cigla",
+            "El ladrillo es rojo.",
+            "Cigla je crvena."
+        ],
+        [
+            "el hormigón",
+            "beton",
+            "El hormigón es muy resistente.",
+            "Beton je veoma čvrst."
+        ],
+        [
+            "el vidrio",
+            "staklo",
+            "La fachada es de vidrio.",
+            "Fasada je napravljena od stakla."
+        ],
+        [
+            "el acero",
+            "čelik",
+            "El puente es de acero.",
+            "Most je napravljen od čelika."
+        ],
+        [
+            "el puente",
+            "most",
+            "El puente une dos orillas.",
+            "Most spaja dve obale."
+        ],
+        [
+            "el puente de arco",
+            "lučni most",
+            "El puente de arco es muy antiguo.",
+            "Lučni most je veoma star."
+        ],
+        [
+            "el puente colgante",
+            "viseći most",
+            "El puente colgante se balancea.",
+            "Viseći most se njiše."
+        ],
+        [
+            "el puente levadizo",
+            "pokretni most",
+            "El puente levadizo sube por la noche.",
+            "Pokretni most se diže noću."
+        ],
+        [
+            "el pilar",
+            "stub mosta",
+            "El pilar está en el agua.",
+            "Stub mosta stoji u vodi."
+        ],
+        [
+            "el vano",
+            "raspon",
+            "El vano del puente es muy largo.",
+            "Raspon mosta je veoma dug."
+        ],
+        [
+            "el río",
+            "reka",
+            "El río divide la ciudad en dos.",
+            "Reka deli grad na dva dela."
+        ],
+        [
+            "el malecón",
+            "kej",
+            "La gente pasea por el malecón.",
+            "Po keju šetaju ljudi."
+        ],
+        [
+            "la plaza",
+            "trg",
+            "La plaza es muy grande.",
+            "Trg je veoma velik."
+        ],
+        [
+            "el monumento",
+            "spomenik",
+            "El monumento está en el centro.",
+            "Spomenik stoji u centru."
+        ],
+        [
+            "el lugar emblemático",
+            "znamenitost",
+            "Es el principal lugar emblemático.",
+            "Ovo je glavna znamenitost."
+        ],
+        [
+            "la restauración",
+            "restauracija",
+            "El edificio está cerrado por restauración.",
+            "Zgrada je zatvorena zbog restauracije."
+        ],
+        [
+            "construir",
+            "graditi",
+            "La catedral se construyó en cien años.",
+            "Sabor su gradili sto godina."
+        ],
+        [
+            "proyectar",
+            "projektovati",
+            "El arquitecto proyecta una casa.",
+            "Arhitekta projektuje kuću."
+        ],
+        [
+            "dibujar",
+            "crtati",
+            "Dibuja un plano.",
+            "On crta nacrt."
+        ],
+        [
+            "decorar",
+            "ukrašavati",
+            "La fachada se decora con estuco.",
+            "Fasada se ukrašava štukom."
+        ],
+        [
+            "unir",
+            "spajati",
+            "El puente une las orillas.",
+            "Most spaja obale."
+        ],
+        [
+            "restaurar",
+            "obnavljati",
+            "Se restaura el viejo palacio.",
+            "Stara palata se obnavlja."
+        ],
+        [
+            "admirar",
+            "diviti se",
+            "Los turistas admiran el edificio.",
+            "Turisti se dive zgradi."
+        ],
+        [
+            "alto",
+            "visok",
+            "El rascacielos es muy alto.",
+            "Neboder je veoma visok."
+        ],
+        [
+            "antiguo",
+            "drevni",
+            "Es un templo antiguo.",
+            "Ovo je drevni hram."
+        ],
+        [
+            "majestuoso",
+            "veličanstven",
+            "El palacio parece majestuoso.",
+            "Palata izgleda veličanstveno."
+        ]
+    ],
+    "story": {
+        "title_es": "Un paseo por el casco antiguo",
+        "title_sr": "Šetnja starim gradom",
+        "text": "Hoy{danas|hoy} paseamos{šetamo|pasear} por{po|por} el{—|el} casco{starom|casco} antiguo{delu grada|antiguo}. Mi{moj|mi} tío{ujak|tío} es{je|ser} arquitecto{arhitekta|arquitecto} y{i|y} nos{nam|nos} explica{objašnjava|explicar} los{—|el} estilos{stilove|estilo}: el{—|el} barroco{barok|barroco} tiene{ima|tener} decoraciones{ukrase|decoración} lujosas{raskošne|lujoso} y{i|y} el{—|el} gótico{gotika|gótico} tiene{ima|tener} arcos{lukove|arco} altos{visoke|alto}.\n\nVemos{vidimo|ver} una{jednu|un} catedral{katedralu|catedral} con{sa|con} una{jednom|un} cúpula{kupolom|cúpula} dorada{zlatnom|dorado} y{i|y} una{jednu|un} torre{kulu|torre} con{sa|con} una{jednim|un} aguja{šiljkom|aguja}. La{—|el} fachada{fasada|fachada} está{je|estar} decorada{ukrašena|decorado} con{sa|con} estuco{štukaturom|estuco}. Las{—|el} columnas{stubovi|columna} sostienen{drže|sostener} el{—|el} tejado{krov|tejado}. Desde{sa|desde} el{—|el} balcón{balkona|balcón} se{se|se} ve{vidi|ver} la{—|el} plaza{trg|plaza}.\n\nCruzamos{prelazimo|cruzar} un{jedan|un} puente{most|puente} de{od|de} piedra{kamena|piedra} sobre{preko|sobre} el{—|el} río{reke|río}. Hay{ima|haber} también{takođe|también} un{jedan|un} puente{most|puente} colgante{viseći|colgante} de{od|de} acero{čelika|acero}. El{—|el} monumento{spomenik|monumento} está{je|estar} en{u|en} el{—|el} centro{centru|centro}. ¡Los{—|el} turistas{turisti|turista} admiran{dive se|admirar} la{—|el} arquitectura{arhitekturi|arquitectura}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Architecture and bridges",
+    "description": "Buildings, styles, domes, bridges, designs and famous structures",
+    "words": [
+        [
+            "architecture",
+            "The architecture of the city is very beautiful."
+        ],
+        [
+            "architect",
+            "The architect drew the project."
+        ],
+        [
+            "project",
+            "The project was approved yesterday."
+        ],
+        [
+            "blueprint",
+            "The blueprint lies on the table."
+        ],
+        [
+            "building",
+            "This building is very old."
+        ],
+        [
+            "facade",
+            "The facade is decorated with stucco."
+        ],
+        [
+            "column",
+            "Columns support the roof."
+        ],
+        [
+            "arch",
+            "A street passes under the arch."
+        ],
+        [
+            "dome",
+            "The golden dome shines."
+        ],
+        [
+            "spire",
+            "The spire reaches into the sky."
+        ],
+        [
+            "tower",
+            "The tower is very tall."
+        ],
+        [
+            "roof",
+            "The roof is covered with tiles."
+        ],
+        [
+            "window",
+            "The windows of the building are narrow."
+        ],
+        [
+            "balcony",
+            "The city can be seen from the balcony."
+        ],
+        [
+            "staircase",
+            "The staircase leads to the second floor."
+        ],
+        [
+            "palace",
+            "The palace was built three centuries ago."
+        ],
+        [
+            "cathedral",
+            "The cathedral is visible from afar."
+        ],
+        [
+            "skyscraper",
+            "The skyscraper reaches the clouds."
+        ],
+        [
+            "station",
+            "The station building is very beautiful."
+        ],
+        [
+            "style",
+            "This style is called baroque."
+        ],
+        [
+            "baroque",
+            "Baroque loves lavish decorations."
+        ],
+        [
+            "Gothic",
+            "Gothic is tall arches."
+        ],
+        [
+            "Art Nouveau",
+            "Art Nouveau loves flowing lines."
+        ],
+        [
+            "stone",
+            "The house is built of stone."
+        ],
+        [
+            "brick",
+            "The brick is red."
+        ],
+        [
+            "concrete",
+            "Concrete is very strong."
+        ],
+        [
+            "glass",
+            "The facade is made of glass."
+        ],
+        [
+            "steel",
+            "The bridge is made of steel."
+        ],
+        [
+            "bridge",
+            "The bridge connects two banks."
+        ],
+        [
+            "arch bridge",
+            "The arch bridge is very old."
+        ],
+        [
+            "suspension bridge",
+            "The suspension bridge sways."
+        ],
+        [
+            "drawbridge",
+            "The drawbridge goes up at night."
+        ],
+        [
+            "pier",
+            "The pier stands in the water."
+        ],
+        [
+            "span",
+            "The span of the bridge is very long."
+        ],
+        [
+            "river",
+            "The river divides the city in two."
+        ],
+        [
+            "embankment",
+            "People walk along the embankment."
+        ],
+        [
+            "square",
+            "The square is very big."
+        ],
+        [
+            "monument",
+            "The monument stands in the center."
+        ],
+        [
+            "landmark",
+            "This is the main landmark."
+        ],
+        [
+            "restoration",
+            "The building is closed for restoration."
+        ],
+        [
+            "to build",
+            "The cathedral was built for a hundred years."
+        ],
+        [
+            "to design",
+            "The architect designs a house."
+        ],
+        [
+            "to draw",
+            "He draws a blueprint."
+        ],
+        [
+            "to decorate",
+            "The facade is decorated with stucco."
+        ],
+        [
+            "to connect",
+            "The bridge connects the banks."
+        ],
+        [
+            "to restore",
+            "The old palace is being restored."
+        ],
+        [
+            "to admire",
+            "Tourists admire the building."
+        ],
+        [
+            "tall",
+            "The skyscraper is very tall."
+        ],
+        [
+            "ancient",
+            "This is an ancient temple."
+        ],
+        [
+            "majestic",
+            "The palace looks majestic."
+        ]
+    ],
+    "story": {
+        "title": "A walk through the old town",
+        "text": "Hoy{today} paseamos{we walk} por{through} el{the} casco{old town} antiguo{—}. Mi{my} tío{uncle} es{is} arquitecto{architect} y{and} nos{us} explica{explains} los{the} estilos{styles}: el{the} barroco{baroque} tiene{has} decoraciones{decorations} lujosas{lavish} y{and} el{the} gótico{Gothic} tiene{has} arcos{arches} altos{tall}.\n\nVemos{we see} una{a} catedral{cathedral} con{with} una{a} cúpula{dome} dorada{golden} y{and} una{a} torre{tower} con{with} una{a} aguja{spire}. La{the} fachada{facade} está{is} decorada{decorated} con{with} estuco{stucco}. Las{the} columnas{columns} sostienen{hold up} el{the} tejado{roof}. Desde{from} el{the} balcón{balcony} se{—} ve{can be seen} la{the} plaza{square}.\n\nCruzamos{we cross} un{a} puente{bridge} de{of} piedra{stone} sobre{over} el{the} río{river}. Hay{there is} también{also} un{a} puente{bridge} colgante{suspension} de{of} acero{steel}. El{the} monumento{monument} está{is} en{in} el{the} centro{centre}. ¡Los{the} turistas{tourists} admiran{admire} la{the} arquitectura{architecture}!"
+    }
+}

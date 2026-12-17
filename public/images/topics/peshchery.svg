@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#44403c"/>
+      <stop offset="1" stop-color="#1c1917"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- ceiling and stalactites -->
+  <path d="M0 0 H320 V30 q-20 14 -40 0 q-20 -4 -30 6 l-8 34 l-10 -34 q-30 10 -60 0 l-6 48 l-12 -48 q-30 8 -60 -2 l-8 26 l-10 -28 q-40 8 -76 0z" fill="#78716c" stroke="#a8a29e" stroke-width="2"/>
+  <!-- floor and stalagmites -->
+  <path d="M0 200 V170 q40 -10 60 0 l14 -34 l14 34 q50 -8 100 2 l12 -26 l12 26 q40 -6 72 -2 l14 -30 l14 30 q10 4 14 0 V200z" fill="#57534e" stroke="#a8a29e" stroke-width="2"/>
+  <!-- lake -->
+  <ellipse cx="160" cy="176" rx="64" ry="12" fill="#38bdf8" opacity=".8"/>
+  <!-- crystals -->
+  <g fill="#c4b5fd" stroke="#7c3aed" stroke-width="2"><path d="M246 168 l6 -30 l8 30z"/><path d="M262 170 l5 -22 l7 22z"/></g>
+  <!-- explorer with lamp -->
+  <g transform="translate(70 120)">
+    <circle cx="0" cy="-10" r="9" fill="#fcd9b6" stroke="#92400e" stroke-width="2"/>
+    <path d="M-10 -14 q10 -14 20 0z" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+    <circle cx="8" cy="-18" r="4" fill="#fef9c3"/>
+    <rect x="-8" y="0" width="16" height="26" rx="4" fill="#2563eb"/>
+    <path d="M-4 26 v18 M4 26 v18" stroke="#1e293b" stroke-width="5"/>
+  </g>
+  <path d="M82 102 L150 80 V120z" fill="#fef9c3" opacity=".25"/>
+</svg>

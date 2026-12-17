@@ -1,0 +1,313 @@
+{
+    "slug": "peshchery",
+    "name_es": "Cuevas y mundo subterráneo",
+    "name_sr": "Pećine i podzemni svet",
+    "description": "Pećine, stalaktiti, podzemna jezera, speleolozi i istraživanje mraka",
+    "words": [
+        [
+            "la cueva",
+            "pećina",
+            "La cueva está en las montañas.",
+            "Pećina je u planinama."
+        ],
+        [
+            "la entrada",
+            "ulaz",
+            "La entrada a la cueva es estrecha.",
+            "Ulaz u pećinu je uzak."
+        ],
+        [
+            "la gruta",
+            "grotlo",
+            "En la gruta hace fresco.",
+            "U grotlu je prohladno."
+        ],
+        [
+            "el subsuelo",
+            "podzemlje",
+            "El subsuelo está lleno de secretos.",
+            "Podzemlje je puno tajni."
+        ],
+        [
+            "el túnel",
+            "tunel",
+            "El túnel lleva hacia el interior.",
+            "Tunel vodi u dubinu."
+        ],
+        [
+            "el pasillo",
+            "hodnik",
+            "El pasillo es muy estrecho.",
+            "Hodnik je veoma uzak."
+        ],
+        [
+            "la sala",
+            "dvorana",
+            "La enorme sala está llena de estalactitas.",
+            "Ogromna dvorana je puna stalaktita."
+        ],
+        [
+            "la bóveda",
+            "svod",
+            "La bóveda está cubierta de gotas.",
+            "Svod je prekriven kapima."
+        ],
+        [
+            "la pared",
+            "zid",
+            "La pared está húmeda.",
+            "Zid je vlažan."
+        ],
+        [
+            "la piedra",
+            "kamen",
+            "La piedra está fría.",
+            "Kamen je hladan."
+        ],
+        [
+            "la roca",
+            "stena",
+            "La roca sobresale sobre la cabeza.",
+            "Stena nadvisuje glavu."
+        ],
+        [
+            "la estalactita",
+            "stalaktit",
+            "Una estalactita cuelga del techo.",
+            "Stalaktit visi sa plafona."
+        ],
+        [
+            "la estalagmita",
+            "stalagmit",
+            "Una estalagmita crece del suelo.",
+            "Stalagmit raste sa poda."
+        ],
+        [
+            "el cristal",
+            "kristal",
+            "El cristal brilla a la luz de la linterna.",
+            "Kristal sija na svetlu baterijske lampe."
+        ],
+        [
+            "la gota",
+            "kap",
+            "Una gota cae de la bóveda.",
+            "Kap pada sa svoda."
+        ],
+        [
+            "el agua",
+            "voda",
+            "El agua corre por las paredes.",
+            "Voda teče niz zidove."
+        ],
+        [
+            "el arroyo",
+            "potok",
+            "Un arroyo corre por el fondo de la cueva.",
+            "Po dnu pećine teče potok."
+        ],
+        [
+            "el lago",
+            "jezero",
+            "El lago subterráneo es muy limpio.",
+            "Podzemno jezero je veoma čisto."
+        ],
+        [
+            "la cascada",
+            "vodopad",
+            "En la cueva se oye el ruido de una cascada.",
+            "U pećini se čuje šum vodopada."
+        ],
+        [
+            "la oscuridad",
+            "mrak",
+            "En la cueva hay una oscuridad total.",
+            "U pećini je potpun mrak."
+        ],
+        [
+            "el silencio",
+            "tišina",
+            "Aquí reina el silencio.",
+            "Ovde vlada tišina."
+        ],
+        [
+            "el eco",
+            "jeka",
+            "El eco repite la voz.",
+            "Jeka ponavlja glas."
+        ],
+        [
+            "el frío",
+            "hladnoća",
+            "En la cueva siempre hace frío.",
+            "U pećini je uvek hladno."
+        ],
+        [
+            "la humedad",
+            "vlaga",
+            "La humedad cala hasta los huesos.",
+            "Vlaga prožima do kostiju."
+        ],
+        [
+            "el murciélago",
+            "slepi miš",
+            "Un murciélago cuelga boca abajo.",
+            "Slepi miš visi naopačke."
+        ],
+        [
+            "el hombre de las cavernas",
+            "pećinski čovek",
+            "Aquí vivía un hombre de las cavernas.",
+            "Pećinski čovek je živeo ovde."
+        ],
+        [
+            "el dibujo",
+            "crtež",
+            "En la pared hay un dibujo antiguo.",
+            "Na zidu je drevni crtež."
+        ],
+        [
+            "la huella",
+            "trag",
+            "En el suelo quedó una huella.",
+            "Na zemlji je ostao trag."
+        ],
+        [
+            "el hueso",
+            "kost",
+            "Encontramos un hueso viejo.",
+            "Našli smo staru kost."
+        ],
+        [
+            "el espeleólogo",
+            "speleolog",
+            "El espeleólogo estudia las cuevas.",
+            "Speleolog proučava pećine."
+        ],
+        [
+            "la visita",
+            "obilazak",
+            "La visita dura una hora.",
+            "Obilazak traje sat vremena."
+        ],
+        [
+            "el guía",
+            "vodič",
+            "El guía va el primero.",
+            "Vodič ide ispred."
+        ],
+        [
+            "la linterna",
+            "baterijska lampa",
+            "La linterna ilumina el camino.",
+            "Baterijska lampa osvetljava put."
+        ],
+        [
+            "el casco",
+            "kaciga",
+            "El casco con lámpara protege la cabeza.",
+            "Kaciga sa lampom štiti glavu."
+        ],
+        [
+            "la cuerda",
+            "uže",
+            "La cuerda está atada a una piedra.",
+            "Uže je vezano za kamen."
+        ],
+        [
+            "la escalera",
+            "merdevine",
+            "La escalera baja.",
+            "Merdevine vode dole."
+        ],
+        [
+            "el mapa",
+            "mapa",
+            "El mapa de la cueva está en la mochila.",
+            "Mapa pećine je u rancu."
+        ],
+        [
+            "la mochila",
+            "ranac",
+            "La mochila pesa mucho.",
+            "Ranac je veoma težak."
+        ],
+        [
+            "la chaqueta",
+            "jakna",
+            "Hace falta una chaqueta cálida.",
+            "Topla jakna je neophodna."
+        ],
+        [
+            "las botas",
+            "cipele",
+            "Las botas no se calan.",
+            "Cipele ne propuštaju vodu."
+        ],
+        [
+            "la profundidad",
+            "dubina",
+            "La profundidad de la cueva es de cien metros.",
+            "Dubina pećine je sto metara."
+        ],
+        [
+            "descender",
+            "spuštati se",
+            "Descendemos a las profundidades.",
+            "Spuštamo se u dubinu."
+        ],
+        [
+            "subir",
+            "penjati se",
+            "Subimos a la salida.",
+            "Penjemo se ka izlazu."
+        ],
+        [
+            "arrastrarse",
+            "puzati",
+            "Aquí hay que arrastrarse.",
+            "Ovde treba puzati."
+        ],
+        [
+            "iluminar",
+            "osvetljavati",
+            "La lámpara ilumina las paredes.",
+            "Lampa osvetljava zidove."
+        ],
+        [
+            "gotear",
+            "kapati",
+            "Del techo gotea agua.",
+            "Sa plafona kaplje voda."
+        ],
+        [
+            "oscuro",
+            "taman",
+            "En la cueva está muy oscuro.",
+            "U pećini je veoma mračno."
+        ],
+        [
+            "húmedo",
+            "vlažan",
+            "El aire está húmedo.",
+            "Vazduh je vlažan."
+        ],
+        [
+            "estrecho",
+            "uzak",
+            "El pasillo es demasiado estrecho.",
+            "Prolaz je preuzak."
+        ],
+        [
+            "misterioso",
+            "tajanstven",
+            "La cueva parece misteriosa.",
+            "Pećina izgleda tajanstveno."
+        ]
+    ],
+    "story": {
+        "title_es": "Una visita a la cueva",
+        "title_sr": "Obilazak pećine",
+        "text": "Hoy{danas|hoy} visitamos{posećujemo|visitar} una{jednu|un} cueva{pećinu|cueva} en{u|en} las{—|el} montañas{planinama|montaña}. La{—|el} entrada{ulaz|entrada} es{je|ser} estrecha{uzak|estrecho} y{i|y} dentro{unutra|dentro} está{je|estar} oscuro{mračno|oscuro}. Nos{nam|nos} ponemos{stavljamo|poner} un{jednu|un} casco{kacigu|casco} con{sa|con} lámpara{lampom|lámpara} y{i|y} una{jednu|un} chaqueta{jaknu|chaqueta} cálida{toplu|cálido}. El{—|el} guía{vodič|guía} va{ide|ir} el{—|el} primero{prvi|primero} con{sa|con} una{jednom|un} linterna{baterijskom lampom|linterna}.\n\nDescendemos{spuštamo se|descender} por{niz|por} una{jedne|un} escalera{merdevine|escalera}. En{na|en} el{—|el} techo{tavanici|techo} hay{ima|haber} estalactitas{stalaktita|estalactita} y{i|y} en{na|en} el{—|el} suelo{podu|suelo} crecen{rastu|crecer} estalagmitas{stalagmiti|estalagmita}. Una{jedna|un} gota{kap|gota} cae{pada|caer} de{sa|de} la{—|el} bóveda{svoda|bóveda}. Hay{ima|haber} un{jedan|un} lago{jezero|lago} subterráneo{podzemno|subterráneo} y{i|y} un{jedan|un} arroyo{potok|arroyo}.\n\nHace{je|hacer} frío{hladno|frío} y{i|y} hay{ima|haber} humedad{vlage|humedad}. Un{jedan|un} murciélago{slepi miš|murciélago} cuelga{visi|colgar} del{sa|de} techo{tavanice|techo}. Se{se|se} oye{čuje|oír} el{—|el} eco{jeka|eco} de{—|de} nuestras{naših|nuestro} voces{glasova|voz}. En{na|en} la{—|el} pared{zidu|pared} vemos{vidimo|ver} un{jedan|un} dibujo{crtež|dibujo} antiguo{drevni|antiguo}. ¡La{—|el} cueva{pećina|cueva} es{je|ser} misteriosa{tajanstvena|misterioso}!"
+    }
+}

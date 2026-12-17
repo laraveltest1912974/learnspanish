@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#d9f99d"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="276" cy="34" r="18" fill="#fde047"/>
+  <rect y="150" width="320" height="50" fill="#65a30d"/>
+  <!-- jump -->
+  <path d="M220 168 V122 H282 V168 M220 144 H282" stroke="#dc2626" stroke-width="5" fill="none"/>
+  <!-- horse -->
+  <ellipse cx="130" cy="108" rx="56" ry="26" fill="#92400e" stroke="#451a03" stroke-width="3"/>
+  <path d="M170 94 q20 -34 34 -50 q18 -4 24 8 q-2 10 -16 12 q-6 20 -20 40z" fill="#92400e" stroke="#451a03" stroke-width="3"/>
+  <circle cx="218" cy="52" r="3" fill="#1c1917"/>
+  <path d="M176 78 q-14 -6 -10 -26 q12 8 18 22" fill="#451a03"/>
+  <path d="M82 100 q-30 -6 -40 20 q24 -6 40 -4" fill="#451a03"/>
+  <path d="M100 126 v34 M120 130 v30 M154 128 l16 -26 M170 120 l22 -20" stroke="#451a03" stroke-width="9" stroke-linecap="round"/>
+  <!-- rider -->
+  <rect x="116" y="68" width="26" height="12" rx="4" fill="#dc2626"/>
+  <rect x="120" y="42" width="20" height="30" rx="6" fill="#1e293b"/>
+  <circle cx="130" cy="34" r="10" fill="#fcd9b6" stroke="#92400e" stroke-width="2"/>
+  <path d="M120 32 q10 -14 20 0z" fill="#1e293b"/>
+  <path d="M138 52 L170 70" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+</svg>

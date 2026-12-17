@@ -1,0 +1,313 @@
+{
+    "slug": "fokusy",
+    "name_es": "Trucos de magia",
+    "name_sr": "Mađioničarski trikovi",
+    "description": "Mađioničar, trikovi, karte, štapić, publika i iznenađenja na sceni",
+    "words": [
+        [
+            "el truco",
+            "trik",
+            "Este truco es muy sencillo.",
+            "Ovaj trik je veoma jednostavan."
+        ],
+        [
+            "el mago",
+            "mađioničar",
+            "El mago sale al escenario.",
+            "Mađioničar izlazi na scenu."
+        ],
+        [
+            "el ilusionista",
+            "iluzionista",
+            "El ilusionista muestra maravillas.",
+            "Iluzionista pokazuje čuda."
+        ],
+        [
+            "la magia",
+            "magija",
+            "La magia parece real.",
+            "Magija izgleda stvarno."
+        ],
+        [
+            "el hechizo",
+            "čarolija",
+            "En la sala reina el hechizo.",
+            "U sali vlada čarolija."
+        ],
+        [
+            "el milagro",
+            "čudo",
+            "¡Es un verdadero milagro!",
+            "Ovo je pravo čudo!"
+        ],
+        [
+            "el escenario",
+            "scena",
+            "En el escenario hay una mesa.",
+            "Na sceni stoji sto."
+        ],
+        [
+            "el telón",
+            "zavesa",
+            "El telón se abre despacio.",
+            "Zavesa se polako otvara."
+        ],
+        [
+            "el sombrero",
+            "šešir",
+            "Del sombrero aparece un conejo.",
+            "Iz šešira se pojavljuje zec."
+        ],
+        [
+            "la chistera",
+            "cilindar",
+            "El mago se pone una chistera.",
+            "Mađioničar stavlja cilindar."
+        ],
+        [
+            "la capa",
+            "ogrtač",
+            "La capa negra ondea.",
+            "Crni ogrtač se vijori."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Los guantes blancos brillan.",
+            "Bele rukavice sijaju."
+        ],
+        [
+            "la varita",
+            "štapić",
+            "Agita una varita mágica.",
+            "On maše čarobnim štapićem."
+        ],
+        [
+            "el conejo",
+            "zec",
+            "Un conejo blanco está en el sombrero.",
+            "Beli zec sedi u šeširu."
+        ],
+        [
+            "la paloma",
+            "golub",
+            "Una paloma sale de la manga.",
+            "Golub izleće iz rukava."
+        ],
+        [
+            "la carta",
+            "karta",
+            "Saca una carta de la baraja.",
+            "On vadi kartu iz špila."
+        ],
+        [
+            "la baraja",
+            "špil",
+            "La baraja está sobre la mesa.",
+            "Špil karata leži na stolu."
+        ],
+        [
+            "la moneda",
+            "novčić",
+            "La moneda desapareció.",
+            "Novčić je nestao."
+        ],
+        [
+            "el pañuelo",
+            "maramica",
+            "Del pañuelo sale una flor.",
+            "Od maramice nastaje cvet."
+        ],
+        [
+            "la cuerda",
+            "konopac",
+            "La cuerda se corta y vuelve a estar entera.",
+            "Konopac je presečen i opet celo."
+        ],
+        [
+            "la caja",
+            "kutija",
+            "Al ayudante lo meten en la caja.",
+            "U kutiju stavljaju asistentkinju."
+        ],
+        [
+            "el ayudante",
+            "asistent",
+            "El ayudante ayuda al mago.",
+            "Asistent pomaže mađioničaru."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "El espejo refleja el objeto.",
+            "Ogledalo odražava predmet."
+        ],
+        [
+            "la destreza",
+            "spretnost",
+            "La destreza de las manos es el secreto principal.",
+            "Spretnost ruku je glavna tajna."
+        ],
+        [
+            "el secreto",
+            "tajna",
+            "El mago no revela el secreto.",
+            "Mađioničar ne otkriva tajnu."
+        ],
+        [
+            "el misterio",
+            "misterija",
+            "El misterio del truco sigue siendo un misterio.",
+            "Misterija trika ostaje misterija."
+        ],
+        [
+            "el engaño",
+            "obmana",
+            "No es un engaño, es arte.",
+            "Ovo nije obmana, već umetnost."
+        ],
+        [
+            "la atención",
+            "pažnja",
+            "Todos miran con atención.",
+            "Svi gledaju sa pažnjom."
+        ],
+        [
+            "el espectador",
+            "gledalac",
+            "Un espectador sube al escenario.",
+            "Gledalac izlazi na scenu."
+        ],
+        [
+            "el público",
+            "publika",
+            "El público se queda inmóvil.",
+            "Publika zaledi."
+        ],
+        [
+            "el aplauso",
+            "aplauz",
+            "La sala responde con un aplauso.",
+            "Sala odgovara aplauzom."
+        ],
+        [
+            "la sorpresa",
+            "iznenađenje",
+            "Los niños miran con sorpresa.",
+            "Deca gledaju sa iznenađenjem."
+        ],
+        [
+            "la admiración",
+            "oduševljenje",
+            "Los pequeños gritan con admiración.",
+            "Mališani vrište od oduševljenja."
+        ],
+        [
+            "la risa",
+            "smeh",
+            "En la sala se oyen risas.",
+            "U sali se čuje smeh."
+        ],
+        [
+            "la fiesta",
+            "proslava",
+            "En la fiesta actúa un mago.",
+            "Na proslavi nastupa mađioničar."
+        ],
+        [
+            "el cumpleaños",
+            "rođendan",
+            "Es mi cumpleaños.",
+            "Imam rođendan."
+        ],
+        [
+            "el regalo",
+            "poklon",
+            "El mago hace un regalo.",
+            "Mađioničar daje poklon."
+        ],
+        [
+            "mostrar",
+            "pokazivati",
+            "Muestra un truco nuevo.",
+            "On pokazuje nov trik."
+        ],
+        [
+            "desaparecer",
+            "nestajati",
+            "La moneda desaparece.",
+            "Novčić nestaje."
+        ],
+        [
+            "aparecer",
+            "pojavljivati se",
+            "Del sombrero aparece una paloma.",
+            "Iz šešira se pojavljuje golub."
+        ],
+        [
+            "transformar",
+            "pretvarati",
+            "Transforma un pañuelo en una flor.",
+            "On pretvara maramicu u cvet."
+        ],
+        [
+            "adivinar",
+            "pogađati",
+            "El mago adivina la carta.",
+            "Mađioničar pogađa kartu."
+        ],
+        [
+            "sacar",
+            "vaditi",
+            "Saca un conejo del sombrero.",
+            "On vadi zeca iz šešira."
+        ],
+        [
+            "agitar",
+            "mahnuti",
+            "Agita la varita.",
+            "On maše štapićem."
+        ],
+        [
+            "sorprender",
+            "iznenađivati",
+            "El mago sorprende al público.",
+            "Mađioničar iznenađuje gledaoce."
+        ],
+        [
+            "aplaudir",
+            "tleskati",
+            "Los niños aplauden.",
+            "Deca tleskaju rukama."
+        ],
+        [
+            "reír",
+            "smejati se",
+            "Todos ríen.",
+            "Svi se smeju."
+        ],
+        [
+            "mágico",
+            "čaroban",
+            "Es una varita mágica.",
+            "Ovo je čarobni štapić."
+        ],
+        [
+            "misterioso",
+            "tajanstven",
+            "Todo parece misterioso.",
+            "Sve izgleda tajanstveno."
+        ],
+        [
+            "increíble",
+            "neverovatan",
+            "Es un truco increíble.",
+            "Ovo je neverovatan trik."
+        ]
+    ],
+    "story": {
+        "title_es": "Un mago en la fiesta",
+        "title_sr": "Mađioničar na proslavi",
+        "text": "Hoy{danas|hoy} es{je|ser} mi{moj|mi} cumpleaños{rođendan|cumpleaños}. En{na|en} la{—|el} fiesta{proslavi|fiesta} actúa{nastupa|actuar} un{jedan|un} mago{mađioničar|mago}. Lleva{nosi|llevar} una{jedan|un} chistera{cilindar|chistera}, una{jedan|un} capa{ogrtač|capa} negra{crni|negro} y{i|y} guantes{rukavice|guante} blancos{bele|blanco}. Sale{izlazi|salir} al{na|a} escenario{scenu|escenario} y{i|y} agita{maše|agitar} una{jednim|un} varita{štapićem|varita} mágica{—|mágico}.\n\nMuestra{pokazuje|mostrar} un{jedan|un} truco{trik|truco}: saca{vadi|sacar} un{jednog|un} conejo{zeca|conejo} del{iz|de} sombrero{šešira|sombrero}. Después{posle|después} una{jedan|un} paloma{golub|paloma} sale{izlazi|salir} de{iz|de} su{njegovog|su} manga{rukava|manga}. La{—|el} moneda{novčić|moneda} desaparece{nestaje|desaparecer} y{i|y} aparece{pojavljuje se|aparecer} en{u|en} una{jednoj|un} caja{kutiji|caja}. El{—|el} público{publika|público} mira{gleda|mirar} con{sa|con} atención{pažnjom|atención}.\n\nUn{jedan|un} espectador{gledalac|espectador} sube{penje se|subir} al{na|a} escenario{scenu|escenario}. El{—|el} mago{mađioničar|mago} adivina{pogađa|adivinar} su{njegovu|su} carta{kartu|carta}. Los{—|el} niños{deca|niño} aplauden{aplaudiraju|aplaudir} y{i|y} ríen{smeju se|reír}. ¡Es{je|ser} un{jedan|un} truco{trik|truco} increíble{neverovatan|increíble}! El{—|el} secreto{tajna|secreto} sigue{ostaje|seguir} siendo{—|ser} un{jedna|un} misterio{misterija|misterio}."
+    }
+}

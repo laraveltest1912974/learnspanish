@@ -1,0 +1,210 @@
+{
+    "name": "Horse riding and equestrian sport",
+    "description": "Horses, saddles, riding, the stable, jumps and caring for a horse",
+    "words": [
+        [
+            "horse",
+            "The horse is very beautiful."
+        ],
+        [
+            "stallion",
+            "The stallion is strong and fast."
+        ],
+        [
+            "mare",
+            "The mare walks with her foal."
+        ],
+        [
+            "foal",
+            "The foal runs across the meadow."
+        ],
+        [
+            "pony",
+            "The pony is small."
+        ],
+        [
+            "mane",
+            "The horse has a long mane."
+        ],
+        [
+            "tail",
+            "The horse's tail is fluffy."
+        ],
+        [
+            "hoof",
+            "The hooves clatter on the road."
+        ],
+        [
+            "horseshoe",
+            "A horseshoe brings luck."
+        ],
+        [
+            "coat color",
+            "What color is the horse's coat?"
+        ],
+        [
+            "saddle",
+            "The saddle lies on the back."
+        ],
+        [
+            "bridle",
+            "The bridle hangs on a nail."
+        ],
+        [
+            "stirrup",
+            "The foot is in the stirrup."
+        ],
+        [
+            "reins",
+            "The rider holds the reins."
+        ],
+        [
+            "rider",
+            "The rider sits upright."
+        ],
+        [
+            "equestrian",
+            "The equestrian gallops on a horse."
+        ],
+        [
+            "helmet",
+            "The helmet protects the head."
+        ],
+        [
+            "boots",
+            "Boots are needed for riding."
+        ],
+        [
+            "gloves",
+            "Gloves protect the hands."
+        ],
+        [
+            "stable",
+            "The stable is big and clean."
+        ],
+        [
+            "stall",
+            "The horse stands in the stall."
+        ],
+        [
+            "hay",
+            "The horse eats hay."
+        ],
+        [
+            "oats",
+            "Oats are a horse's favorite food."
+        ],
+        [
+            "carrot",
+            "The horse loves carrots."
+        ],
+        [
+            "sugar",
+            "I give the horse a piece of sugar."
+        ],
+        [
+            "water",
+            "The horse drinks water."
+        ],
+        [
+            "brush",
+            "The horse is cleaned with a brush."
+        ],
+        [
+            "riding arena",
+            "The lesson takes place in the arena."
+        ],
+        [
+            "field",
+            "We gallop across the field."
+        ],
+        [
+            "trail",
+            "The trail leads into the forest."
+        ],
+        [
+            "trot",
+            "The horse trots."
+        ],
+        [
+            "gallop",
+            "The horse gallops."
+        ],
+        [
+            "jump",
+            "The horse jumps."
+        ],
+        [
+            "obstacle",
+            "The obstacle is very high."
+        ],
+        [
+            "horse racing",
+            "Horse races take place in summer."
+        ],
+        [
+            "racecourse",
+            "The racecourse is full of spectators."
+        ],
+        [
+            "competition",
+            "The show jumping competition is tomorrow."
+        ],
+        [
+            "instructor",
+            "The instructor teaches children."
+        ],
+        [
+            "vet",
+            "The vet examines the horse."
+        ],
+        [
+            "farrier",
+            "The farrier puts on horseshoes."
+        ],
+        [
+            "to ride",
+            "I am learning to ride."
+        ],
+        [
+            "to gallop",
+            "The horse gallops across the field."
+        ],
+        [
+            "to mount",
+            "The rider mounts the saddle."
+        ],
+        [
+            "to dismount",
+            "The rider dismounts."
+        ],
+        [
+            "to groom",
+            "I groom the horse every day."
+        ],
+        [
+            "to feed",
+            "Horses are fed in the morning."
+        ],
+        [
+            "to saddle",
+            "The horse is saddled before riding."
+        ],
+        [
+            "to neigh",
+            "The horse neighs loudly."
+        ],
+        [
+            "obedient",
+            "This horse is very obedient."
+        ],
+        [
+            "fast",
+            "The stallion is very fast."
+        ]
+    ],
+    "story": {
+        "title": "A riding lesson",
+        "text": "Hoy{today} tengo{I have} una{a} clase{lesson} de{of} equitación{riding}. En{in} la{the} cuadra{stable} está{is} mi{my} caballo{horse}. Lo{him} cepillo{I groom}, le{him} doy{I give} de{—} comer{—} heno{hay} y{and} le{him} pongo{I put on} la{the} silla{saddle} de{—} montar{—} y{and} la{the} brida{bridle}.\n\nMe{me} pongo{I put on} el{the} casco{helmet} de{—} equitación{—}, las{the} botas{boots} y{and} los{the} guantes{gloves}. Pongo{I put} el{the} pie{foot} en{in} el{the} estribo{stirrup}, me{myself} monto{I mount} y{and} sujeto{I hold} las{the} riendas{reins}. El{the} instructor{instructor} dice{says}: «¡Al{at the} trote{trot}!» Luego{then} vamos{we go} al{at the} galope{gallop} por{across} el{the} campo{field}.\n\nEl{the} caballo{horse} salta{jumps} un{a} obstáculo{obstacle} y{and} relincha{neighs} fuerte{loudly}. Es{is} muy{very} obediente{obedient}. Al{at the} final{end} desmonto{I dismount} y{and} le{him} doy{I give} una{a} zanahoria{carrot} y{and} un{a} terrón{lump} de{of} azúcar{sugar}. ¡Me{me} encantan{I love} los{the} caballos{horses}!"
+    }
+}

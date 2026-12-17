@@ -1,0 +1,210 @@
+{
+    "name": "Magic tricks",
+    "description": "The magician, tricks, cards, the wand, the audience and surprises on stage",
+    "words": [
+        [
+            "trick",
+            "This trick is very simple."
+        ],
+        [
+            "magician",
+            "The magician steps onto the stage."
+        ],
+        [
+            "illusionist",
+            "The illusionist shows wonders."
+        ],
+        [
+            "magic",
+            "Magic seems real."
+        ],
+        [
+            "wizardry",
+            "Wizardry reigns in the hall."
+        ],
+        [
+            "miracle",
+            "This is a real miracle!"
+        ],
+        [
+            "stage",
+            "A table stands on the stage."
+        ],
+        [
+            "curtain",
+            "The curtain slowly opens."
+        ],
+        [
+            "hat",
+            "A rabbit appears from the hat."
+        ],
+        [
+            "top hat",
+            "The magician puts on a top hat."
+        ],
+        [
+            "cloak",
+            "The black cloak flutters."
+        ],
+        [
+            "gloves",
+            "White gloves shine."
+        ],
+        [
+            "wand",
+            "He waves a magic wand."
+        ],
+        [
+            "rabbit",
+            "A white rabbit sits in the hat."
+        ],
+        [
+            "dove",
+            "A dove flies out of the sleeve."
+        ],
+        [
+            "card",
+            "He pulls a card from the deck."
+        ],
+        [
+            "deck",
+            "The deck of cards lies on the table."
+        ],
+        [
+            "coin",
+            "The coin vanished."
+        ],
+        [
+            "handkerchief",
+            "A flower comes out of the handkerchief."
+        ],
+        [
+            "rope",
+            "The rope is cut and whole again."
+        ],
+        [
+            "box",
+            "The assistant is put in the box."
+        ],
+        [
+            "assistant",
+            "The assistant helps the magician."
+        ],
+        [
+            "mirror",
+            "The mirror reflects the object."
+        ],
+        [
+            "dexterity",
+            "Dexterity of the hands is the main secret."
+        ],
+        [
+            "secret",
+            "The magician doesn't reveal the secret."
+        ],
+        [
+            "mystery",
+            "The mystery of the trick remains a mystery."
+        ],
+        [
+            "deception",
+            "This is not deception but art."
+        ],
+        [
+            "attention",
+            "Everyone watches with attention."
+        ],
+        [
+            "spectator",
+            "A spectator comes onto the stage."
+        ],
+        [
+            "audience",
+            "The audience freezes."
+        ],
+        [
+            "applause",
+            "The hall responds with applause."
+        ],
+        [
+            "surprise",
+            "The children watch with surprise."
+        ],
+        [
+            "delight",
+            "The little ones shout with delight."
+        ],
+        [
+            "laughter",
+            "Laughter is heard in the hall."
+        ],
+        [
+            "party",
+            "A magician performs at the party."
+        ],
+        [
+            "birthday",
+            "It is my birthday."
+        ],
+        [
+            "gift",
+            "The magician gives a gift."
+        ],
+        [
+            "to show",
+            "He shows a new trick."
+        ],
+        [
+            "to disappear",
+            "The coin disappears."
+        ],
+        [
+            "to appear",
+            "A dove appears from the hat."
+        ],
+        [
+            "to transform",
+            "He transforms a handkerchief into a flower."
+        ],
+        [
+            "to guess",
+            "The magician guesses the card."
+        ],
+        [
+            "to take out",
+            "He takes a rabbit out of the hat."
+        ],
+        [
+            "to wave",
+            "He waves his wand."
+        ],
+        [
+            "to surprise",
+            "The magician surprises the audience."
+        ],
+        [
+            "to clap",
+            "The children clap."
+        ],
+        [
+            "to laugh",
+            "Everyone laughs."
+        ],
+        [
+            "magical",
+            "This is a magic wand."
+        ],
+        [
+            "mysterious",
+            "Everything looks mysterious."
+        ],
+        [
+            "incredible",
+            "This is an incredible trick."
+        ]
+    ],
+    "story": {
+        "title": "A magician at the party",
+        "text": "Hoy{today} es{is} mi{my} cumpleaños{birthday}. En{at} la{the} fiesta{party} actúa{performs} un{a} mago{magician}. Lleva{he wears} una{a} chistera{top hat}, una{a} capa{cloak} negra{black} y{and} guantes{gloves} blancos{white}. Sale{he comes out} al{onto the} escenario{stage} y{and} agita{waves} una{a} varita{wand} mágica{—}.\n\nMuestra{shows} un{a} truco{trick}: saca{takes out} un{a} conejo{rabbit} del{out of the} sombrero{hat}. Después{then} una{a} paloma{dove} sale{comes out} de{from} su{his} manga{sleeve}. La{the} moneda{coin} desaparece{disappears} y{and} aparece{appears} en{in} una{a} caja{box}. El{the} público{audience} mira{watches} con{with} atención{attention}.\n\nUn{a} espectador{spectator} sube{comes up} al{onto the} escenario{stage}. El{the} mago{magician} adivina{guesses} su{his} carta{card}. Los{the} niños{children} aplauden{clap} y{and} ríen{laugh}. ¡Es{is} un{a} truco{trick} increíble{incredible}! El{the} secreto{secret} sigue{remains} siendo{—} un{a} misterio{mystery}."
+    }
+}

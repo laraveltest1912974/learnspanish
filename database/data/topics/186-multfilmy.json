@@ -1,0 +1,313 @@
+{
+    "slug": "multfilmy",
+    "name_es": "Dibujos animados y cómics",
+    "name_sr": "Crtani filmovi i stripovi",
+    "description": "Crtani filmovi, junaci, stripovi, animacija i omiljene priče iz detinjstva",
+    "words": [
+        [
+            "la película animada",
+            "crtani film",
+            "Vemos una película animada.",
+            "Gledamo crtani film."
+        ],
+        [
+            "el dibujo animado",
+            "crtić",
+            "A los niños les encantan los dibujos animados.",
+            "Deca vole crtiće."
+        ],
+        [
+            "la animación",
+            "animacija",
+            "La animación se hace con dibujos.",
+            "Animacija se pravi crtežima."
+        ],
+        [
+            "el animador",
+            "animator",
+            "El animador dibuja a los personajes.",
+            "Animator crta junake."
+        ],
+        [
+            "el director",
+            "reditelj",
+            "El director ideó la historia.",
+            "Reditelj je smislio priču."
+        ],
+        [
+            "el guion",
+            "scenario",
+            "El guion se escribió en un mes.",
+            "Scenario je napisan za mesec dana."
+        ],
+        [
+            "el estudio",
+            "studio",
+            "El estudio saca dibujos animados nuevos.",
+            "Studio pravi nove crtane filmove."
+        ],
+        [
+            "el episodio",
+            "epizoda",
+            "Mañana sale un episodio nuevo.",
+            "Nova epizoda izlazi sutra."
+        ],
+        [
+            "la serie",
+            "serija",
+            "Esta serie de dibujos es muy larga.",
+            "Ova crtana serija je veoma duga."
+        ],
+        [
+            "el fotograma",
+            "kadar",
+            "Cada fotograma se dibuja a mano.",
+            "Svaki kadar je nacrtan rukom."
+        ],
+        [
+            "el dibujo",
+            "crtež",
+            "El dibujo es muy vivo.",
+            "Crtež je veoma jarak."
+        ],
+        [
+            "el color",
+            "boja",
+            "Los colores son muy alegres.",
+            "Boje su veoma vesele."
+        ],
+        [
+            "el héroe",
+            "junak",
+            "El héroe salva a sus amigos.",
+            "Junak spasava prijatelje."
+        ],
+        [
+            "el personaje",
+            "lik",
+            "El personaje favorito es un osito.",
+            "Omiljeni lik je medvedić."
+        ],
+        [
+            "el villano",
+            "zlikovac",
+            "El villano quiere robarlo todo.",
+            "Zlikovac želi sve da ukrade."
+        ],
+        [
+            "el mago",
+            "čarobnjak",
+            "El mago agitó su varita.",
+            "Čarobnjak je mahnuo štapićem."
+        ],
+        [
+            "la princesa",
+            "princeza",
+            "La princesa vive en un castillo.",
+            "Princeza živi u dvorcu."
+        ],
+        [
+            "el dragón",
+            "zmaj",
+            "El dragón echa fuego.",
+            "Zmaj bljuje vatru."
+        ],
+        [
+            "el osito",
+            "medvedić",
+            "Al osito le encanta la miel.",
+            "Medvedić voli med."
+        ],
+        [
+            "el conejito",
+            "zeka",
+            "El conejito corre rápido.",
+            "Zeka brzo trči."
+        ],
+        [
+            "el lobo",
+            "vuk",
+            "El lobo persigue al conejito.",
+            "Vuk juri zeku."
+        ],
+        [
+            "el gato",
+            "mačor",
+            "El gato caza un ratón.",
+            "Mačor lovi miša."
+        ],
+        [
+            "el ratoncito",
+            "miš",
+            "El ratoncito se esconde en un agujero.",
+            "Miš se krije u rupi."
+        ],
+        [
+            "el robot",
+            "robot",
+            "El robot sabe hablar.",
+            "Robot zna da govori."
+        ],
+        [
+            "el espacio",
+            "svemir",
+            "El héroe vuela al espacio.",
+            "Junak leti u svemir."
+        ],
+        [
+            "la aventura",
+            "pustolovina",
+            "La aventura continúa.",
+            "Pustolovina se nastavlja."
+        ],
+        [
+            "el amigo",
+            "prijatelj",
+            "Un amigo siempre ayuda.",
+            "Prijatelj uvek pomaže."
+        ],
+        [
+            "la canción",
+            "pesma",
+            "La canción de los dibujos es muy alegre.",
+            "Pesma iz crtanog filma je veoma vesela."
+        ],
+        [
+            "la música",
+            "muzika",
+            "La música suena bajito.",
+            "Muzika svira tiho."
+        ],
+        [
+            "la voz",
+            "glas",
+            "El héroe tiene una voz graciosa.",
+            "Junak ima smešan glas."
+        ],
+        [
+            "el cómic",
+            "strip",
+            "El cómic está sobre la mesa.",
+            "Strip leži na stolu."
+        ],
+        [
+            "la página",
+            "stranica",
+            "En la página hay muchas imágenes.",
+            "Na stranici ima mnogo slika."
+        ],
+        [
+            "la imagen",
+            "slika",
+            "La imagen es muy graciosa.",
+            "Slika je veoma smešna."
+        ],
+        [
+            "el libro",
+            "knjiga",
+            "Leemos un libro con ilustraciones.",
+            "Čitamo knjigu sa slikama."
+        ],
+        [
+            "el televisor",
+            "televizor",
+            "Los dibujos están en el televisor.",
+            "Crtani film ide na televiziji."
+        ],
+        [
+            "el cine",
+            "bioskop",
+            "La nueva película animada está en el cine.",
+            "Novi crtani film ide u bioskopu."
+        ],
+        [
+            "la pantalla",
+            "ekran",
+            "La pantalla es muy grande.",
+            "Ekran je veoma velik."
+        ],
+        [
+            "la entrada",
+            "karta",
+            "La entrada cuesta cien rublos.",
+            "Karta košta sto rubalja."
+        ],
+        [
+            "las palomitas",
+            "kokice",
+            "Comemos palomitas.",
+            "Jedemo kokice."
+        ],
+        [
+            "ver",
+            "gledati",
+            "Me gusta ver dibujos animados.",
+            "Volim da gledam crtiće."
+        ],
+        [
+            "dibujar",
+            "crtati",
+            "El animador dibuja personajes.",
+            "Animator crta junake."
+        ],
+        [
+            "reír",
+            "smejati se",
+            "Los niños se ríen del héroe.",
+            "Deca se smeju junaku."
+        ],
+        [
+            "llorar",
+            "plakati",
+            "El pequeño llora cuando el héroe está triste.",
+            "Mališan plače kad je junak tužan."
+        ],
+        [
+            "tener miedo",
+            "bojati se",
+            "No tengas miedo, ¡es solo una película!",
+            "Ne boj se, to je samo crtani film!"
+        ],
+        [
+            "ayudar",
+            "pomagati",
+            "Los amigos se ayudan.",
+            "Prijatelji pomažu jedni drugima."
+        ],
+        [
+            "rescatar",
+            "spasavati",
+            "El héroe rescata a la princesa.",
+            "Junak spasava princezu."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "El bien siempre gana.",
+            "Dobro uvek pobeđuje."
+        ],
+        [
+            "gracioso",
+            "smešan",
+            "Es una película muy graciosa.",
+            "Ovo je veoma smešan crtani film."
+        ],
+        [
+            "bueno",
+            "dobar",
+            "El héroe es bueno.",
+            "Junak je dobar."
+        ],
+        [
+            "malvado",
+            "zao",
+            "El lobo malvado huye.",
+            "Zli vuk beži."
+        ]
+    ],
+    "story": {
+        "title_es": "Una tarde de dibujos animados",
+        "title_sr": "Veče sa crtanim filmovima",
+        "text": "Esta{ove|este} tarde{večeri|tarde} vemos{gledamo|ver} dibujos{crtane filmove|dibujo} animados{—|animado} en{na|en} el{—|el} televisor{televizoru|televisor}. Es{je|ser} una{jedna|un} serie{serija|serie} muy{veoma|muy} larga{duga|largo}. El{—|el} héroe{junak|héroe} es{je|ser} un{jedan|un} osito{medvedić|osito} bueno{dobar|bueno}. Sus{njegovi|su} amigos{prijatelji|amigo} son{su|ser} un{jedan|un} conejito{zeka|conejito} y{i|y} un{jedan|un} ratoncito{miš|ratoncito}.\n\nUn{jedan|un} lobo{vuk|lobo} malvado{zao|malvado} persigue{juri|perseguir} al{—|a} conejito{zeku|conejito}. El{—|el} osito{medvedić|osito} lo{ga|lo} rescata{spasava|rescatar} y{i|y} el{—|el} lobo{vuk|lobo} huye{beži|huir}. En{u|en} otro{drugom|otro} episodio{epizodi|episodio} vuelan{lete|volar} al{u|a}  espacio{svemir|espacio} con{sa|con} un{jednim|un} robot{robotom|robot}. ¡Qué{kakva|qué} aventura{pustolovina|aventura}!\n\nLos{—|el} colores{boje|color} son{su|ser} muy{veoma|muy} vivos{žive|vivo} y{i|y} la{—|el} música{muzika|música} es{je|ser} alegre{veseo|alegre}. Nos{se|nos} reímos{smejemo|reír} mucho{mnogo|mucho}. A{ponekad|a} veces{—|vez} también{takođe|también} leemos{čitamo|leer} un{jedan|un} cómic{strip|cómic}. ¡Me{mi|me} encantan{sviđaju se|encantar} los{—|el} dibujos{crtani|dibujo}!"
+    }
+}

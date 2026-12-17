@@ -1,0 +1,210 @@
+{
+    "name": "Caves and the underground world",
+    "description": "Caves, stalactites, underground lakes, cavers and exploring the dark",
+    "words": [
+        [
+            "cave",
+            "The cave is in the mountains."
+        ],
+        [
+            "entrance",
+            "The entrance to the cave is narrow."
+        ],
+        [
+            "grotto",
+            "It is cool in the grotto."
+        ],
+        [
+            "underground",
+            "The underground is full of secrets."
+        ],
+        [
+            "tunnel",
+            "The tunnel leads inward."
+        ],
+        [
+            "passage",
+            "The passage is very narrow."
+        ],
+        [
+            "chamber",
+            "The huge chamber is full of stalactites."
+        ],
+        [
+            "vault",
+            "The vault is covered with drops."
+        ],
+        [
+            "wall",
+            "The wall is damp."
+        ],
+        [
+            "stone",
+            "The stone is cold."
+        ],
+        [
+            "rock",
+            "The rock overhangs the head."
+        ],
+        [
+            "stalactite",
+            "A stalactite hangs from the ceiling."
+        ],
+        [
+            "stalagmite",
+            "A stalagmite grows from the floor."
+        ],
+        [
+            "crystal",
+            "The crystal sparkles in the light of the flashlight."
+        ],
+        [
+            "drop",
+            "A drop falls from the vault."
+        ],
+        [
+            "water",
+            "Water flows down the walls."
+        ],
+        [
+            "stream",
+            "A stream flows along the bottom of the cave."
+        ],
+        [
+            "lake",
+            "The underground lake is very clean."
+        ],
+        [
+            "waterfall",
+            "The sound of a waterfall is heard in the cave."
+        ],
+        [
+            "darkness",
+            "There is complete darkness in the cave."
+        ],
+        [
+            "silence",
+            "Silence reigns here."
+        ],
+        [
+            "echo",
+            "The echo repeats the voice."
+        ],
+        [
+            "cold",
+            "It is always cold in the cave."
+        ],
+        [
+            "dampness",
+            "The dampness chills to the bone."
+        ],
+        [
+            "bat",
+            "A bat hangs upside down."
+        ],
+        [
+            "caveman",
+            "A caveman lived here."
+        ],
+        [
+            "drawing",
+            "There is an ancient drawing on the wall."
+        ],
+        [
+            "trace",
+            "A trace remained on the ground."
+        ],
+        [
+            "bone",
+            "We found an old bone."
+        ],
+        [
+            "caver",
+            "The caver studies caves."
+        ],
+        [
+            "tour",
+            "The tour lasts an hour."
+        ],
+        [
+            "guide",
+            "The guide goes first."
+        ],
+        [
+            "flashlight",
+            "The flashlight lights the way."
+        ],
+        [
+            "helmet",
+            "The helmet with a lamp protects the head."
+        ],
+        [
+            "rope",
+            "The rope is tied to a stone."
+        ],
+        [
+            "ladder",
+            "The ladder leads down."
+        ],
+        [
+            "map",
+            "The cave map is in the backpack."
+        ],
+        [
+            "backpack",
+            "The backpack is very heavy."
+        ],
+        [
+            "jacket",
+            "A warm jacket is necessary."
+        ],
+        [
+            "boots",
+            "The boots do not leak."
+        ],
+        [
+            "depth",
+            "The depth of the cave is a hundred meters."
+        ],
+        [
+            "to descend",
+            "We go down into the depths."
+        ],
+        [
+            "to climb",
+            "We climb to the exit."
+        ],
+        [
+            "to crawl",
+            "Here you have to crawl."
+        ],
+        [
+            "to light",
+            "The lamp lights the walls."
+        ],
+        [
+            "to drip",
+            "Water drips from the ceiling."
+        ],
+        [
+            "dark",
+            "It is very dark in the cave."
+        ],
+        [
+            "damp",
+            "The air is damp."
+        ],
+        [
+            "narrow",
+            "The passage is too narrow."
+        ],
+        [
+            "mysterious",
+            "The cave looks mysterious."
+        ]
+    ],
+    "story": {
+        "title": "A cave tour",
+        "text": "Hoy{today} visitamos{we visit} una{a} cueva{cave} en{in} las{the} montañas{mountains}. La{the} entrada{entrance} es{is} estrecha{narrow} y{and} dentro{inside} está{is} oscuro{dark}. Nos{us} ponemos{we put on} un{a} casco{helmet} con{with} lámpara{lamp} y{and} una{a} chaqueta{jacket} cálida{warm}. El{the} guía{guide} va{goes} el{the} primero{first} con{with} una{a} linterna{flashlight}.\n\nDescendemos{we descend} por{down} una{a} escalera{ladder}. En{on} el{the} techo{ceiling} hay{there are} estalactitas{stalactites} y{and} en{on} el{the} suelo{floor} crecen{grow} estalagmitas{stalagmites}. Una{a} gota{drop} cae{falls} de{from} la{the} bóveda{vault}. Hay{there is} un{a} lago{lake} subterráneo{underground} y{and} un{a} arroyo{stream}.\n\nHace{it is} frío{cold} y{and} hay{there is} humedad{dampness}. Un{a} murciélago{bat} cuelga{hangs} del{from the} techo{ceiling}. Se{—} oye{can be heard} el{the} eco{echo} de{of} nuestras{our} voces{voices}. En{on} la{the} pared{wall} vemos{we see} un{a} dibujo{drawing} antiguo{ancient}. ¡La{the} cueva{cave} es{is} misteriosa{mysterious}!"
+    }
+}
