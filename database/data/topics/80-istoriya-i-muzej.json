@@ -1,0 +1,313 @@
+{
+    "slug": "istoriya-i-muzej",
+    "name_es": "La historia y el museo",
+    "name_sr": "Istorija i muzej",
+    "description": "Muzej, kraljevi, ratovi i tragovi prošlosti",
+    "words": [
+        [
+            "la historia",
+            "istorija",
+            "Me encanta la historia.",
+            "Volim istoriju."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "El museo abre a las diez.",
+            "Muzej je otvoren od deset."
+        ],
+        [
+            "la pieza",
+            "eksponat",
+            "Esta pieza es muy antigua.",
+            "Ovaj eksponat je veoma star."
+        ],
+        [
+            "la exposición",
+            "postavka",
+            "La nueva exposición se inauguró ayer.",
+            "Nova postavka je otvorena juče."
+        ],
+        [
+            "el guía",
+            "vodič",
+            "El guía conoce muchas historias.",
+            "Vodič zna mnogo priča."
+        ],
+        [
+            "la visita",
+            "obilazak",
+            "La visita dura una hora.",
+            "Obilazak traje sat vremena."
+        ],
+        [
+            "el arqueólogo",
+            "arheolog",
+            "El arqueólogo busca objetos antiguos.",
+            "Arheolog traži drevne predmete."
+        ],
+        [
+            "el historiador",
+            "istoričar",
+            "El historiador estudia el pasado.",
+            "Istoričar proučava prošlost."
+        ],
+        [
+            "el siglo",
+            "vek",
+            "Era el siglo diecinueve.",
+            "Bio je to devetnaesti vek."
+        ],
+        [
+            "la época",
+            "epoha",
+            "Es la época de los reyes.",
+            "Ovo je epoha kraljeva."
+        ],
+        [
+            "antiguo",
+            "drevni",
+            "La ciudad antigua está en ruinas.",
+            "Drevni grad leži u ruševinama."
+        ],
+        [
+            "viejo",
+            "star",
+            "En la pared hay un reloj viejo.",
+            "Stari sat visi na zidu."
+        ],
+        [
+            "el castillo",
+            "dvorac",
+            "El viejo castillo está en una colina.",
+            "Stari dvorac stoji na brdu."
+        ],
+        [
+            "la fortaleza",
+            "tvrđava",
+            "La fortaleza está rodeada por una muralla.",
+            "Tvrđava je okružena zidom."
+        ],
+        [
+            "el palacio",
+            "palata",
+            "Un zar vivía en el palacio.",
+            "U palati je živeo car."
+        ],
+        [
+            "el templo",
+            "hram",
+            "El templo es muy hermoso.",
+            "Hram je veoma lep."
+        ],
+        [
+            "el monumento",
+            "spomenik",
+            "En la plaza hay un monumento.",
+            "Na trgu stoji spomenik."
+        ],
+        [
+            "la estatua",
+            "statua",
+            "La estatua está en el parque.",
+            "Statua stoji u parku."
+        ],
+        [
+            "la escultura",
+            "skulptura",
+            "Esta escultura es de mármol.",
+            "Ova skulptura je od mermera."
+        ],
+        [
+            "el cuadro",
+            "slika",
+            "El cuadro cuelga en la sala.",
+            "Slika visi u sali."
+        ],
+        [
+            "la moneda",
+            "novčić",
+            "Es una moneda antigua.",
+            "Ovo je stari novčić."
+        ],
+        [
+            "la corona",
+            "kruna",
+            "La corona es de oro.",
+            "Kruna je od zlata."
+        ],
+        [
+            "la espada",
+            "mač",
+            "El caballero sostiene una espada.",
+            "Vitez drži mač."
+        ],
+        [
+            "el escudo",
+            "štit",
+            "El escudo protege al guerrero.",
+            "Štit štiti ratnika."
+        ],
+        [
+            "la armadura",
+            "oklop",
+            "La armadura pesa mucho.",
+            "Oklop je veoma težak."
+        ],
+        [
+            "el rey",
+            "kralj",
+            "El rey vivía en el palacio.",
+            "Kralj je živeo u palati."
+        ],
+        [
+            "el zar",
+            "car",
+            "El zar gobernaba el país.",
+            "Car je vladao zemljom."
+        ],
+        [
+            "el emperador",
+            "imperator",
+            "El emperador era fuerte.",
+            "Imperator je bio jak."
+        ],
+        [
+            "el guerrero",
+            "ratnik",
+            "El guerrero defiende la ciudad.",
+            "Ratnik brani grad."
+        ],
+        [
+            "la guerra",
+            "rat",
+            "La guerra fue larga.",
+            "Rat je bio dugotrajan."
+        ],
+        [
+            "el triunfo",
+            "pobeda",
+            "El triunfo llegó en primavera.",
+            "Pobeda je stigla u proleće."
+        ],
+        [
+            "la revolución",
+            "revolucija",
+            "La revolución cambió el país.",
+            "Revolucija je promenila zemlju."
+        ],
+        [
+            "la batalla",
+            "bitka",
+            "La batalla duró tres días.",
+            "Bitka je trajala tri dana."
+        ],
+        [
+            "el pueblo",
+            "narod",
+            "El pueblo ama su historia.",
+            "Narod voli svoju istoriju."
+        ],
+        [
+            "la tradición",
+            "tradicija",
+            "Es una tradición antigua.",
+            "Ovo je stara tradicija."
+        ],
+        [
+            "la leyenda",
+            "legenda",
+            "Hay una leyenda sobre un caballero.",
+            "Postoji legenda o vitezu."
+        ],
+        [
+            "el documento",
+            "dokument",
+            "El documento se guarda en el museo.",
+            "Dokument se čuva u muzeju."
+        ],
+        [
+            "la carta",
+            "pismo",
+            "Una carta antigua está bajo el cristal.",
+            "Staro pismo leži pod staklom."
+        ],
+        [
+            "el manuscrito",
+            "rukopis",
+            "El manuscrito es muy antiguo.",
+            "Rukopis je veoma star."
+        ],
+        [
+            "la crónica",
+            "letopis",
+            "La crónica habla de la guerra.",
+            "Letopis govori o ratu."
+        ],
+        [
+            "las excavaciones",
+            "iskopavanja",
+            "Las excavaciones duran un año.",
+            "Iskopavanja traju već godinu dana."
+        ],
+        [
+            "el hallazgo",
+            "nalaz",
+            "Es un hallazgo interesante.",
+            "Ovo je zanimljiv nalaz."
+        ],
+        [
+            "conservar",
+            "čuvati",
+            "El museo conserva cosas antiguas.",
+            "Muzej čuva stare predmete."
+        ],
+        [
+            "estudiar",
+            "proučavati",
+            "Los historiadores estudian documentos.",
+            "Istoričari proučavaju dokumente."
+        ],
+        [
+            "fundar",
+            "osnivati",
+            "El príncipe fundó ciudades.",
+            "Knez je osnivao gradove."
+        ],
+        [
+            "gobernar",
+            "vladati",
+            "El rey gobernó mucho tiempo.",
+            "Kralj je dugo vladao."
+        ],
+        [
+            "luchar",
+            "ratovati",
+            "Lucharon por su tierra.",
+            "Oni su ratovali za svoju zemlju."
+        ],
+        [
+            "vencer",
+            "pobediti",
+            "El ejército logró vencer.",
+            "Vojska je uspela da pobedi."
+        ],
+        [
+            "recordar",
+            "prisećati se",
+            "Recordamos el pasado.",
+            "Prisećamo se prošlosti."
+        ],
+        [
+            "acordarse",
+            "pamtiti",
+            "Hay que acordarse de la historia.",
+            "Treba pamtiti istoriju."
+        ]
+    ],
+    "story": {
+        "title_es": "Un museo en domingo",
+        "title_sr": "Muzej u nedelju",
+        "text": "El{—|el} domingo{nedelju|domingo} vamos{idemo|ir} al{u|a} museo{muzej|museo}. La{—|el} exposición{postavka|exposición} es{je|ser} nueva{nova|nuevo} y{i|y} el{—|el} guía{vodič|guía} nos{nam|nos} cuenta{priča|contar} la{—|el} historia{istoriju|historia} de{—|de} cada{svakog|cada} objeto{predmeta|objeto}. Vemos{vidimo|ver} una{jednu|un} corona{krunu|corona} de{od|de} oro{zlata|oro}, una{jedan|un} espada{mač|espada} y{i|y} una{jedan|un} armadura{oklop|armadura} pesada{težak|pesado}.\n\nEn{u|en} otra{drugoj|otro} sala{sali|sala} hay{ima|haber} monedas{novčića|moneda} antiguas{starih|antiguo}, cartas{pisama|carta} y{i|y} un{jedan|un} manuscrito{rukopis|manuscrito}. El{—|el} historiador{istoričar|historiador} dice{kaže|decir} que{da|que} son{su|ser} del{iz|de} siglo{veka|siglo} diecinueve{devetnaestog|diecinueve}. El{—|el} arqueólogo{arheolog|arqueólogo} encontró{našao je|encontrar} un{jedan|un} hallazgo{nalaz|hallazgo} interesante{zanimljiv|interesante}.\n\nFuera{napolju|fuera} hay{ima|haber} un{jedan|un} monumento{spomenik|monumento} a{—|a} un{jednom|un} rey{kralju|rey} y{i|y} una{jedna|un} estatua{statua|estatua}. La{—|el} guerra{rat|guerra} y{i|y} la{—|el} batalla{bitka|batalla} son{su|ser} parte{deo|parte} del{—|de} pasado{prošlosti|pasado}. ¡Hay{treba|haber} que{—|que} recordar{da se seti|recordar} la{—|el} historia{istorije|historia}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "korabl-i-port",
+    "name_es": "El barco y el puerto",
+    "name_sr": "Brod i luka",
+    "description": "Brodovi, luka, posada i plovidba",
+    "words": [
+        [
+            "el barco",
+            "brod",
+            "El barco es grande y blanco.",
+            "Brod je veliki i beo."
+        ],
+        [
+            "el puerto",
+            "luka",
+            "El puerto está junto al mar.",
+            "Luka je kraj mora."
+        ],
+        [
+            "el muelle",
+            "pristanište",
+            "El barco está en el muelle.",
+            "Brod stoji na pristaništu."
+        ],
+        [
+            "el embarcadero",
+            "dok",
+            "En el embarcadero hay mucha gente.",
+            "Na doku ima mnogo ljudi."
+        ],
+        [
+            "el ancla",
+            "sidro",
+            "El ancla está en el fondo.",
+            "Sidro leži na dnu."
+        ],
+        [
+            "la cubierta",
+            "paluba",
+            "Los pasajeros están en la cubierta.",
+            "Putnici stoje na palubi."
+        ],
+        [
+            "el camarote",
+            "kabina",
+            "Mi camarote es pequeño.",
+            "Moja kabina je mala."
+        ],
+        [
+            "el capitán",
+            "kapetan",
+            "El capitán está en el puente.",
+            "Kapetan stoji na mostu."
+        ],
+        [
+            "el marinero",
+            "mornar",
+            "El marinero limpia la cubierta.",
+            "Mornar čisti palubu."
+        ],
+        [
+            "el navegante",
+            "navigator",
+            "El navegante mira la carta.",
+            "Navigator gleda mapu."
+        ],
+        [
+            "la vela",
+            "jedro",
+            "Una vela blanca con el viento.",
+            "Belo jedro na vetru."
+        ],
+        [
+            "el mástil",
+            "jarbol",
+            "El mástil es muy alto.",
+            "Jarbol je veoma visok."
+        ],
+        [
+            "el timón",
+            "kormilo",
+            "El capitán sostiene el timón.",
+            "Kapetan drži kormilo."
+        ],
+        [
+            "la bodega",
+            "trum",
+            "La carga está en la bodega.",
+            "U trumu je teret."
+        ],
+        [
+            "la carga",
+            "teret",
+            "La carga es muy pesada.",
+            "Teret je veoma težak."
+        ],
+        [
+            "el contenedor",
+            "kontejner",
+            "El contenedor está en el muelle.",
+            "Kontejner stoji na pristaništu."
+        ],
+        [
+            "la grúa",
+            "dizalica",
+            "La grúa levanta contenedores.",
+            "Dizalica podiže kontejnere."
+        ],
+        [
+            "el faro",
+            "svetionik",
+            "El faro brilla por la noche.",
+            "Svetionik svetli noću."
+        ],
+        [
+            "la ola",
+            "talas",
+            "Una ola golpea el costado.",
+            "Talas udara o bok."
+        ],
+        [
+            "la tormenta",
+            "oluja",
+            "Por la noche habrá tormenta.",
+            "Uveče će biti oluja."
+        ],
+        [
+            "la orilla",
+            "obala",
+            "Ya se ve la orilla.",
+            "Obala se već vidi."
+        ],
+        [
+            "el bote",
+            "čamac",
+            "El bote navega hacia la orilla.",
+            "Čamac pliva ka obali."
+        ],
+        [
+            "la lancha",
+            "motorni čamac",
+            "La lancha va rápido.",
+            "Motorni čamac ide brzo."
+        ],
+        [
+            "el ferri",
+            "trajekt",
+            "El ferri va a la isla.",
+            "Trajekt ide na ostrvo."
+        ],
+        [
+            "el yate",
+            "jahta",
+            "El yate está en el puerto.",
+            "Jahta stoji u luci."
+        ],
+        [
+            "el crucero",
+            "krstarenje",
+            "Vamos de crucero.",
+            "Idemo na krstarenje."
+        ],
+        [
+            "el pasajero",
+            "putnik",
+            "El pasajero va hacia la pasarela.",
+            "Putnik ide ka pasarelli."
+        ],
+        [
+            "la gaviota",
+            "galeb",
+            "Una gaviota grita sobre el agua.",
+            "Galeb vrišti nad vodom."
+        ],
+        [
+            "el pescador",
+            "ribar",
+            "El pescador pesca peces.",
+            "Ribar peca ribu."
+        ],
+        [
+            "el chaleco salvavidas",
+            "prsluk",
+            "Ponte el chaleco salvavidas.",
+            "Obuci prsluk za spasavanje."
+        ],
+        [
+            "la bandera",
+            "zastava",
+            "En el mástil cuelga una bandera.",
+            "Na jarbolu visi zastava."
+        ],
+        [
+            "la tripulación",
+            "posada",
+            "La tripulación está lista para zarpar.",
+            "Posada je spremna za isplovljavanje."
+        ],
+        [
+            "zarpar",
+            "isplovljavati",
+            "El barco zarpa a las seis.",
+            "Brod isplovljava u šest."
+        ],
+        [
+            "atracar",
+            "pristajati",
+            "El ferri atraca en la orilla.",
+            "Trajekt pristaje uz obalu."
+        ],
+        [
+            "navegar",
+            "ploviti",
+            "Navegamos hacia la isla.",
+            "Plovimo na ostrvo."
+        ],
+        [
+            "cargar",
+            "utovarivati",
+            "Los obreros cargan contenedores.",
+            "Radnici utovaruju kontejnere."
+        ],
+        [
+            "descargar",
+            "istovarivati",
+            "La grúa descarga el barco.",
+            "Dizalica istovaruje brod."
+        ],
+        [
+            "echar",
+            "bacati",
+            "Los marineros echan el ancla.",
+            "Mornari bacaju sidro."
+        ],
+        [
+            "mecer",
+            "ljuljati",
+            "La ola mece el bote.",
+            "Talas ljulja čamac."
+        ],
+        [
+            "el balanceo",
+            "ljuljanje",
+            "El balanceo me marea.",
+            "Muka mi je od ljuljanja."
+        ],
+        [
+            "marino",
+            "morski",
+            "El aire marino es muy fresco.",
+            "Morski vazduh je veoma svež."
+        ],
+        [
+            "salado",
+            "slan",
+            "El agua del mar es salada.",
+            "Morska voda je slana."
+        ],
+        [
+            "profundo",
+            "dubok",
+            "Aquí el mar es profundo.",
+            "Ovde je more duboko."
+        ],
+        [
+            "lejano",
+            "dalek",
+            "Es un camino lejano.",
+            "Ovo je dalek put."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "La tormenta es muy peligrosa.",
+            "Oluja je veoma opasna."
+        ],
+        [
+            "el horizonte",
+            "horizont",
+            "En el horizonte se ve un barco.",
+            "Na horizontu se vidi brod."
+        ],
+        [
+            "la travesía",
+            "plovidba",
+            "La travesía dura tres días.",
+            "Plovidba traje tri dana."
+        ],
+        [
+            "la aduana",
+            "carina",
+            "En el puerto hay una aduana.",
+            "U luci ima carina."
+        ],
+        [
+            "el rompeolas",
+            "lukobran",
+            "El rompeolas protege el puerto.",
+            "Lukobran štiti luku."
+        ],
+        [
+            "la guardia",
+            "straža",
+            "El marinero está de guardia.",
+            "Mornar stoji na straži."
+        ]
+    ],
+    "story": {
+        "title_es": "En el puerto",
+        "title_sr": "U luci",
+        "text": "Hoy{danas|hoy} visitamos{posećujemo|visitar} el{—|el} puerto{luku|puerto}. Hay{ima|haber} muchos{mnogo|mucho} barcos{brodova|barco} junto{pored|junto} al{—|a} muelle{pristaništa|muelle}: un{jedan|un} ferri{trajekt|ferri}, un{jedan|un} yate{jahta|yate} y{i|y} un{jedan|un} barco{brod|barco} grande{veliki|grande}. Una{jedna|un} grúa{dizalica|grúa} descarga{istovaruje|descargar} contenedores{kontejnere|contenedor}.\n\nEl{—|el} capitán{kapetan|capitán} está{je|estar} en{na|en} el{—|el} puente{mostu|puente} y{i|y} los{—|el} marineros{mornari|marinero} echan{bacaju|echar} el{—|el} ancla{sidro|ancla}. Los{—|el} pasajeros{putnici|pasajero} suben{ulaze|subir} por{preko|por} la{—|el} pasarela{mostića|pasarela} y{i|y} van{idu|ir} a{u|a} sus{svoje|su} camarotes{kabine|camarote}. En{na|en} la{—|el} cubierta{palubi|cubierta} se{se|se} ve{vidi|ver} una{jedna|un} bandera{zastava|bandera}.\n\nSobre{iznad|sobre} el{—|el} agua{vode|agua} vuelan{lete|volar} las{—|el} gaviotas{galebovi|gaviota}. El{—|el} faro{svetionik|faro} brilla{sija|brillar} y{i|y} en{na|en} el{—|el} horizonte{horizontu|horizonte} se{se|se} ve{vidi|ver} una{jedna|un} ola{talas|ola} grande{veliki|grande}. El{—|el} barco{brod|barco} zarpa{isplovljava|zarpar}. ¡Buen{dobro|bueno} viaje{putovanje|viaje}!"
+    }
+}

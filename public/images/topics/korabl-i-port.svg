@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="270" cy="36" r="20" fill="#fde047"/>
+  <rect y="120" width="320" height="80" fill="#0ea5e9"/>
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M10 150 q10 -8 20 0 t20 0 t20 0 M180 170 q10 -8 20 0 t20 0 t20 0 M230 140 q10 -8 20 0 t20 0"/>
+  </g>
+  <!-- crane on pier -->
+  <rect x="0" y="108" width="96" height="14" fill="#78716c"/>
+  <path d="M20 108 V40 H84 M20 40 L8 62" stroke="#f59e0b" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M70 40 V76" stroke="#1e293b" stroke-width="2"/>
+  <rect x="62" y="76" width="16" height="12" fill="#dc2626"/>
+  <rect x="4" y="94" width="26" height="14" fill="#2563eb"/><rect x="32" y="94" width="26" height="14" fill="#16a34a"/>
+  <!-- lighthouse -->
+  <g transform="translate(290 108)">
+    <path d="M-12 0 L-8 -50 h16 L12 0z" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+    <path d="M-10 -20 h20 M-9 -36 h18" stroke="#dc2626" stroke-width="7"/>
+    <rect x="-10" y="-62" width="20" height="12" fill="#fde047"/>
+    <path d="M-12 -62 L0 -74 L12 -62z" fill="#dc2626"/>
+  </g>
+  <!-- ship -->
+  <g transform="translate(176 128)">
+    <path d="M-76 -4 h152 l-20 30 h-112z" fill="#1e3a8a"/>
+    <rect x="-60" y="-4" width="120" height="8" fill="#dc2626"/>
+    <rect x="-40" y="-34" width="76" height="30" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="-22" y="-56" width="42" height="22" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+    <g fill="#38bdf8"><circle cx="-30" cy="-20" r="5"/><circle cx="-14" cy="-20" r="5"/><circle cx="2" cy="-20" r="5"/><circle cx="18" cy="-20" r="5"/><circle cx="-12" cy="-46" r="4"/><circle cx="2" cy="-46" r="4"/><circle cx="14" cy="-46" r="4"/></g>
+    <rect x="-8" y="-76" width="16" height="22" fill="#dc2626"/>
+    <rect x="-8" y="-68" width="16" height="5" fill="#fff"/>
+  </g>
+  <!-- gull -->
+  <path d="M120 40 q8 -10 16 0 q8 -10 16 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

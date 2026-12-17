@@ -1,0 +1,210 @@
+{
+    "name": "Chess and board games",
+    "description": "Pieces, moves, cards and games at the table",
+    "words": [
+        [
+            "chess",
+            "We are playing chess."
+        ],
+        [
+            "board",
+            "The board is on the table."
+        ],
+        [
+            "piece",
+            "Each piece moves in its own way."
+        ],
+        [
+            "pawn",
+            "The pawn moves forward."
+        ],
+        [
+            "rook",
+            "The rook moves in a straight line."
+        ],
+        [
+            "knight",
+            "The knight moves in an L shape."
+        ],
+        [
+            "bishop",
+            "The bishop moves diagonally."
+        ],
+        [
+            "queen",
+            "The queen is the strongest piece."
+        ],
+        [
+            "king",
+            "The king must be protected."
+        ],
+        [
+            "move",
+            "It is your move now."
+        ],
+        [
+            "game",
+            "The game lasted an hour."
+        ],
+        [
+            "check",
+            "Check!"
+        ],
+        [
+            "checkmate",
+            "This is checkmate."
+        ],
+        [
+            "draw",
+            "The game ended in a draw."
+        ],
+        [
+            "victory",
+            "The victory went to me."
+        ],
+        [
+            "defeat",
+            "Defeat is also a lesson."
+        ],
+        [
+            "opponent",
+            "The opponent thinks for a long time."
+        ],
+        [
+            "player",
+            "A strong player wins."
+        ],
+        [
+            "tournament",
+            "There is a chess tournament on Saturday."
+        ],
+        [
+            "coach",
+            "The coach explains the rules."
+        ],
+        [
+            "draughts",
+            "Grandpa loves draughts."
+        ],
+        [
+            "dominoes",
+            "We are playing dominoes."
+        ],
+        [
+            "cards",
+            "The cards are on the table."
+        ],
+        [
+            "deck",
+            "The deck has thirty-six cards."
+        ],
+        [
+            "die",
+            "Roll the die."
+        ],
+        [
+            "counter",
+            "The counter is at the start."
+        ],
+        [
+            "square",
+            "The piece stands on a square."
+        ],
+        [
+            "rules",
+            "The rules are simple."
+        ],
+        [
+            "game",
+            "This is an interesting game."
+        ],
+        [
+            "lotto",
+            "In the evening we play lotto."
+        ],
+        [
+            "jigsaw",
+            "A jigsaw of a thousand pieces."
+        ],
+        [
+            "brain teaser",
+            "This puzzle is very hard."
+        ],
+        [
+            "riddle",
+            "Solve the riddle."
+        ],
+        [
+            "strategy",
+            "He has a good strategy."
+        ],
+        [
+            "tactics",
+            "The tactics change."
+        ],
+        [
+            "mistake",
+            "One mistake and the game is lost."
+        ],
+        [
+            "to think",
+            "You need to think well."
+        ],
+        [
+            "to move",
+            "White moves first."
+        ],
+        [
+            "to capture",
+            "The knight captures a pawn."
+        ],
+        [
+            "to defend",
+            "The rook defends the king."
+        ],
+        [
+            "to attack",
+            "The queen attacks the bishop."
+        ],
+        [
+            "to win",
+            "I love to win."
+        ],
+        [
+            "to lose",
+            "Losing is not scary."
+        ],
+        [
+            "to play",
+            "Let's play!"
+        ],
+        [
+            "to throw",
+            "You have to roll the die."
+        ],
+        [
+            "to deal",
+            "I deal the cards."
+        ],
+        [
+            "to shuffle",
+            "The deck must be shuffled."
+        ],
+        [
+            "patience",
+            "Chess requires patience."
+        ],
+        [
+            "attention",
+            "Attention is needed."
+        ],
+        [
+            "cheerful",
+            "We have a cheerful game."
+        ]
+    ],
+    "story": {
+        "title": "A game of chess",
+        "text": "Los{the} domingos{on Sundays} juego{I play} al{—} ajedrez{chess} con{with} mi{my} abuelo{grandfather}. Ponemos{we put} las{the} piezas{pieces} en{on} el{the} tablero{board}: el{the} rey{king}, la{the} reina{queen}, las{the} torres{rooks}, los{the} caballos{knights}, los{the} alfiles{bishops} y{and} los{the} peones{pawns}.\n\nLas{the} blancas{white} mueven{move} primero{first}. El{the} abuelo{grandfather} piensa{thinks} mucho{a lot} porque{because} la{the} partida{game} es{is} difícil{hard}. Mi{my} caballo{knight} captura{captures} un{a} peón{pawn} y{and} mi{my} reina{queen} ataca{attacks}. La{the} torre{rook} defiende{defends} al{the} rey{king}.\n\nAl{at the} final{end} digo{I say}: «¡Jaque{check} mate{mate}!» Gano{I win} la{the} partida{game}. Después{then} jugamos{we play} a{—} las{the} cartas{cards} y{and} al{—} dominó{dominoes}. ¡Qué{what a} juego{game} tan{so} alegre{cheerful}!"
+    }
+}

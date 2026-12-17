@@ -1,0 +1,210 @@
+{
+    "name": "Ship and port",
+    "description": "Ships, the port, the crew and sailing",
+    "words": [
+        [
+            "ship",
+            "The ship is big and white."
+        ],
+        [
+            "port",
+            "The port is by the sea."
+        ],
+        [
+            "quay",
+            "The ship is at the quay."
+        ],
+        [
+            "pier",
+            "There are many people on the pier."
+        ],
+        [
+            "anchor",
+            "The anchor lies on the bottom."
+        ],
+        [
+            "deck",
+            "The passengers stand on the deck."
+        ],
+        [
+            "cabin",
+            "My cabin is small."
+        ],
+        [
+            "captain",
+            "The captain stands on the bridge."
+        ],
+        [
+            "sailor",
+            "The sailor cleans the deck."
+        ],
+        [
+            "navigator",
+            "The navigator looks at the chart."
+        ],
+        [
+            "sail",
+            "A white sail in the wind."
+        ],
+        [
+            "mast",
+            "The mast is very tall."
+        ],
+        [
+            "helm",
+            "The captain holds the helm."
+        ],
+        [
+            "hold",
+            "Cargo lies in the hold."
+        ],
+        [
+            "cargo",
+            "The cargo is very heavy."
+        ],
+        [
+            "container",
+            "The container is on the quay."
+        ],
+        [
+            "crane",
+            "The crane lifts containers."
+        ],
+        [
+            "lighthouse",
+            "The lighthouse shines at night."
+        ],
+        [
+            "wave",
+            "A wave hits the side."
+        ],
+        [
+            "storm",
+            "There will be a storm in the evening."
+        ],
+        [
+            "shore",
+            "The shore is already visible."
+        ],
+        [
+            "boat",
+            "The boat sails to the shore."
+        ],
+        [
+            "motorboat",
+            "The motorboat goes fast."
+        ],
+        [
+            "ferry",
+            "The ferry goes to the island."
+        ],
+        [
+            "yacht",
+            "The yacht is in the port."
+        ],
+        [
+            "cruise",
+            "We are going on a cruise."
+        ],
+        [
+            "passenger",
+            "The passenger walks to the gangway."
+        ],
+        [
+            "seagull",
+            "A seagull cries over the water."
+        ],
+        [
+            "fisherman",
+            "The fisherman catches fish."
+        ],
+        [
+            "life jacket",
+            "Put on the life jacket."
+        ],
+        [
+            "flag",
+            "A flag hangs on the mast."
+        ],
+        [
+            "crew",
+            "The crew is ready to sail."
+        ],
+        [
+            "to set sail",
+            "The ship sets sail at six."
+        ],
+        [
+            "to dock",
+            "The ferry docks at the shore."
+        ],
+        [
+            "to sail",
+            "We are sailing to the island."
+        ],
+        [
+            "to load",
+            "Workers load containers."
+        ],
+        [
+            "to unload",
+            "The crane unloads the ship."
+        ],
+        [
+            "to throw",
+            "The sailors drop the anchor."
+        ],
+        [
+            "to rock",
+            "The wave rocks the boat."
+        ],
+        [
+            "pitching",
+            "I feel sick from the rocking."
+        ],
+        [
+            "sea",
+            "The sea air is very fresh."
+        ],
+        [
+            "salty",
+            "Sea water is salty."
+        ],
+        [
+            "deep",
+            "The sea is deep here."
+        ],
+        [
+            "distant",
+            "This is a long way."
+        ],
+        [
+            "dangerous",
+            "The storm is very dangerous."
+        ],
+        [
+            "horizon",
+            "A ship is visible on the horizon."
+        ],
+        [
+            "voyage",
+            "The voyage lasts three days."
+        ],
+        [
+            "customs",
+            "There is a customs office in the port."
+        ],
+        [
+            "breakwater",
+            "The breakwater protects the port."
+        ],
+        [
+            "watch",
+            "The sailor is on watch."
+        ]
+    ],
+    "story": {
+        "title": "In the port",
+        "text": "Hoy{today} visitamos{we visit} el{the} puerto{port}. Hay{there are} muchos{many} barcos{ships} junto{next} al{to the} muelle{quay}: un{a} ferri{ferry}, un{a} yate{yacht} y{and} un{a} barco{ship} grande{big}. Una{a} grúa{crane} descarga{unloads} contenedores{containers}.\n\nEl{the} capitán{captain} está{is} en{on} el{the} puente{bridge} y{and} los{the} marineros{sailors} echan{drop} el{the} ancla{anchor}. Los{the} pasajeros{passengers} suben{board} por{via} la{the} pasarela{gangway} y{and} van{go} a{to} sus{their} camarotes{cabins}. En{on} la{the} cubierta{deck} se{—} ve{can be seen} una{a} bandera{flag}.\n\nSobre{over} el{the} agua{water} vuelan{fly} las{the} gaviotas{seagulls}. El{the} faro{lighthouse} brilla{shines} y{and} en{on} el{the} horizonte{horizon} se{—} ve{can be seen} una{a} ola{wave} grande{big}. El{the} barco{ship} zarpa{sets sail}. ¡Buen{good} viaje{journey}!"
+    }
+}

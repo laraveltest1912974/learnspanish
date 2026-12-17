@@ -1,0 +1,313 @@
+{
+    "slug": "shahmaty-i-igry",
+    "name_es": "El ajedrez y los juegos de mesa",
+    "name_sr": "Šah i društvene igre",
+    "description": "Figure, potezi, karte i igre za stolom",
+    "words": [
+        [
+            "el ajedrez",
+            "šah",
+            "Jugamos al ajedrez.",
+            "Igramo šah."
+        ],
+        [
+            "el tablero",
+            "tabla",
+            "El tablero está sobre la mesa.",
+            "Tabla je na stolu."
+        ],
+        [
+            "la pieza",
+            "figura",
+            "Cada pieza se mueve a su manera.",
+            "Svaka figura se kreće na svoj način."
+        ],
+        [
+            "el peón",
+            "pion",
+            "El peón avanza.",
+            "Pion ide napred."
+        ],
+        [
+            "la torre",
+            "top",
+            "La torre se mueve en línea recta.",
+            "Top se kreće pravo."
+        ],
+        [
+            "el caballo",
+            "konj",
+            "El caballo se mueve en forma de L.",
+            "Konj se kreće u obliku slova G."
+        ],
+        [
+            "el alfil",
+            "laufer",
+            "El alfil se mueve en diagonal.",
+            "Laufer se kreće dijagonalno."
+        ],
+        [
+            "la reina",
+            "kraljica",
+            "La reina es la pieza más fuerte.",
+            "Kraljica je najjača figura."
+        ],
+        [
+            "el rey",
+            "kralj",
+            "Hay que proteger al rey.",
+            "Kralja treba braniti."
+        ],
+        [
+            "la jugada",
+            "potez",
+            "Ahora te toca jugar.",
+            "Sada je tvoj potez."
+        ],
+        [
+            "la partida",
+            "partija",
+            "La partida duró una hora.",
+            "Partija je trajala sat vremena."
+        ],
+        [
+            "el jaque",
+            "šah (napad na kralja)",
+            "¡Jaque!",
+            "Šah tvom kralju!"
+        ],
+        [
+            "el jaque mate",
+            "mat",
+            "Es jaque mate.",
+            "Ovo je mat."
+        ],
+        [
+            "las tablas",
+            "remi",
+            "La partida terminó en tablas.",
+            "Partija je završila remijem."
+        ],
+        [
+            "la victoria",
+            "pobeda",
+            "La victoria fue para mí.",
+            "Pobeda je pripala meni."
+        ],
+        [
+            "la derrota",
+            "poraz",
+            "La derrota también es una lección.",
+            "Poraz je takođe lekcija."
+        ],
+        [
+            "el adversario",
+            "protivnik",
+            "El adversario piensa mucho.",
+            "Protivnik dugo razmišlja."
+        ],
+        [
+            "el jugador",
+            "igrač",
+            "Un jugador fuerte gana.",
+            "Jak igrač pobeđuje."
+        ],
+        [
+            "el torneo",
+            "turnir",
+            "El sábado hay un torneo de ajedrez.",
+            "U subotu je šahovski turnir."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador explica las reglas.",
+            "Trener objašnjava pravila."
+        ],
+        [
+            "las damas",
+            "dama",
+            "Al abuelo le encantan las damas.",
+            "Deda voli damu."
+        ],
+        [
+            "el dominó",
+            "domine",
+            "Jugamos al dominó.",
+            "Igramo domine."
+        ],
+        [
+            "las cartas",
+            "karte",
+            "Las cartas están sobre la mesa.",
+            "Karte su na stolu."
+        ],
+        [
+            "la baraja",
+            "špil",
+            "La baraja tiene cuarenta cartas.",
+            "U špilu ima trideset šest karata."
+        ],
+        [
+            "el dado",
+            "kockica",
+            "Tira el dado.",
+            "Baci kockicu."
+        ],
+        [
+            "la ficha",
+            "žeton",
+            "La ficha está en la salida.",
+            "Žeton stoji na startu."
+        ],
+        [
+            "la casilla",
+            "polje",
+            "La pieza está en una casilla.",
+            "Figura stoji na polju."
+        ],
+        [
+            "las reglas",
+            "pravila",
+            "Las reglas son sencillas.",
+            "Pravila su jednostavna."
+        ],
+        [
+            "el juego",
+            "igra",
+            "Es un juego interesante.",
+            "Ovo je zanimljiva igra."
+        ],
+        [
+            "el bingo",
+            "loto",
+            "Por la noche jugamos al bingo.",
+            "Uveče igramo loto."
+        ],
+        [
+            "el puzle",
+            "slagalica",
+            "Un puzle de mil piezas.",
+            "Slagalica od hiljadu delova."
+        ],
+        [
+            "el rompecabezas",
+            "mozgalica",
+            "Este rompecabezas es muy difícil.",
+            "Ova mozgalica je veoma teška."
+        ],
+        [
+            "el acertijo",
+            "zagonetka",
+            "Resuelve el acertijo.",
+            "Odgonetni zagonetku."
+        ],
+        [
+            "la estrategia",
+            "strategija",
+            "Tiene una buena estrategia.",
+            "On ima dobru strategiju."
+        ],
+        [
+            "la táctica",
+            "taktika",
+            "La táctica cambia.",
+            "Taktika se menja."
+        ],
+        [
+            "el fallo",
+            "greška",
+            "Un fallo y se pierde la partida.",
+            "Jedna greška — i partija je izgubljena."
+        ],
+        [
+            "pensar",
+            "razmišljati",
+            "Hay que pensar bien.",
+            "Treba dobro razmisliti."
+        ],
+        [
+            "mover",
+            "igrati potez",
+            "Las blancas mueven primero.",
+            "Beli igraju prvi."
+        ],
+        [
+            "capturar",
+            "uzimati",
+            "El caballo captura un peón.",
+            "Konj uzima pešaka."
+        ],
+        [
+            "defender",
+            "braniti",
+            "La torre defiende al rey.",
+            "Top brani kralja."
+        ],
+        [
+            "atacar",
+            "napadati",
+            "La reina ataca al alfil.",
+            "Kraljica napada lovca."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "Me encanta ganar.",
+            "Volim da pobeđujem."
+        ],
+        [
+            "perder",
+            "gubiti",
+            "Perder no da miedo.",
+            "Nije strašno izgubiti."
+        ],
+        [
+            "jugar",
+            "igrati",
+            "¡Juguemos!",
+            "Hajde da igramo!"
+        ],
+        [
+            "tirar",
+            "bacati",
+            "Hay que tirar el dado.",
+            "Treba bacati kockicu."
+        ],
+        [
+            "repartir",
+            "deliti",
+            "Reparto las cartas.",
+            "Delim karte."
+        ],
+        [
+            "barajar",
+            "mešati",
+            "Hay que barajar la baraja.",
+            "Špil treba mešati."
+        ],
+        [
+            "la paciencia",
+            "strpljenje",
+            "El ajedrez requiere paciencia.",
+            "Za šah je potrebno strpljenje."
+        ],
+        [
+            "la atención",
+            "pažnja",
+            "Hace falta atención.",
+            "Potrebna je pažnja."
+        ],
+        [
+            "alegre",
+            "veseo",
+            "Tenemos un juego alegre.",
+            "Imamo veselu igru."
+        ]
+    ],
+    "story": {
+        "title_es": "Una partida de ajedrez",
+        "title_sr": "Partija šaha",
+        "text": "Los{—|el} domingos{nedeljom|domingo} juego{igram|jugar} al{—|a} ajedrez{šah|ajedrez} con{sa|con} mi{mojim|mi} abuelo{dedom|abuelo}. Ponemos{stavljamo|poner} las{—|el} piezas{figure|pieza} en{na|en} el{—|el} tablero{tablu|tablero}: el{—|el} rey{kralja|rey}, la{—|el} reina{kraljicu|reina}, las{—|el} torres{topove|torre}, los{—|el} caballos{konje|caballo}, los{—|el} alfiles{laufere|alfil} y{i|y} los{—|el} peones{pione|peón}.\n\nLas{—|el} blancas{bele|blanco} mueven{igraju|mover} primero{prve|primero}. El{—|el} abuelo{deda|abuelo} piensa{razmišlja|pensar} mucho{dugo|mucho} porque{jer|porque} la{—|el} partida{partija|partida} es{je|ser} difícil{teška|difícil}. Mi{moj|mi} caballo{konj|caballo} captura{uzima|capturar} un{jednog|un} peón{piona|peón} y{i|y} mi{moja|mi} reina{kraljica|reina} ataca{napada|atacar}. La{—|el} torre{top|torre} defiende{brani|defender} al{—|a} rey{kralja|rey}.\n\nAl{na|a} final{kraju|final} digo{kažem|decir}: «¡Jaque{šah|jaque} mate{mat|mate}!» Gano{pobeđujem|ganar} la{—|el} partida{partiju|partida}. Después{posle|después} jugamos{igramo|jugar} a{—|a} las{—|el} cartas{karte|carta} y{i|y} al{—|a} dominó{domine|dominó}. ¡Qué{kakav|qué} juego{igra|juego} tan{tako|tan} alegre{veseo|alegre}!"
+    }
+}

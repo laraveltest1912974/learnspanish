@@ -1,0 +1,313 @@
+{
+    "slug": "supy-i-salaty",
+    "name_es": "Sopas y ensaladas",
+    "name_sr": "Supe i salate",
+    "description": "Boršč, čorbe, salate i začini",
+    "words": [
+        [
+            "la sopa",
+            "supa",
+            "La sopa está muy caliente.",
+            "Supa je veoma vruća."
+        ],
+        [
+            "el borsch",
+            "boršč",
+            "El borsch es rojo por la remolacha.",
+            "Boršč je crven od cvekle."
+        ],
+        [
+            "la sopa de col",
+            "kupus-čorba",
+            "La sopa de col se hace con repollo.",
+            "Kupus-čorba se kuva od kupusa."
+        ],
+        [
+            "la sopa agria",
+            "kisela čorba",
+            "La sopa agria es picante y ácida.",
+            "Kisela čorba je ljuta i kisela."
+        ],
+        [
+            "la sopa de pescado",
+            "riblja čorba",
+            "La sopa de pescado se cocina al fuego.",
+            "Riblja čorba se kuva na vatri."
+        ],
+        [
+            "la sopa fría",
+            "hladna supa",
+            "En verano comemos sopa fría.",
+            "Leti jedemo hladnu supu."
+        ],
+        [
+            "los fideos",
+            "rezanci",
+            "En la sopa hay fideos.",
+            "U supi ima rezanaca."
+        ],
+        [
+            "los pelmeni",
+            "pelmeni",
+            "Los pelmeni se cuecen en agua.",
+            "Pelmeni se kuvaju u vodi."
+        ],
+        [
+            "los vareniki",
+            "vareniki",
+            "Los vareniki de patata están ricos.",
+            "Vareniki sa krompirom su ukusni."
+        ],
+        [
+            "la ensalada",
+            "salata",
+            "La ensalada está sobre la mesa.",
+            "Salata je na stolu."
+        ],
+        [
+            "la ensalada de remolacha",
+            "vinegret",
+            "La ensalada de remolacha lleva patata.",
+            "Vinegret se pravi od cvekle."
+        ],
+        [
+            "la ensaladilla",
+            "olivje salata",
+            "En Nochevieja comemos ensaladilla rusa.",
+            "Za Novu godinu jedemo olivje salatu."
+        ],
+        [
+            "el pepino",
+            "krastavac",
+            "El pepino es fresco y crujiente.",
+            "Krastavac je svež i hrskav."
+        ],
+        [
+            "el tomate",
+            "paradajz",
+            "El tomate es rojo y jugoso.",
+            "Paradajz je crven i sočan."
+        ],
+        [
+            "el repollo",
+            "kupus",
+            "El repollo crece en el huerto.",
+            "Kupus raste u bašti."
+        ],
+        [
+            "la remolacha",
+            "cvekla",
+            "La remolacha es muy dulce.",
+            "Cvekla je veoma slatka."
+        ],
+        [
+            "la zanahoria",
+            "šargarepa",
+            "La zanahoria es naranja.",
+            "Šargarepa je narandžasta."
+        ],
+        [
+            "la patata",
+            "krompir",
+            "Hay que pelar las patatas.",
+            "Krompir treba oljuštiti."
+        ],
+        [
+            "la cebolla",
+            "luk",
+            "La cebolla hace llorar.",
+            "Od luka se plače."
+        ],
+        [
+            "el ajo",
+            "beli luk",
+            "El ajo huele fuerte.",
+            "Beli luk jako miriše."
+        ],
+        [
+            "las hierbas",
+            "zelenilo",
+            "Las hierbas están en un cuenco.",
+            "Zelenilo je u činiji."
+        ],
+        [
+            "el eneldo",
+            "mirođija",
+            "A la sopa se le echa eneldo.",
+            "Mirođija se dodaje u supu."
+        ],
+        [
+            "el perejil",
+            "peršun",
+            "El perejil es muy aromático.",
+            "Peršun je veoma aromatičan."
+        ],
+        [
+            "la mayonesa",
+            "majonez",
+            "La ensalada se aliña con mayonesa.",
+            "Salata se začinjava majonezom."
+        ],
+        [
+            "el vinagre",
+            "sirće",
+            "El vinagre es muy ácido.",
+            "Sirće je veoma kiselo."
+        ],
+        [
+            "la sal",
+            "so",
+            "Pásame la sal.",
+            "Dodaj mi so."
+        ],
+        [
+            "la pimienta",
+            "biber",
+            "La pimienta pica en la sopa.",
+            "Biber čini supu ljutom."
+        ],
+        [
+            "el plato",
+            "tanjir",
+            "El plato está sobre la mesa.",
+            "Tanjir stoji na stolu."
+        ],
+        [
+            "el cucharón",
+            "kutlača",
+            "La sopa se sirve con un cucharón.",
+            "Kutlačom se sipa supa."
+        ],
+        [
+            "la olla",
+            "šerpa",
+            "La olla está en el fuego.",
+            "Šerpa stoji na šporetu."
+        ],
+        [
+            "cortar",
+            "iseći",
+            "Hay que cortar las verduras.",
+            "Povrće treba iseći."
+        ],
+        [
+            "rallar",
+            "ribati",
+            "Mamá ralla una zanahoria.",
+            "Mama riba šargarepu."
+        ],
+        [
+            "remover",
+            "mešati",
+            "La sopa hay que removerla.",
+            "Supu treba mešati."
+        ],
+        [
+            "hervir",
+            "kuvati do ključanja",
+            "El agua hay que hacerla hervir.",
+            "Vodu treba prokuvati."
+        ],
+        [
+            "añadir",
+            "dodavati",
+            "Añado sal a la sopa.",
+            "Dodajem so u supu."
+        ],
+        [
+            "probar",
+            "probati",
+            "La abuela prueba el borsch.",
+            "Baka proba boršč."
+        ],
+        [
+            "caliente",
+            "vruć",
+            "La sopa está caliente.",
+            "Supa je vruća."
+        ],
+        [
+            "espeso",
+            "gust",
+            "El borsch es espeso.",
+            "Boršč je gust."
+        ],
+        [
+            "claro",
+            "redak",
+            "El caldo es claro.",
+            "Bujon je redak."
+        ],
+        [
+            "de ayuno",
+            "posan",
+            "Una sopa de ayuno no lleva carne.",
+            "Posna supa je bez mesa."
+        ],
+        [
+            "el almuerzo",
+            "ručak",
+            "El almuerzo está listo.",
+            "Ručak je gotov."
+        ],
+        [
+            "la guarnición",
+            "prilog",
+            "La guarnición es arroz.",
+            "Za prilog je pirinač."
+        ],
+        [
+            "el aliño",
+            "preliv",
+            "El aliño de la ensalada es sencillo.",
+            "Preliv za salatu je jednostavan."
+        ],
+        [
+            "la receta",
+            "recept",
+            "Esta es la receta de la abuela.",
+            "Ovo je bakin recept."
+        ],
+        [
+            "el hambre",
+            "glad",
+            "Siento hambre.",
+            "Osećam glad."
+        ],
+        [
+            "el consomé",
+            "bujon",
+            "El consomé es claro.",
+            "Bujon je providan."
+        ],
+        [
+            "el pan",
+            "hleb",
+            "Con la sopa se sirve pan.",
+            "Uz supu se služi hleb."
+        ],
+        [
+            "la cuchara",
+            "kašika",
+            "La sopa se come con cuchara.",
+            "Supa se jede kašikom."
+        ],
+        [
+            "la crema agria",
+            "kisela pavlaka",
+            "A la sopa se le pone crema agria.",
+            "U boršč se stavlja kisela pavlaka."
+        ],
+        [
+            "cocinar",
+            "kuvati",
+            "A la abuela le encanta cocinar sopa.",
+            "Baka voli da kuva supu."
+        ]
+    ],
+    "story": {
+        "title_es": "La comida en casa de la abuela",
+        "title_sr": "Ručak kod bake",
+        "text": "Los{—|el} domingos{nedeljom|domingo} comemos{ručamo|comer} en{kod|en} casa{kuće|casa} de{—|de} la{—|el} abuela{bake|abuela}. Ella{ona|ella} cocina{kuva|cocinar} una{jednu|un} sopa{supu|sopa} muy{veoma|muy} rica{ukusnu|rico}: borsch{boršč|borsch}. Corta{seče|cortar} la{—|el} remolacha{ciklu|remolacha}, el{—|el} repollo{kupus|repollo}, la{—|el} zanahoria{šargarepu|zanahoria} y{i|y} la{—|el} cebolla{luk|cebolla}.\n\nAñade{dodaje|añadir} sal{so|sal}, pimienta{biber|pimienta} y{i|y} eneldo{mirođiju|eneldo}, y{i|y} remueve{meša|remover} la{—|el} sopa{supu|sopa} con{sa|con} un{jednim|un} cucharón{kutlačom|cucharón}. Después{posle|después} prueba{proba|probar} el{—|el} caldo{čorbu|caldo}: ¡está{je|estar} caliente{vruća|caliente} y{i|y} espeso{gusta|espeso}! Pone{stavlja|poner} crema{pavlaku|crema} agria{kiselu|agrio} en{u|en} cada{svaki|cada} plato{tanjir|plato}.\n\nTambién{takođe|también} hace{pravi|hacer} una{jednu|un} ensalada{salatu|ensalada} con{sa|con} pepino{krastavcem|pepino} y{i|y} tomate{paradajzom|tomate}, aliñada{začinjenu|aliñado} con{sa|con} mayonesa{majonezom|mayonesa}. Comemos{jedemo|comer} con{sa|con} pan{hlebom|pan} y{i|y} cuchara{kašikom|cuchara}. ¡Qué{kakva|qué} receta{recept|receta} tan{tako|tan} buena{dobar|bueno}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Laundry",
+    "description": "Washing, drying, ironing and clothes",
+    "words": [
+        [
+            "washing",
+            "Today we have a big wash."
+        ],
+        [
+            "laundry",
+            "The laundry is in the basket."
+        ],
+        [
+            "fabric softener",
+            "Softener makes laundry soft."
+        ],
+        [
+            "soap",
+            "The soap smells of lavender."
+        ],
+        [
+            "stain",
+            "There is a stain on the shirt."
+        ],
+        [
+            "basket",
+            "The basket is full."
+        ],
+        [
+            "basin",
+            "Laundry is washed in a basin."
+        ],
+        [
+            "rope",
+            "The rope is strung in the yard."
+        ],
+        [
+            "clothes peg",
+            "A peg holds a sock."
+        ],
+        [
+            "drying rack",
+            "The drying rack is on the balcony."
+        ],
+        [
+            "iron",
+            "The iron is very hot."
+        ],
+        [
+            "to iron",
+            "I am ironing a shirt."
+        ],
+        [
+            "shirt",
+            "The shirt is white."
+        ],
+        [
+            "trousers",
+            "The trousers are creased."
+        ],
+        [
+            "T-shirt",
+            "The T-shirt is wet."
+        ],
+        [
+            "socks",
+            "Where is the second sock?"
+        ],
+        [
+            "sheet",
+            "The sheet is clean."
+        ],
+        [
+            "pillowcase",
+            "The pillowcase is on the pillow."
+        ],
+        [
+            "duvet cover",
+            "The duvet cover is made of cotton."
+        ],
+        [
+            "tablecloth",
+            "The tablecloth is on the table."
+        ],
+        [
+            "dressing gown",
+            "The gown hangs in the bathroom."
+        ],
+        [
+            "pyjamas",
+            "The pyjamas are warm."
+        ],
+        [
+            "hanger",
+            "The jacket is on a hanger."
+        ],
+        [
+            "pocket",
+            "There is a handkerchief in the pocket."
+        ],
+        [
+            "button",
+            "The button came off."
+        ],
+        [
+            "zip",
+            "The zip is broken."
+        ],
+        [
+            "thread",
+            "The thread is too short."
+        ],
+        [
+            "needle",
+            "The needle is sharp."
+        ],
+        [
+            "to sew",
+            "Grandma loves to sew."
+        ],
+        [
+            "to wash",
+            "I wash the laundry by hand."
+        ],
+        [
+            "to rinse",
+            "Laundry must be rinsed well."
+        ],
+        [
+            "to wring",
+            "He wrings out the towel."
+        ],
+        [
+            "to dry",
+            "We dry laundry outside."
+        ],
+        [
+            "to fold",
+            "Mom folds the T-shirts."
+        ],
+        [
+            "clean",
+            "The laundry is clean."
+        ],
+        [
+            "dirty",
+            "The socks are dirty."
+        ],
+        [
+            "wet",
+            "The towel is wet."
+        ],
+        [
+            "dry",
+            "The laundry is already dry."
+        ],
+        [
+            "creased",
+            "The shirt is creased."
+        ],
+        [
+            "water",
+            "The water is warm."
+        ],
+        [
+            "foam",
+            "There is a lot of foam in the basin."
+        ],
+        [
+            "white",
+            "White laundry is washed separately."
+        ],
+        [
+            "coloured",
+            "The coloured laundry is on the right."
+        ],
+        [
+            "fabric",
+            "This fabric is very soft."
+        ],
+        [
+            "cotton",
+            "The T-shirt is made of cotton."
+        ],
+        [
+            "wool",
+            "Wool is washed carefully."
+        ],
+        [
+            "laundry",
+            "The laundry is near the house."
+        ],
+        [
+            "washing powder",
+            "The washing powder is in the cupboard."
+        ],
+        [
+            "machine",
+            "The machine is already running."
+        ],
+        [
+            "to sort",
+            "Laundry needs to be sorted."
+        ]
+    ],
+    "story": {
+        "title": "Big wash day",
+        "text": "Hoy{today} es{is} un{a} gran{big} día{day} de{for} colada{washing}. Mamá{Mum} clasifica{sorts} la{the} ropa{laundry}: la{the} ropa{laundry} blanca{white} y{and} la{the} de{—} color{coloured}. Pone{puts} detergente{detergent} en{in} la{the} lavadora{machine} y{and} la{the} enciende{turns on}.\n\nYo{I} lavo{wash} a{by} mano{hand} la{the} lana{wool} en{in} una{a} palangana{basin}. Hay{there is} mucha{a lot of} espuma{foam}. Después{then} aclaro{I rinse} las{the} camisetas{T-shirts} y{and} escurro{wring out} la{the} toalla{towel}.\n\nColgamos{we hang} la{the} ropa{laundry} en{on} la{the} cuerda{rope} con{with} pinzas{pegs}. Cuando{when} está{is} seca{dry}, la{the} doblamos{we fold} y{and} planchamos{we iron} las{the} camisas{shirts} con{with} la{the} plancha{iron}. ¡Qué{how} limpio{clean} huele{smells} todo{everything}!"
+    }
+}

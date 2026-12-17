@@ -1,0 +1,313 @@
+{
+    "slug": "prachechnaya",
+    "name_es": "La colada",
+    "name_sr": "Pranje i veš",
+    "description": "Pranje, sušenje, peglanje i odeća",
+    "words": [
+        [
+            "la colada",
+            "pranje",
+            "Hoy hacemos una gran colada.",
+            "Danas imamo veliko pranje."
+        ],
+        [
+            "la ropa",
+            "veš",
+            "La ropa está en la cesta.",
+            "Veš je u korpi."
+        ],
+        [
+            "el suavizante",
+            "omekšivač",
+            "El suavizante deja la ropa suave.",
+            "Omekšivač čini veš mekim."
+        ],
+        [
+            "el jabón",
+            "sapun",
+            "El jabón huele a lavanda.",
+            "Sapun miriše na lavandu."
+        ],
+        [
+            "la mancha",
+            "fleka",
+            "Hay una mancha en la camisa.",
+            "Na košulji je fleka."
+        ],
+        [
+            "la cesta",
+            "korpa",
+            "La cesta está llena.",
+            "Korpa je puna."
+        ],
+        [
+            "la palangana",
+            "lavor",
+            "La ropa se lava en una palangana.",
+            "Veš se pere u lavoru."
+        ],
+        [
+            "la cuerda",
+            "konopac",
+            "La cuerda está tendida en el patio.",
+            "Konopac je razapet u dvorištu."
+        ],
+        [
+            "la pinza",
+            "štipaljka",
+            "Una pinza sujeta un calcetín.",
+            "Štipaljka drži čarapu."
+        ],
+        [
+            "el tendedero",
+            "sušilica",
+            "El tendedero está en el balcón.",
+            "Sušilica stoji na balkonu."
+        ],
+        [
+            "la plancha",
+            "pegla",
+            "La plancha está muy caliente.",
+            "Pegla je veoma vruća."
+        ],
+        [
+            "planchar",
+            "peglati",
+            "Estoy planchando una camisa.",
+            "Peglam košulju."
+        ],
+        [
+            "la camisa",
+            "košulja",
+            "La camisa es blanca.",
+            "Košulja je bela."
+        ],
+        [
+            "los pantalones",
+            "pantalone",
+            "Los pantalones están arrugados.",
+            "Pantalone su izgužvane."
+        ],
+        [
+            "la camiseta",
+            "majica",
+            "La camiseta está mojada.",
+            "Majica je mokra."
+        ],
+        [
+            "los calcetines",
+            "čarape",
+            "¿Dónde está el otro calcetín?",
+            "Gde je druga čarapa?"
+        ],
+        [
+            "la sábana",
+            "čaršav",
+            "La sábana está limpia.",
+            "Čaršav je čist."
+        ],
+        [
+            "la funda de almohada",
+            "jastučnica",
+            "La funda de almohada está en la almohada.",
+            "Jastučnica je na jastuku."
+        ],
+        [
+            "el nórdico",
+            "navlaka za ćebe",
+            "El nórdico es de algodón.",
+            "Navlaka za ćebe je od pamuka."
+        ],
+        [
+            "el mantel",
+            "stolnjak",
+            "El mantel está sobre la mesa.",
+            "Stolnjak je na stolu."
+        ],
+        [
+            "el albornoz",
+            "ogrtač",
+            "El albornoz cuelga en el baño.",
+            "Ogrtač visi u kupatilu."
+        ],
+        [
+            "el pijama",
+            "pidžama",
+            "El pijama es calentito.",
+            "Pidžama je topla."
+        ],
+        [
+            "la percha",
+            "vešalica",
+            "La chaqueta está en una percha.",
+            "Jakna je na vešalici."
+        ],
+        [
+            "el bolsillo",
+            "džep",
+            "En el bolsillo hay un pañuelo.",
+            "U džepu je maramica."
+        ],
+        [
+            "el botón",
+            "dugme",
+            "Se ha caído el botón.",
+            "Dugme se otkinulo."
+        ],
+        [
+            "la cremallera",
+            "rajsferšlus",
+            "La cremallera está rota.",
+            "Rajsferšlus se pokvario."
+        ],
+        [
+            "el hilo",
+            "konac",
+            "El hilo es demasiado corto.",
+            "Konac je prekratak."
+        ],
+        [
+            "la aguja",
+            "igla",
+            "La aguja está afilada.",
+            "Igla je oštra."
+        ],
+        [
+            "coser",
+            "šiti",
+            "A la abuela le encanta coser.",
+            "Baka voli da šije."
+        ],
+        [
+            "lavar",
+            "prati",
+            "Lavo la ropa a mano.",
+            "Perem veš rukama."
+        ],
+        [
+            "aclarar",
+            "ispirati",
+            "La ropa hay que aclararla bien.",
+            "Veš treba dobro ispirati."
+        ],
+        [
+            "escurrir",
+            "cediti",
+            "Escurre la toalla.",
+            "On ceđi peškir."
+        ],
+        [
+            "secar",
+            "sušiti",
+            "Secamos la ropa fuera.",
+            "Sušimo veš napolju."
+        ],
+        [
+            "doblar",
+            "slagati",
+            "Mamá dobla las camisetas.",
+            "Mama slaže majice."
+        ],
+        [
+            "limpio",
+            "čist",
+            "La ropa está limpia.",
+            "Veš je čist."
+        ],
+        [
+            "sucio",
+            "prljav",
+            "Los calcetines están sucios.",
+            "Čarape su prljave."
+        ],
+        [
+            "mojado",
+            "mokar",
+            "La toalla está mojada.",
+            "Peškir je mokar."
+        ],
+        [
+            "seco",
+            "suv",
+            "La ropa ya está seca.",
+            "Veš je već suv."
+        ],
+        [
+            "arrugado",
+            "izgužvan",
+            "La camisa está arrugada.",
+            "Košulja je izgužvana."
+        ],
+        [
+            "el agua",
+            "voda",
+            "El agua está tibia.",
+            "Voda je topla."
+        ],
+        [
+            "la espuma",
+            "pena",
+            "En la palangana hay mucha espuma.",
+            "U lavoru ima mnogo pene."
+        ],
+        [
+            "blanco",
+            "beo",
+            "La ropa blanca se lava aparte.",
+            "Beli veš se pere odvojeno."
+        ],
+        [
+            "de color",
+            "u boji",
+            "La ropa de color está a la derecha.",
+            "Šareni veš je s desne strane."
+        ],
+        [
+            "la tela",
+            "tkanina",
+            "Esta tela es muy suave.",
+            "Ova tkanina je veoma meka."
+        ],
+        [
+            "el algodón",
+            "pamuk",
+            "La camiseta es de algodón.",
+            "Majica je od pamuka."
+        ],
+        [
+            "la lana",
+            "vuna",
+            "La lana se lava con cuidado.",
+            "Vuna se pere pažljivo."
+        ],
+        [
+            "la lavandería",
+            "vešeraj",
+            "La lavandería está cerca de casa.",
+            "Vešeraj je blizu kuće."
+        ],
+        [
+            "el detergente",
+            "deterdžent",
+            "El detergente está en el armario.",
+            "Deterdžent je u ormanu."
+        ],
+        [
+            "la lavadora",
+            "mašina",
+            "La lavadora ya está funcionando.",
+            "Mašina već radi."
+        ],
+        [
+            "clasificar",
+            "razvrstavati",
+            "Hay que clasificar la ropa.",
+            "Veš treba razvrstavati."
+        ]
+    ],
+    "story": {
+        "title_es": "Un gran día de colada",
+        "title_sr": "Veliko pranje",
+        "text": "Hoy{danas|hoy} es{je|ser} un{jedan|un} gran{veliki|grande} día{dan|día} de{za|de} colada{pranje|colada}. Mamá{mama|mamá} clasifica{razvrstava|clasificar} la{—|el} ropa{veš|ropa}: la{—|el} ropa{veš|ropa} blanca{beli|blanco} y{i|y} la{—|el} de{u|de} color{boji|color}. Pone{stavlja|poner} detergente{deterdžent|detergente} en{u|en} la{—|el} lavadora{mašinu|lavadora} y{i|y} la{—|el} enciende{uključuje|encender}.\n\nYo{ja|yo} lavo{perem|lavar} a{—|a} mano{ruke|mano} la{—|el} lana{vunu|lana} en{u|en} una{jednom|un} palangana{lavoru|palangana}. Hay{ima|haber} mucha{mnogo|mucho} espuma{pene|espuma}. Después{posle|después} aclaro{ispiram|aclarar} las{—|el} camisetas{majice|camiseta} y{i|y} escurro{cedim|escurrir} la{—|el} toalla{peškir|toalla}.\n\nColgamos{kačimo|colgar} la{—|el} ropa{veš|ropa} en{na|en} la{—|el} cuerda{konopac|cuerda} con{sa|con} pinzas{štipaljkama|pinza}. Cuando{kad|cuando} está{je|estar} seca{suv|seco}, la{—|el} doblamos{slažemo|doblar} y{i|y} planchamos{peglamo|planchar} las{—|el} camisas{košulje|camisa} con{sa|con} la{—|el} plancha{peglom|plancha}. ¡Qué{kako|qué} limpio{čist|limpio} huele{miriše|oler} todo{sve|todo}!"
+    }
+}

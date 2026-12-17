@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#f0fdfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- clothesline -->
+  <path d="M0 40 Q160 72 320 40" stroke="#78716c" stroke-width="3" fill="none"/>
+  <!-- shirt -->
+  <g transform="translate(70 56)">
+    <path d="M-30 0 L-14 -8 q14 10 28 0 L30 0 L40 26 L26 32 L22 20 V74 H-22 V20 L-26 32 L-40 26z" fill="#38bdf8"/>
+    <path d="M-14 -8 q14 12 28 0" stroke="#0284c7" stroke-width="3" fill="none"/>
+    <rect x="-3" y="-10" width="6" height="14" rx="2" fill="#f59e0b"/>
+  </g>
+  <!-- socks -->
+  <g transform="translate(140 52)">
+    <path d="M-12 0 h24 v34 q0 14 -22 14 q-12 0 -8 -10 l6 -4z" fill="#f87171"/>
+    <rect x="-12" y="0" width="24" height="8" fill="#fff"/>
+    <rect x="-4" y="-6" width="8" height="14" rx="2" fill="#f59e0b"/>
+  </g>
+  <g transform="translate(176 52)">
+    <path d="M-12 0 h24 v34 q0 14 -22 14 q-12 0 -8 -10 l6 -4z" fill="#a78bfa"/>
+    <rect x="-12" y="0" width="24" height="8" fill="#fff"/>
+    <rect x="-4" y="-6" width="8" height="14" rx="2" fill="#f59e0b"/>
+  </g>
+  <!-- towel -->
+  <g transform="translate(236 50)">
+    <rect x="-22" y="0" width="44" height="64" fill="#fde68a"/>
+    <path d="M-22 14 h44 M-22 22 h44" stroke="#f59e0b" stroke-width="3"/>
+    <rect x="-4" y="-6" width="8" height="14" rx="2" fill="#f59e0b"/>
+  </g>
+  <!-- washing machine -->
+  <g transform="translate(78 170)">
+    <rect x="-52" y="-62" width="104" height="82" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"/>
+    <circle cx="0" cy="-20" r="28" fill="#bae6fd" stroke="#64748b" stroke-width="5"/>
+    <path d="M-14 -20 q14 -12 28 0 q-14 12 -28 0" fill="#fff" opacity=".7"/>
+    <circle cx="-36" cy="-48" r="4" fill="#ef4444"/><circle cx="-24" cy="-48" r="4" fill="#94a3b8"/>
+  </g>
+  <!-- basket with bubbles -->
+  <path d="M190 134 h94 l-8 44 h-78z" fill="#d97706"/>
+  <path d="M196 148 h82 M200 162 h74" stroke="#92400e" stroke-width="3"/>
+  <g fill="#fff" stroke="#7dd3fc" stroke-width="2"><circle cx="210" cy="118" r="9"/><circle cx="236" cy="104" r="13"/><circle cx="264" cy="120" r="8"/></g>
+</svg>

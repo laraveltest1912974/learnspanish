@@ -1,0 +1,210 @@
+{
+    "name": "Soups and salads",
+    "description": "Borscht, soups, salads and seasonings",
+    "words": [
+        [
+            "soup",
+            "The soup is very hot."
+        ],
+        [
+            "borscht",
+            "Borscht is red from beetroot."
+        ],
+        [
+            "shchi",
+            "Shchi is cooked from cabbage."
+        ],
+        [
+            "solyanka",
+            "Solyanka is spicy and sour."
+        ],
+        [
+            "fish soup",
+            "Fish soup is cooked over a fire."
+        ],
+        [
+            "okroshka",
+            "In summer we eat okroshka."
+        ],
+        [
+            "noodles",
+            "There are noodles in the soup."
+        ],
+        [
+            "dumplings",
+            "Pelmeni are boiled in water."
+        ],
+        [
+            "vareniki",
+            "Vareniki with potatoes are tasty."
+        ],
+        [
+            "salad",
+            "The salad is on the table."
+        ],
+        [
+            "vinaigrette salad",
+            "Vinaigrette is made from beetroot."
+        ],
+        [
+            "olivier salad",
+            "At New Year we eat olivier salad."
+        ],
+        [
+            "cucumber",
+            "The cucumber is fresh and crunchy."
+        ],
+        [
+            "tomato",
+            "The tomato is red and juicy."
+        ],
+        [
+            "cabbage",
+            "Cabbage grows in the garden."
+        ],
+        [
+            "beetroot",
+            "The beetroot is very sweet."
+        ],
+        [
+            "carrot",
+            "The carrot is orange."
+        ],
+        [
+            "potato",
+            "Potatoes need to be peeled."
+        ],
+        [
+            "onion",
+            "Onions make you cry."
+        ],
+        [
+            "garlic",
+            "Garlic smells strongly."
+        ],
+        [
+            "herbs",
+            "The herbs are in a bowl."
+        ],
+        [
+            "dill",
+            "Dill is added to soup."
+        ],
+        [
+            "parsley",
+            "Parsley is very fragrant."
+        ],
+        [
+            "mayonnaise",
+            "The salad is dressed with mayonnaise."
+        ],
+        [
+            "vinegar",
+            "Vinegar is very sour."
+        ],
+        [
+            "salt",
+            "Pass me the salt."
+        ],
+        [
+            "pepper",
+            "Pepper makes the soup spicy."
+        ],
+        [
+            "plate",
+            "The plate is on the table."
+        ],
+        [
+            "ladle",
+            "Soup is poured with a ladle."
+        ],
+        [
+            "pot",
+            "The pot is on the stove."
+        ],
+        [
+            "to slice",
+            "The vegetables must be sliced."
+        ],
+        [
+            "to grate",
+            "Mom grates a carrot."
+        ],
+        [
+            "to stir",
+            "The soup needs stirring."
+        ],
+        [
+            "to boil",
+            "The water must be boiled."
+        ],
+        [
+            "to add",
+            "I add salt to the soup."
+        ],
+        [
+            "to taste",
+            "Grandma tastes the borscht."
+        ],
+        [
+            "hot",
+            "The soup is hot."
+        ],
+        [
+            "thick",
+            "The borscht is thick."
+        ],
+        [
+            "thin",
+            "The broth is thin."
+        ],
+        [
+            "lenten",
+            "A lenten soup has no meat."
+        ],
+        [
+            "lunch",
+            "Lunch is ready."
+        ],
+        [
+            "side dish",
+            "Rice is the side dish."
+        ],
+        [
+            "dressing",
+            "The salad dressing is simple."
+        ],
+        [
+            "recipe",
+            "This is Grandma's recipe."
+        ],
+        [
+            "hunger",
+            "I feel hunger."
+        ],
+        [
+            "broth",
+            "The broth is clear."
+        ],
+        [
+            "bread",
+            "Bread is served with soup."
+        ],
+        [
+            "spoon",
+            "Soup is eaten with a spoon."
+        ],
+        [
+            "sour cream",
+            "Sour cream is put in borscht."
+        ],
+        [
+            "to cook",
+            "Grandma loves cooking soup."
+        ]
+    ],
+    "story": {
+        "title": "Lunch at Grandma's",
+        "text": "Los{the} domingos{on Sundays} comemos{we eat} en{at} casa{house} de{of} la{the} abuela{grandmother}. Ella{she} cocina{cooks} una{a} sopa{soup} muy{very} rica{tasty}: borsch{borscht}. Corta{cuts} la{the} remolacha{beetroot}, el{the} repollo{cabbage}, la{the} zanahoria{carrot} y{and} la{the} cebolla{onion}.\n\nAñade{adds} sal{salt}, pimienta{pepper} y{and} eneldo{dill}, y{and} remueve{stirs} la{the} sopa{soup} con{with} un{a} cucharón{ladle}. Después{then} prueba{tastes} el{the} caldo{broth}: ¡está{is} caliente{hot} y{and} espeso{thick}! Pone{puts} crema{cream} agria{sour} en{in} cada{each} plato{plate}.\n\nTambién{also} hace{makes} una{a} ensalada{salad} con{with} pepino{cucumber} y{and} tomate{tomato}, aliñada{dressed} con{with} mayonesa{mayonnaise}. Comemos{we eat} con{with} pan{bread} y{and} cuchara{spoon}. ¡Qué{what a} receta{recipe} tan{so} buena{good}!"
+    }
+}
