@@ -1,0 +1,210 @@
+{
+    "name": "Mountaineering and rock climbing",
+    "description": "Climbing mountains, equipment, rope, the summit, the group and dangers at altitude",
+    "words": [
+        [
+            "mountaineering",
+            "Mountaineering is a dangerous sport."
+        ],
+        [
+            "mountaineer",
+            "The mountaineer climbs into the mountains."
+        ],
+        [
+            "rock climber",
+            "The rock climber climbs up the rock."
+        ],
+        [
+            "rock",
+            "The rock is very high."
+        ],
+        [
+            "mountain",
+            "This mountain is covered with snow."
+        ],
+        [
+            "summit",
+            "Two hours are left to the summit."
+        ],
+        [
+            "slope",
+            "The slope is steep and slippery."
+        ],
+        [
+            "pass",
+            "We are going through the pass."
+        ],
+        [
+            "gorge",
+            "A river flows through the gorge."
+        ],
+        [
+            "glacier",
+            "The glacier moves slowly."
+        ],
+        [
+            "crevasse",
+            "There is a deep crevasse in the glacier."
+        ],
+        [
+            "avalanche",
+            "An avalanche came down at night."
+        ],
+        [
+            "altitude",
+            "It is hard to breathe at altitude."
+        ],
+        [
+            "cold",
+            "The cold chills to the bone."
+        ],
+        [
+            "wind",
+            "The wind knocks you off your feet."
+        ],
+        [
+            "snow",
+            "The snow is deep."
+        ],
+        [
+            "rope",
+            "The rope is very strong."
+        ],
+        [
+            "carabiner",
+            "The carabiner clicked shut."
+        ],
+        [
+            "piton",
+            "A piton is driven into the rock."
+        ],
+        [
+            "harness",
+            "The harness is put on properly."
+        ],
+        [
+            "helmet",
+            "The helmet protects the head."
+        ],
+        [
+            "ice axe",
+            "The ice axe helps on ice."
+        ],
+        [
+            "crampons",
+            "Crampons are put on boots."
+        ],
+        [
+            "boots",
+            "The boots are warm and strong."
+        ],
+        [
+            "backpack",
+            "The backpack weighs twenty kilograms."
+        ],
+        [
+            "tent",
+            "The tent is pitched for the night."
+        ],
+        [
+            "sleeping bag",
+            "The sleeping bag is very warm."
+        ],
+        [
+            "stove",
+            "Water boils on the stove."
+        ],
+        [
+            "camp",
+            "The camp is on a clearing."
+        ],
+        [
+            "oxygen",
+            "There is little oxygen at altitude."
+        ],
+        [
+            "mask",
+            "The oxygen mask helps with breathing."
+        ],
+        [
+            "goggles",
+            "Goggles protect from the sun."
+        ],
+        [
+            "compass",
+            "The compass shows north."
+        ],
+        [
+            "map",
+            "The map is in the pocket."
+        ],
+        [
+            "route",
+            "The route is very difficult."
+        ],
+        [
+            "group",
+            "Our group consists of five people."
+        ],
+        [
+            "guide",
+            "The guide knows the way."
+        ],
+        [
+            "rescuer",
+            "The rescuer came to help."
+        ],
+        [
+            "danger",
+            "Every mountain hides danger."
+        ],
+        [
+            "risk",
+            "The risk is very high."
+        ],
+        [
+            "to climb",
+            "We climb to the summit."
+        ],
+        [
+            "to descend",
+            "Descending is harder than climbing."
+        ],
+        [
+            "to scramble",
+            "He scrambles up the sheer rock."
+        ],
+        [
+            "to belay",
+            "My partner belays me with the rope."
+        ],
+        [
+            "to rest",
+            "We rest at a halt."
+        ],
+        [
+            "to breathe",
+            "It is hard to breathe at altitude."
+        ],
+        [
+            "to freeze",
+            "Fingers are freezing."
+        ],
+        [
+            "to reach",
+            "We reach the summit."
+        ],
+        [
+            "enduring",
+            "A mountaineer must be enduring."
+        ],
+        [
+            "sheer",
+            "The sheer rock is scary."
+        ]
+    ],
+    "story": {
+        "title": "The climb to the summit",
+        "text": "Este{this} verano{summer} escalamos{we climb} una{a} montaña{mountain} alta{high}. Somos{we are} un{a} grupo{group} de{of} cinco{five} personas{people} con{with} un{a} guía{guide}. Llevamos{we carry} una{a} mochila{backpack} pesada{heavy}, botas{boots}, un{a} casco{helmet}, una{a} cuerda{rope} y{and} un{a} piolet{ice axe}.\n\nEl{the} primer{first} día{day} montamos{we pitch} el{the} campamento{camp} y{and} una{a} tienda{tent}. Dormimos{we sleep} en{in} un{a} saco{bag} de{—} dormir{—}. El{the} frío{cold} es{is} fuerte{strong} y{and} el{the} viento{wind} sopla{blows}. A{at} gran{—} altitud{altitude} hay{there is} poco{little} oxígeno{oxygen}.\n\nAl{—} día{—} siguiente{—} subimos{we climb} por{up} la{the} ladera{slope} y{and} cruzamos{we cross} un{a} glaciar{glacier}. Hay{there are} grietas{crevasses}, y{and} el{the} peligro{danger} es{is} grande{big}. Por{at} fin{—} alcanzamos{we reach} la{the} cima{summit}. ¡Qué{what a} paisaje{view}!"
+    }
+}

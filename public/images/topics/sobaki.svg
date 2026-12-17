@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#bbf7d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <circle cx="270" cy="34" r="18" fill="#fde047"/>
+  <rect y="150" width="320" height="50" fill="#4ade80"/>
+  <!-- dog body -->
+  <ellipse cx="150" cy="130" rx="64" ry="32" fill="#d97706" stroke="#78350f" stroke-width="3"/>
+  <path d="M96 130 q-44 -10 -52 -40" stroke="#d97706" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M120 156 v22 M180 156 v22 M96 150 v26 M204 150 v26" stroke="#78350f" stroke-width="11" stroke-linecap="round"/>
+  <!-- head -->
+  <circle cx="226" cy="96" r="28" fill="#d97706" stroke="#78350f" stroke-width="3"/>
+  <ellipse cx="250" cy="108" rx="18" ry="13" fill="#fcd34d" stroke="#78350f" stroke-width="3"/>
+  <circle cx="262" cy="104" r="4.5" fill="#1c1917"/>
+  <circle cx="232" cy="88" r="4" fill="#1c1917"/>
+  <path d="M206 76 q-16 8 -10 36 q14 -6 20 -26z" fill="#92400e" stroke="#78350f" stroke-width="3"/>
+  <!-- collar and leash -->
+  <path d="M200 114 q20 14 40 0" stroke="#dc2626" stroke-width="6" fill="none"/>
+  <path d="M220 124 q-30 40 -90 30" stroke="#dc2626" stroke-width="3" fill="none"/>
+  <!-- ball -->
+  <circle cx="40" cy="170" r="12" fill="#ef4444" stroke="#7f1d1d" stroke-width="3"/>
+</svg>

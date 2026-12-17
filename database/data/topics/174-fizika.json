@@ -1,0 +1,313 @@
+{
+    "slug": "fizika",
+    "name_es": "La física y la energía",
+    "name_sr": "Fizika i energija",
+    "description": "Sila, kretanje, svetlost, struja, magneti i zakoni prirode",
+    "words": [
+        [
+            "la física",
+            "fizika",
+            "La física explica las leyes de la naturaleza.",
+            "Fizika objašnjava zakone prirode."
+        ],
+        [
+            "la ley",
+            "zakon",
+            "Es la ley de Newton.",
+            "Ovo je Njutnov zakon."
+        ],
+        [
+            "el científico",
+            "naučnik",
+            "El científico hace un experimento.",
+            "Naučnik izvodi ogled."
+        ],
+        [
+            "la energía",
+            "energija",
+            "La energía no desaparece.",
+            "Energija ne nestaje."
+        ],
+        [
+            "la fuerza",
+            "sila",
+            "Una fuerza actúa sobre el cuerpo.",
+            "Na telo deluje sila."
+        ],
+        [
+            "la masa",
+            "masa",
+            "La masa del cuerpo es de cinco kilos.",
+            "Masa tela je pet kilograma."
+        ],
+        [
+            "el peso",
+            "težina",
+            "El peso depende de la gravedad.",
+            "Težina zavisi od gravitacije."
+        ],
+        [
+            "la gravedad",
+            "gravitacija",
+            "La gravedad atrae los objetos al suelo.",
+            "Gravitacija privlači predmete ka zemlji."
+        ],
+        [
+            "el movimiento",
+            "kretanje",
+            "El movimiento puede ser rápido o lento.",
+            "Kretanje može biti brzo i sporo."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad del tren es de cien kilómetros por hora.",
+            "Brzina voza je sto kilometara na sat."
+        ],
+        [
+            "la distancia",
+            "rastojanje",
+            "La distancia se mide en metros.",
+            "Rastojanje se meri u metrima."
+        ],
+        [
+            "el tiempo",
+            "vreme",
+            "El tiempo se mide en segundos.",
+            "Vreme se meri u sekundama."
+        ],
+        [
+            "la aceleración",
+            "ubrzanje",
+            "La aceleración del coche es grande.",
+            "Ubrzanje automobila je veliko."
+        ],
+        [
+            "el rozamiento",
+            "trenje",
+            "El rozamiento calienta las manos.",
+            "Trenje zagreva ruke."
+        ],
+        [
+            "la presión",
+            "pritisak",
+            "La presión del aire cambia.",
+            "Pritisak vazduha se menja."
+        ],
+        [
+            "la temperatura",
+            "temperatura",
+            "La temperatura del agua sube.",
+            "Temperatura vode raste."
+        ],
+        [
+            "el calor",
+            "toplota",
+            "La estufa da calor.",
+            "Peć daje toplotu."
+        ],
+        [
+            "la luz",
+            "svetlost",
+            "La luz se mueve muy rápido.",
+            "Svetlost se kreće veoma brzo."
+        ],
+        [
+            "el rayo",
+            "zrak",
+            "Un rayo de luz cae sobre el cristal.",
+            "Zrak svetlosti pada na staklo."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "Un espejo refleja la luz.",
+            "Ogledalo odbija svetlost."
+        ],
+        [
+            "la lente",
+            "sočivo",
+            "La lente reúne los rayos.",
+            "Sočivo sakuplja zrake."
+        ],
+        [
+            "el arcoíris",
+            "duga",
+            "Tras la lluvia apareció un arcoíris.",
+            "Posle kiše se pojavila duga."
+        ],
+        [
+            "el sonido",
+            "zvuk",
+            "El sonido viaja por el aire.",
+            "Zvuk ide kroz vazduh."
+        ],
+        [
+            "la onda",
+            "talas",
+            "La onda sonora se extiende.",
+            "Zvučni talas se širi."
+        ],
+        [
+            "la electricidad",
+            "struja",
+            "La electricidad alimenta las lámparas.",
+            "Struja napaja lampe."
+        ],
+        [
+            "la corriente",
+            "električna struja",
+            "La corriente pasa por el hilo.",
+            "Kroz žicu ide struja."
+        ],
+        [
+            "la tensión",
+            "napon",
+            "La tensión de la red es de 220 voltios.",
+            "Napon u mreži je dvesta dvadeset volti."
+        ],
+        [
+            "la pila",
+            "baterija",
+            "Se ha gastado la pila.",
+            "Baterija se ispraznila."
+        ],
+        [
+            "el hilo",
+            "žica",
+            "El hilo es de cobre.",
+            "Žica je bakarna."
+        ],
+        [
+            "la bombilla",
+            "sijalica",
+            "La bombilla está encendida.",
+            "Sijalica gori."
+        ],
+        [
+            "el imán",
+            "magnet",
+            "Un imán atrae el hierro.",
+            "Magnet privlači gvožđe."
+        ],
+        [
+            "el relámpago",
+            "munja",
+            "El relámpago cayó sobre el árbol.",
+            "Munja je udarila u drvo."
+        ],
+        [
+            "el trueno",
+            "grom",
+            "El trueno se oye tras el relámpago.",
+            "Posle munje se čuje grom."
+        ],
+        [
+            "el átomo",
+            "atom",
+            "Un átomo se compone de partículas.",
+            "Atom se sastoji od čestica."
+        ],
+        [
+            "la partícula",
+            "čestica",
+            "La partícula es muy pequeña.",
+            "Čestica je veoma mala."
+        ],
+        [
+            "la palanca",
+            "poluga",
+            "Una palanca ayuda a levantar una carga.",
+            "Poluga pomaže da se podigne teret."
+        ],
+        [
+            "la rueda",
+            "točak",
+            "La rueda gira.",
+            "Točak se okreće."
+        ],
+        [
+            "el péndulo",
+            "klatno",
+            "El péndulo oscila.",
+            "Klatno se njiše."
+        ],
+        [
+            "el muelle",
+            "opruga",
+            "El muelle se comprime.",
+            "Opruga se sabija."
+        ],
+        [
+            "el experimento",
+            "ogled",
+            "El experimento mostró un resultado.",
+            "Ogled je pokazao rezultat."
+        ],
+        [
+            "medir",
+            "meriti",
+            "Medimos la velocidad.",
+            "Merimo brzinu."
+        ],
+        [
+            "caer",
+            "padati",
+            "Una manzana cae al suelo.",
+            "Jabuka pada na zemlju."
+        ],
+        [
+            "moverse",
+            "kretati se",
+            "El cuerpo se mueve de manera uniforme.",
+            "Telo se kreće ravnomerno."
+        ],
+        [
+            "atraer",
+            "privlačiti",
+            "Un imán atrae el hierro.",
+            "Magnet privlači gvožđe."
+        ],
+        [
+            "calentarse",
+            "zagrevati se",
+            "El metal se calienta rápido.",
+            "Metal se brzo zagreva."
+        ],
+        [
+            "reflejarse",
+            "odbijati se",
+            "La luz se refleja en un espejo.",
+            "Svetlost se odbija od ogledala."
+        ],
+        [
+            "girar",
+            "okretati se",
+            "La Tierra gira sobre su eje.",
+            "Zemlja se okreće oko ose."
+        ],
+        [
+            "pesado",
+            "težak",
+            "La piedra es muy pesada.",
+            "Kamen je veoma težak."
+        ],
+        [
+            "rápido",
+            "brz",
+            "La luz es lo más rápido.",
+            "Svetlost je najbrža."
+        ],
+        [
+            "invisible",
+            "nevidljiv",
+            "La electricidad es invisible.",
+            "Struja je nevidljiva."
+        ]
+    ],
+    "story": {
+        "title_es": "Una clase de física",
+        "title_sr": "Čas fizike",
+        "text": "Hoy{danas|hoy} tenemos{imamo|tener} una{jedan|un} clase{čas|clase} de{—|de} física{fizike|física}. El{—|el} profesor{nastavnik|profesor} explica{objašnjava|explicar} la{—|el} gravedad{gravitaciju|gravedad}: una{jedna|un} manzana{jabuka|manzana} cae{pada|caer} al{na|a} suelo{zemlju|suelo} porque{jer|porque} la{—|el} fuerza{sila|fuerza} la{je|la} atrae{privlači|atraer}.\n\nMedimos{merimo|medir} la{—|el} velocidad{brzinu|velocidad} de{—|de} un{jednog|un} coche{auto|coche} de{—|de} juguete{igračku|juguete} y{i|y} la{—|el} distancia{rastojanje|distancia}. Después{posle|después} hacemos{pravimo|hacer} un{jedan|un} experimento{ogled|experimento} con{sa|con} un{jednim|un} imán{magnetom|imán}: atrae{privlači|atraer} el{—|el} hierro{gvožđe|hierro}. Con{sa|con} una{jednom|un} lente{sočivom|lente} reunimos{skupljamo|reunir} los{—|el} rayos{zrake|rayo} de{—|de} luz{svetlosti|luz}.\n\nEl{—|el} profesor{nastavnik|profesor} dice{kaže|decir}: «La{—|el} electricidad{struja|electricidad} es{je|ser} invisible{nevidljiva|invisible}, pero{ali|pero} la{—|el} corriente{struja|corriente} pasa{prolazi|pasar} por{kroz|por} el{—|el} hilo{žicu|hilo}». Vemos{vidimo|ver} cómo{kako|cómo} se{se|se} enciende{pali|encenderse} una{jedna|un} bombilla{sijalica|bombilla}. ¡La{—|el} física{fizika|física} explica{objašnjava|explicar} el{—|el} mundo{svet|mundo}!"
+    }
+}

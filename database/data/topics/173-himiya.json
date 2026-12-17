@@ -1,0 +1,313 @@
+{
+    "slug": "himiya",
+    "name_es": "La química y el laboratorio",
+    "name_sr": "Hemija i laboratorija",
+    "description": "Hemijski elementi, opiti, laboratorija, kiseline i bezbednost pri radu",
+    "words": [
+        [
+            "la química",
+            "hemija",
+            "La química es una asignatura interesante.",
+            "Hemija je zanimljiv predmet."
+        ],
+        [
+            "el laboratorio",
+            "laboratorija",
+            "El laboratorio está en la tercera planta.",
+            "Laboratorija je na trećem spratu."
+        ],
+        [
+            "el profesor",
+            "nastavnik",
+            "El profesor muestra un experimento.",
+            "Nastavnik pokazuje ogled."
+        ],
+        [
+            "la práctica",
+            "ogled",
+            "La práctica salió bien.",
+            "Ogled je prošao uspešno."
+        ],
+        [
+            "el experimento",
+            "eksperiment",
+            "El experimento dura una hora.",
+            "Eksperiment traje sat vremena."
+        ],
+        [
+            "la sustancia",
+            "supstanca",
+            "Esta sustancia es peligrosa.",
+            "Ova supstanca je opasna."
+        ],
+        [
+            "el elemento",
+            "element",
+            "El oxígeno es un elemento químico.",
+            "Kiseonik je hemijski element."
+        ],
+        [
+            "el átomo",
+            "atom",
+            "Un átomo es muy pequeño.",
+            "Atom je veoma mali."
+        ],
+        [
+            "la molécula",
+            "molekul",
+            "El agua se compone de moléculas.",
+            "Voda se sastoji od molekula."
+        ],
+        [
+            "la fórmula",
+            "formula",
+            "Apunta la fórmula del agua.",
+            "Zapiši formulu vode."
+        ],
+        [
+            "la tabla",
+            "tablica",
+            "La tabla periódica cuelga de la pared.",
+            "Mendeljejevljeva tablica visi na zidu."
+        ],
+        [
+            "el oxígeno",
+            "kiseonik",
+            "El oxígeno hace falta para respirar.",
+            "Kiseonik je potreban za disanje."
+        ],
+        [
+            "el hidrógeno",
+            "vodonik",
+            "El hidrógeno es muy ligero.",
+            "Vodonik je veoma lak."
+        ],
+        [
+            "el nitrógeno",
+            "azot",
+            "En el aire hay mucho nitrógeno.",
+            "U vazduhu ima mnogo azota."
+        ],
+        [
+            "el carbono",
+            "ugljenik",
+            "El carbón se compone de carbono.",
+            "Ugalj se sastoji od ugljenika."
+        ],
+        [
+            "el hierro",
+            "gvožđe",
+            "El hierro se oxida fácilmente.",
+            "Gvožđe lako rđa."
+        ],
+        [
+            "el oro",
+            "zlato",
+            "El oro no se oxida.",
+            "Zlato ne rđa."
+        ],
+        [
+            "la sal",
+            "so",
+            "La sal se disuelve en agua.",
+            "So se rastvara u vodi."
+        ],
+        [
+            "el ácido",
+            "kiselina",
+            "El ácido quema la piel.",
+            "Kiselina peče kožu."
+        ],
+        [
+            "la base",
+            "baza",
+            "La base también es peligrosa.",
+            "Baza je takođe opasna."
+        ],
+        [
+            "la disolución",
+            "rastvor",
+            "La disolución es transparente.",
+            "Rastvor je providan."
+        ],
+        [
+            "la mezcla",
+            "smeša",
+            "La mezcla hay que removerla.",
+            "Smešu treba promešati."
+        ],
+        [
+            "la reacción",
+            "reakcija",
+            "La reacción es rápida.",
+            "Reakcija ide brzo."
+        ],
+        [
+            "el gas",
+            "gas",
+            "Se desprende gas.",
+            "Oslobađa se gas."
+        ],
+        [
+            "el humo",
+            "dim",
+            "Del tubo de ensayo sale humo.",
+            "Iz epruvete izlazi dim."
+        ],
+        [
+            "el tubo de ensayo",
+            "epruveta",
+            "El tubo de ensayo está en la gradilla.",
+            "Epruveta stoji u stalku."
+        ],
+        [
+            "el matraz",
+            "tikvica",
+            "En el matraz hay un líquido azul.",
+            "U tikvici je plava tečnost."
+        ],
+        [
+            "el vaso de precipitados",
+            "čaša",
+            "El vaso de precipitados está sobre la mesa.",
+            "Menzura stoji na stolu."
+        ],
+        [
+            "la pipeta",
+            "pipeta",
+            "Con la pipeta se toma una gota.",
+            "Pipetom se uzima kap."
+        ],
+        [
+            "el mechero",
+            "gorionik",
+            "El mechero arde de forma uniforme.",
+            "Gorionik gori ravnomerno."
+        ],
+        [
+            "la balanza",
+            "vaga",
+            "La balanza es muy precisa.",
+            "Vaga je veoma precizna."
+        ],
+        [
+            "el microscopio",
+            "mikroskop",
+            "Con el microscopio se ven las células.",
+            "Kroz mikroskop se vide ćelije."
+        ],
+        [
+            "la bata",
+            "mantil",
+            "La bata es blanca.",
+            "Mantil je beo."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Se trabaja con guantes.",
+            "Radi u rukavicama."
+        ],
+        [
+            "las gafas",
+            "naočare",
+            "Las gafas protectoras son obligatorias.",
+            "Zaštitne naočare su obavezne."
+        ],
+        [
+            "la seguridad",
+            "bezbednost",
+            "La seguridad es lo más importante.",
+            "Bezbednost je najvažnija."
+        ],
+        [
+            "el olor",
+            "miris",
+            "El gas tiene un olor fuerte.",
+            "Gas ima oštar miris."
+        ],
+        [
+            "el color",
+            "boja",
+            "El color de la disolución cambió.",
+            "Boja rastvora se promenila."
+        ],
+        [
+            "la temperatura",
+            "temperatura",
+            "La temperatura subió a cien grados.",
+            "Temperatura je porasla do sto stepeni."
+        ],
+        [
+            "mezclar",
+            "mešati",
+            "No se deben mezclar ácidos.",
+            "Ne smeju se mešati kiseline."
+        ],
+        [
+            "disolver",
+            "rastvarati",
+            "Disolvemos sal en agua.",
+            "Rastvaramo so u vodi."
+        ],
+        [
+            "calentar",
+            "zagrevati",
+            "El tubo de ensayo se calienta en el mechero.",
+            "Epruveta se zagreva na gorioniku."
+        ],
+        [
+            "enfriar",
+            "hladiti",
+            "La disolución se enfría con hielo.",
+            "Rastvor se hladi na ledu."
+        ],
+        [
+            "verter",
+            "sipati",
+            "Vierte con cuidado.",
+            "Sipaj oprezno."
+        ],
+        [
+            "pesar",
+            "meriti na vagi",
+            "La sustancia se pesa en la balanza.",
+            "Supstanca se meri na vagi."
+        ],
+        [
+            "anotar",
+            "beležiti",
+            "Los alumnos anotan los resultados.",
+            "Učenici beleže rezultate."
+        ],
+        [
+            "observar",
+            "posmatrati",
+            "Observamos la reacción.",
+            "Posmatramo reakciju."
+        ],
+        [
+            "explotar",
+            "eksplodirati",
+            "La mezcla puede explotar.",
+            "Smeša može da eksplodira."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "Este ácido es muy peligroso.",
+            "Ova kiselina je veoma opasna."
+        ],
+        [
+            "transparente",
+            "proziran",
+            "El agua es transparente.",
+            "Voda je prozirna."
+        ]
+    ],
+    "story": {
+        "title_es": "Una clase de química",
+        "title_sr": "Čas hemije",
+        "text": "Hoy{danas|hoy} tenemos{imamo|tener} una{jedan|un} clase{čas|clase} de{—|de} química{hemije|química} en{u|en} el{—|el} laboratorio{laboratoriji|laboratorio}. Nos{nam|nos} ponemos{stavljamo|poner} una{jednu|un} bata{mantil|bata} blanca{belu|blanco}, guantes{rukavice|guante} y{i|y} gafas{naočare|gafa}. La{—|el} seguridad{bezbednost|seguridad} es{je|ser} lo{ono|lo} más{najvažnije|más} importante{—|importante}.\n\nEl{—|el} profesor{nastavnik|profesor} muestra{pokazuje|mostrar} un{jedan|un} experimento{eksperiment|experimento}. Echa{sipa|echar} una{jednu|un} sustancia{supstancu|sustancia} en{u|en} un{jednu|un} tubo{epruvetu|tubo} de{—|de} ensayo{—|ensayo} y{i|y} la{je|la} calienta{zagreva|calentar} con{na|con} el{—|el} mechero{gorioniku|mechero}. Hay{ima|haber} una{jedna|un} reacción{reakcija|reacción}: sale{izlazi|salir} humo{dim|humo} y{i|y} se{se|se} desprende{oslobađa|desprenderse} un{jedan|un} gas{gas|gas}.\n\nLos{—|el} alumnos{učenici|alumno} observan{posmatraju|observar} y{i|y} anotan{beleže|anotar} el{—|el} color{boju|color} y{i|y} la{—|el} temperatura{temperaturu|temperatura}. Luego{zatim|luego} disolvemos{rastvaramo|disolver} sal{so|sal} en{u|en} agua{vodi|agua}. No{ne|no} hay{sme|haber} que{—|que} mezclar{mešati|mezclar} los{—|el} ácidos{kiseline|ácido}: ¡es{je|ser} peligroso{opasno|peligroso}!"
+    }
+}

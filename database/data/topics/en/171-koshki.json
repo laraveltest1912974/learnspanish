@@ -1,0 +1,210 @@
+{
+    "name": "Cats and kittens",
+    "description": "A cat at home, kittens, food, play, cat habits and caring for a pet",
+    "words": [
+        [
+            "cat",
+            "Our cat sleeps on the sofa."
+        ],
+        [
+            "tomcat",
+            "The ginger tomcat sits on the window."
+        ],
+        [
+            "kitten",
+            "The kitten is very small."
+        ],
+        [
+            "kittens",
+            "The kittens play with a ball of yarn."
+        ],
+        [
+            "whiskers",
+            "The cat has long whiskers."
+        ],
+        [
+            "tail",
+            "The cat waves its tail."
+        ],
+        [
+            "paw",
+            "The paw is soft."
+        ],
+        [
+            "claw",
+            "The cat sharpens its claws."
+        ],
+        [
+            "ear",
+            "The ear listens keenly."
+        ],
+        [
+            "eye",
+            "The eyes glow in the dark."
+        ],
+        [
+            "fur",
+            "The fur is fluffy."
+        ],
+        [
+            "spot",
+            "The cat has a white spot."
+        ],
+        [
+            "stripe",
+            "There are grey stripes on the back."
+        ],
+        [
+            "breed",
+            "What breed is this?"
+        ],
+        [
+            "pet name",
+            "The cat has a funny name."
+        ],
+        [
+            "bowl",
+            "The bowl stands in the kitchen."
+        ],
+        [
+            "cat food",
+            "The dry food is in the cupboard."
+        ],
+        [
+            "milk",
+            "The cat drinks milk."
+        ],
+        [
+            "fish",
+            "The cat loves fish."
+        ],
+        [
+            "water",
+            "There is always fresh water in the bowl."
+        ],
+        [
+            "litter box",
+            "The litter box is in the bathroom."
+        ],
+        [
+            "litter",
+            "The litter must be changed."
+        ],
+        [
+            "scratching post",
+            "The scratching post stands in the corner."
+        ],
+        [
+            "toy",
+            "The favorite toy is a mouse."
+        ],
+        [
+            "mouse",
+            "The cat catches a mouse."
+        ],
+        [
+            "ball of yarn",
+            "The ball of yarn rolls across the floor."
+        ],
+        [
+            "cat bed",
+            "The cat sleeps in its bed."
+        ],
+        [
+            "box",
+            "The cat likes to sit in a box."
+        ],
+        [
+            "window",
+            "The cat looks out of the window."
+        ],
+        [
+            "windowsill",
+            "The tomcat lies on the windowsill."
+        ],
+        [
+            "sofa",
+            "The sofa is covered in fur."
+        ],
+        [
+            "vet",
+            "The vet examines the cat."
+        ],
+        [
+            "vaccination",
+            "The kitten got a vaccination."
+        ],
+        [
+            "flea",
+            "The tomcat has fleas."
+        ],
+        [
+            "to purr",
+            "The cat purrs in my arms."
+        ],
+        [
+            "to meow",
+            "The kitten meows loudly."
+        ],
+        [
+            "to scratch",
+            "The cat scratches the furniture."
+        ],
+        [
+            "to play",
+            "Kittens love to play."
+        ],
+        [
+            "to jump",
+            "The tomcat jumps onto the cupboard."
+        ],
+        [
+            "to catch",
+            "The cat catches a butterfly."
+        ],
+        [
+            "to sleep",
+            "Cats sleep almost all day."
+        ],
+        [
+            "to wash",
+            "The cat washes with its tongue."
+        ],
+        [
+            "to stroke",
+            "I love stroking the cat."
+        ],
+        [
+            "to feed",
+            "In the morning I feed the cat."
+        ],
+        [
+            "to hide",
+            "The kitten hides under the sofa."
+        ],
+        [
+            "fluffy",
+            "The kitten is fluffy and soft."
+        ],
+        [
+            "affectionate",
+            "The cat is very affectionate."
+        ],
+        [
+            "lazy",
+            "The tomcat is lazy."
+        ],
+        [
+            "playful",
+            "The kittens are playful."
+        ],
+        [
+            "ginger",
+            "We have a ginger tomcat."
+        ]
+    ],
+    "story": {
+        "title": "Our cat Murka",
+        "text": "En{in} nuestra{our} casa{home} vive{lives} una{a} gata{cat}. Se{—} llama{—} Murka{Murka}. Es{is} cariñosa{affectionate} y{and} un{a} poco{—} perezosa{lazy}. Duerme{sleeps} casi{almost} todo{all} el{the} día{day} en{on} el{the} sofá{sofa}.\n\nTiene{she has} el{the} pelo{fur} esponjoso{fluffy}, bigotes{whiskers} largos{long} y{and} una{a} cola{tail} larga{long}. Por{in} la{the} mañana{morning} le{her} doy{I give} de{—} comer{—} y{and} le{her} pongo{I put} agua{water} fresca{fresh} en{in} el{the} cuenco{bowl}. Después{then} juega{she plays} con{with} un{a} ovillo{ball of yarn}.\n\nUn{a} día{day} tuvo{she had} gatitos{kittens}. Eran{they were} muy{very} pequeños{small} y{and} juguetones{playful}. El{the} veterinario{vet} los{them} examinó{examined}. A{—} la{the} gata{cat} le{—} encanta{loves} ronronear{purr} en{in} mis{my} brazos{arms}. ¡La{the} quiero{I love} mucho{a lot}!"
+    }
+}

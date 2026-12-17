@@ -1,0 +1,313 @@
+{
+    "slug": "sobaki",
+    "name_es": "Los perros y el adiestramiento",
+    "name_sr": "Psi i dresura",
+    "description": "Pas kao prijatelj, šetnja, komande, dresura i briga o ljubimcu",
+    "words": [
+        [
+            "el perro",
+            "pas",
+            "En nuestra casa vive un perro.",
+            "Kod nas kod kuće živi pas."
+        ],
+        [
+            "el cachorro",
+            "štene",
+            "El cachorro es muy pequeño.",
+            "Štene je veoma malo."
+        ],
+        [
+            "la raza",
+            "rasa",
+            "Es una raza rara.",
+            "Ovo je retka rasa."
+        ],
+        [
+            "el pastor",
+            "ovčar",
+            "El pastor vigila el patio.",
+            "Ovčar čuva dvorište."
+        ],
+        [
+            "el chucho",
+            "džukela",
+            "Nuestro chucho es muy listo.",
+            "Naša džukela je veoma pametna."
+        ],
+        [
+            "el dueño",
+            "vlasnik",
+            "El dueño quiere al perro.",
+            "Vlasnik voli psa."
+        ],
+        [
+            "el nombre",
+            "ime",
+            "¿Cómo se llama?",
+            "Kako joj je ime?"
+        ],
+        [
+            "la nariz",
+            "nos",
+            "El perro tiene la nariz fría.",
+            "Pas ima hladan nos."
+        ],
+        [
+            "los dientes",
+            "zubi",
+            "Los dientes del perro son afilados.",
+            "Zubi psa su oštri."
+        ],
+        [
+            "la oreja",
+            "uvo",
+            "Una oreja está levantada.",
+            "Jedno uvo štrči uvis."
+        ],
+        [
+            "la cola",
+            "rep",
+            "El perro mueve la cola.",
+            "Pas maše repom."
+        ],
+        [
+            "la pata",
+            "šapa",
+            "El perro da la pata.",
+            "Pas daje šapu."
+        ],
+        [
+            "el pelo",
+            "dlaka",
+            "El pelo brilla.",
+            "Dlaka sija."
+        ],
+        [
+            "el collar",
+            "ogrlica",
+            "El perro lleva un collar rojo.",
+            "Pas ima crvenu ogrlicu."
+        ],
+        [
+            "la correa",
+            "povodac",
+            "La correa está junto a la puerta.",
+            "Povodac leži kraj vrata."
+        ],
+        [
+            "el bozal",
+            "brnjica",
+            "A un perro grande se le pone bozal.",
+            "Velikom psu se stavlja brnjica."
+        ],
+        [
+            "la caseta",
+            "kućica",
+            "La caseta está en el patio.",
+            "Kućica stoji u dvorištu."
+        ],
+        [
+            "el cuenco",
+            "činija",
+            "El cuenco está vacío.",
+            "Činija je prazna."
+        ],
+        [
+            "la comida",
+            "hrana",
+            "La comida del perro está en el armario.",
+            "Hrana je u ormanu."
+        ],
+        [
+            "el hueso",
+            "kost",
+            "El perro roe un hueso.",
+            "Pas glođe kost."
+        ],
+        [
+            "la pelota",
+            "loptica",
+            "El perro trae la pelota.",
+            "Pas donosi lopticu."
+        ],
+        [
+            "el palo",
+            "štap",
+            "¡Lanza el palo!",
+            "Baci štap!"
+        ],
+        [
+            "el paseo",
+            "šetnja",
+            "El paseo dura una hora.",
+            "Šetnja traje sat vremena."
+        ],
+        [
+            "el parque",
+            "park",
+            "Paseamos por el parque.",
+            "Šetamo u parku."
+        ],
+        [
+            "la orden",
+            "komanda",
+            "El perro conoce las órdenes.",
+            "Pas zna komande."
+        ],
+        [
+            "el adiestramiento",
+            "dresura",
+            "El adiestramiento empieza con un cachorro.",
+            "Dresura počinje od šteneta."
+        ],
+        [
+            "el adiestrador",
+            "dreser",
+            "El adiestrador enseña al perro.",
+            "Dreser uči psa."
+        ],
+        [
+            "el premio",
+            "nagrada",
+            "Una golosina es un premio.",
+            "Poslastica je nagrada."
+        ],
+        [
+            "la golosina",
+            "poslastica",
+            "Al perro le encantan las golosinas.",
+            "Pas voli poslastice."
+        ],
+        [
+            "el silbato",
+            "pištaljka",
+            "El silbato se oye desde lejos.",
+            "Pištaljka se čuje izdaleka."
+        ],
+        [
+            "sentarse",
+            "sedeti",
+            "Dile al perro: ¡siéntate!",
+            "Reci psu: sedi!"
+        ],
+        [
+            "tumbarse",
+            "ležati",
+            "El perro se tumba a mis pies.",
+            "Pas leži kraj nogu."
+        ],
+        [
+            "estar de pie",
+            "stajati",
+            "El perro está de pie y espera.",
+            "Pas stoji i čeka."
+        ],
+        [
+            "ladrar",
+            "lajati",
+            "El perro ladra a los extraños.",
+            "Pas laje na strance."
+        ],
+        [
+            "aullar",
+            "zavijati",
+            "El perro aúlla por la noche.",
+            "Noću pas zavija."
+        ],
+        [
+            "gruñir",
+            "režati",
+            "Un perro enfadado gruñe.",
+            "Zao pas reži."
+        ],
+        [
+            "morder",
+            "gristi",
+            "El perro no muerde a los niños.",
+            "Pas ne grize decu."
+        ],
+        [
+            "olfatear",
+            "njuškati",
+            "El perro olfatea la hierba.",
+            "Pas njuši travu."
+        ],
+        [
+            "correr",
+            "trčati",
+            "El perro corre por el prado.",
+            "Pas trči po livadi."
+        ],
+        [
+            "pasear",
+            "šetati",
+            "Paseo al perro.",
+            "Šetam sa psom."
+        ],
+        [
+            "vigilar",
+            "čuvati",
+            "El pastor vigila la casa.",
+            "Ovčar čuva kuću."
+        ],
+        [
+            "dar de comer",
+            "hraniti",
+            "Doy de comer al perro dos veces al día.",
+            "Hranim psa dva puta dnevno."
+        ],
+        [
+            "lavar",
+            "prati",
+            "El perro se lava una vez al mes.",
+            "Pas se pere jednom mesečno."
+        ],
+        [
+            "obedecer",
+            "slušati",
+            "Un buen perro obedece a su dueño.",
+            "Dobar pas sluša vlasnika."
+        ],
+        [
+            "fiel",
+            "veran",
+            "El perro es un amigo fiel.",
+            "Pas je veran prijatelj."
+        ],
+        [
+            "listo",
+            "pametan",
+            "Un perro listo aprende rápido.",
+            "Pametan pas brzo uči."
+        ],
+        [
+            "bueno",
+            "dobar",
+            "Mi perro es bueno.",
+            "Moj pas je dobar."
+        ],
+        [
+            "agresivo",
+            "zao",
+            "Hay que tener miedo de un perro agresivo.",
+            "Zlog psa treba da se plašimo."
+        ],
+        [
+            "sonoro",
+            "glasan",
+            "Tiene un ladrido sonoro.",
+            "Ima glasan lavež."
+        ],
+        [
+            "esponjoso",
+            "pahuljast",
+            "El cachorro tiene el pelo esponjoso.",
+            "Štene ima pahuljastu dlaku."
+        ]
+    ],
+    "story": {
+        "title_es": "Un paseo con el perro",
+        "title_sr": "Šetnja sa psom",
+        "text": "Todas{svake|todo} las{—|el} mañanas{jutro|mañana} paseo{šetam|pasear} a{—|a} mi{svog|mi} perro{psa|perro} por{po|por} el{—|el} parque{parku|parque}. Es{je|ser} un{jedan|un} perro{pas|perro} listo{pametan|listo} y{i|y} fiel{veran|fiel}. Lleva{nosi|llevar} un{jednu|un} collar{ogrlicu|collar} rojo{crvenu|rojo}, y{i|y} yo{ja|yo} le{mu|le} pongo{stavljam|poner} la{—|el} correa{povodac|correa}.\n\nEn{u|en} el{—|el} parque{parku|parque} corre{trči|correr} por{po|por} el{—|el} prado{livadi|prado} y{i|y} olfatea{njuši|olfatear} la{—|el} hierba{travu|hierba}. Le{mu|le} lanzo{bacam|lanzar} el{—|el} palo{štap|palo} y{i|y} me{mi|me} trae{donosi|traer} la{—|el} pelota{lopticu|pelota}. El{—|el} adiestrador{dreser|adiestrador} le{ga|le} enseñó{naučio|enseñar} las{—|el} órdenes{komande|orden}: ¡siéntate{sedi|sentarse}, tumbado{lezi|tumbarse}! Obedece{sluša|obedecer} muy{veoma|muy} bien{dobro|bien} y{i|y} recibe{dobija|recibir} una{jedan|un} golosina{poslasticu|golosina} como{kao|como} premio{nagradu|premio}.\n\nPor{uveče|por} la{—|el} noche{—|noche} duerme{spava|dormir} en{u|en} su{svojoj|su} caseta{kućici|caseta}. A{na|a} veces{ponekad|vez} ladra{laje|ladrar} a{na|a} los{—|el} extraños{strance|extraño}. ¡Es{je|ser} nuestro{naš|nuestro} mejor{najbolji|mejor} amigo{prijatelj|amigo}!"
+    }
+}

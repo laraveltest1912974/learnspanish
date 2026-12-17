@@ -1,0 +1,313 @@
+{
+    "slug": "alpinizm",
+    "name_es": "Alpinismo y escalada",
+    "name_sr": "Alpinizam i stene",
+    "description": "Penjanje na planine, oprema, uže, vrh, grupa i opasnosti u visinama",
+    "words": [
+        [
+            "el alpinismo",
+            "alpinizam",
+            "El alpinismo es un deporte peligroso.",
+            "Alpinizam je opasan sport."
+        ],
+        [
+            "el alpinista",
+            "alpinista",
+            "El alpinista sube a la montaña.",
+            "Alpinista se penje u planine."
+        ],
+        [
+            "el escalador",
+            "penjač",
+            "El escalador trepa por la roca.",
+            "Penjač se penje uz stenu."
+        ],
+        [
+            "la roca",
+            "stena",
+            "La roca es muy alta.",
+            "Stena je veoma visoka."
+        ],
+        [
+            "la montaña",
+            "planina",
+            "Esta montaña está cubierta de nieve.",
+            "Ova planina je prekrivena snegom."
+        ],
+        [
+            "la cima",
+            "vrh",
+            "Faltan dos horas para la cima.",
+            "Do vrha su ostala dva sata."
+        ],
+        [
+            "la ladera",
+            "padina",
+            "La ladera es empinada y resbaladiza.",
+            "Padina je strma i klizava."
+        ],
+        [
+            "el paso de montaña",
+            "prevoj",
+            "Pasamos por el paso de montaña.",
+            "Idemo preko prevoja."
+        ],
+        [
+            "el desfiladero",
+            "klisura",
+            "Por el desfiladero corre un río.",
+            "Kroz klisuru teče reka."
+        ],
+        [
+            "el glaciar",
+            "lednik",
+            "El glaciar se mueve despacio.",
+            "Lednik se polako kreće."
+        ],
+        [
+            "la grieta",
+            "pukotina",
+            "En el glaciar hay una grieta profunda.",
+            "U lednik je duboka pukotina."
+        ],
+        [
+            "el alud",
+            "lavina",
+            "Por la noche cayó un alud.",
+            "Lavina je sišla noću."
+        ],
+        [
+            "la altitud",
+            "visina",
+            "A gran altitud cuesta respirar.",
+            "Na visini je teško disati."
+        ],
+        [
+            "el frío",
+            "hladnoća",
+            "El frío cala hasta los huesos.",
+            "Hladnoća prožima do kostiju."
+        ],
+        [
+            "el viento",
+            "vetar",
+            "El viento te tira al suelo.",
+            "Vetar obara s nogu."
+        ],
+        [
+            "la nieve",
+            "sneg",
+            "La nieve es profunda.",
+            "Sneg je dubok."
+        ],
+        [
+            "la cuerda",
+            "uže",
+            "La cuerda es muy resistente.",
+            "Uže je veoma čvrsto."
+        ],
+        [
+            "el mosquetón",
+            "karabiner",
+            "El mosquetón hizo clic al cerrarse.",
+            "Karabiner je škljocnuo."
+        ],
+        [
+            "el clavo",
+            "klin",
+            "Un clavo se clava en la roca.",
+            "U stenu je zabijen klin."
+        ],
+        [
+            "el arnés",
+            "pojas za penjanje",
+            "El arnés se pone bien.",
+            "Pojas je pravilno stavljen."
+        ],
+        [
+            "el casco",
+            "kaciga",
+            "El casco protege la cabeza.",
+            "Kaciga štiti glavu."
+        ],
+        [
+            "el piolet",
+            "cepin",
+            "El piolet ayuda en el hielo.",
+            "Cepin pomaže na ledu."
+        ],
+        [
+            "los crampones",
+            "dereze",
+            "Los crampones se ponen en las botas.",
+            "Dereze se stavljaju na cipele."
+        ],
+        [
+            "las botas",
+            "planinarske cipele",
+            "Las botas son cálidas y fuertes.",
+            "Planinarske cipele su tople i čvrste."
+        ],
+        [
+            "la mochila",
+            "ranac",
+            "La mochila pesa veinte kilos.",
+            "Ranac je težak dvadeset kilograma."
+        ],
+        [
+            "la tienda",
+            "šator",
+            "La tienda se monta para la noche.",
+            "Šator se postavlja za noć."
+        ],
+        [
+            "el saco de dormir",
+            "vreća za spavanje",
+            "El saco de dormir es muy cálido.",
+            "Vreća za spavanje je veoma topla."
+        ],
+        [
+            "el hornillo",
+            "gorionik",
+            "El agua hierve en el hornillo.",
+            "Na gorioniku ključa voda."
+        ],
+        [
+            "el campamento",
+            "logor",
+            "El campamento está en un claro.",
+            "Logor je na proplanku."
+        ],
+        [
+            "el oxígeno",
+            "kiseonik",
+            "A gran altitud hay poco oxígeno.",
+            "Na visini ima malo kiseonika."
+        ],
+        [
+            "la máscara",
+            "maska",
+            "La máscara de oxígeno ayuda a respirar.",
+            "Kiseonička maska pomaže pri disanju."
+        ],
+        [
+            "las gafas",
+            "naočare",
+            "Las gafas protegen del sol.",
+            "Naočare štite od sunca."
+        ],
+        [
+            "la brújula",
+            "kompas",
+            "La brújula señala el norte.",
+            "Kompas pokazuje sever."
+        ],
+        [
+            "el mapa",
+            "mapa",
+            "El mapa está en el bolsillo.",
+            "Mapa je u džepu."
+        ],
+        [
+            "la ruta",
+            "ruta",
+            "La ruta es muy difícil.",
+            "Ruta je veoma teška."
+        ],
+        [
+            "el grupo",
+            "grupa",
+            "Nuestro grupo son cinco personas.",
+            "Naša grupa se sastoji od pet ljudi."
+        ],
+        [
+            "el guía",
+            "vodič",
+            "El guía conoce el camino.",
+            "Vodič zna put."
+        ],
+        [
+            "el rescatador",
+            "spasilac",
+            "El rescatador vino a ayudar.",
+            "Spasilac je došao u pomoć."
+        ],
+        [
+            "el peligro",
+            "opasnost",
+            "Cada montaña esconde un peligro.",
+            "Svaka planina krije opasnost."
+        ],
+        [
+            "el riesgo",
+            "rizik",
+            "El riesgo es muy alto.",
+            "Rizik je veoma velik."
+        ],
+        [
+            "subir",
+            "penjati se",
+            "Subimos a la cima.",
+            "Penjemo se na vrh."
+        ],
+        [
+            "descender",
+            "spuštati se",
+            "Descender es más difícil que subir.",
+            "Spuštati se je teže nego penjati se."
+        ],
+        [
+            "trepar",
+            "verati se",
+            "Trepa por la roca vertical.",
+            "On se vere uz okomitu stenu."
+        ],
+        [
+            "asegurar",
+            "osigurati",
+            "Mi compañero me asegura con la cuerda.",
+            "Partner me osigurava užetom."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Descansamos en una parada.",
+            "Odmaramo se na odmoru."
+        ],
+        [
+            "respirar",
+            "disati",
+            "A gran altitud cuesta respirar.",
+            "Na visini je teško disati."
+        ],
+        [
+            "congelarse",
+            "smrzavati se",
+            "Los dedos se congelan.",
+            "Prsti se smrzavaju."
+        ],
+        [
+            "alcanzar",
+            "dostizati",
+            "Alcanzamos la cima.",
+            "Dostižemo vrh."
+        ],
+        [
+            "resistente",
+            "izdržljiv",
+            "Un alpinista debe ser resistente.",
+            "Alpinista mora biti izdržljiv."
+        ],
+        [
+            "vertical",
+            "okomit",
+            "La roca vertical da miedo.",
+            "Okomita stena je strašna."
+        ]
+    ],
+    "story": {
+        "title_es": "La subida a la cima",
+        "title_sr": "Uspon na vrh",
+        "text": "Este{ovog|este} verano{leta|verano} escalamos{penjemo se|escalar} una{jednu|un} montaña{planinu|montaña} alta{visoku|alto}. Somos{smo|ser} un{jedna|un} grupo{grupa|grupo} de{od|de} cinco{pet|cinco} personas{ljudi|persona} con{sa|con} un{jednim|un} guía{vodičem|guía}. Llevamos{nosimo|llevar} una{jednu|un} mochila{ranac|mochila} pesada{tešku|pesado}, botas{cipele|bota}, un{jedan|un} casco{kacigu|casco}, una{jedno|un} cuerda{uže|cuerda} y{i|y} un{jedan|un} piolet{cepin|piolet}.\n\nEl{—|el} primer{prvi|primero} día{dan|día} montamos{postavljamo|montar} el{—|el} campamento{logor|campamento} y{i|y} una{jedan|un} tienda{šator|tienda}. Dormimos{spavamo|dormir} en{u|en} un{jednoj|un} saco{vreći|saco} de{—|de} dormir{za spavanje|dormir}. El{—|el} frío{hladnoća|frío} es{je|ser} fuerte{jaka|fuerte} y{i|y} el{—|el} viento{vetar|viento} sopla{duva|soplar}. A{na|a} gran{—|grande} altitud{visini|altitud} hay{ima|haber} poco{malo|poco} oxígeno{kiseonika|oxígeno}.\n\nAl{drugog|a} día{dana|día} siguiente{—|siguiente} subimos{penjemo se|subir} por{uz|por} la{—|el} ladera{padinu|ladera} y{i|y} cruzamos{prelazimo|cruzar} un{jedan|un} glaciar{lednik|glaciar}. Hay{ima|haber} grietas{pukotina|grieta}, y{i|y} el{—|el} peligro{opasnost|peligro} es{je|ser} grande{velika|grande}. Por{konačno|por} fin{—|fin} alcanzamos{dostižemo|alcanzar} la{—|el} cima{vrh|cima}. ¡Qué{kakav|qué} paisaje{pogled|paisaje}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "koshki",
+    "name_es": "Los gatos",
+    "name_sr": "Mačke i mačići",
+    "description": "Mačka kod kuće, mačići, hrana, igra, mačje navike i briga o ljubimcu",
+    "words": [
+        [
+            "la gata",
+            "mačka",
+            "Nuestra gata duerme en el sofá.",
+            "Naša mačka spava na kauču."
+        ],
+        [
+            "el gato",
+            "mačor",
+            "El gato pelirrojo está en la ventana.",
+            "Riđi mačor sedi na prozoru."
+        ],
+        [
+            "el gatito",
+            "mače",
+            "El gatito es muy pequeño.",
+            "Mače je veoma malo."
+        ],
+        [
+            "los gatitos",
+            "mačići",
+            "Los gatitos juegan con un ovillo.",
+            "Mačići se igraju klupkom."
+        ],
+        [
+            "los bigotes",
+            "brkovi",
+            "La gata tiene bigotes largos.",
+            "Mačka ima duge brkove."
+        ],
+        [
+            "la cola",
+            "rep",
+            "La gata mueve la cola.",
+            "Mačka maše repom."
+        ],
+        [
+            "la pata",
+            "šapa",
+            "La pata es suave.",
+            "Šapa je meka."
+        ],
+        [
+            "la garra",
+            "kandža",
+            "La gata se afila las garras.",
+            "Mačka oštri kandže."
+        ],
+        [
+            "la oreja",
+            "uvo",
+            "La oreja escucha con atención.",
+            "Uvo pažljivo sluša."
+        ],
+        [
+            "el ojo",
+            "oko",
+            "Los ojos brillan en la oscuridad.",
+            "Oči svetle u mraku."
+        ],
+        [
+            "el pelo",
+            "dlaka",
+            "El pelo es esponjoso.",
+            "Dlaka je pahuljasta."
+        ],
+        [
+            "la mancha",
+            "mrlja",
+            "La gata tiene una mancha blanca.",
+            "Mačka ima belu mrlju."
+        ],
+        [
+            "la raya",
+            "pruga",
+            "En el lomo hay rayas grises.",
+            "Na leđima su sive pruge."
+        ],
+        [
+            "la raza",
+            "rasa",
+            "¿De qué raza es?",
+            "Koja je ovo rasa?"
+        ],
+        [
+            "el nombre",
+            "ime",
+            "La gata tiene un nombre gracioso.",
+            "Mačka ima smešno ime."
+        ],
+        [
+            "el cuenco",
+            "činija",
+            "El cuenco está en la cocina.",
+            "Činija stoji u kuhinji."
+        ],
+        [
+            "la comida",
+            "hrana",
+            "La comida seca está en el armario.",
+            "Suva hrana je u ormanu."
+        ],
+        [
+            "la leche",
+            "mleko",
+            "La gata bebe leche.",
+            "Mačka pije mleko."
+        ],
+        [
+            "el pescado",
+            "riba",
+            "A la gata le encanta el pescado.",
+            "Mačka voli ribu."
+        ],
+        [
+            "el agua",
+            "voda",
+            "En el cuenco siempre hay agua fresca.",
+            "U činiji je uvek sveža voda."
+        ],
+        [
+            "el arenero",
+            "toalet za mačke",
+            "El arenero está en el baño.",
+            "Toalet za mačke je u kupatilu."
+        ],
+        [
+            "la arena higiénica",
+            "posip",
+            "La arena higiénica hay que cambiarla.",
+            "Posip treba menjati."
+        ],
+        [
+            "el rascador",
+            "stub za grebanje",
+            "El rascador está en el rincón.",
+            "Stub za grebanje stoji u uglu."
+        ],
+        [
+            "el juguete",
+            "igračka",
+            "El juguete favorito es un ratón.",
+            "Omiljena igračka je miš."
+        ],
+        [
+            "el ratón",
+            "miš",
+            "La gata caza un ratón.",
+            "Mačka hvata miša."
+        ],
+        [
+            "el ovillo",
+            "klupko",
+            "El ovillo rueda por el suelo.",
+            "Klupko se kotrlja po podu."
+        ],
+        [
+            "la cama",
+            "ležaljka",
+            "La gata duerme en su cama.",
+            "Mačka spava u ležaljci."
+        ],
+        [
+            "la caja",
+            "kutija",
+            "Al gato le gusta sentarse en una caja.",
+            "Mačka voli da sedi u kutiji."
+        ],
+        [
+            "la ventana",
+            "prozor",
+            "La gata mira por la ventana.",
+            "Mačka gleda kroz prozor."
+        ],
+        [
+            "el alféizar",
+            "prozorska daska",
+            "El gato está tumbado en el alféizar.",
+            "Mačor leži na prozorskoj dasci."
+        ],
+        [
+            "el sofá",
+            "kauč",
+            "El sofá está lleno de pelos.",
+            "Kauč je sav u dlaci."
+        ],
+        [
+            "el veterinario",
+            "veterinar",
+            "El veterinario examina a la gata.",
+            "Veterinar pregleda mačku."
+        ],
+        [
+            "la vacuna",
+            "vakcina",
+            "Al gatito le pusieron una vacuna.",
+            "Mače je dobilo vakcinu."
+        ],
+        [
+            "la pulga",
+            "buva",
+            "El gato tiene pulgas.",
+            "Mačor ima buve."
+        ],
+        [
+            "ronronear",
+            "presti",
+            "La gata ronronea en mis brazos.",
+            "Mačka prede u naručju."
+        ],
+        [
+            "maullar",
+            "mijaukati",
+            "El gatito maúlla fuerte.",
+            "Mače glasno mijauče."
+        ],
+        [
+            "arañar",
+            "grebati",
+            "La gata araña los muebles.",
+            "Mačka grebe nameštaj."
+        ],
+        [
+            "jugar",
+            "igrati se",
+            "A los gatitos les encanta jugar.",
+            "Mačići vole da se igraju."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "El gato salta al armario.",
+            "Mačor skače na orman."
+        ],
+        [
+            "cazar",
+            "loviti",
+            "La gata caza una mariposa.",
+            "Mačka lovi leptira."
+        ],
+        [
+            "dormir",
+            "spavati",
+            "Los gatos duermen casi todo el día.",
+            "Mačke spavaju skoro ceo dan."
+        ],
+        [
+            "lavarse",
+            "prati se",
+            "La gata se lava con la lengua.",
+            "Mačka se pere jezikom."
+        ],
+        [
+            "acariciar",
+            "maziti",
+            "Me encanta acariciar a la gata.",
+            "Volim da mazim mačku."
+        ],
+        [
+            "dar de comer",
+            "hraniti",
+            "Por la mañana doy de comer a la gata.",
+            "Ujutru hranim mačora."
+        ],
+        [
+            "esconderse",
+            "kriti se",
+            "El gatito se esconde bajo el sofá.",
+            "Mače se krije ispod kauča."
+        ],
+        [
+            "esponjoso",
+            "pahuljast",
+            "El gatito es esponjoso y suave.",
+            "Mače je pahuljasto i meko."
+        ],
+        [
+            "cariñoso",
+            "nežan",
+            "La gata es muy cariñosa.",
+            "Mačka je veoma nežna."
+        ],
+        [
+            "perezoso",
+            "lenj",
+            "El gato es perezoso.",
+            "Mačor je lenj."
+        ],
+        [
+            "juguetón",
+            "razigran",
+            "Los gatitos son juguetones.",
+            "Mačići su razigrani."
+        ],
+        [
+            "pelirrojo",
+            "riđ",
+            "Tenemos un gato pelirrojo.",
+            "Imamo riđeg mačora."
+        ]
+    ],
+    "story": {
+        "title_es": "Nuestra gata Murka",
+        "title_sr": "Naša mačka Murka",
+        "text": "En{u|en} nuestra{našoj|nuestro} casa{kući|casa} vive{živi|vivir} una{jedna|un} gata{mačka|gata}. Se{zove|se} llama{—|llamar} Murka{Murka|Murka}. Es{je|ser} cariñosa{umiljata|cariñoso} y{i|y} un{pomalo|un} poco{—|poco} perezosa{lenja|perezoso}. Duerme{spava|dormir} casi{skoro|casi} todo{ceo|todo} el{—|el} día{dan|día} en{na|en} el{—|el} sofá{kauču|sofá}.\n\nTiene{ima|tener} el{—|el} pelo{dlaku|pelo} esponjoso{pahuljastu|esponjoso}, bigotes{brkove|bigote} largos{duge|largo} y{i|y} una{jedan|un} cola{rep|cola} larga{dug|largo}. Por{ujutru|por} la{—|el} mañana{—|mañana} le{joj|le} doy{dajem|dar} de{—|de} comer{—|comer} y{i|y} le{joj|le} pongo{stavljam|poner} agua{vodu|agua} fresca{svežu|fresco} en{u|en} el{—|el} cuenco{činiju|cuenco}. Después{posle|después} juega{igra se|jugar} con{sa|con} un{jednim|un} ovillo{klupkom|ovillo}.\n\nUn{jednom|un} día{danu|día} tuvo{imala je|tener} gatitos{mačiće|gatito}. Eran{bili su|ser} muy{veoma|muy} pequeños{mali|pequeño} y{i|y} juguetones{razigrani|juguetón}. El{—|el} veterinario{veterinar|veterinario} los{ih|los} examinó{pregledao|examinar}. A{voli|a} la{—|el} gata{mačka|gata} le{da|le} encanta{ronda|encantar} ronronear{—|ronronear} en{u|en} mis{mojim|mi} brazos{rukama|brazo}. ¡La{—|el} quiero{volim|querer} mucho{mnogo|mucho}!"
+    }
+}

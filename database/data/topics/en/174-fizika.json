@@ -1,0 +1,210 @@
+{
+    "name": "Physics and energy",
+    "description": "Force, motion, light, electricity, magnets and the laws of nature",
+    "words": [
+        [
+            "physics",
+            "Physics explains the laws of nature."
+        ],
+        [
+            "law",
+            "This is Newton's law."
+        ],
+        [
+            "scientist",
+            "The scientist conducts an experiment."
+        ],
+        [
+            "energy",
+            "Energy does not disappear."
+        ],
+        [
+            "force",
+            "A force acts on the body."
+        ],
+        [
+            "mass",
+            "The mass of the body is five kilograms."
+        ],
+        [
+            "weight",
+            "Weight depends on gravity."
+        ],
+        [
+            "gravity",
+            "Gravity pulls objects to the ground."
+        ],
+        [
+            "motion",
+            "Motion can be fast or slow."
+        ],
+        [
+            "speed",
+            "The train's speed is a hundred kilometers an hour."
+        ],
+        [
+            "distance",
+            "Distance is measured in meters."
+        ],
+        [
+            "time",
+            "Time is measured in seconds."
+        ],
+        [
+            "acceleration",
+            "The car's acceleration is great."
+        ],
+        [
+            "friction",
+            "Friction warms the hands."
+        ],
+        [
+            "pressure",
+            "Air pressure changes."
+        ],
+        [
+            "temperature",
+            "The water temperature is rising."
+        ],
+        [
+            "heat",
+            "The stove gives heat."
+        ],
+        [
+            "light",
+            "Light moves very fast."
+        ],
+        [
+            "ray",
+            "A ray of light falls on the glass."
+        ],
+        [
+            "mirror",
+            "A mirror reflects light."
+        ],
+        [
+            "lens",
+            "The lens gathers rays."
+        ],
+        [
+            "rainbow",
+            "A rainbow appeared after the rain."
+        ],
+        [
+            "sound",
+            "Sound travels through the air."
+        ],
+        [
+            "wave",
+            "The sound wave spreads."
+        ],
+        [
+            "electricity",
+            "Electricity powers the lamps."
+        ],
+        [
+            "current",
+            "Current flows through the wire."
+        ],
+        [
+            "voltage",
+            "The voltage in the grid is 220 volts."
+        ],
+        [
+            "battery",
+            "The battery has died."
+        ],
+        [
+            "wire",
+            "The wire is copper."
+        ],
+        [
+            "light bulb",
+            "The light bulb is on."
+        ],
+        [
+            "magnet",
+            "A magnet attracts iron."
+        ],
+        [
+            "lightning",
+            "Lightning struck the tree."
+        ],
+        [
+            "thunder",
+            "Thunder is heard after lightning."
+        ],
+        [
+            "atom",
+            "An atom consists of particles."
+        ],
+        [
+            "particle",
+            "The particle is very small."
+        ],
+        [
+            "lever",
+            "A lever helps lift a load."
+        ],
+        [
+            "wheel",
+            "The wheel rotates."
+        ],
+        [
+            "pendulum",
+            "The pendulum swings."
+        ],
+        [
+            "spring",
+            "The spring compresses."
+        ],
+        [
+            "experiment",
+            "The experiment showed a result."
+        ],
+        [
+            "to measure",
+            "We measure the speed."
+        ],
+        [
+            "to fall",
+            "An apple falls to the ground."
+        ],
+        [
+            "to move",
+            "The body moves uniformly."
+        ],
+        [
+            "to attract",
+            "A magnet attracts iron."
+        ],
+        [
+            "to heat up",
+            "Metal heats up quickly."
+        ],
+        [
+            "to reflect",
+            "Light reflects from a mirror."
+        ],
+        [
+            "to rotate",
+            "The Earth rotates around its axis."
+        ],
+        [
+            "heavy",
+            "The stone is very heavy."
+        ],
+        [
+            "fast",
+            "Light is the fastest."
+        ],
+        [
+            "invisible",
+            "Electricity is invisible."
+        ]
+    ],
+    "story": {
+        "title": "A physics lesson",
+        "text": "Hoy{today} tenemos{we have} una{a} clase{lesson} de{of} física{physics}. El{the} profesor{teacher} explica{explains} la{the} gravedad{gravity}: una{a} manzana{apple} cae{falls} al{to the} suelo{ground} porque{because} la{the} fuerza{force} la{it} atrae{pulls}.\n\nMedimos{we measure} la{the} velocidad{speed} de{of} un{a} coche{car} de{—} juguete{toy} y{and} la{the} distancia{distance}. Después{then} hacemos{we do} un{a} experimento{experiment} con{with} un{a} imán{magnet}: atrae{attracts} el{the} hierro{iron}. Con{with} una{a} lente{lens} reunimos{we gather} los{the} rayos{rays} de{of} luz{light}.\n\nEl{the} profesor{teacher} dice{says}: «La{the} electricidad{electricity} es{is} invisible{invisible}, pero{but} la{the} corriente{current} pasa{flows} por{through} el{the} hilo{wire}». Vemos{we see} cómo{how} se{—} enciende{lights up} una{a} bombilla{bulb}. ¡La{the} física{physics} explica{explains} el{the} mundo{world}!"
+    }
+}

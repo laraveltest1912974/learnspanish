@@ -1,0 +1,210 @@
+{
+    "name": "Dogs and training",
+    "description": "The dog as a friend, walks, commands, training and caring for a pet",
+    "words": [
+        [
+            "dog",
+            "A dog lives in our house."
+        ],
+        [
+            "puppy",
+            "The puppy is very small."
+        ],
+        [
+            "breed",
+            "This is a rare breed."
+        ],
+        [
+            "shepherd dog",
+            "The shepherd dog guards the yard."
+        ],
+        [
+            "mongrel",
+            "Our mongrel is very smart."
+        ],
+        [
+            "owner",
+            "The owner loves the dog."
+        ],
+        [
+            "name",
+            "What is her name?"
+        ],
+        [
+            "nose",
+            "The dog has a cold nose."
+        ],
+        [
+            "teeth",
+            "The dog's teeth are sharp."
+        ],
+        [
+            "ear",
+            "One ear sticks up."
+        ],
+        [
+            "tail",
+            "The dog wags its tail."
+        ],
+        [
+            "paw",
+            "The dog gives its paw."
+        ],
+        [
+            "fur",
+            "The fur shines."
+        ],
+        [
+            "collar",
+            "The dog wears a red collar."
+        ],
+        [
+            "leash",
+            "The leash lies by the door."
+        ],
+        [
+            "muzzle",
+            "A big dog is made to wear a muzzle."
+        ],
+        [
+            "kennel",
+            "The kennel stands in the yard."
+        ],
+        [
+            "bowl",
+            "The bowl is empty."
+        ],
+        [
+            "dog food",
+            "The dog food is in the cupboard."
+        ],
+        [
+            "bone",
+            "The dog gnaws a bone."
+        ],
+        [
+            "ball",
+            "The dog brings the ball."
+        ],
+        [
+            "stick",
+            "Throw the stick!"
+        ],
+        [
+            "walk",
+            "The walk lasts an hour."
+        ],
+        [
+            "park",
+            "We walk in the park."
+        ],
+        [
+            "command",
+            "The dog knows commands."
+        ],
+        [
+            "training",
+            "Training begins with a puppy."
+        ],
+        [
+            "trainer",
+            "The trainer teaches the dog."
+        ],
+        [
+            "reward",
+            "A treat is a reward."
+        ],
+        [
+            "treat",
+            "The dog loves treats."
+        ],
+        [
+            "whistle",
+            "The whistle can be heard from afar."
+        ],
+        [
+            "to sit",
+            "Tell the dog: sit!"
+        ],
+        [
+            "to lie",
+            "The dog lies at my feet."
+        ],
+        [
+            "to stand",
+            "The dog stands and waits."
+        ],
+        [
+            "to bark",
+            "The dog barks at strangers."
+        ],
+        [
+            "to howl",
+            "The dog howls at night."
+        ],
+        [
+            "to growl",
+            "An angry dog growls."
+        ],
+        [
+            "to bite",
+            "The dog does not bite children."
+        ],
+        [
+            "to sniff",
+            "The dog sniffs the grass."
+        ],
+        [
+            "to run",
+            "The dog runs across the meadow."
+        ],
+        [
+            "to walk",
+            "I walk the dog."
+        ],
+        [
+            "to guard",
+            "The shepherd dog guards the house."
+        ],
+        [
+            "to feed",
+            "I feed the dog twice a day."
+        ],
+        [
+            "to wash",
+            "The dog is washed once a month."
+        ],
+        [
+            "to obey",
+            "A good dog obeys its owner."
+        ],
+        [
+            "loyal",
+            "The dog is a loyal friend."
+        ],
+        [
+            "smart",
+            "A smart dog learns quickly."
+        ],
+        [
+            "kind",
+            "My dog is kind."
+        ],
+        [
+            "angry",
+            "One should be afraid of an angry dog."
+        ],
+        [
+            "loud",
+            "He has a loud bark."
+        ],
+        [
+            "fluffy",
+            "The puppy has fluffy fur."
+        ]
+    ],
+    "story": {
+        "title": "A walk with the dog",
+        "text": "Todas{every} las{the} mañanas{morning} paseo{I walk} a{—} mi{my} perro{dog} por{through} el{the} parque{park}. Es{is} un{a} perro{dog} listo{smart} y{and} fiel{loyal}. Lleva{he wears} un{a} collar{collar} rojo{red}, y{and} yo{I} le{him} pongo{put on} la{the} correa{lead}.\n\nEn{in} el{the} parque{park} corre{he runs} por{across} el{the} prado{meadow} y{and} olfatea{sniffs} la{the} hierba{grass}. Le{him} lanzo{I throw} el{the} palo{stick} y{and} me{me} trae{brings} la{the} pelota{ball}. El{the} adiestrador{trainer} le{him} enseñó{taught} las{the} órdenes{commands}: ¡siéntate{sit}, tumbado{lie}! Obedece{obeys} muy{very} bien{well} y{and} recibe{gets} una{a} golosina{treat} como{as a} premio{reward}.\n\nPor{in} la{the} noche{evening} duerme{sleeps} en{in} su{his} caseta{kennel}. A{at} veces{times} ladra{barks} a{at} los{the} extraños{strangers}. ¡Es{is} nuestro{our} mejor{best} amigo{friend}!"
+    }
+}

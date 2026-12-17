@@ -1,0 +1,210 @@
+{
+    "name": "Chemistry and the laboratory",
+    "description": "Chemical elements, experiments, the laboratory, acids and safety at work",
+    "words": [
+        [
+            "chemistry",
+            "Chemistry is an interesting subject."
+        ],
+        [
+            "laboratory",
+            "The laboratory is on the third floor."
+        ],
+        [
+            "teacher",
+            "The teacher shows an experiment."
+        ],
+        [
+            "experiment",
+            "The experiment was successful."
+        ],
+        [
+            "experiment",
+            "The experiment lasts an hour."
+        ],
+        [
+            "substance",
+            "This substance is dangerous."
+        ],
+        [
+            "element",
+            "Oxygen is a chemical element."
+        ],
+        [
+            "atom",
+            "An atom is very small."
+        ],
+        [
+            "molecule",
+            "Water consists of molecules."
+        ],
+        [
+            "formula",
+            "Write down the formula of water."
+        ],
+        [
+            "table",
+            "The periodic table hangs on the wall."
+        ],
+        [
+            "oxygen",
+            "Oxygen is needed for breathing."
+        ],
+        [
+            "hydrogen",
+            "Hydrogen is very light."
+        ],
+        [
+            "nitrogen",
+            "There is a lot of nitrogen in the air."
+        ],
+        [
+            "carbon",
+            "Coal consists of carbon."
+        ],
+        [
+            "iron",
+            "Iron rusts easily."
+        ],
+        [
+            "gold",
+            "Gold does not rust."
+        ],
+        [
+            "salt",
+            "Salt dissolves in water."
+        ],
+        [
+            "acid",
+            "Acid burns the skin."
+        ],
+        [
+            "alkali",
+            "Alkali is also dangerous."
+        ],
+        [
+            "solution",
+            "The solution is transparent."
+        ],
+        [
+            "mixture",
+            "The mixture must be stirred."
+        ],
+        [
+            "reaction",
+            "The reaction goes fast."
+        ],
+        [
+            "gas",
+            "Gas is released."
+        ],
+        [
+            "smoke",
+            "Smoke comes out of the test tube."
+        ],
+        [
+            "test tube",
+            "The test tube stands in the rack."
+        ],
+        [
+            "flask",
+            "There is a blue liquid in the flask."
+        ],
+        [
+            "beaker",
+            "The measuring beaker stands on the table."
+        ],
+        [
+            "pipette",
+            "You take a drop with a pipette."
+        ],
+        [
+            "burner",
+            "The burner burns evenly."
+        ],
+        [
+            "scales",
+            "The scales are very precise."
+        ],
+        [
+            "microscope",
+            "Cells can be seen through the microscope."
+        ],
+        [
+            "lab coat",
+            "The lab coat is white."
+        ],
+        [
+            "gloves",
+            "Work in gloves."
+        ],
+        [
+            "goggles",
+            "Protective goggles are mandatory."
+        ],
+        [
+            "safety",
+            "Safety is the most important."
+        ],
+        [
+            "smell",
+            "The gas has a sharp smell."
+        ],
+        [
+            "color",
+            "The color of the solution changed."
+        ],
+        [
+            "temperature",
+            "The temperature rose to a hundred degrees."
+        ],
+        [
+            "to mix",
+            "You must not mix acids."
+        ],
+        [
+            "to dissolve",
+            "We dissolve salt in water."
+        ],
+        [
+            "to heat",
+            "The test tube is heated on the burner."
+        ],
+        [
+            "to cool",
+            "The solution is cooled in ice."
+        ],
+        [
+            "to pour",
+            "Pour carefully."
+        ],
+        [
+            "to weigh",
+            "The substance is weighed on the scales."
+        ],
+        [
+            "to record",
+            "The students record the results."
+        ],
+        [
+            "to observe",
+            "We observe the reaction."
+        ],
+        [
+            "to explode",
+            "The mixture can explode."
+        ],
+        [
+            "dangerous",
+            "This acid is very dangerous."
+        ],
+        [
+            "transparent",
+            "The water is transparent."
+        ]
+    ],
+    "story": {
+        "title": "A chemistry lesson",
+        "text": "Hoy{today} tenemos{we have} una{a} clase{lesson} de{of} química{chemistry} en{in} el{the} laboratorio{laboratory}. Nos{us} ponemos{we put on} una{a} bata{lab coat} blanca{white}, guantes{gloves} y{and} gafas{goggles}. La{the} seguridad{safety} es{is} lo{what} más{most} importante{—}.\n\nEl{the} profesor{teacher} muestra{shows} un{a} experimento{experiment}. Echa{he pours} una{a} sustancia{substance} en{into} un{a} tubo{test} de{—} ensayo{tube} y{and} la{it} calienta{heats} con{on} el{the} mechero{burner}. Hay{there is} una{a} reacción{reaction}: sale{comes out} humo{smoke} y{and} se{—} desprende{is released} un{a} gas{gas}.\n\nLos{the} alumnos{students} observan{observe} y{and} anotan{record} el{the} color{colour} y{and} la{the} temperatura{temperature}. Luego{then} disolvemos{we dissolve} sal{salt} en{in} agua{water}. No{do not} hay{—} que{—} mezclar{mix} los{the} ácidos{acids}: ¡es{is} peligroso{dangerous}!"
+    }
+}
