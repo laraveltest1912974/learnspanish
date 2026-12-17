@@ -1,0 +1,210 @@
+{
+    "name": "Clothes",
+    "description": "Clothing, footwear and getting dressed",
+    "words": [
+        [
+            "clothes",
+            "You need warm clothes in winter."
+        ],
+        [
+            "shirt",
+            "He is wearing a white shirt."
+        ],
+        [
+            "T-shirt",
+            "In summer I wear a T-shirt."
+        ],
+        [
+            "sweater, jumper",
+            "Grandma knitted me a sweater."
+        ],
+        [
+            "trousers",
+            "These trousers are too long for me."
+        ],
+        [
+            "jeans",
+            "I bought new jeans."
+        ],
+        [
+            "skirt",
+            "This skirt is too short."
+        ],
+        [
+            "dress",
+            "She is wearing a red dress."
+        ],
+        [
+            "suit",
+            "He goes to work in a suit."
+        ],
+        [
+            "jacket, blazer",
+            "Take off your jacket, it is hot in here."
+        ],
+        [
+            "coat",
+            "Hang the coat in the wardrobe."
+        ],
+        [
+            "jacket (outdoor)",
+            "My jacket is rainproof."
+        ],
+        [
+            "raincoat",
+            "When it rains I put on a raincoat."
+        ],
+        [
+            "fur coat",
+            "In Siberia people wear fur coats in winter."
+        ],
+        [
+            "hat, cap",
+            "Put on a hat, it is freezing outside."
+        ],
+        [
+            "scarf",
+            "This scarf is very soft."
+        ],
+        [
+            "gloves",
+            "I lost one glove."
+        ],
+        [
+            "socks",
+            "I need warm socks."
+        ],
+        [
+            "tights",
+            "The girl is wearing white tights."
+        ],
+        [
+            "footwear, shoes",
+            "The shoes are in the hallway."
+        ],
+        [
+            "shoes",
+            "These shoes are too small for me."
+        ],
+        [
+            "boots (ankle)",
+            "In autumn I wear boots."
+        ],
+        [
+            "high boots",
+            "Winter boots are expensive."
+        ],
+        [
+            "trainers, sneakers",
+            "You need good trainers for running."
+        ],
+        [
+            "slippers",
+            "At home I wear slippers."
+        ],
+        [
+            "sandals",
+            "Children wear sandals in summer."
+        ],
+        [
+            "tie",
+            "He cannot tie a tie."
+        ],
+        [
+            "belt",
+            "These trousers need a belt."
+        ],
+        [
+            "pocket",
+            "The keys are in the pocket."
+        ],
+        [
+            "button",
+            "One button is missing from the shirt."
+        ],
+        [
+            "zip",
+            "The zip on the jacket is broken."
+        ],
+        [
+            "sleeve",
+            "This shirt has short sleeves."
+        ],
+        [
+            "collar",
+            "The shirt collar is dirty."
+        ],
+        [
+            "shorts",
+            "I take shorts to the beach."
+        ],
+        [
+            "swimsuit",
+            "She bought a new swimsuit."
+        ],
+        [
+            "pyjamas",
+            "The child is already in pyjamas."
+        ],
+        [
+            "dressing gown, bathrobe",
+            "After a shower I put on a bathrobe."
+        ],
+        [
+            "underwear",
+            "The underwear is in the top drawer."
+        ],
+        [
+            "glasses",
+            "I see badly without glasses."
+        ],
+        [
+            "umbrella",
+            "Take an umbrella, it is going to rain."
+        ],
+        [
+            "bag",
+            "This bag goes with the coat."
+        ],
+        [
+            "size",
+            "What size are you?"
+        ],
+        [
+            "colour",
+            "I like this colour."
+        ],
+        [
+            "fabric",
+            "This fabric is very thin."
+        ],
+        [
+            "to put on",
+            "In the morning I put on a clean shirt."
+        ],
+        [
+            "to take off",
+            "Shoes are taken off when visiting."
+        ],
+        [
+            "to wear; to carry",
+            "She likes to wear dresses."
+        ],
+        [
+            "to try on",
+            "May I try on this coat?"
+        ],
+        [
+            "fashionable",
+            "This is a very fashionable colour."
+        ],
+        [
+            "comfortable",
+            "These shoes are very comfortable."
+        ]
+    ],
+    "story": {
+        "title": "What to wear?",
+        "text": "Mañana{tomorrow} hace{it is} frío{cold}, así{so} que{that} me{myself} pongo{I put on} ropa{clothes} de{of} abrigo{warm}. Primero{first} elijo{I choose} los{the} pantalones{trousers}, una{a} camisa{shirt} y{and} un{a} jersey{sweater} gris{grey}.\n\nDespués{then} busco{I look for} el{the} abrigo{coat}, la{the} bufanda{scarf} y{and} los{the} guantes{gloves}. En{on} los{the} pies{feet} me{—} pongo{I put} calcetines{socks} calientes{warm} y{and} botas{boots} altas{high}. En{in} el{the} bolsillo{pocket} llevo{I carry} las{the} llaves{keys}.\n\nSi{if} llueve{it rains}, cojo{I take} también{also} el{the} paraguas{umbrella}. Ya{already} estoy{I am} listo{ready}: ¡esta{this} ropa{clothes} es{is} muy{very} cómoda{comfortable}!\n\nMi{my} hermana{sister} prefiere{prefers} un{a} vestido{dress} y{and} unos{some} zapatos{shoes} cómodos{comfortable}. Yo{I} llevo{I carry} un{a} cinturón{belt}, gafas{glasses} y{and} un{a} bolso{bag}. Me{me} pruebo{I try on} la{the} camiseta{T-shirt} y{and} la{the} talla{size} es{is} perfecta{perfect}."
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "odeca",
+    "name_es": "La ropa",
+    "name_sr": "Odeća",
+    "description": "Garderoba, obuća i oblačenje",
+    "words": [
+        [
+            "la ropa",
+            "odeća",
+            "En invierno necesitas ropa de abrigo.",
+            "Zimi je potrebna topla odeća."
+        ],
+        [
+            "la camisa",
+            "košulja",
+            "Lleva una camisa blanca.",
+            "On nosi belu košulju."
+        ],
+        [
+            "la camiseta",
+            "majica",
+            "En verano llevo camiseta.",
+            "Leti nosim majicu."
+        ],
+        [
+            "el jersey",
+            "džemper",
+            "La abuela me tejió un jersey.",
+            "Baka mi je isplela džemper."
+        ],
+        [
+            "los pantalones",
+            "pantalone",
+            "Estos pantalones me quedan largos.",
+            "Ove pantalone su mi dugačke."
+        ],
+        [
+            "los vaqueros",
+            "farmerke",
+            "Me he comprado unos vaqueros nuevos.",
+            "Kupio sam nove farmerke."
+        ],
+        [
+            "la falda",
+            "suknja",
+            "Esta falda es demasiado corta.",
+            "Ova suknja je previše kratka."
+        ],
+        [
+            "el vestido",
+            "haljina",
+            "Lleva un vestido rojo.",
+            "Ona ima crvenu haljinu."
+        ],
+        [
+            "el traje",
+            "odelo",
+            "Va al trabajo con traje.",
+            "Na posao ide u odelu."
+        ],
+        [
+            "la chaqueta",
+            "sako",
+            "Quítate la chaqueta, hace calor aquí.",
+            "Skini sako, ovde je vruće."
+        ],
+        [
+            "el abrigo",
+            "kaput",
+            "Cuelga el abrigo en el armario.",
+            "Okači kaput u ormar."
+        ],
+        [
+            "el anorak",
+            "jakna",
+            "Mi anorak es impermeable.",
+            "Moja jakna ne propušta kišu."
+        ],
+        [
+            "el impermeable",
+            "kišni mantil",
+            "Cuando llueve me pongo el impermeable.",
+            "Kad pada kiša, oblačim mantil."
+        ],
+        [
+            "el abrigo de piel",
+            "bunda",
+            "En Siberia llevan abrigos de piel en invierno.",
+            "U Sibiru se zimi nose bunde."
+        ],
+        [
+            "el gorro",
+            "kapa",
+            "Ponte un gorro, hace mucho frío fuera.",
+            "Stavi kapu, napolju je mraz."
+        ],
+        [
+            "la bufanda",
+            "šal",
+            "Esta bufanda es muy suave.",
+            "Ovaj šal je veoma mekan."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "He perdido un guante.",
+            "Izgubio sam jednu rukavicu."
+        ],
+        [
+            "los calcetines",
+            "čarape",
+            "Necesito calcetines calientes.",
+            "Trebaju mi tople čarape."
+        ],
+        [
+            "las medias",
+            "hulahopke",
+            "La niña lleva medias blancas.",
+            "Devojčica nosi bele hulahopke."
+        ],
+        [
+            "el calzado",
+            "obuća",
+            "Los zapatos están en el recibidor.",
+            "Obuća je u predsoblju."
+        ],
+        [
+            "los zapatos",
+            "cipele",
+            "Estos zapatos me quedan pequeños.",
+            "Ove cipele su mi male."
+        ],
+        [
+            "las botas bajas",
+            "duboke cipele",
+            "En otoño llevo botines.",
+            "U jesen nosim duboke cipele."
+        ],
+        [
+            "las botas altas",
+            "čizme",
+            "Las botas de invierno son caras.",
+            "Zimske čizme su skupe."
+        ],
+        [
+            "las zapatillas deportivas",
+            "patike",
+            "Para correr necesitas buenas zapatillas.",
+            "Za trčanje su potrebne dobre patike."
+        ],
+        [
+            "las zapatillas de casa",
+            "papuče",
+            "En casa llevo zapatillas.",
+            "Kod kuće nosim papuče."
+        ],
+        [
+            "las sandalias",
+            "sandale",
+            "Los niños llevan sandalias en verano.",
+            "Leti deca nose sandale."
+        ],
+        [
+            "la corbata",
+            "kravata",
+            "No sabe hacerse el nudo de la corbata.",
+            "On ne ume da veže kravatu."
+        ],
+        [
+            "el cinturón",
+            "kaiš",
+            "Estos pantalones necesitan un cinturón.",
+            "Uz ove pantalone je potreban kaiš."
+        ],
+        [
+            "el bolsillo",
+            "džep",
+            "Las llaves están en el bolsillo.",
+            "Ključevi su u džepu."
+        ],
+        [
+            "el botón",
+            "dugme",
+            "A la camisa le falta un botón.",
+            "Na košulji nedostaje jedno dugme."
+        ],
+        [
+            "la cremallera",
+            "rajsferšlus",
+            "La cremallera de la chaqueta está rota.",
+            "Na jakni se pokvario rajsferšlus."
+        ],
+        [
+            "la manga",
+            "rukav",
+            "Esta camisa tiene mangas cortas.",
+            "Ova košulja ima kratak rukav."
+        ],
+        [
+            "el cuello",
+            "kragna",
+            "El cuello de la camisa está sucio.",
+            "Kragna košulje je prljava."
+        ],
+        [
+            "los pantalones cortos",
+            "šorc",
+            "Llevo pantalones cortos a la playa.",
+            "Na plažu nosim šorc."
+        ],
+        [
+            "el bañador",
+            "kupaći kostim",
+            "Se ha comprado un bañador nuevo.",
+            "Kupila je nov kupaći kostim."
+        ],
+        [
+            "el pijama",
+            "pidžama",
+            "El niño ya está en pijama.",
+            "Dete je već u pidžami."
+        ],
+        [
+            "el albornoz",
+            "bade-mantil",
+            "Después de la ducha me pongo el albornoz.",
+            "Posle tuširanja oblačim bade-mantil."
+        ],
+        [
+            "la ropa interior",
+            "donji veš",
+            "La ropa interior está en el cajón de arriba.",
+            "Donji veš je u gornjoj fioci."
+        ],
+        [
+            "las gafas",
+            "naočare",
+            "Sin gafas veo mal.",
+            "Bez naočara slabo vidim."
+        ],
+        [
+            "el paraguas",
+            "kišobran",
+            "Lleva un paraguas, va a llover.",
+            "Ponesi kišobran, padaće kiša."
+        ],
+        [
+            "el bolso",
+            "torba",
+            "Este bolso combina con el abrigo.",
+            "Ova torba se slaže sa kaputom."
+        ],
+        [
+            "la talla",
+            "veličina, broj",
+            "¿Qué talla tienes?",
+            "Koji broj nosite?"
+        ],
+        [
+            "el color",
+            "boja",
+            "Me gusta este color.",
+            "Sviđa mi se ova boja."
+        ],
+        [
+            "la tela",
+            "tkanina",
+            "Esta tela es muy fina.",
+            "Ova tkanina je veoma tanka."
+        ],
+        [
+            "vestirse",
+            "oblačiti",
+            "Por la mañana me visto con una camisa limpia.",
+            "Ujutru oblačim čistu košulju."
+        ],
+        [
+            "quitarse",
+            "skidati",
+            "Al visitar a alguien uno se quita los zapatos.",
+            "U gostima se skida obuća."
+        ],
+        [
+            "llevar",
+            "nositi",
+            "A ella le gusta llevar vestidos.",
+            "Ona voli da nosi haljine."
+        ],
+        [
+            "probarse",
+            "probati (odeću)",
+            "¿Puedo probarme este abrigo?",
+            "Mogu li da probam ovaj kaput?"
+        ],
+        [
+            "de moda",
+            "moderan",
+            "Este color está muy de moda.",
+            "Ovo je veoma moderna boja."
+        ],
+        [
+            "cómodo",
+            "udoban",
+            "Estos zapatos son muy cómodos.",
+            "Ove cipele su veoma udobne."
+        ]
+    ],
+    "story": {
+        "title_es": "¿Qué me pongo?",
+        "title_sr": "Šta obući?",
+        "text": "Mañana{ujutru|mañana} hace{je|hacer} frío{hladno|frío}, así{zato|así} que{da|que} me{se|me} pongo{oblačim|ponerse} ropa{odeću|ropa} de{—|de} abrigo{za zimu|abrigo}. Primero{prvo|primero} elijo{biram|elegir} los{—|el} pantalones{pantalone|pantalón}, una{jednu|un} camisa{košulju|camisa} y{i|y} un{jedan|un} jersey{džemper|jersey} gris{siv|gris}.\n\nDespués{posle|después} busco{tražim|buscar} el{—|el} abrigo{kaput|abrigo}, la{—|el} bufanda{šal|bufanda} y{i|y} los{—|el} guantes{rukavice|guante}. En{na|en} los{—|el} pies{nogama|pie} me{—|me} pongo{stavljam|poner} calcetines{čarape|calcetín} calientes{tople|caliente} y{i|y} botas{čizme|bota} altas{visoke|alto}. En{u|en} el{—|el} bolsillo{džepu|bolsillo} llevo{nosim|llevar} las{—|el} llaves{ključeve|llave}.\n\nSi{ako|si} llueve{pada kiša|llover}, cojo{uzimam|coger} también{takođe|también} el{—|el} paraguas{kišobran|paraguas}. Ya{već|ya} estoy{sam|estar} listo{spreman|listo}: ¡esta{ova|este} ropa{odeća|ropa} es{je|ser} muy{veoma|muy} cómoda{udobna|cómodo}!\n\nMi{mojom|mi} hermana{sestra|hermana} prefiere{više voli|preferir} un{jedna|un} vestido{haljina} y{i|y} unos{nekoliko|uno} zapatos{cipele} cómodos{udobne|cómodo}. Yo{ja|yo} llevo{nosim|llevar} un{jedna|un} cinturón{kaiš}, gafas{naočare} y{i|y} un{jedna|un} bolso{torba}. Me{se|me} pruebo{probam|probarse} la{—|el} camiseta{majica} y{i|y} la{—|el} talla{veličina} es{je|ser} perfecta{savršena|perfecto}."
+    }
+}
