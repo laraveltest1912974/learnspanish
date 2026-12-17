@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="160" width="320" height="40" fill="#4ade80"/>
+  <!-- apartment building -->
+  <rect x="150" y="16" width="130" height="150" fill="#fdba74"/>
+  <rect x="150" y="16" width="130" height="10" fill="#c2410c"/>
+  <g fill="#bae6fd" stroke="#92400e" stroke-width="2">
+    <rect x="160" y="36" width="22" height="26"/><rect x="194" y="36" width="22" height="26"/><rect x="228" y="36" width="22" height="26"/>
+    <rect x="160" y="76" width="22" height="26"/><rect x="194" y="76" width="22" height="26"/><rect x="228" y="76" width="22" height="26"/>
+    <rect x="160" y="116" width="22" height="26"/><rect x="228" y="116" width="22" height="26"/>
+  </g>
+  <rect x="194" y="120" width="24" height="46" fill="#78350f"/>
+  <circle cx="213" cy="144" r="2" fill="#fde047"/>
+  <path d="M256 36 q4 -10 10 0" stroke="#16a34a" stroke-width="3" fill="none"/>
+  <!-- bench -->
+  <g transform="translate(120 170)">
+    <rect x="-24" y="-18" width="48" height="6" fill="#92400e"/><rect x="-24" y="-30" width="48" height="5" fill="#92400e"/>
+    <path d="M-18 -12 v14 M18 -12 v14" stroke="#451a03" stroke-width="4"/>
+  </g>
+  <!-- tree -->
+  <rect x="24" y="110" width="12" height="52" fill="#78350f"/>
+  <circle cx="30" cy="96" r="34" fill="#22c55e"/><circle cx="12" cy="110" r="20" fill="#16a34a"/><circle cx="50" cy="108" r="18" fill="#16a34a"/>
+  <!-- swing -->
+  <g stroke="#475569" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M70 168 L84 110 L98 168 M84 110 H124 M110 168 L124 110 L138 168"/>
+  </g>
+  <path d="M104 110 V140 M118 110 V140" stroke="#475569" stroke-width="2"/>
+  <rect x="100" y="140" width="22" height="5" fill="#ef4444"/>
+  <!-- two neighbours -->
+  <g transform="translate(176 170)">
+    <circle cy="-48" r="9" fill="#fcd9a8"/><path d="M-10 -38 h20 l4 30 h-28z" fill="#2563eb"/><path d="M-6 -8 v8 M6 -8 v8" stroke="#1e293b" stroke-width="4"/>
+  </g>
+  <g transform="translate(206 170)">
+    <circle cy="-46" r="9" fill="#fcd9a8"/><path d="M-12 -36 h24 l6 36 h-36z" fill="#ec4899"/>
+    <path d="M-9 -54 q9 -10 18 0" stroke="#7c2d12" stroke-width="5" fill="none"/>
+  </g>
+  <path d="M176 100 l-6 -8 l14 2z" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+</svg>

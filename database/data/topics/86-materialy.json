@@ -1,0 +1,313 @@
+{
+    "slug": "materialy",
+    "name_es": "Los materiales",
+    "name_sr": "Materijali",
+    "description": "Drvo, metal, staklo, tkanine i njihova svojstva",
+    "words": [
+        [
+            "el material",
+            "materijal",
+            "Este material es muy resistente.",
+            "Ovaj materijal je veoma čvrst."
+        ],
+        [
+            "la madera",
+            "drvo",
+            "La silla es de madera.",
+            "Stolica je napravljena od drveta."
+        ],
+        [
+            "el metal",
+            "metal",
+            "El metal brilla al sol.",
+            "Metal sija na suncu."
+        ],
+        [
+            "el hierro",
+            "gvožđe",
+            "El hierro se oxida rápido.",
+            "Gvožđe brzo rđa."
+        ],
+        [
+            "el acero",
+            "čelik",
+            "El cuchillo es de acero.",
+            "Nož je napravljen od čelika."
+        ],
+        [
+            "el cobre",
+            "bakar",
+            "El cobre conduce bien la corriente.",
+            "Bakar dobro provodi struju."
+        ],
+        [
+            "el aluminio",
+            "aluminijum",
+            "El aluminio es muy ligero.",
+            "Aluminijum je veoma lak."
+        ],
+        [
+            "el oro",
+            "zlato",
+            "El anillo es de oro.",
+            "Prsten je od zlata."
+        ],
+        [
+            "la plata",
+            "srebro",
+            "La cuchara es de plata.",
+            "Kašika je od srebra."
+        ],
+        [
+            "el bronce",
+            "bronza",
+            "El monumento es de bronce.",
+            "Spomenik je od bronze."
+        ],
+        [
+            "el vidrio",
+            "staklo",
+            "El vidrio es muy frágil.",
+            "Staklo je veoma krto."
+        ],
+        [
+            "el plástico",
+            "plastika",
+            "La botella es de plástico.",
+            "Flaša je od plastike."
+        ],
+        [
+            "el caucho",
+            "guma",
+            "El caucho es blando y flexible.",
+            "Guma je meka i savitljiva."
+        ],
+        [
+            "el papel",
+            "papir",
+            "El papel es fino.",
+            "Papir je tanak."
+        ],
+        [
+            "el cartón",
+            "karton",
+            "La caja es de cartón.",
+            "Kutija je od kartona."
+        ],
+        [
+            "la tela",
+            "tkanina",
+            "La tela del vestido es suave.",
+            "Tkanina za haljinu je meka."
+        ],
+        [
+            "el cuero",
+            "koža",
+            "El bolso es de cuero.",
+            "Torba je od kože."
+        ],
+        [
+            "la piel",
+            "krzno",
+            "La piel es muy cálida.",
+            "Krzno je veoma toplo."
+        ],
+        [
+            "la lana",
+            "vuna",
+            "La bufanda es de lana.",
+            "Šal je od vune."
+        ],
+        [
+            "el algodón",
+            "pamuk",
+            "La camisa es de algodón.",
+            "Košulja je od pamuka."
+        ],
+        [
+            "la seda",
+            "svila",
+            "La seda es muy suave.",
+            "Svila je veoma glatka."
+        ],
+        [
+            "el lino",
+            "lan",
+            "En verano se lleva lino.",
+            "Leti se nosi lan."
+        ],
+        [
+            "la piedra",
+            "kamen",
+            "El muro es de piedra.",
+            "Zid je od kamena."
+        ],
+        [
+            "el mármol",
+            "mermer",
+            "El suelo es de mármol.",
+            "Pod je od mermera."
+        ],
+        [
+            "el granito",
+            "granit",
+            "El granito es muy duro.",
+            "Granit je veoma tvrd."
+        ],
+        [
+            "la arcilla",
+            "glina",
+            "Las ollas se hacen de arcilla.",
+            "Od gline se prave lonci."
+        ],
+        [
+            "la cerámica",
+            "keramika",
+            "Esta taza es de cerámica.",
+            "Ova šolja je od keramike."
+        ],
+        [
+            "la porcelana",
+            "porcelan",
+            "La porcelana es muy fina.",
+            "Porcelan je veoma tanak."
+        ],
+        [
+            "el ladrillo",
+            "cigla",
+            "El ladrillo es rojo.",
+            "Cigla je crvena."
+        ],
+        [
+            "el hormigón",
+            "beton",
+            "El hormigón es muy resistente.",
+            "Beton je veoma čvrst."
+        ],
+        [
+            "la arena",
+            "pesak",
+            "El vidrio se hace de arena.",
+            "Od peska se pravi staklo."
+        ],
+        [
+            "el cemento",
+            "cement",
+            "El cemento se mezcla con agua.",
+            "Cement se meša sa vodom."
+        ],
+        [
+            "el barniz",
+            "lak",
+            "El barniz protege la madera.",
+            "Lak štiti drvo."
+        ],
+        [
+            "el pegamento",
+            "lepak",
+            "El pegamento se seca rápido.",
+            "Lepak se brzo suši."
+        ],
+        [
+            "la cera",
+            "vosak",
+            "Las velas son de cera.",
+            "Sveće se prave od voska."
+        ],
+        [
+            "el petróleo",
+            "nafta",
+            "El plástico se hace de petróleo.",
+            "Od nafte se pravi plastika."
+        ],
+        [
+            "el carbón",
+            "ugalj",
+            "El carbón es negro.",
+            "Ugalj je crn."
+        ],
+        [
+            "duro",
+            "tvrd",
+            "La piedra es dura.",
+            "Kamen je tvrd."
+        ],
+        [
+            "blando",
+            "mekan",
+            "La piel es blanda.",
+            "Krzno je meko."
+        ],
+        [
+            "ligero",
+            "lak",
+            "El aluminio es ligero.",
+            "Aluminijum je lak."
+        ],
+        [
+            "pesado",
+            "težak",
+            "El hierro es pesado.",
+            "Gvožđe je teško."
+        ],
+        [
+            "resistente",
+            "čvrst",
+            "El acero es muy resistente.",
+            "Čelik je veoma čvrst."
+        ],
+        [
+            "frágil",
+            "krt",
+            "El vidrio es frágil.",
+            "Staklo je krto."
+        ],
+        [
+            "flexible",
+            "savitljiv",
+            "El caucho es flexible.",
+            "Guma je savitljiva."
+        ],
+        [
+            "liso",
+            "gladak",
+            "El mármol es liso.",
+            "Mermer je gladak."
+        ],
+        [
+            "áspero",
+            "hrapav",
+            "El papel es áspero.",
+            "Papir je hrapav."
+        ],
+        [
+            "transparente",
+            "providan",
+            "El vidrio es transparente.",
+            "Staklo je providno."
+        ],
+        [
+            "brillante",
+            "sjajan",
+            "El oro es brillante.",
+            "Zlato je sjajno."
+        ],
+        [
+            "natural",
+            "prirodan",
+            "Es cuero natural.",
+            "Ovo je prirodna koža."
+        ],
+        [
+            "artificial",
+            "veštački",
+            "Es piel artificial.",
+            "Ovo je veštačko krzno."
+        ]
+    ],
+    "story": {
+        "title_es": "El taller",
+        "title_sr": "Radionica",
+        "text": "En{u|en} el{—|el} taller{radionici|taller} de{od|de} mi{mog|mi} abuelo{dede|abuelo} hay{ima|haber} muchos{mnogo|mucho} materiales{materijala|material}. La{—|el} madera{drvo|madera} es{je|ser} blanda{meko|blando} y{i|y} huele{miriše|oler} bien{lepo|bien}. El{—|el} hierro{gvožđe|hierro} es{je|ser} pesado{teško|pesado}, pero{ali|pero} el{—|el} acero{čelik|acero} es{je|ser} más{još|más} resistente{čvršći|resistente}.\n\nSobre{na|sobre} la{—|el} mesa{stolu|mesa} hay{ima|haber} una{jedan|un} lata{limenka|lata} de{—|de} barniz{laka|barniz} y{i|y} un{jedan|un} tubo{tuba|tubo} de{—|de} pegamento{lepka|pegamento}. El{—|el} abuelo{deda|abuelo} trabaja{radi|trabajar} también{takođe|también} con{sa|con} cobre{bakrom|cobre} y{i|y} aluminio{aluminijumom|aluminio}. El{—|el} aluminio{aluminijum|aluminio} es{je|ser} ligero{lak|ligero}.\n\nEn{na|en} la{—|el} ventana{prozoru|ventana} hay{ima|haber} un{jedno|un} vidrio{staklo|vidrio} transparente{providno|transparente}, pero{ali|pero} el{—|el} vidrio{staklo|vidrio} es{je|ser} frágil{krto|frágil}. El{—|el} abuelo{deda|abuelo} me{mi|me} enseña{pokazuje|enseñar} el{—|el} cuero{kožu|cuero} natural{prirodnu|natural} y{i|y} la{—|el} lana{vunu|lana}. ¡Cada{svaki|cada} material{materijal|material} tiene{ima|tener} su{svoju|su} historia{priču|historia}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Electricity",
+    "description": "Current, sockets, light bulbs and power cuts",
+    "words": [
+        [
+            "electricity",
+            "There is no electricity at home."
+        ],
+        [
+            "current",
+            "Current flows through the wire."
+        ],
+        [
+            "voltage",
+            "The mains voltage is two hundred and twenty volts."
+        ],
+        [
+            "wire",
+            "The wire came loose."
+        ],
+        [
+            "cable",
+            "The cable is long."
+        ],
+        [
+            "socket",
+            "The socket is on the wall."
+        ],
+        [
+            "plug",
+            "The plug is in the socket."
+        ],
+        [
+            "switch",
+            "The switch is by the door."
+        ],
+        [
+            "light bulb",
+            "The light bulb has burned out."
+        ],
+        [
+            "light",
+            "The light is on in the room."
+        ],
+        [
+            "battery",
+            "The watch battery has run out."
+        ],
+        [
+            "rechargeable battery",
+            "The rechargeable battery needs charging."
+        ],
+        [
+            "meter",
+            "The meter is in the hallway."
+        ],
+        [
+            "fuse",
+            "The fuse has blown."
+        ],
+        [
+            "fuse box",
+            "The fuse box is in the entrance."
+        ],
+        [
+            "generator",
+            "The generator runs on petrol."
+        ],
+        [
+            "power station",
+            "The power station supplies the city."
+        ],
+        [
+            "transformer",
+            "The transformer hums."
+        ],
+        [
+            "pole",
+            "A pole stands by the road."
+        ],
+        [
+            "line",
+            "The line runs across the field."
+        ],
+        [
+            "power",
+            "The bulb's power is a hundred watts."
+        ],
+        [
+            "energy",
+            "Energy is getting more expensive."
+        ],
+        [
+            "sun",
+            "The sun gives energy."
+        ],
+        [
+            "wind",
+            "The wind turns the turbine."
+        ],
+        [
+            "panel",
+            "A solar panel is on the roof."
+        ],
+        [
+            "extension lead",
+            "Plug it into the extension lead."
+        ],
+        [
+            "torch",
+            "The torch shines brightly."
+        ],
+        [
+            "candle",
+            "A candle burns on the table."
+        ],
+        [
+            "spark",
+            "A spark flew out of the socket."
+        ],
+        [
+            "lightning",
+            "Lightning struck the tree."
+        ],
+        [
+            "thunderstorm",
+            "There was a thunderstorm at night."
+        ],
+        [
+            "fault",
+            "There is a fault on the line."
+        ],
+        [
+            "outage",
+            "The outage will last an hour."
+        ],
+        [
+            "electrician",
+            "The electrician repairs the wiring."
+        ],
+        [
+            "to switch on",
+            "I turn on the light."
+        ],
+        [
+            "to switch off",
+            "Turn off the light when leaving."
+        ],
+        [
+            "to connect",
+            "The electrician connects the meter."
+        ],
+        [
+            "to charge",
+            "I am charging my phone."
+        ],
+        [
+            "to heat",
+            "The kettle heats the water."
+        ],
+        [
+            "to shine",
+            "The lamp shines brightly."
+        ],
+        [
+            "to burn",
+            "Lights are on in the windows."
+        ],
+        [
+            "to go out",
+            "The light suddenly goes out."
+        ],
+        [
+            "to flicker",
+            "The lamp flickers."
+        ],
+        [
+            "safe",
+            "This extension lead is safe."
+        ],
+        [
+            "dangerous",
+            "A wet wire is dangerous."
+        ],
+        [
+            "strong",
+            "The current is very strong."
+        ],
+        [
+            "weak",
+            "The light is weak."
+        ],
+        [
+            "darkness",
+            "There is darkness in the room."
+        ],
+        [
+            "dark",
+            "The corridor is dark."
+        ],
+        [
+            "to save",
+            "You need to save energy."
+        ]
+    ],
+    "story": {
+        "title": "A power cut",
+        "text": "Anoche{last night} hubo{there was} una{a} tormenta{storm} fuerte{strong}. Un{a} rayo{lightning} cayó{struck} cerca{nearby} y{and} de{suddenly} repente{—} se{—} fue{went} la{the} electricidad{electricity}. En{in} toda{the whole} la{the} casa{house} había{there was} oscuridad{darkness}.\n\nPapá{Dad} encendió{lit} una{a} vela{candle} y{and} yo{I} busqué{looked for} la{the} linterna{torch}. Miramos{we looked at} el{the} cuadro{board} eléctrico{—} y{and} el{the} fusible{fuse}, pero{but} no{not} era{was} una{a} avería{fault} de{in} casa{home}. Había{there was} un{a} corte{cut} en{on} la{the} línea{line}.\n\nPronto{soon} llegó{arrived} el{the} electricista{electrician}. Arregló{repaired} el{the} cable{cable} y{and} conectó{connected} el{the} contador{meter}. Por{at}  fin{—} encendimos{we switched on} la{the} luz{light}. Mañana{tomorrow} hay{one must} que{—} ahorrar{save} energía{energy}."
+    }
+}

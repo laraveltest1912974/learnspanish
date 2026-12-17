@@ -1,0 +1,313 @@
+{
+    "slug": "elektrichestvo",
+    "name_es": "La electricidad",
+    "name_sr": "Struja",
+    "description": "Struja, utičnice, sijalice i nestanak struje",
+    "words": [
+        [
+            "la electricidad",
+            "struja",
+            "En casa no hay electricidad.",
+            "U kući nema struje."
+        ],
+        [
+            "la corriente",
+            "električna struja",
+            "La corriente pasa por el cable.",
+            "Kroz žicu ide struja."
+        ],
+        [
+            "la tensión",
+            "napon",
+            "La tensión de la red es de doscientos veinte voltios.",
+            "Napon u mreži je dvesta dvadeset volti."
+        ],
+        [
+            "el hilo",
+            "žica",
+            "El hilo se ha soltado.",
+            "Žica se otkačila."
+        ],
+        [
+            "el cable",
+            "kabl",
+            "El cable es largo.",
+            "Kabl je dugačak."
+        ],
+        [
+            "la toma de corriente",
+            "utičnica",
+            "La toma de corriente está en la pared.",
+            "Utičnica je na zidu."
+        ],
+        [
+            "el enchufe",
+            "utikač",
+            "El enchufe está en la toma.",
+            "Utikač je u utičnici."
+        ],
+        [
+            "el interruptor",
+            "prekidač",
+            "El interruptor está junto a la puerta.",
+            "Prekidač je kod vrata."
+        ],
+        [
+            "la bombilla",
+            "sijalica",
+            "La bombilla se ha fundido.",
+            "Sijalica je pregorela."
+        ],
+        [
+            "la luz",
+            "svetlo",
+            "En la habitación hay luz.",
+            "U sobi gori svetlo."
+        ],
+        [
+            "la pila",
+            "baterija",
+            "La pila del reloj se ha gastado.",
+            "U satu se istrošila baterija."
+        ],
+        [
+            "la batería",
+            "akumulator",
+            "La batería hay que cargarla.",
+            "Akumulator treba puniti."
+        ],
+        [
+            "el contador",
+            "brojilo",
+            "El contador está en el pasillo.",
+            "Brojilo je u hodniku."
+        ],
+        [
+            "el fusible",
+            "osigurač",
+            "El fusible se ha fundido.",
+            "Osigurač je pregoreo."
+        ],
+        [
+            "el cuadro eléctrico",
+            "razvodna tabla",
+            "El cuadro eléctrico está en la entrada.",
+            "Razvodna tabla je u ulazu."
+        ],
+        [
+            "el generador",
+            "generator",
+            "El generador funciona con gasolina.",
+            "Generator radi na benzin."
+        ],
+        [
+            "la central eléctrica",
+            "elektrana",
+            "La central eléctrica abastece la ciudad.",
+            "Elektrana daje struju gradu."
+        ],
+        [
+            "el transformador",
+            "transformator",
+            "El transformador zumba.",
+            "Transformator zuji."
+        ],
+        [
+            "el poste",
+            "stub",
+            "Junto a la carretera hay un poste.",
+            "Stub stoji pored puta."
+        ],
+        [
+            "la línea eléctrica",
+            "dalekovod",
+            "La línea eléctrica cruza el campo.",
+            "Dalekovod ide preko polja."
+        ],
+        [
+            "la potencia",
+            "snaga",
+            "La potencia de la bombilla es de cien vatios.",
+            "Snaga sijalice je sto vati."
+        ],
+        [
+            "la energía",
+            "energija",
+            "La energía es cada vez más cara.",
+            "Energija poskupljuje."
+        ],
+        [
+            "el sol",
+            "sunce",
+            "El sol da energía.",
+            "Sunce daje energiju."
+        ],
+        [
+            "el viento",
+            "vetar",
+            "El viento mueve la turbina.",
+            "Vetar okreće turbinu."
+        ],
+        [
+            "el panel",
+            "panel",
+            "En el tejado hay un panel solar.",
+            "Solarni panel je na krovu."
+        ],
+        [
+            "la regleta",
+            "produžni kabl",
+            "Enchúfalo a la regleta.",
+            "Uključi u produžni kabl."
+        ],
+        [
+            "la linterna",
+            "baterijska lampa",
+            "La linterna brilla con fuerza.",
+            "Baterijska lampa jako svetli."
+        ],
+        [
+            "la vela",
+            "sveća",
+            "Sobre la mesa arde una vela.",
+            "Sveća gori na stolu."
+        ],
+        [
+            "la chispa",
+            "varnica",
+            "Salió una chispa del enchufe.",
+            "Iz utičnice je izletela varnica."
+        ],
+        [
+            "el rayo",
+            "munja",
+            "Un rayo cayó sobre el árbol.",
+            "Munja je udarila u drvo."
+        ],
+        [
+            "la tormenta",
+            "nevreme sa grmljavinom",
+            "Por la noche hubo tormenta.",
+            "Noću je bilo nevreme."
+        ],
+        [
+            "la avería",
+            "kvar",
+            "Hay una avería en la línea.",
+            "Na dalekovodu je kvar."
+        ],
+        [
+            "el corte",
+            "isključenje",
+            "El corte durará una hora.",
+            "Isključenje će trajati sat vremena."
+        ],
+        [
+            "el electricista",
+            "električar",
+            "El electricista arregla el cableado.",
+            "Električar popravlja instalaciju."
+        ],
+        [
+            "encender",
+            "uključivati",
+            "Enciendo la luz.",
+            "Uključujem svetlo."
+        ],
+        [
+            "apagar",
+            "isključivati",
+            "Apaga la luz al salir.",
+            "Kad odlaziš, isključi svetlo."
+        ],
+        [
+            "conectar",
+            "priključivati",
+            "El electricista conecta el contador.",
+            "Električar priključuje brojilo."
+        ],
+        [
+            "cargar",
+            "puniti",
+            "Estoy cargando el móvil.",
+            "Punim telefon."
+        ],
+        [
+            "calentar",
+            "grejati",
+            "El hervidor calienta el agua.",
+            "Kuvalo greje vodu."
+        ],
+        [
+            "brillar",
+            "svetleti",
+            "La lámpara brilla con fuerza.",
+            "Lampa jako svetli."
+        ],
+        [
+            "arder",
+            "goreti",
+            "En las ventanas arden luces.",
+            "U prozorima gori svetlo."
+        ],
+        [
+            "apagarse",
+            "gasiti se",
+            "De repente la luz se apaga.",
+            "Svetlo se iznenada gasi."
+        ],
+        [
+            "parpadear",
+            "treperiti",
+            "La lámpara parpadea.",
+            "Lampa treperi."
+        ],
+        [
+            "seguro",
+            "bezbedan",
+            "Esta regleta es segura.",
+            "Ovaj produžni kabl je bezbedan."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "Un cable mojado es peligroso.",
+            "Mokra žica je opasna."
+        ],
+        [
+            "fuerte",
+            "jak",
+            "La corriente es muy fuerte.",
+            "Struja je veoma jaka."
+        ],
+        [
+            "débil",
+            "slab",
+            "La luz es débil.",
+            "Svetlo je slabo."
+        ],
+        [
+            "la oscuridad",
+            "mrak",
+            "En la habitación hay oscuridad.",
+            "U sobi je mrak."
+        ],
+        [
+            "oscuro",
+            "taman",
+            "El pasillo está oscuro.",
+            "Hodnik je taman."
+        ],
+        [
+            "ahorrar",
+            "štedeti",
+            "Hay que ahorrar energía.",
+            "Treba štedeti energiju."
+        ]
+    ],
+    "story": {
+        "title_es": "Un apagón",
+        "title_sr": "Nestalo struje",
+        "text": "Anoche{sinoć|anoche} hubo{bila je|haber} una{jedna|un} tormenta{oluja|tormenta} fuerte{jaka|fuerte}. Un{jedan|un} rayo{grom|rayo} cayó{udario je|caer} cerca{blizu|cerca} y{i|y} de{iznenada|de} repente{—|repente} se{se|se} fue{nestala|ir} la{—|el} electricidad{struja|electricidad}. En{u|en} toda{celoj|todo} la{—|el} casa{kući|casa} había{bila je|haber} oscuridad{mrak|oscuridad}.\n\nPapá{tata|papá} encendió{upalio je|encender} una{jednu|un} vela{sveću|vela} y{i|y} yo{ja|yo} busqué{potražio sam|buscar} la{—|el} linterna{baterijsku lampu|linterna}. Miramos{pogledali smo|mirar} el{—|el} cuadro{razvodnu|cuadro} eléctrico{—|eléctrico} y{i|y} el{—|el} fusible{osigurač|fusible}, pero{ali|pero} no{ne|no} era{bila je|ser} una{jedna|un} avería{kvar|avería} de{u|de} casa{kući|casa}. Había{bio je|haber} un{jedan|un} corte{prekid|corte} en{na|en} la{—|el} línea{liniji|línea}.\n\nPronto{uskoro|pronto} llegó{stigao je|llegar} el{—|el} electricista{električar|electricista}. Arregló{popravio je|arreglar} el{—|el} cable{kabl|cable} y{i|y} conectó{priključio je|conectar} el{—|el} contador{brojilo|contador}. Por{konačno|por}  fin{—|fin} encendimos{upalili smo|encender} la{—|el} luz{svetlo|luz}. Mañana{sutra|mañana} hay{treba|haber} que{—|que} ahorrar{da štedimo|ahorrar} energía{energiju|energía}."
+    }
+}

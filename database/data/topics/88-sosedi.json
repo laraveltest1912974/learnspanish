@@ -1,0 +1,313 @@
+{
+    "slug": "sosedi",
+    "name_es": "Los vecinos y el patio",
+    "name_sr": "Komšije i dvorište",
+    "description": "Komšije, ulaz, igralište i život u zgradi",
+    "words": [
+        [
+            "el vecino",
+            "komšija",
+            "Mi vecino trabaja de médico.",
+            "Moj komšija radi kao lekar."
+        ],
+        [
+            "la vecina",
+            "komšinica",
+            "La vecina hornea empanadas.",
+            "Komšinica peče pite."
+        ],
+        [
+            "el patio",
+            "dvorište",
+            "Los niños juegan en el patio.",
+            "U dvorištu se igraju deca."
+        ],
+        [
+            "el portal",
+            "ulaz",
+            "Nuestro portal está limpio.",
+            "Naš ulaz je čist."
+        ],
+        [
+            "la escalera",
+            "stepenište",
+            "La escalera es ancha.",
+            "Stepenište je široko."
+        ],
+        [
+            "el ascensor",
+            "lift",
+            "El ascensor no funciona.",
+            "Lift ne radi."
+        ],
+        [
+            "la planta",
+            "sprat",
+            "Vivo en la quinta planta.",
+            "Živim na petom spratu."
+        ],
+        [
+            "el piso",
+            "stan",
+            "Nuestro piso está en la segunda planta.",
+            "Naš stan je na drugom spratu."
+        ],
+        [
+            "la puerta",
+            "vrata",
+            "La puerta está cerrada.",
+            "Vrata su zatvorena."
+        ],
+        [
+            "el timbre",
+            "zvono",
+            "El timbre suena fuerte.",
+            "Zvono na vratima je glasno."
+        ],
+        [
+            "el portero automático",
+            "interfon",
+            "El portero automático funciona.",
+            "Interfon radi."
+        ],
+        [
+            "el buzón",
+            "sandučić",
+            "En el buzón hay una carta.",
+            "U sandučetu je pismo."
+        ],
+        [
+            "el banco",
+            "klupica",
+            "Junto al portal hay un banco.",
+            "Kod ulaza stoji klupica."
+        ],
+        [
+            "el arenero",
+            "peskovnik",
+            "El pequeño juega en el arenero.",
+            "Mališan se igra u peskovniku."
+        ],
+        [
+            "el columpio",
+            "ljuljaška",
+            "La niña está en el columpio.",
+            "Devojčica sedi na ljuljaški."
+        ],
+        [
+            "el tobogán",
+            "tobogan",
+            "Los niños se deslizan por el tobogán.",
+            "Deca se spuštaju niz tobogan."
+        ],
+        [
+            "el parque infantil",
+            "igralište",
+            "El parque infantil es nuevo.",
+            "Dečje igralište je novo."
+        ],
+        [
+            "el parterre",
+            "cvetnjak",
+            "En el parterre crecen flores.",
+            "Na cvetnjaku raste cveće."
+        ],
+        [
+            "el árbol",
+            "drvo",
+            "En el patio crece un árbol.",
+            "U dvorištu raste drvo."
+        ],
+        [
+            "el arbusto",
+            "žbun",
+            "Un gato duerme detrás del arbusto.",
+            "Iza žbuna spava mačak."
+        ],
+        [
+            "la valla",
+            "ograda",
+            "El patio está rodeado por una valla.",
+            "Dvorište je ograđeno."
+        ],
+        [
+            "la verja",
+            "kapija",
+            "La verja está abierta.",
+            "Kapija je otvorena."
+        ],
+        [
+            "el garaje",
+            "garaža",
+            "El coche está en el garaje.",
+            "Auto stoji u garaži."
+        ],
+        [
+            "el aparcamiento",
+            "parking",
+            "El aparcamiento está lleno.",
+            "Parking je pun."
+        ],
+        [
+            "el coche",
+            "auto",
+            "¿De quién es este coche?",
+            "Čiji je ovo auto?"
+        ],
+        [
+            "el cochecito",
+            "dečja kolica",
+            "Mamá pasea con un cochecito.",
+            "Mama šeta sa kolicima."
+        ],
+        [
+            "el perro",
+            "pas",
+            "El perro del vecino ladra.",
+            "Komšijski pas laje."
+        ],
+        [
+            "el gato",
+            "mačka",
+            "El gato duerme en el banco.",
+            "Mačka spava na klupici."
+        ],
+        [
+            "la paloma",
+            "golub",
+            "Las palomas están en el tejado.",
+            "Golubovi sede na krovu."
+        ],
+        [
+            "el ruido",
+            "buka",
+            "El ruido no me deja dormir.",
+            "Buka smeta pri spavanju."
+        ],
+        [
+            "el silencio",
+            "tišina",
+            "Por la noche el patio está en silencio.",
+            "Uveče je u dvorištu tišina."
+        ],
+        [
+            "la música",
+            "muzika",
+            "La música suena fuerte.",
+            "Muzika svira glasno."
+        ],
+        [
+            "la fiesta",
+            "praznik",
+            "En el patio hay una fiesta.",
+            "U dvorištu je praznik."
+        ],
+        [
+            "la ayuda",
+            "pomoć",
+            "Los vecinos necesitan ayuda.",
+            "Komšijama je potrebna pomoć."
+        ],
+        [
+            "el ruego",
+            "molba",
+            "Tengo un ruego para ti.",
+            "Imam molbu za vas."
+        ],
+        [
+            "saludarse",
+            "pozdravljati se",
+            "Los vecinos se saludan por la mañana.",
+            "Komšije se pozdravljaju ujutru."
+        ],
+        [
+            "conocerse",
+            "upoznavati se",
+            "Nos estamos conociendo con los nuevos vecinos.",
+            "Upoznajemo nove komšije."
+        ],
+        [
+            "charlar",
+            "razgovarati",
+            "Las abuelas charlan en el banco.",
+            "Bake razgovaraju na klupici."
+        ],
+        [
+            "ayudar",
+            "pomagati",
+            "El vecino ayuda a llevar las bolsas.",
+            "Komšija pomaže da se nose torbe."
+        ],
+        [
+            "prestar",
+            "pozajmljivati",
+            "El vecino presta un poco de sal.",
+            "Komšinica pozajmljuje so."
+        ],
+        [
+            "molestar",
+            "smetati",
+            "No molestes a los vecinos.",
+            "Ne smetaj komšijama."
+        ],
+        [
+            "hacer ruido",
+            "praviti buku",
+            "Los niños hacen ruido en el patio.",
+            "Deca prave buku u dvorištu."
+        ],
+        [
+            "pasear",
+            "šetati",
+            "Paseamos por el patio.",
+            "Šetamo po dvorištu."
+        ],
+        [
+            "jugar",
+            "igrati se",
+            "Los niños juegan en el parque.",
+            "Deca se igraju na igralištu."
+        ],
+        [
+            "limpiar",
+            "čistiti",
+            "Los vecinos limpian el patio.",
+            "Komšije čiste dvorište."
+        ],
+        [
+            "la basura",
+            "đubre",
+            "La basura se saca por la noche.",
+            "Đubre se iznosi uveče."
+        ],
+        [
+            "educado",
+            "učtiv",
+            "Nuestro vecino es muy educado.",
+            "Naš komšija je veoma učtiv."
+        ],
+        [
+            "amable",
+            "dobar",
+            "La vecina es una mujer amable.",
+            "Komšinica je dobra žena."
+        ],
+        [
+            "ruidoso",
+            "bučan",
+            "Hoy el patio está ruidoso.",
+            "Dvorište je danas bučno."
+        ],
+        [
+            "tranquilo",
+            "tih",
+            "Tenemos un patio tranquilo.",
+            "Imamo tiho dvorište."
+        ]
+    ],
+    "story": {
+        "title_es": "Nuestro patio",
+        "title_sr": "Naše dvorište",
+        "text": "Vivo{živim|vivir} en{u|en} un{jednom|un} edificio{zgradi|edificio} grande{velikoj|grande}. Nuestro{naše|nuestro} piso{stan|piso} está{je|estar} en{na|en} la{—|el} quinta{petom|quinto} planta{spratu|planta}. Cada{svako|cada} día{jutro|día} bajo{silazim|bajar} por{niz|por} la{—|el} escalera{stepenište|escalera} o{ili|o} en{liftom|en} el{—|el} ascensor{—|ascensor}, y{i|y} saludo{pozdravljam|saludar} a{—|a} los{—|el} vecinos{komšije|vecino}.\n\nEn{u|en} el{—|el} patio{dvorištu|patio} hay{ima|haber} un{jedan|un} parque{igralište|parque} infantil{—|infantil} con{sa|con} un{jednim|un} columpio{ljuljaškom|columpio} y{i|y} un{jednim|un} tobogán{toboganom|tobogán}. Los{—|el} niños{deca|niño} juegan{igraju se|jugar} en{u|en} el{—|el} arenero{peskovniku|arenero}, y{i|y} las{—|el} abuelas{bake|abuela} charlan{razgovaraju|charlar} en{na|en} el{—|el} banco{klupi|banco}. Un{jedan|un} gato{mačak|gato} duerme{spava|dormir} detrás{iza|detrás} del{—|de} arbusto{žbuna|arbusto}.\n\nLa{—|el} vecina{komšinica|vecina} hornea{peče|hornear} empanadas{pite|empanada} y{i|y} nos{nam|nos} presta{pozajmljuje|prestar} sal{so|sal}. Los{—|el} vecinos{komšije|vecino} se{se|se} ayudan{pomažu|ayudar} siempre{uvek|siempre}. ¡Qué{kakvo|qué} patio{dvorište|patio} tan{tako|tan} tranquilo{mirno|tranquilo}!"
+    }
+}

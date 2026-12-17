@@ -1,0 +1,210 @@
+{
+    "name": "Neighbours and the yard",
+    "description": "Neighbours, the entrance, the playground and life in a building",
+    "words": [
+        [
+            "neighbour",
+            "My neighbour works as a doctor."
+        ],
+        [
+            "female neighbour",
+            "The neighbour bakes pies."
+        ],
+        [
+            "yard",
+            "Children are playing in the yard."
+        ],
+        [
+            "entrance",
+            "Our entrance is clean."
+        ],
+        [
+            "staircase",
+            "The staircase is wide."
+        ],
+        [
+            "lift",
+            "The lift is not working."
+        ],
+        [
+            "floor",
+            "I live on the fifth floor."
+        ],
+        [
+            "flat",
+            "Our flat is on the second floor."
+        ],
+        [
+            "door",
+            "The door is closed."
+        ],
+        [
+            "doorbell",
+            "The doorbell is loud."
+        ],
+        [
+            "intercom",
+            "The intercom works."
+        ],
+        [
+            "letterbox",
+            "There is a letter in the letterbox."
+        ],
+        [
+            "bench",
+            "A bench stands by the entrance."
+        ],
+        [
+            "sandpit",
+            "The toddler plays in the sandpit."
+        ],
+        [
+            "swing",
+            "The girl sits on the swing."
+        ],
+        [
+            "slide",
+            "Children slide down the slide."
+        ],
+        [
+            "playground",
+            "The playground is new."
+        ],
+        [
+            "flower bed",
+            "Flowers grow in the flower bed."
+        ],
+        [
+            "tree",
+            "A tree grows in the yard."
+        ],
+        [
+            "bush",
+            "A cat sleeps behind the bush."
+        ],
+        [
+            "fence",
+            "The yard is surrounded by a fence."
+        ],
+        [
+            "gate",
+            "The gate is open."
+        ],
+        [
+            "garage",
+            "The car is in the garage."
+        ],
+        [
+            "car park",
+            "The car park is full."
+        ],
+        [
+            "car",
+            "Whose car is this?"
+        ],
+        [
+            "pram",
+            "Mom walks with a pram."
+        ],
+        [
+            "dog",
+            "The neighbour's dog is barking."
+        ],
+        [
+            "cat",
+            "The cat sleeps on the bench."
+        ],
+        [
+            "pigeon",
+            "Pigeons sit on the roof."
+        ],
+        [
+            "noise",
+            "The noise stops me sleeping."
+        ],
+        [
+            "silence",
+            "In the evening the yard is quiet."
+        ],
+        [
+            "music",
+            "The music is playing loudly."
+        ],
+        [
+            "holiday",
+            "There is a celebration in the yard."
+        ],
+        [
+            "help",
+            "The neighbours need help."
+        ],
+        [
+            "request",
+            "I have a request for you."
+        ],
+        [
+            "to greet",
+            "Neighbours greet each other in the morning."
+        ],
+        [
+            "to get acquainted",
+            "We are getting to know the new neighbours."
+        ],
+        [
+            "to chat",
+            "Grandmas chat on the bench."
+        ],
+        [
+            "to help",
+            "The neighbour helps carry bags."
+        ],
+        [
+            "to lend",
+            "The neighbour lends some salt."
+        ],
+        [
+            "to disturb",
+            "Don't disturb the neighbours."
+        ],
+        [
+            "to make noise",
+            "The children make noise in the yard."
+        ],
+        [
+            "to walk",
+            "We stroll in the yard."
+        ],
+        [
+            "to play",
+            "Children play on the playground."
+        ],
+        [
+            "to clean up",
+            "The neighbours clean the yard."
+        ],
+        [
+            "rubbish",
+            "The rubbish is taken out in the evening."
+        ],
+        [
+            "polite",
+            "Our neighbour is very polite."
+        ],
+        [
+            "kind",
+            "The neighbour is a kind woman."
+        ],
+        [
+            "noisy",
+            "The yard is noisy today."
+        ],
+        [
+            "quiet",
+            "We have a quiet yard."
+        ]
+    ],
+    "story": {
+        "title": "Our yard",
+        "text": "Vivo{I live} en{in} un{a} edificio{building} grande{big}. Nuestro{our} piso{flat} está{is} en{on} la{the} quinta{fifth} planta{floor}. Cada{every} día{day} bajo{I go down} por{by} la{the} escalera{staircase} o{or} en{by} el{the} ascensor{—}, y{and} saludo{I greet} a{—} los{the} vecinos{neighbours}.\n\nEn{in} el{the} patio{yard} hay{there is} un{a} parque{playground} infantil{—} con{with} un{a} columpio{swing} y{and} un{a} tobogán{slide}. Los{the} niños{children} juegan{play} en{in} el{the} arenero{sandpit}, y{and} las{the} abuelas{grandmothers} charlan{chat} en{on} el{the} banco{bench}. Un{a} gato{cat} duerme{sleeps} detrás{behind} del{of the} arbusto{bush}.\n\nLa{the} vecina{neighbour} hornea{bakes} empanadas{pies} y{and} nos{us} presta{lends} sal{salt}. Los{the} vecinos{neighbours} se{—} ayudan{help} siempre{always}. ¡Qué{what a} patio{yard} tan{so} tranquilo{quiet}!"
+    }
+}

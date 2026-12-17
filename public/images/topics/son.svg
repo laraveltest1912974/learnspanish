@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- stars -->
+  <g fill="#fde68a">
+    <path d="M40 40 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z"/>
+    <path d="M120 24 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2z"/>
+    <path d="M200 52 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2z"/>
+    <circle cx="90" cy="70" r="2"/><circle cx="170" cy="30" r="2"/><circle cx="296" cy="100" r="2"/><circle cx="20" cy="110" r="2"/>
+  </g>
+  <!-- moon -->
+  <path d="M268 28 a34 34 0 1 0 22 62 a28 28 0 1 1 -22 -62z" fill="#fef9c3"/>
+  <!-- window frame -->
+  <rect x="190" y="16" width="0" height="0"/>
+  <!-- bed -->
+  <rect y="132" width="320" height="68" fill="#312e81"/>
+  <rect x="24" y="96" width="14" height="86" rx="4" fill="#92400e"/>
+  <rect x="24" y="118" width="264" height="52" rx="10" fill="#8b5cf6"/>
+  <rect x="38" y="104" width="84" height="30" rx="14" fill="#f8fafc"/>
+  <path d="M120 118 h160 q8 0 8 10 v36 H120z" fill="#6d28d9"/>
+  <path d="M140 118 q10 14 0 46 M180 118 q10 14 0 46 M220 118 q10 14 0 46" stroke="#a78bfa" stroke-width="3" fill="none" opacity=".7"/>
+  <!-- sleeper -->
+  <circle cx="86" cy="112" r="18" fill="#fcd9a8"/>
+  <path d="M68 108 q18 -20 36 0 q-18 -6 -36 0z" fill="#7c2d12"/>
+  <path d="M78 114 q4 3 8 0 M92 114 q4 3 8 0" stroke="#1e293b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Z z z -->
+  <g fill="#c4b5fd" font-family="sans-serif" font-weight="700">
+    <text x="112" y="86" font-size="26">Z</text>
+    <text x="140" y="62" font-size="20">z</text>
+    <text x="160" y="44" font-size="15">z</text>
+  </g>
+</svg>

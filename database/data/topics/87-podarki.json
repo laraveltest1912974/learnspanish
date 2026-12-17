@@ -1,0 +1,313 @@
+{
+    "slug": "podarki",
+    "name_es": "Los regalos",
+    "name_sr": "Pokloni",
+    "description": "Pokloni, pakovanje, iznenađenja i čestitke",
+    "words": [
+        [
+            "el regalo",
+            "poklon",
+            "Este es un regalo para ti.",
+            "Ovo je poklon za tebe."
+        ],
+        [
+            "la sorpresa",
+            "iznenađenje",
+            "Será una sorpresa.",
+            "Ovo će biti iznenađenje."
+        ],
+        [
+            "la caja",
+            "kutija",
+            "El regalo está en una caja.",
+            "Poklon je u kutiji."
+        ],
+        [
+            "el envoltorio",
+            "ambalaža",
+            "El envoltorio es muy bonito.",
+            "Ambalaža je veoma lepa."
+        ],
+        [
+            "el lazo",
+            "mašna",
+            "En la caja hay un lazo rojo.",
+            "Na kutiji je crvena mašna."
+        ],
+        [
+            "la cinta",
+            "traka",
+            "La cinta es dorada.",
+            "Traka je zlatna."
+        ],
+        [
+            "la tarjeta",
+            "čestitka",
+            "La tarjeta tiene palabras cariñosas.",
+            "U čestitki su tople reči."
+        ],
+        [
+            "el ramo",
+            "buket",
+            "He comprado un ramo de rosas.",
+            "Kupio sam buket ruža."
+        ],
+        [
+            "los caramelos",
+            "bombone",
+            "A los niños les encantan los caramelos.",
+            "Deca vole bombone."
+        ],
+        [
+            "el chocolate",
+            "čokolada",
+            "El chocolate está muy rico.",
+            "Čokolada je veoma ukusna."
+        ],
+        [
+            "el juguete",
+            "igračka",
+            "El osito es un juguete favorito.",
+            "Meda je omiljena igračka."
+        ],
+        [
+            "el libro",
+            "knjiga",
+            "Un libro es un buen regalo.",
+            "Knjiga je dobar poklon."
+        ],
+        [
+            "el reloj",
+            "sat",
+            "El reloj es exacto.",
+            "Sat tačno ide."
+        ],
+        [
+            "la joya",
+            "nakit",
+            "Es una joya preciosa.",
+            "Ovo je lep nakit."
+        ],
+        [
+            "el perfume",
+            "parfem",
+            "El perfume huele a flores.",
+            "Parfem miriše na cveće."
+        ],
+        [
+            "la bufanda",
+            "šal",
+            "La bufanda es cálida y suave.",
+            "Šal je topao i mekan."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Los guantes son de cuero.",
+            "Rukavice su od kože."
+        ],
+        [
+            "el bolso",
+            "torba",
+            "El bolso es muy cómodo.",
+            "Torba je veoma udobna."
+        ],
+        [
+            "la cartera",
+            "novčanik",
+            "La cartera es de cuero.",
+            "Novčanik je od kože."
+        ],
+        [
+            "el álbum",
+            "album",
+            "Un álbum de fotos es un buen regalo.",
+            "Foto-album je prijatan poklon."
+        ],
+        [
+            "la vela",
+            "sveća",
+            "La vela aromática huele a vainilla.",
+            "Mirisna sveća miriše na vanilu."
+        ],
+        [
+            "el recuerdo",
+            "suvenir",
+            "Traje un recuerdo de Rusia.",
+            "Doneo sam suvenir iz Rusije."
+        ],
+        [
+            "el imán",
+            "magnet",
+            "El imán está en la nevera.",
+            "Magnet visi na frižideru."
+        ],
+        [
+            "la taza",
+            "šolja",
+            "Una taza con su nombre.",
+            "Šolja sa njenim imenom."
+        ],
+        [
+            "el santo",
+            "imendan",
+            "Mi santo es mañana.",
+            "Sutra mi je imendan."
+        ],
+        [
+            "el aniversario",
+            "jubilej",
+            "La abuela cumple un aniversario.",
+            "Baka ima jubilej."
+        ],
+        [
+            "la Navidad",
+            "Božić",
+            "En Navidad se hacen regalos.",
+            "Za Božić se poklanjaju pokloni."
+        ],
+        [
+            "la fiesta",
+            "praznik",
+            "Hoy es una gran fiesta.",
+            "Danas je veliki praznik."
+        ],
+        [
+            "el invitado",
+            "gost",
+            "El invitado trajo flores.",
+            "Gost je doneo cveće."
+        ],
+        [
+            "la felicitación",
+            "čestitka (poruka)",
+            "Leo la felicitación en voz alta.",
+            "Pročitao sam čestitku naglas."
+        ],
+        [
+            "el deseo",
+            "želja",
+            "Pide un deseo.",
+            "Zaželi želju."
+        ],
+        [
+            "la alegría",
+            "radost",
+            "¡Qué alegría!",
+            "Kakva radost!"
+        ],
+        [
+            "la gratitud",
+            "zahvalnost",
+            "Expreso mi gratitud.",
+            "Izražavam zahvalnost."
+        ],
+        [
+            "la atención",
+            "pažnja",
+            "La atención vale más que un regalo.",
+            "Pažnja je vrednija od poklona."
+        ],
+        [
+            "regalar",
+            "poklanjati",
+            "Nos gusta regalar flores.",
+            "Volimo da poklanjamo cveće."
+        ],
+        [
+            "recibir",
+            "primati",
+            "Es agradable recibir regalos.",
+            "Prijatno je primati poklone."
+        ],
+        [
+            "envolver",
+            "pakovati",
+            "Estoy envolviendo el libro.",
+            "Pakujem knjigu."
+        ],
+        [
+            "atar",
+            "vezati",
+            "Mamá ata un lazo.",
+            "Mama vezuje mašnu."
+        ],
+        [
+            "abrir",
+            "otvarati",
+            "Los niños abren las cajas.",
+            "Deca otvaraju kutije."
+        ],
+        [
+            "desenvolver",
+            "odmotavati",
+            "Ella desenvuelve el regalo.",
+            "Ona odmotava poklon."
+        ],
+        [
+            "adivinar",
+            "pogađati",
+            "Intenta adivinar.",
+            "Pokušaj da pogodiš."
+        ],
+        [
+            "elegir",
+            "birati",
+            "Elegimos un regalo para mamá.",
+            "Biramo poklon za mamu."
+        ],
+        [
+            "comprar",
+            "kupovati",
+            "Compro flores.",
+            "Kupujem cveće."
+        ],
+        [
+            "esconder",
+            "kriti",
+            "Papá esconde el regalo.",
+            "Tata krije poklon."
+        ],
+        [
+            "sorprender",
+            "iznenađivati",
+            "Quiero sorprender a mamá.",
+            "Hoću da iznenadim mamu."
+        ],
+        [
+            "alegrar",
+            "radovati",
+            "El regalo alegra a mamá.",
+            "Poklon raduje mamu."
+        ],
+        [
+            "agradecer",
+            "zahvaljivati",
+            "Mamá nos lo agradece.",
+            "Mama nam zahvaljuje."
+        ],
+        [
+            "agradable",
+            "prijatan",
+            "Es una sorpresa agradable.",
+            "Ovo je prijatno iznenađenje."
+        ],
+        [
+            "caro",
+            "skup",
+            "No hace falta un regalo caro.",
+            "Skup poklon nije obavezan."
+        ],
+        [
+            "festivo",
+            "svečan",
+            "En la mesa hay una tarta festiva.",
+            "Na stolu je svečana torta."
+        ]
+    ],
+    "story": {
+        "title_es": "Un regalo para mamá",
+        "title_sr": "Poklon za mamu",
+        "text": "Mañana{sutra|mañana} es{je|ser} el{—|el} cumpleaños{rođendan|cumpleaños} de{—|de} mamá{mame|mamá}. Con{sa|con} papá{tatom|papá} elegimos{biramo|elegir} un{jedan|un} regalo{poklon|regalo}. Compramos{kupujemo|comprar} un{jedan|un} ramo{buket|ramo} de{—|de} rosas{ruža|rosa}, una{jednu|un} bufanda{šal|bufanda} cálida{toplu|cálido} y{i|y} un{jedan|un} libro{knjigu|libro}.\n\nEn{kod|en} casa{kuće|casa} envuelvo{pakujem|envolver} el{—|el} libro{knjigu|libro} y{i|y} ato{vezujem|atar} un{jednu|un} lazo{mašnu|lazo} rojo{crvenu|rojo} en{na|en} la{—|el} caja{kutiju|caja}. Papá{tata|papá} esconde{krije|esconder} el{—|el} regalo{poklon|regalo}: quiere{želi|querer} sorprender{da iznenadi|sorprender} a{—|a} mamá{mamu|mamá}. Yo{ja|yo} escribo{pišem|escribir} una{jednu|un} tarjeta{čestitku|tarjeta} con{sa|con} un{jednom|un} deseo{željom|deseo}.\n\nPor{ujutru|por} la{—|el} mañana{jutro|mañana} mamá{mama|mamá} abre{otvara|abrir} la{—|el} caja{kutiju|caja}. ¡Qué{kakva|qué} sorpresa{iznenađenje|sorpresa}! Ella{ona|ella} sonríe{se smeši|sonreír} y{i|y} nos{nam|nos} dice{kaže|decir}: «Gracias{hvala|gracias}». Su{njena|su} alegría{radost|alegría} es{je|ser} el{—|el} mejor{najbolji|mejor} regalo{poklon|regalo}."
+    }
+}

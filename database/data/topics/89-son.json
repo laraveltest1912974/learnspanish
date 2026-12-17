@@ -1,0 +1,313 @@
+{
+    "slug": "son",
+    "name_es": "El sueño y los sueños",
+    "name_sr": "San i spavanje",
+    "description": "Spavanje, snovi, noć i jutarnje buđenje",
+    "words": [
+        [
+            "el sueño",
+            "san",
+            "Un sueño profundo es sano.",
+            "Čvrst san je koristan."
+        ],
+        [
+            "la ensoñación",
+            "snoviđenje",
+            "Tuve una ensoñación extraña.",
+            "Usnio sam čudno snoviđenje."
+        ],
+        [
+            "la pesadilla",
+            "noćna mora",
+            "El niño tuvo una pesadilla.",
+            "Detetu se prisnila noćna mora."
+        ],
+        [
+            "la noche",
+            "noć",
+            "La noche es oscura y tranquila.",
+            "Noć je tamna i tiha."
+        ],
+        [
+            "la cama",
+            "postelja",
+            "La cama ya está hecha.",
+            "Postelja je već spremna."
+        ],
+        [
+            "el somier",
+            "krevet",
+            "El somier está junto a la ventana.",
+            "Krevet stoji kraj prozora."
+        ],
+        [
+            "la almohada",
+            "jastuk",
+            "La almohada es blanda.",
+            "Jastuk je mekan."
+        ],
+        [
+            "la manta",
+            "ćebe",
+            "Bajo la manta hace calor.",
+            "Pod ćebetom je toplo."
+        ],
+        [
+            "el pijama",
+            "pidžama",
+            "Me pongo el pijama.",
+            "Oblačim pidžamu."
+        ],
+        [
+            "el despertador",
+            "budilica",
+            "El despertador suena a las siete.",
+            "Budilica zvoni u sedam."
+        ],
+        [
+            "el silencio",
+            "tišina",
+            "En la casa hay silencio.",
+            "U kući je tišina."
+        ],
+        [
+            "la oscuridad",
+            "mrak",
+            "El niño tiene miedo a la oscuridad.",
+            "Dete se boji mraka."
+        ],
+        [
+            "la luna",
+            "mesec",
+            "La luna brilla por la ventana.",
+            "Mesec sija kroz prozor."
+        ],
+        [
+            "la estrella",
+            "zvezda",
+            "En el cielo hay muchas estrellas.",
+            "Na nebu ima mnogo zvezda."
+        ],
+        [
+            "la nana",
+            "uspavanka",
+            "Mamá canta una nana.",
+            "Mama peva uspavanku."
+        ],
+        [
+            "el cuento",
+            "bajka",
+            "Papá lee un cuento.",
+            "Tata čita bajku."
+        ],
+        [
+            "el cansancio",
+            "umor",
+            "El cansancio es fuerte.",
+            "Umor je jak."
+        ],
+        [
+            "el bostezo",
+            "zevanje",
+            "El bostezo es contagioso.",
+            "Zevanje je zarazno."
+        ],
+        [
+            "el ronquido",
+            "hrkanje",
+            "El ronquido no me deja dormir.",
+            "Hrkanje smeta pri spavanju."
+        ],
+        [
+            "el insomnio",
+            "nesanica",
+            "El abuelo tiene insomnio.",
+            "Deda ima nesanicu."
+        ],
+        [
+            "el reposo",
+            "odmor",
+            "Todos necesitan reposo.",
+            "Odmor je potreban svima."
+        ],
+        [
+            "la rutina",
+            "režim",
+            "Tengo una rutina estricta.",
+            "Imam strog režim."
+        ],
+        [
+            "el atardecer",
+            "veče",
+            "El atardecer es tranquilo.",
+            "Veče je tiho."
+        ],
+        [
+            "la mañana",
+            "jutro",
+            "La mañana empieza temprano.",
+            "Jutro počinje rano."
+        ],
+        [
+            "el alba",
+            "zora",
+            "Al alba cantan los pájaros.",
+            "U zoru pevaju ptice."
+        ],
+        [
+            "la medianoche",
+            "ponoć",
+            "Ya es medianoche.",
+            "Već je ponoć."
+        ],
+        [
+            "dormir",
+            "spavati",
+            "Los niños duermen.",
+            "Deca spavaju."
+        ],
+        [
+            "dormirse",
+            "zaspati",
+            "Me duermo rápido.",
+            "Brzo zaspim."
+        ],
+        [
+            "despertarse",
+            "buditi se",
+            "Me despierto a las siete.",
+            "Budim se u sedam."
+        ],
+        [
+            "acostarse",
+            "ležati (leći)",
+            "Los niños se acuestan a las nueve.",
+            "Deca liježu u devet."
+        ],
+        [
+            "levantarse",
+            "ustajati",
+            "Cuesta levantarse temprano.",
+            "Teško je rano ustajati."
+        ],
+        [
+            "bostezar",
+            "zevati",
+            "El pequeño empezó a bostezar.",
+            "Mališan je počeo da zeva."
+        ],
+        [
+            "roncar",
+            "hrkati",
+            "El abuelo ronca.",
+            "Deda hrče."
+        ],
+        [
+            "fantasear",
+            "sanjariti",
+            "A ella le encanta fantasear.",
+            "Ona voli da sanjari."
+        ],
+        [
+            "dormitar",
+            "dremati",
+            "El gato dormita en el sofá.",
+            "Mačak drema na kauču."
+        ],
+        [
+            "despertar",
+            "buditi",
+            "No despiertes al bebé.",
+            "Ne budi dete."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Hay que descansar después del trabajo.",
+            "Treba se odmarati posle posla."
+        ],
+        [
+            "apagar",
+            "gasiti",
+            "Antes de dormir apago la luz.",
+            "Pred spavanje gasim svetlo."
+        ],
+        [
+            "cerrar",
+            "zatvarati",
+            "Cierro los ojos.",
+            "Zatvaram oči."
+        ],
+        [
+            "dulce",
+            "sladak",
+            "¡Dulces sueños!",
+            "Slatke snove!"
+        ],
+        [
+            "profundo",
+            "čvrst",
+            "El niño duerme profundamente.",
+            "Dete ima čvrst san."
+        ],
+        [
+            "inquieto",
+            "nemiran",
+            "El sueño fue inquieto.",
+            "San je bio nemiran."
+        ],
+        [
+            "tranquilo",
+            "tih",
+            "Una noche tranquila.",
+            "Tiho veče."
+        ],
+        [
+            "lunar",
+            "mesečev",
+            "La luz lunar cae sobre la cama.",
+            "Mesečeva svetlost pada na krevet."
+        ],
+        [
+            "cálido",
+            "topao",
+            "La manta es cálida.",
+            "Ćebe je toplo."
+        ],
+        [
+            "cómodo",
+            "udoban",
+            "La cama es cómoda.",
+            "Krevet je udoban."
+        ],
+        [
+            "somnoliento",
+            "pospan",
+            "El pequeño está somnoliento.",
+            "Mališan je pospan."
+        ],
+        [
+            "cansado",
+            "umoran",
+            "Papá está cansado.",
+            "Tata je umoran."
+        ],
+        [
+            "despierto",
+            "žustar",
+            "Por la mañana estoy despierto.",
+            "Ujutru sam žustar."
+        ],
+        [
+            "sano",
+            "zdrav",
+            "El sueño sano es importante.",
+            "Zdrav san je važan."
+        ]
+    ],
+    "story": {
+        "title_es": "Buenas noches",
+        "title_sr": "Laku noć",
+        "text": "Por{uveče|por} la{—|el} noche{noć|noche} la{—|el} casa{kuća|casa} está{je|estar} en{u|en} silencio{tišini|silencio}. Los{—|el} niños{deca|niño} están{su|estar} cansados{umorna|cansado} y{i|y} se{se|se} acuestan{liježu|acostarse} a{u|a} las{—|el} nueve{devet|nueve}. Me{mi|me} pongo{stavljam|poner} el{—|el} pijama{pidžamu|pijama} y{i|y} me{se|me} meto{ulazim|meterse} en{u|en} la{—|el} cama{krevet|cama}.\n\nMamá{mama|mamá} canta{peva|cantar} una{jednu|un} nana{uspavanku|nana} y{i|y} papá{tata|papá} lee{čita|leer} un{jednu|un} cuento{bajku|cuento}. La{—|el} luna{mesec|luna} brilla{sija|brillar} por{kroz|por} la{—|el} ventana{prozor|ventana} y{i|y} se{se|se} ven{vide|ver} las{—|el} estrellas{zvezde|estrella}. Bostezo{zevam|bostezar}, cierro{zatvaram|cerrar} los{—|el} ojos{oči|ojo} y{i|y} me{—|me} duermo{zaspim|dormirse} rápido{brzo|rápido}.\n\nPor{ujutru|por} la{—|el} mañana{jutro|mañana} suena{zvoni|sonar} el{—|el} despertador{budilica|despertador}. Me{se|me} despierto{budim|despertarse} descansado{odmoran|descansado} y{i|y} me{se|me} levanto{ustajem|levantarse}. ¡Un{jedan|un} sueño{san|sueño} sano{zdrav|sano} es{je|ser} muy{veoma|muy} importante{važan|importante}!"
+    }
+}

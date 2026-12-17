@@ -1,0 +1,210 @@
+{
+    "name": "Materials",
+    "description": "Wood, metal, glass, fabrics and their properties",
+    "words": [
+        [
+            "material",
+            "This material is very strong."
+        ],
+        [
+            "wood",
+            "The chair is made of wood."
+        ],
+        [
+            "metal",
+            "Metal gleams in the sun."
+        ],
+        [
+            "iron",
+            "Iron rusts quickly."
+        ],
+        [
+            "steel",
+            "The knife is made of steel."
+        ],
+        [
+            "copper",
+            "Copper conducts current well."
+        ],
+        [
+            "aluminium",
+            "Aluminium is very light."
+        ],
+        [
+            "gold",
+            "The ring is made of gold."
+        ],
+        [
+            "silver",
+            "The spoon is made of silver."
+        ],
+        [
+            "bronze",
+            "The monument is made of bronze."
+        ],
+        [
+            "glass",
+            "Glass is very fragile."
+        ],
+        [
+            "plastic",
+            "The bottle is made of plastic."
+        ],
+        [
+            "rubber",
+            "Rubber is soft and flexible."
+        ],
+        [
+            "paper",
+            "The paper is thin."
+        ],
+        [
+            "cardboard",
+            "The box is made of cardboard."
+        ],
+        [
+            "fabric",
+            "The fabric for the dress is soft."
+        ],
+        [
+            "leather",
+            "The bag is made of leather."
+        ],
+        [
+            "fur",
+            "Fur is very warm."
+        ],
+        [
+            "wool",
+            "The scarf is made of wool."
+        ],
+        [
+            "cotton",
+            "The shirt is made of cotton."
+        ],
+        [
+            "silk",
+            "Silk is very smooth."
+        ],
+        [
+            "linen",
+            "People wear linen in summer."
+        ],
+        [
+            "stone",
+            "The wall is made of stone."
+        ],
+        [
+            "marble",
+            "The floor is made of marble."
+        ],
+        [
+            "granite",
+            "Granite is very hard."
+        ],
+        [
+            "clay",
+            "Pots are made from clay."
+        ],
+        [
+            "ceramics",
+            "This cup is made of ceramic."
+        ],
+        [
+            "porcelain",
+            "Porcelain is very thin."
+        ],
+        [
+            "brick",
+            "The brick is red."
+        ],
+        [
+            "concrete",
+            "Concrete is very strong."
+        ],
+        [
+            "sand",
+            "Glass is made from sand."
+        ],
+        [
+            "cement",
+            "Cement is mixed with water."
+        ],
+        [
+            "varnish",
+            "Varnish protects wood."
+        ],
+        [
+            "glue",
+            "The glue dries quickly."
+        ],
+        [
+            "wax",
+            "Candles are made of wax."
+        ],
+        [
+            "oil",
+            "Plastic is made from oil."
+        ],
+        [
+            "coal",
+            "Coal is black."
+        ],
+        [
+            "hard",
+            "Stone is hard."
+        ],
+        [
+            "soft",
+            "Fur is soft."
+        ],
+        [
+            "light",
+            "Aluminium is light."
+        ],
+        [
+            "heavy",
+            "Iron is heavy."
+        ],
+        [
+            "durable",
+            "Steel is very durable."
+        ],
+        [
+            "fragile",
+            "Glass is fragile."
+        ],
+        [
+            "flexible",
+            "Rubber is flexible."
+        ],
+        [
+            "smooth",
+            "Marble is smooth."
+        ],
+        [
+            "rough",
+            "The paper is rough."
+        ],
+        [
+            "transparent",
+            "Glass is transparent."
+        ],
+        [
+            "shiny",
+            "Gold is shiny."
+        ],
+        [
+            "natural",
+            "This is natural leather."
+        ],
+        [
+            "artificial",
+            "This is artificial fur."
+        ]
+    ],
+    "story": {
+        "title": "The workshop",
+        "text": "En{in} el{the} taller{workshop} de{of} mi{my} abuelo{grandfather} hay{there are} muchos{many} materiales{materials}. La{the} madera{wood} es{is} blanda{soft} y{and} huele{smells} bien{nice}. El{the} hierro{iron} es{is} pesado{heavy}, pero{but} el{the} acero{steel} es{is} más{more} resistente{durable}.\n\nSobre{on} la{the} mesa{table} hay{there is} una{a} lata{tin} de{of} barniz{varnish} y{and} un{a} tubo{tube} de{of} pegamento{glue}. El{the} abuelo{grandfather} trabaja{works} también{also} con{with} cobre{copper} y{and} aluminio{aluminium}. El{the} aluminio{aluminium} es{is} ligero{light}.\n\nEn{on} la{the} ventana{window} hay{there is} un{a} vidrio{glass} transparente{transparent}, pero{but} el{the} vidrio{glass} es{is} frágil{fragile}. El{the} abuelo{grandfather} me{me} enseña{shows} el{the} cuero{leather} natural{natural} y{and} la{the} lana{wool}. ¡Cada{each} material{material} tiene{has} su{its} historia{story}!"
+    }
+}

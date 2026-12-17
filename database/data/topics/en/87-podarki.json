@@ -1,0 +1,210 @@
+{
+    "name": "Gifts",
+    "description": "Gifts, wrapping, surprises and greetings",
+    "words": [
+        [
+            "gift",
+            "This is a gift for you."
+        ],
+        [
+            "surprise",
+            "It will be a surprise."
+        ],
+        [
+            "box",
+            "The gift is in a box."
+        ],
+        [
+            "wrapping",
+            "The wrapping is very pretty."
+        ],
+        [
+            "bow",
+            "There is a red bow on the box."
+        ],
+        [
+            "ribbon",
+            "The ribbon is golden."
+        ],
+        [
+            "card",
+            "The card has warm words."
+        ],
+        [
+            "bouquet",
+            "I bought a bouquet of roses."
+        ],
+        [
+            "sweets",
+            "Children love sweets."
+        ],
+        [
+            "chocolate",
+            "The chocolate is very tasty."
+        ],
+        [
+            "toy",
+            "The teddy bear is a favourite toy."
+        ],
+        [
+            "book",
+            "A book is a good gift."
+        ],
+        [
+            "watch",
+            "The watch is accurate."
+        ],
+        [
+            "jewellery",
+            "This is a beautiful piece of jewellery."
+        ],
+        [
+            "perfume",
+            "The perfume smells of flowers."
+        ],
+        [
+            "scarf",
+            "The scarf is warm and soft."
+        ],
+        [
+            "gloves",
+            "The gloves are made of leather."
+        ],
+        [
+            "bag",
+            "The bag is very comfortable."
+        ],
+        [
+            "wallet",
+            "The wallet is made of leather."
+        ],
+        [
+            "album",
+            "A photo album is a nice gift."
+        ],
+        [
+            "candle",
+            "The scented candle smells of vanilla."
+        ],
+        [
+            "souvenir",
+            "I brought a souvenir from Russia."
+        ],
+        [
+            "magnet",
+            "The magnet is on the fridge."
+        ],
+        [
+            "mug",
+            "A mug with her name."
+        ],
+        [
+            "name day",
+            "My name day is tomorrow."
+        ],
+        [
+            "anniversary",
+            "Grandma has an anniversary."
+        ],
+        [
+            "Christmas",
+            "People give gifts at Christmas."
+        ],
+        [
+            "holiday",
+            "Today is a big holiday."
+        ],
+        [
+            "guest",
+            "The guest brought flowers."
+        ],
+        [
+            "greeting",
+            "I read the greeting aloud."
+        ],
+        [
+            "wish",
+            "Make a wish."
+        ],
+        [
+            "joy",
+            "What joy!"
+        ],
+        [
+            "gratitude",
+            "I express my gratitude."
+        ],
+        [
+            "attention",
+            "Attention is worth more than a gift."
+        ],
+        [
+            "to give",
+            "We love giving flowers."
+        ],
+        [
+            "to receive",
+            "It's nice to receive gifts."
+        ],
+        [
+            "to wrap",
+            "I am wrapping the book."
+        ],
+        [
+            "to tie",
+            "Mom ties a bow."
+        ],
+        [
+            "to open",
+            "The children open the boxes."
+        ],
+        [
+            "to unwrap",
+            "She unwraps the gift."
+        ],
+        [
+            "to guess",
+            "Try to guess."
+        ],
+        [
+            "to choose",
+            "We are choosing a gift for Mom."
+        ],
+        [
+            "to buy",
+            "I am buying flowers."
+        ],
+        [
+            "to hide",
+            "Dad hides the gift."
+        ],
+        [
+            "to surprise",
+            "I want to surprise Mom."
+        ],
+        [
+            "to please",
+            "The gift pleases Mom."
+        ],
+        [
+            "to thank",
+            "Mom thanks us."
+        ],
+        [
+            "pleasant",
+            "This is a pleasant surprise."
+        ],
+        [
+            "expensive",
+            "An expensive gift is not necessary."
+        ],
+        [
+            "festive",
+            "There is a festive cake on the table."
+        ]
+    ],
+    "story": {
+        "title": "A gift for Mom",
+        "text": "Mañana{tomorrow} es{is} el{the} cumpleaños{birthday} de{of} mamá{Mum}. Con{with} papá{Dad} elegimos{we choose} un{a} regalo{gift}. Compramos{we buy} un{a} ramo{bouquet} de{of} rosas{roses}, una{a} bufanda{scarf} cálida{warm} y{and} un{a} libro{book}.\n\nEn{at} casa{home} envuelvo{I wrap} el{the} libro{book} y{and} ato{I tie} un{a} lazo{bow} rojo{red} en{on} la{the} caja{box}. Papá{Dad} esconde{hides} el{the} regalo{gift}: quiere{he wants} sorprender{to surprise} a{—} mamá{Mum}. Yo{I} escribo{I write} una{a} tarjeta{card} con{with} un{a} deseo{wish}.\n\nPor{in} la{the} mañana{morning} mamá{Mum} abre{opens} la{the} caja{box}. ¡Qué{what a} sorpresa{surprise}! Ella{she} sonríe{smiles} y{and} nos{us} dice{says}: «Gracias{thank you}». Su{her} alegría{joy} es{is} el{the} mejor{best} regalo{gift}."
+    }
+}
