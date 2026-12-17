@@ -1,0 +1,313 @@
+{
+    "slug": "posao",
+    "name_es": "El trabajo",
+    "name_sr": "Posao",
+    "description": "Kancelarija, kolege, radno vreme i zanimanja",
+    "words": [
+        [
+            "el trabajo",
+            "posao",
+            "Mi trabajo me gusta mucho.",
+            "Moj posao mi se mnogo sviđa."
+        ],
+        [
+            "la profesión",
+            "zanimanje",
+            "¿Cuál es su profesión?",
+            "Koje je vaše zanimanje?"
+        ],
+        [
+            "el empleo",
+            "zaposlenje",
+            "Busco un empleo nuevo.",
+            "Tražim novo zaposlenje."
+        ],
+        [
+            "la empresa",
+            "firma",
+            "La empresa tiene cien empleados.",
+            "Firma ima sto zaposlenih."
+        ],
+        [
+            "la oficina",
+            "kancelarija",
+            "La oficina está en el centro.",
+            "Kancelarija je u centru."
+        ],
+        [
+            "el jefe",
+            "šef",
+            "El jefe habla con el equipo.",
+            "Šef razgovara sa timom."
+        ],
+        [
+            "la jefa",
+            "šefica",
+            "La jefa es muy justa.",
+            "Šefica je veoma pravična."
+        ],
+        [
+            "el compañero",
+            "kolega",
+            "Mi compañero me ayuda mucho.",
+            "Moj kolega mi mnogo pomaže."
+        ],
+        [
+            "el empleado",
+            "zaposleni",
+            "Los empleados llegan a las ocho.",
+            "Zaposleni dolaze u osam."
+        ],
+        [
+            "el equipo",
+            "tim",
+            "Trabajamos en equipo.",
+            "Radimo u timu."
+        ],
+        [
+            "el cliente",
+            "klijent",
+            "El cliente llama por teléfono.",
+            "Klijent zove telefonom."
+        ],
+        [
+            "la reunión",
+            "sastanak",
+            "La reunión empieza a las diez.",
+            "Sastanak počinje u deset."
+        ],
+        [
+            "el horario",
+            "radno vreme",
+            "Mi horario es de nueve a cinco.",
+            "Moje radno vreme je od devet do pet."
+        ],
+        [
+            "el sueldo",
+            "plata",
+            "El sueldo llega a final de mes.",
+            "Plata stiže krajem meseca."
+        ],
+        [
+            "el contrato",
+            "ugovor",
+            "Firmo el contrato hoy.",
+            "Potpisujem ugovor danas."
+        ],
+        [
+            "la entrevista",
+            "razgovor za posao",
+            "Mañana tengo una entrevista.",
+            "Sutra imam razgovor za posao."
+        ],
+        [
+            "el currículum",
+            "biografija",
+            "Envío mi currículum por correo.",
+            "Šaljem biografiju mejlom."
+        ],
+        [
+            "las vacaciones",
+            "odmor",
+            "Tomo vacaciones en agosto.",
+            "Uzimam odmor u avgustu."
+        ],
+        [
+            "la baja",
+            "bolovanje",
+            "Está de baja por enfermedad.",
+            "Na bolovanju je."
+        ],
+        [
+            "la jubilación",
+            "penzija",
+            "Mi abuelo disfruta de su jubilación.",
+            "Moj deda uživa u penziji."
+        ],
+        [
+            "el ordenador",
+            "računar",
+            "Trabajo con el ordenador.",
+            "Radim na računaru."
+        ],
+        [
+            "el teléfono",
+            "telefon",
+            "El teléfono suena todo el día.",
+            "Telefon zvoni ceo dan."
+        ],
+        [
+            "el correo electrónico",
+            "imejl",
+            "Envío un correo electrónico.",
+            "Šaljem imejl."
+        ],
+        [
+            "el documento",
+            "dokument",
+            "El documento está sobre la mesa.",
+            "Dokument je na stolu."
+        ],
+        [
+            "el informe",
+            "izveštaj",
+            "Termino el informe hoy.",
+            "Završavam izveštaj danas."
+        ],
+        [
+            "la impresora",
+            "štampač",
+            "La impresora no funciona.",
+            "Štampač ne radi."
+        ],
+        [
+            "la mesa de trabajo",
+            "radni sto",
+            "Mi mesa de trabajo está ordenada.",
+            "Moj radni sto je uredan."
+        ],
+        [
+            "el médico",
+            "lekar",
+            "Mi madre es médico.",
+            "Moja majka je lekar."
+        ],
+        [
+            "el profesor",
+            "nastavnik",
+            "El profesor explica la lección.",
+            "Nastavnik objašnjava lekciju."
+        ],
+        [
+            "el ingeniero",
+            "inženjer",
+            "Mi padre es ingeniero.",
+            "Moj otac je inženjer."
+        ],
+        [
+            "el abogado",
+            "advokat",
+            "El abogado lee el contrato.",
+            "Advokat čita ugovor."
+        ],
+        [
+            "el cocinero",
+            "kuvar",
+            "El cocinero trabaja en un restaurante.",
+            "Kuvar radi u restoranu."
+        ],
+        [
+            "el conductor",
+            "vozač",
+            "El conductor lleva el autobús.",
+            "Vozač vozi autobus."
+        ],
+        [
+            "el albañil",
+            "zidar",
+            "El albañil construye una casa.",
+            "Zidar gradi kuću."
+        ],
+        [
+            "el electricista",
+            "električar",
+            "El electricista arregla la luz.",
+            "Električar popravlja svetlo."
+        ],
+        [
+            "el policía",
+            "policajac",
+            "El policía dirige el tráfico.",
+            "Policajac reguliše saobraćaj."
+        ],
+        [
+            "el bombero",
+            "vatrogasac",
+            "El bombero apaga el fuego.",
+            "Vatrogasac gasi vatru."
+        ],
+        [
+            "el camarero",
+            "konobar",
+            "El camarero sirve la comida.",
+            "Konobar služi hranu."
+        ],
+        [
+            "el agricultor",
+            "poljoprivrednik",
+            "El agricultor trabaja en el campo.",
+            "Poljoprivrednik radi na polju."
+        ],
+        [
+            "el artista",
+            "umetnik",
+            "El artista pinta un cuadro.",
+            "Umetnik slika sliku."
+        ],
+        [
+            "trabajar",
+            "raditi",
+            "Trabajo ocho horas al día.",
+            "Radim osam sati dnevno."
+        ],
+        [
+            "ganar",
+            "zarađivati",
+            "Gano poco dinero.",
+            "Zarađujem malo novca."
+        ],
+        [
+            "buscar",
+            "tražiti",
+            "Busco trabajo.",
+            "Tražim posao."
+        ],
+        [
+            "contratar",
+            "zaposliti",
+            "La empresa contrata a tres personas.",
+            "Firma zapošljava tri osobe."
+        ],
+        [
+            "dirigir",
+            "rukovoditi",
+            "Ella dirige la empresa.",
+            "Ona rukovodi firmom."
+        ],
+        [
+            "llegar tarde",
+            "kasniti",
+            "Llego tarde al trabajo.",
+            "Kasnim na posao."
+        ],
+        [
+            "terminar",
+            "završiti",
+            "Termino a las cinco.",
+            "Završavam u pet."
+        ],
+        [
+            "ocupado",
+            "zauzet",
+            "Hoy estoy muy ocupado.",
+            "Danas sam veoma zauzet."
+        ],
+        [
+            "cansado",
+            "umoran",
+            "Estoy cansado después del trabajo.",
+            "Umoran sam posle posla."
+        ],
+        [
+            "importante",
+            "važan",
+            "Es una reunión importante.",
+            "To je važan sastanak."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día de trabajo",
+        "title_sr": "Radni dan",
+        "text": "Me{me|me} levanto{ustajem|levantarse} a{u|a} las{—|el} siete{sedam|siete} y{i|y} voy{idem|ir} a{u|a} la{—|el} oficina{kancelariju|oficina} en{u|en} metro{metrou|metro}. Trabajo{radim|trabajar} en{u|en} una{jednoj|un} empresa{firmi|empresa} pequeña{maloj|pequeño} con{sa|con} diez{deset|diez} compañeros{kolega|compañero}. Mi{moj|mi} horario{radno vreme|horario} es{je|ser} de{od|de} nueve{devet|nueve} a{do|a} cinco{pet|cinco}.\n\nPor{ujutru|por} la{—|el} mañana{jutro|mañana} tengo{imam|tener} una{jedan|un} reunión{sastanak|reunión} con{sa|con} el{—|el} jefe{šefom|jefe} y{i|y} el{—|el} equipo{timom|equipo}. Después{posle|después} escribo{pišem|escribir} un{jedan|un} informe{izveštaj|informe} en{na|en} el{—|el} ordenador{računaru|ordenador} y{i|y} respondo{odgovaram|responder} a{—|a} los{—|el} correos{imejlove|correo}.\n\nA{u|a} la{—|el} una{jedan|uno} comemos{jedemo|comer} con{sa|con} los{—|el} compañeros{kolegama|compañero}. Por{popodne|por} la{—|el} tarde{popodne|tarde} estoy{sam|estar} muy{veoma|muy} ocupado{zauzet|ocupado}. Termino{završavam|terminar} a{u|a} las{—|el} cinco{pet|cinco} y{i|y} vuelvo{vraćam se|volver} a{do|a} casa{kuće|casa}, un{pomalo|un} poco{malo|poco} cansado{umoran|cansado} pero{ali|pero} contento{zadovoljan|contento}."
+    }
+}

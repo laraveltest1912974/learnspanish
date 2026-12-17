@@ -1,0 +1,210 @@
+{
+    "name": "The family",
+    "description": "Family members, relatives and family life",
+    "words": [
+        [
+            "family",
+            "My family is very close."
+        ],
+        [
+            "father",
+            "My father works in a bank."
+        ],
+        [
+            "mother",
+            "My mother is a teacher."
+        ],
+        [
+            "parents",
+            "My parents live in Madrid."
+        ],
+        [
+            "son",
+            "Their son is five years old."
+        ],
+        [
+            "daughter",
+            "Their daughter studies medicine."
+        ],
+        [
+            "brother",
+            "My brother plays football."
+        ],
+        [
+            "sister",
+            "My sister sings very well."
+        ],
+        [
+            "grandfather",
+            "My grandfather tells stories."
+        ],
+        [
+            "grandmother",
+            "My grandmother cooks very well."
+        ],
+        [
+            "grandson",
+            "The grandson visits his grandparents."
+        ],
+        [
+            "granddaughter",
+            "The granddaughter helps her grandmother."
+        ],
+        [
+            "uncle",
+            "My uncle lives abroad."
+        ],
+        [
+            "aunt",
+            "My aunt visits us at Christmas."
+        ],
+        [
+            "cousin",
+            "My cousin is my age."
+        ],
+        [
+            "female cousin",
+            "My cousin lives nearby."
+        ],
+        [
+            "nephew",
+            "My nephew goes to school."
+        ],
+        [
+            "niece",
+            "My niece is two years old."
+        ],
+        [
+            "husband",
+            "Her husband is a doctor."
+        ],
+        [
+            "wife",
+            "His wife works at home."
+        ],
+        [
+            "father-in-law",
+            "My father-in-law is very nice."
+        ],
+        [
+            "mother-in-law",
+            "My mother-in-law lives with us."
+        ],
+        [
+            "son-in-law",
+            "The son-in-law is an engineer."
+        ],
+        [
+            "daughter-in-law",
+            "The daughter-in-law is very kind."
+        ],
+        [
+            "baby",
+            "The baby is sleeping in the cot."
+        ],
+        [
+            "boy",
+            "The boy plays in the park."
+        ],
+        [
+            "girl",
+            "The girl draws a house."
+        ],
+        [
+            "adult",
+            "Adults work."
+        ],
+        [
+            "relative",
+            "I have many relatives."
+        ],
+        [
+            "twins",
+            "My children are twins."
+        ],
+        [
+            "surname",
+            "My surname is García."
+        ],
+        [
+            "first name",
+            "My name is Ana."
+        ],
+        [
+            "wedding",
+            "The wedding is in June."
+        ],
+        [
+            "birthday",
+            "Today is my birthday."
+        ],
+        [
+            "anniversary",
+            "They celebrate their anniversary."
+        ],
+        [
+            "gathering",
+            "There is a family gathering."
+        ],
+        [
+            "home",
+            "Home is the most important thing."
+        ],
+        [
+            "photo",
+            "We look at family photos."
+        ],
+        [
+            "family tree",
+            "We draw the family tree."
+        ],
+        [
+            "to be born",
+            "I was born in Seville."
+        ],
+        [
+            "to grow up",
+            "Children grow up fast."
+        ],
+        [
+            "to get married",
+            "My cousins are getting married in summer."
+        ],
+        [
+            "to look after",
+            "My grandmother looks after her grandchildren."
+        ],
+        [
+            "to visit",
+            "We visit our grandparents."
+        ],
+        [
+            "to love",
+            "I love my family very much."
+        ],
+        [
+            "to look like",
+            "I look like my mother."
+        ],
+        [
+            "to help",
+            "I help my father in the garden."
+        ],
+        [
+            "older",
+            "My brother is older than me."
+        ],
+        [
+            "young",
+            "My aunt is very young."
+        ],
+        [
+            "close-knit",
+            "We are a close-knit family."
+        ]
+    ],
+    "story": {
+        "title": "My family",
+        "text": "Mi{my} familia{family} es{is} grande{big}. Vivo{I live} con{with} mis{my} padres{parents} y{and} mi{my} hermano{brother}. Mi{my} padre{father} es{is} ingeniero{engineer} y{and} mi{my} madre{mother} es{is} profesora{teacher}.\n\nMis{my} abuelos{grandparents} viven{live} en{in} un{a} pueblo{village}. Mi{my} abuela{grandmother} cocina{cooks} muy{very} bien{well} y{and} mi{my} abuelo{grandfather} cuenta{tells} historias{stories}. Los{the} domingos{on Sundays} visitamos{we visit} a{—} los{the} abuelos{grandparents}.\n\nTambién{also} tengo{I have} muchos{many} primos{cousins}. Mi{my} tío{uncle} y{and} mi{my} tía{aunt} vienen{come} en{at} Navidad{Christmas}. Mi{my} sobrino{nephew} es{is} un{a} bebé{baby}. ¡Quiero{I love} mucho{very much} a{—} mi{my} familia{family}!"
+    }
+}

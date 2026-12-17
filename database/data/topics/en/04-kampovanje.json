@@ -1,0 +1,210 @@
+{
+    "name": "Camping",
+    "description": "The tent, the campfire, nature and camping gear",
+    "words": [
+        [
+            "campsite",
+            "We spend the summer at a campsite."
+        ],
+        [
+            "tent",
+            "We pitch the tent."
+        ],
+        [
+            "sleeping bag",
+            "The sleeping bag is very warm."
+        ],
+        [
+            "sleeping mat",
+            "I put the mat underneath."
+        ],
+        [
+            "backpack",
+            "The backpack is very heavy."
+        ],
+        [
+            "torch",
+            "The torch lights the way."
+        ],
+        [
+            "compass",
+            "The compass points north."
+        ],
+        [
+            "map",
+            "We look at the map of the forest."
+        ],
+        [
+            "campfire",
+            "We light a campfire."
+        ],
+        [
+            "firewood",
+            "I collect firewood for the fire."
+        ],
+        [
+            "matches",
+            "The matches are dry."
+        ],
+        [
+            "fire",
+            "The fire warms the night."
+        ],
+        [
+            "smoke",
+            "The smoke rises to the sky."
+        ],
+        [
+            "rope",
+            "I tie the tent with a rope."
+        ],
+        [
+            "pocket knife",
+            "My father carries a pocket knife."
+        ],
+        [
+            "water bottle",
+            "The water bottle is full of water."
+        ],
+        [
+            "camping stove",
+            "We cook on the camping stove."
+        ],
+        [
+            "pot",
+            "We make soup in a pot."
+        ],
+        [
+            "caravan",
+            "The caravan is next to the river."
+        ],
+        [
+            "forest",
+            "The forest is very big."
+        ],
+        [
+            "mountain",
+            "We climb the mountain."
+        ],
+        [
+            "river",
+            "We swim in the river."
+        ],
+        [
+            "lake",
+            "The lake is blue."
+        ],
+        [
+            "path",
+            "The path goes through the forest."
+        ],
+        [
+            "rock",
+            "We sit on a rock."
+        ],
+        [
+            "tree",
+            "There is shade under the tree."
+        ],
+        [
+            "grass",
+            "The grass is damp."
+        ],
+        [
+            "flower",
+            "The flowers smell lovely."
+        ],
+        [
+            "animal",
+            "We see wild animals."
+        ],
+        [
+            "bird",
+            "A bird sings in the tree."
+        ],
+        [
+            "mosquito",
+            "Mosquitoes bite at night."
+        ],
+        [
+            "star",
+            "We see millions of stars."
+        ],
+        [
+            "moon",
+            "The moon lights up the lake."
+        ],
+        [
+            "sky",
+            "The sky is clear."
+        ],
+        [
+            "shade",
+            "We rest in the shade."
+        ],
+        [
+            "sun",
+            "The sun is very hot."
+        ],
+        [
+            "rain",
+            "The rain wets the tent."
+        ],
+        [
+            "walk",
+            "We take a walk by the lake."
+        ],
+        [
+            "hike",
+            "The hike lasts four hours."
+        ],
+        [
+            "adventure",
+            "What a great adventure!"
+        ],
+        [
+            "to camp",
+            "We like camping in summer."
+        ],
+        [
+            "to pitch",
+            "We pitch the tent together."
+        ],
+        [
+            "to light",
+            "Dad lights the fire."
+        ],
+        [
+            "to walk",
+            "We walk through the forest."
+        ],
+        [
+            "to swim",
+            "We swim in the lake."
+        ],
+        [
+            "to fish",
+            "My grandfather fishes in the river."
+        ],
+        [
+            "to sing",
+            "We sing by the fire."
+        ],
+        [
+            "to sleep",
+            "We sleep in the tent."
+        ],
+        [
+            "calm",
+            "The place is very calm."
+        ],
+        [
+            "cold",
+            "The night is cold."
+        ]
+    ],
+    "story": {
+        "title": "A weekend in the countryside",
+        "text": "El{the} sábado{on Saturday} vamos{we go} de{—} camping{camping} con{with} mis{my} padres{parents}. Llevamos{we bring} una{a} tienda{tent}, tres{three} sacos{bags} de{of} dormir{sleeping}, una{a} linterna{torch} y{and} mucha{a lot of} comida{food}.\n\nLlegamos{we arrive} a{at} un{a} lago{lake} muy{very} bonito{beautiful}. Papá{Dad} monta{pitches} la{the} tienda{tent} y{and} yo{I} recojo{collect} leña{firewood} en{in} el{the} bosque{forest}. Por{in} la{the} noche{night} encendemos{we light} una{a} hoguera{campfire} y{and} cantamos{we sing}.\n\nHace{it is} frío{cold}, pero{but} el{the} saco{bag} es{is} cálido{warm}. Miramos{we look at} las{the} estrellas{stars} y{and} la{the} luna{moon}. Dormimos{we sleep} muy{very} bien{well}. ¡Es{it is} una{a} gran{great} aventura{adventure}!"
+    }
+}

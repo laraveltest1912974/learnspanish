@@ -1,0 +1,313 @@
+{
+    "slug": "prodavnica",
+    "name_es": "La tienda",
+    "name_sr": "Prodavnica",
+    "description": "Kupovina, cene, plaćanje i razgovor sa prodavcem",
+    "words": [
+        [
+            "la tienda",
+            "prodavnica",
+            "La tienda abre a las nueve.",
+            "Prodavnica se otvara u devet."
+        ],
+        [
+            "el supermercado",
+            "supermarket",
+            "Compramos en el supermercado.",
+            "Kupujemo u supermarketu."
+        ],
+        [
+            "el mercado",
+            "pijaca",
+            "El mercado está lleno de gente.",
+            "Pijaca je puna ljudi."
+        ],
+        [
+            "la panadería",
+            "pekara",
+            "La panadería huele a pan recién hecho.",
+            "Pekara miriše na sveže pečen hleb."
+        ],
+        [
+            "la carnicería",
+            "mesara",
+            "La carnicería cierra temprano.",
+            "Mesara se zatvara rano."
+        ],
+        [
+            "la farmacia",
+            "apoteka",
+            "La farmacia está al lado.",
+            "Apoteka je pored."
+        ],
+        [
+            "el vendedor",
+            "prodavac",
+            "El vendedor es muy amable.",
+            "Prodavac je veoma ljubazan."
+        ],
+        [
+            "el cliente",
+            "kupac",
+            "Hay muchos clientes hoy.",
+            "Danas ima mnogo kupaca."
+        ],
+        [
+            "la cola",
+            "red",
+            "Hay una cola larga.",
+            "Ima dugačak red."
+        ],
+        [
+            "la caja",
+            "kasa",
+            "Pago en la caja.",
+            "Plaćam na kasi."
+        ],
+        [
+            "el cajero",
+            "blagajnik",
+            "El cajero me da el ticket.",
+            "Blagajnik mi daje račun."
+        ],
+        [
+            "el carrito",
+            "kolica",
+            "Empujo el carrito.",
+            "Guram kolica."
+        ],
+        [
+            "la cesta",
+            "korpa",
+            "Pongo la leche en la cesta.",
+            "Stavljam mleko u korpu."
+        ],
+        [
+            "la bolsa",
+            "kesa",
+            "¿Necesita una bolsa?",
+            "Treba li vam kesa?"
+        ],
+        [
+            "el precio",
+            "cena",
+            "El precio es muy bajo.",
+            "Cena je veoma niska."
+        ],
+        [
+            "barato",
+            "jeftin",
+            "Este queso es barato.",
+            "Ovaj sir je jeftin."
+        ],
+        [
+            "caro",
+            "skup",
+            "El abrigo es muy caro.",
+            "Kaput je veoma skup."
+        ],
+        [
+            "la oferta",
+            "akcija",
+            "Hoy hay una oferta de fruta.",
+            "Danas je akcija na voće."
+        ],
+        [
+            "el descuento",
+            "popust",
+            "Tienen un descuento del veinte por ciento.",
+            "Imaju popust od dvadeset odsto."
+        ],
+        [
+            "las rebajas",
+            "rasprodaja",
+            "En enero hay rebajas.",
+            "U januaru je rasprodaja."
+        ],
+        [
+            "el dinero",
+            "novac",
+            "No tengo dinero.",
+            "Nemam novca."
+        ],
+        [
+            "el efectivo",
+            "gotovina",
+            "Pago en efectivo.",
+            "Plaćam gotovinom."
+        ],
+        [
+            "la tarjeta",
+            "kartica",
+            "¿Puedo pagar con tarjeta?",
+            "Mogu li da platim karticom?"
+        ],
+        [
+            "el cambio",
+            "kusur",
+            "Aquí tiene el cambio.",
+            "Izvolite kusur."
+        ],
+        [
+            "el ticket",
+            "račun",
+            "Guarde el ticket.",
+            "Sačuvajte račun."
+        ],
+        [
+            "la fruta",
+            "voće",
+            "La fruta está fresca.",
+            "Voće je sveže."
+        ],
+        [
+            "la verdura",
+            "povrće",
+            "Compro verdura en el mercado.",
+            "Kupujem povrće na pijaci."
+        ],
+        [
+            "la manzana",
+            "jabuka",
+            "Quiero un kilo de manzanas.",
+            "Želim kilogram jabuka."
+        ],
+        [
+            "el plátano",
+            "banana",
+            "El plátano está maduro.",
+            "Banana je zrela."
+        ],
+        [
+            "la naranja",
+            "pomorandža",
+            "Las naranjas son dulces.",
+            "Pomorandže su slatke."
+        ],
+        [
+            "el tomate",
+            "paradajz",
+            "Los tomates son rojos.",
+            "Paradajz je crven."
+        ],
+        [
+            "la patata",
+            "krompir",
+            "Necesito dos kilos de patatas.",
+            "Trebaju mi dva kilograma krompira."
+        ],
+        [
+            "la cebolla",
+            "crni luk",
+            "Compro una cebolla.",
+            "Kupujem jedan crni luk."
+        ],
+        [
+            "el kilo",
+            "kilogram",
+            "Un kilo de pan, por favor.",
+            "Kilogram hleba, molim."
+        ],
+        [
+            "el litro",
+            "litar",
+            "Un litro de leche.",
+            "Litar mleka."
+        ],
+        [
+            "el paquete",
+            "paket",
+            "Un paquete de arroz.",
+            "Paket pirinča."
+        ],
+        [
+            "la botella",
+            "flaša",
+            "Una botella de agua.",
+            "Flaša vode."
+        ],
+        [
+            "la lata",
+            "konzerva",
+            "Una lata de atún.",
+            "Konzerva tunjevine."
+        ],
+        [
+            "la lista",
+            "spisak",
+            "Tengo una lista de la compra.",
+            "Imam spisak za kupovinu."
+        ],
+        [
+            "la estantería",
+            "polica",
+            "La leche está en la estantería de abajo.",
+            "Mleko je na donjoj polici."
+        ],
+        [
+            "fresco",
+            "svež",
+            "El pescado está muy fresco.",
+            "Riba je veoma sveža."
+        ],
+        [
+            "comprar",
+            "kupovati",
+            "Quiero comprar pan.",
+            "Želim da kupim hleb."
+        ],
+        [
+            "vender",
+            "prodavati",
+            "Aquí venden fruta.",
+            "Ovde prodaju voće."
+        ],
+        [
+            "pagar",
+            "plaćati",
+            "Pago con tarjeta.",
+            "Plaćam karticom."
+        ],
+        [
+            "costar",
+            "koštati",
+            "¿Cuánto cuesta esto?",
+            "Koliko ovo košta?"
+        ],
+        [
+            "elegir",
+            "birati",
+            "Es difícil elegir.",
+            "Teško je birati."
+        ],
+        [
+            "probar",
+            "probati",
+            "¿Puedo probarme el abrigo?",
+            "Mogu li da probam kaput?"
+        ],
+        [
+            "devolver",
+            "vratiti",
+            "Quiero devolver este jersey.",
+            "Želim da vratim ovaj džemper."
+        ],
+        [
+            "ahorrar",
+            "štedeti",
+            "Intento ahorrar dinero.",
+            "Trudim se da uštedim novac."
+        ],
+        [
+            "abierto",
+            "otvoren",
+            "La tienda está abierta.",
+            "Prodavnica je otvorena."
+        ]
+    ],
+    "story": {
+        "title_es": "De compras",
+        "title_sr": "U kupovini",
+        "text": "Hoy{danas|hoy} voy{idem|ir} de{—|de} compras{u kupovinu|compra} con{sa|con} mi{mojom|mi} madre{majkom|madre}. Primero{prvo|primero} entramos{ulazimo|entrar} en{u|en} el{—|el} supermercado{supermarket|supermercado}. Mamá{mama|mamá} tiene{ima|tener} una{jednu|un} lista{spisak|lista} y{i|y} coge{uzima|coger} un{jednu|un} carrito{kolica|carrito}.\n\nEn{u|en} la{—|el} sección{odeljenju|sección} de{—|de} fruta{voća|fruta} compramos{kupujemo|comprar} manzanas{jabuke|manzana}, naranjas{pomorandže|naranja} y{i|y} plátanos{banane|plátano}. Las{—|el} naranjas{pomorandže|naranja} están{su|estar} baratas{jeftine|barato}: hoy{danas|hoy} hay{ima|haber} una{jedna|un} oferta{akcija|oferta}. Después{posle|después} buscamos{tražimo|buscar} leche{mleko|leche}, pan{hleb|pan} y{i|y} queso{sir|queso}.\n\nEn{na|en} la{—|el} caja{kasi|caja} hay{ima|haber} una{jedan|un} cola{red|cola} larga{dugačak|largo}. Mamá{mama|mamá} paga{plaća|pagar} con{sa|con} tarjeta{karticom|tarjeta}, y{i|y} el{—|el} cajero{blagajnik|cajero} le{joj|le} da{daje|dar} el{—|el} ticket{račun|ticket}. Salimos{izlazimo|salir} con{sa|con} dos{dve|dos} bolsas{kese|bolsa} llenas{pune|lleno}."
+    }
+}

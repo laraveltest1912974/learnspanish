@@ -1,0 +1,210 @@
+{
+    "name": "The kitchen",
+    "description": "Dishes, appliances, food and cooking",
+    "words": [
+        [
+            "fridge",
+            "The milk is in the fridge."
+        ],
+        [
+            "oven",
+            "The oven is hot."
+        ],
+        [
+            "cooker",
+            "The cooker has four burners."
+        ],
+        [
+            "microwave",
+            "I heat the soup in the microwave."
+        ],
+        [
+            "sink",
+            "The plates are in the sink."
+        ],
+        [
+            "tap",
+            "The tap is dripping."
+        ],
+        [
+            "dishwasher",
+            "The dishwasher washes the plates."
+        ],
+        [
+            "pot",
+            "The pot is full of soup."
+        ],
+        [
+            "frying pan",
+            "I fry an egg in the frying pan."
+        ],
+        [
+            "saucepan",
+            "I boil milk in a saucepan."
+        ],
+        [
+            "plate",
+            "The plate is clean."
+        ],
+        [
+            "bowl",
+            "The bowl is made of ceramic."
+        ],
+        [
+            "glass",
+            "I want a glass of water."
+        ],
+        [
+            "cup",
+            "The cup of coffee is hot."
+        ],
+        [
+            "fork",
+            "The fork is on the left."
+        ],
+        [
+            "knife",
+            "The knife is sharp."
+        ],
+        [
+            "spoon",
+            "I eat the soup with the spoon."
+        ],
+        [
+            "teaspoon",
+            "Add a teaspoon of sugar."
+        ],
+        [
+            "chopping board",
+            "I cut the bread on the chopping board."
+        ],
+        [
+            "can opener",
+            "I need the can opener."
+        ],
+        [
+            "apron",
+            "Mum wears an apron."
+        ],
+        [
+            "food",
+            "The food is ready."
+        ],
+        [
+            "breakfast",
+            "Breakfast is at eight."
+        ],
+        [
+            "lunch",
+            "We have lunch at two."
+        ],
+        [
+            "dinner",
+            "Dinner is light."
+        ],
+        [
+            "soup",
+            "The vegetable soup smells good."
+        ],
+        [
+            "salad",
+            "I make a tomato salad."
+        ],
+        [
+            "rice",
+            "Rice with chicken is my favourite dish."
+        ],
+        [
+            "pasta",
+            "Pasta is boiled for ten minutes."
+        ],
+        [
+            "meat",
+            "The meat is in the oven."
+        ],
+        [
+            "fish",
+            "Fresh fish is very healthy."
+        ],
+        [
+            "egg",
+            "I want a fried egg."
+        ],
+        [
+            "bread",
+            "The bread is freshly baked."
+        ],
+        [
+            "butter",
+            "I spread butter on the bread."
+        ],
+        [
+            "oil",
+            "I fry the potatoes in oil."
+        ],
+        [
+            "salt",
+            "The soup needs salt."
+        ],
+        [
+            "sugar",
+            "I don't take sugar in my coffee."
+        ],
+        [
+            "pepper",
+            "Add a little pepper."
+        ],
+        [
+            "cheese",
+            "The cheese is in the fridge."
+        ],
+        [
+            "milk",
+            "The milk is cold."
+        ],
+        [
+            "juice",
+            "I drink orange juice."
+        ],
+        [
+            "to cook",
+            "I like cooking with my mother."
+        ],
+        [
+            "to cut",
+            "I cut the onions."
+        ],
+        [
+            "to boil",
+            "The water is boiling."
+        ],
+        [
+            "to fry",
+            "I fry the potatoes."
+        ],
+        [
+            "to bake",
+            "I bake a cake."
+        ],
+        [
+            "to mix",
+            "Mix the flour with the eggs."
+        ],
+        [
+            "to taste",
+            "Do you want to taste the soup?"
+        ],
+        [
+            "to wash the dishes",
+            "After dinner I wash the dishes."
+        ],
+        [
+            "delicious",
+            "What a delicious soup!"
+        ]
+    ],
+    "story": {
+        "title": "Mum's dinner",
+        "text": "Mamá{Mum} prepara{prepares} la{the} cena{dinner} en{in} la{the} cocina{kitchen}. Lleva{she wears} un{a} delantal{apron} y{and} corta{cuts} las{the} cebollas{onions}. En{on} el{the} fuego{burner} hay{there is} una{a} olla{pot} con{with} sopa{soup}.\n\nDespués{then} abre{she opens} la{the} nevera{fridge} y{and} saca{takes out} la{the} carne{meat}. Mezcla{she mixes} la{the} harina{flour} con{with} los{the} huevos{eggs} y{and} pone{puts} la{the} sartén{frying pan} al{on the} fuego{heat}. Con{with} un{a} poco{little} de{of} sal{salt} y{and} pimienta{pepper} todo{everything} huele{smells} muy{very} bien{good}.\n\nA{at} las{the} nueve{nine} toda{the whole} la{the} familia{family} se{—} sienta{sits} a{at} la{the} mesa{table}. Papá{Dad} pone{puts} los{the} platos{plates}, los{the} vasos{glasses} y{and} los{the} tenedores{forks}. ¡Todo{everything} está{is} delicioso{delicious}!"
+    }
+}

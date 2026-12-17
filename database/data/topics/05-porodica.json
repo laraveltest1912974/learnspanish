@@ -1,0 +1,313 @@
+{
+    "slug": "porodica",
+    "name_es": "La familia",
+    "name_sr": "Porodica",
+    "description": "Članovi porodice, rodbina i porodični život",
+    "words": [
+        [
+            "la familia",
+            "porodica",
+            "Mi familia es muy unida.",
+            "Moja porodica je veoma složna."
+        ],
+        [
+            "el padre",
+            "otac",
+            "Mi padre trabaja en un banco.",
+            "Moj otac radi u banci."
+        ],
+        [
+            "la madre",
+            "majka",
+            "Mi madre es profesora.",
+            "Moja majka je profesorka."
+        ],
+        [
+            "los padres",
+            "roditelji",
+            "Mis padres viven en Madrid.",
+            "Moji roditelji žive u Madridu."
+        ],
+        [
+            "el hijo",
+            "sin",
+            "Su hijo tiene cinco años.",
+            "Njihov sin ima pet godina."
+        ],
+        [
+            "la hija",
+            "ćerka",
+            "Su hija estudia medicina.",
+            "Njihova ćerka studira medicinu."
+        ],
+        [
+            "el hermano",
+            "brat",
+            "Mi hermano juega al fútbol.",
+            "Moj brat igra fudbal."
+        ],
+        [
+            "la hermana",
+            "sestra",
+            "Mi hermana canta muy bien.",
+            "Moja sestra veoma lepo peva."
+        ],
+        [
+            "el abuelo",
+            "deda",
+            "Mi abuelo cuenta historias.",
+            "Moj deda priča priče."
+        ],
+        [
+            "la abuela",
+            "baka",
+            "Mi abuela cocina muy bien.",
+            "Moja baka odlično kuva."
+        ],
+        [
+            "el nieto",
+            "unuk",
+            "El nieto visita a sus abuelos.",
+            "Unuk posećuje svoje bake i deke."
+        ],
+        [
+            "la nieta",
+            "unuka",
+            "La nieta ayuda a la abuela.",
+            "Unuka pomaže baki."
+        ],
+        [
+            "el tío",
+            "ujak, stric",
+            "Mi tío vive en el extranjero.",
+            "Moj ujak živi u inostranstvu."
+        ],
+        [
+            "la tía",
+            "tetka",
+            "Mi tía nos visita en Navidad.",
+            "Moja tetka nas posećuje za Božić."
+        ],
+        [
+            "el primo",
+            "rođak",
+            "Mi primo es de mi edad.",
+            "Moj rođak je mojih godina."
+        ],
+        [
+            "la prima",
+            "rođaka",
+            "Mi prima vive cerca.",
+            "Moja rođaka živi blizu."
+        ],
+        [
+            "el sobrino",
+            "sinovac",
+            "Mi sobrino va a la escuela.",
+            "Moj sinovac ide u školu."
+        ],
+        [
+            "la sobrina",
+            "sinovica",
+            "Mi sobrina tiene dos años.",
+            "Moja sinovica ima dve godine."
+        ],
+        [
+            "el marido",
+            "muž",
+            "Su marido es médico.",
+            "Njen muž je lekar."
+        ],
+        [
+            "la mujer",
+            "žena",
+            "Su mujer trabaja en casa.",
+            "Njegova žena radi kod kuće."
+        ],
+        [
+            "el suegro",
+            "svekar",
+            "Mi suegro es muy simpático.",
+            "Moj svekar je veoma simpatičan."
+        ],
+        [
+            "la suegra",
+            "svekrva",
+            "Mi suegra vive con nosotros.",
+            "Moja svekrva živi sa nama."
+        ],
+        [
+            "el yerno",
+            "zet",
+            "El yerno es ingeniero.",
+            "Zet je inženjer."
+        ],
+        [
+            "la nuera",
+            "snaha",
+            "La nuera es muy amable.",
+            "Snaha je veoma ljubazna."
+        ],
+        [
+            "el bebé",
+            "beba",
+            "El bebé duerme en la cuna.",
+            "Beba spava u kolevci."
+        ],
+        [
+            "el niño",
+            "dečak",
+            "El niño juega en el parque.",
+            "Dečak se igra u parku."
+        ],
+        [
+            "la niña",
+            "devojčica",
+            "La niña dibuja una casa.",
+            "Devojčica crta kuću."
+        ],
+        [
+            "el adulto",
+            "odrasla osoba",
+            "Los adultos trabajan.",
+            "Odrasli rade."
+        ],
+        [
+            "el pariente",
+            "rođak, srodnik",
+            "Tengo muchos parientes.",
+            "Imam mnogo rođaka."
+        ],
+        [
+            "los gemelos",
+            "blizanci",
+            "Mis hijos son gemelos.",
+            "Moja deca su blizanci."
+        ],
+        [
+            "el apellido",
+            "prezime",
+            "Mi apellido es García.",
+            "Moje prezime je García."
+        ],
+        [
+            "el nombre",
+            "ime",
+            "Mi nombre es Ana.",
+            "Moje ime je Ana."
+        ],
+        [
+            "la boda",
+            "svadba",
+            "La boda es en junio.",
+            "Svadba je u junu."
+        ],
+        [
+            "el cumpleaños",
+            "rođendan",
+            "Hoy es mi cumpleaños.",
+            "Danas je moj rođendan."
+        ],
+        [
+            "el aniversario",
+            "godišnjica",
+            "Celebran su aniversario.",
+            "Slave godišnjicu."
+        ],
+        [
+            "la reunión",
+            "okupljanje",
+            "Hay una reunión familiar.",
+            "Ima porodično okupljanje."
+        ],
+        [
+            "el hogar",
+            "dom",
+            "El hogar es lo más importante.",
+            "Dom je najvažniji."
+        ],
+        [
+            "la foto",
+            "fotografija",
+            "Miramos las fotos familiares.",
+            "Gledamo porodične fotografije."
+        ],
+        [
+            "el árbol genealógico",
+            "porodično stablo",
+            "Dibujamos el árbol genealógico.",
+            "Crtamo porodično stablo."
+        ],
+        [
+            "nacer",
+            "roditi se",
+            "Nací en Sevilla.",
+            "Rodio sam se u Sevilji."
+        ],
+        [
+            "crecer",
+            "rasti",
+            "Los niños crecen rápido.",
+            "Deca brzo rastu."
+        ],
+        [
+            "casarse",
+            "venčati se",
+            "Mis primos se casan en verano.",
+            "Moji rođaci se venčavaju leti."
+        ],
+        [
+            "cuidar",
+            "čuvati",
+            "Mi abuela cuida a los nietos.",
+            "Moja baka čuva unuke."
+        ],
+        [
+            "visitar",
+            "posetiti",
+            "Visitamos a los abuelos.",
+            "Posećujemo bake i deke."
+        ],
+        [
+            "querer",
+            "voleti",
+            "Quiero mucho a mi familia.",
+            "Mnogo volim svoju porodicu."
+        ],
+        [
+            "parecerse",
+            "ličiti",
+            "Me parezco a mi madre.",
+            "Ličim na majku."
+        ],
+        [
+            "ayudar",
+            "pomagati",
+            "Ayudo a mi padre en el jardín.",
+            "Pomažem ocu u bašti."
+        ],
+        [
+            "mayor",
+            "stariji",
+            "Mi hermano es mayor que yo.",
+            "Moj brat je stariji od mene."
+        ],
+        [
+            "joven",
+            "mlad",
+            "Mi tía es muy joven.",
+            "Moja tetka je veoma mlada."
+        ],
+        [
+            "unido",
+            "složan",
+            "Somos una familia unida.",
+            "Mi smo složna porodica."
+        ]
+    ],
+    "story": {
+        "title_es": "Mi familia",
+        "title_sr": "Moja porodica",
+        "text": "Mi{moja|mi} familia{porodica|familia} es{je|ser} grande{velika|grande}. Vivo{živim|vivir} con{sa|con} mis{mojim|mi} padres{roditeljima|padre} y{i|y} mi{mojim|mi} hermano{bratom|hermano}. Mi{moj|mi} padre{otac|padre} es{je|ser} ingeniero{inženjer|ingeniero} y{i|y} mi{moja|mi} madre{majka|madre} es{je|ser} profesora{profesorka|profesora}.\n\nMis{moji|mi} abuelos{deda i baka|abuelo} viven{žive|vivir} en{u|en} un{jednom|un} pueblo{selu|pueblo}. Mi{moja|mi} abuela{baka|abuela} cocina{kuva|cocinar} muy{veoma|muy} bien{dobro|bien} y{i|y} mi{moj|mi} abuelo{deda|abuelo} cuenta{priča|contar} historias{priče|historia}. Los{—|el} domingos{nedeljom|domingo} visitamos{posećujemo|visitar} a{—|a} los{—|el} abuelos{baku i deku|abuelo}.\n\nTambién{takođe|también} tengo{imam|tener} muchos{mnogo|mucho} primos{rođaka|primo}. Mi{moj|mi} tío{ujak|tío} y{i|y} mi{moja|mi} tía{tetka|tía} vienen{dolaze|venir} en{za|en} Navidad{Božić|Navidad}. Mi{moj|mi} sobrino{sinovac|sobrino} es{je|ser} un{jedna|un} bebé{beba|bebé}. ¡Quiero{volim|querer} mucho{mnogo|mucho} a{—|a} mi{svoju|mi} familia{porodicu|familia}!"
+    }
+}

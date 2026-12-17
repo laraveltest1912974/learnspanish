@@ -1,0 +1,313 @@
+{
+    "slug": "kampovanje",
+    "name_es": "El camping",
+    "name_sr": "Kampovanje",
+    "description": "Šator, logorska vatra, priroda i oprema za kampovanje",
+    "words": [
+        [
+            "el camping",
+            "kamp",
+            "Pasamos el verano en un camping.",
+            "Leto provodimo u kampu."
+        ],
+        [
+            "la tienda de campaña",
+            "šator",
+            "Montamos la tienda de campaña.",
+            "Postavljamo šator."
+        ],
+        [
+            "el saco de dormir",
+            "vreća za spavanje",
+            "El saco de dormir es muy cálido.",
+            "Vreća za spavanje je veoma topla."
+        ],
+        [
+            "la esterilla",
+            "prostirka",
+            "Pongo la esterilla debajo.",
+            "Stavljam prostirku ispod."
+        ],
+        [
+            "la mochila",
+            "ranac",
+            "La mochila pesa mucho.",
+            "Ranac je veoma težak."
+        ],
+        [
+            "la linterna",
+            "baterijska lampa",
+            "La linterna ilumina el camino.",
+            "Baterijska lampa osvetljava put."
+        ],
+        [
+            "la brújula",
+            "kompas",
+            "La brújula señala el norte.",
+            "Kompas pokazuje sever."
+        ],
+        [
+            "el mapa",
+            "mapa",
+            "Miramos el mapa del bosque.",
+            "Gledamo mapu šume."
+        ],
+        [
+            "la hoguera",
+            "logorska vatra",
+            "Encendemos una hoguera.",
+            "Palimo logorsku vatru."
+        ],
+        [
+            "la leña",
+            "drva",
+            "Recojo leña para el fuego.",
+            "Skupljam drva za vatru."
+        ],
+        [
+            "las cerillas",
+            "šibice",
+            "Las cerillas están secas.",
+            "Šibice su suve."
+        ],
+        [
+            "el fuego",
+            "vatra",
+            "El fuego calienta la noche.",
+            "Vatra greje noć."
+        ],
+        [
+            "el humo",
+            "dim",
+            "El humo sube al cielo.",
+            "Dim se diže ka nebu."
+        ],
+        [
+            "la cuerda",
+            "uže",
+            "Ato la tienda con una cuerda.",
+            "Vezujem šator užetom."
+        ],
+        [
+            "la navaja",
+            "džepni nož",
+            "Mi padre lleva una navaja.",
+            "Moj otac nosi džepni nož."
+        ],
+        [
+            "la cantimplora",
+            "čuturica",
+            "La cantimplora está llena de agua.",
+            "Čuturica je puna vode."
+        ],
+        [
+            "el hornillo",
+            "kuvalo",
+            "Cocinamos en el hornillo.",
+            "Kuvamo na kuvalu."
+        ],
+        [
+            "la olla",
+            "lonac",
+            "Hacemos sopa en una olla.",
+            "Pravimo supu u loncu."
+        ],
+        [
+            "la caravana",
+            "kamp-kućica",
+            "La caravana está junto al río.",
+            "Kamp-kućica je pored reke."
+        ],
+        [
+            "el bosque",
+            "šuma",
+            "El bosque es muy grande.",
+            "Šuma je veoma velika."
+        ],
+        [
+            "la montaña",
+            "planina",
+            "Subimos a la montaña.",
+            "Penjemo se na planinu."
+        ],
+        [
+            "el río",
+            "reka",
+            "Nos bañamos en el río.",
+            "Kupamo se u reci."
+        ],
+        [
+            "el lago",
+            "jezero",
+            "El lago es azul.",
+            "Jezero je plavo."
+        ],
+        [
+            "el camino",
+            "put",
+            "El camino pasa por el bosque.",
+            "Put prolazi kroz šumu."
+        ],
+        [
+            "la roca",
+            "stena",
+            "Nos sentamos en una roca.",
+            "Sedimo na steni."
+        ],
+        [
+            "el árbol",
+            "drvo",
+            "Bajo el árbol hay sombra.",
+            "Ispod drveta je senka."
+        ],
+        [
+            "la hierba",
+            "trava",
+            "La hierba está húmeda.",
+            "Trava je vlažna."
+        ],
+        [
+            "la flor",
+            "cvet",
+            "Las flores huelen muy bien.",
+            "Cveće lepo miriše."
+        ],
+        [
+            "el animal",
+            "životinja",
+            "Vemos animales salvajes.",
+            "Vidimo divlje životinje."
+        ],
+        [
+            "el pájaro",
+            "ptica",
+            "Un pájaro canta en el árbol.",
+            "Ptica peva na drvetu."
+        ],
+        [
+            "el mosquito",
+            "komarac",
+            "Los mosquitos pican de noche.",
+            "Komarci bockaju noću."
+        ],
+        [
+            "la estrella",
+            "zvezda",
+            "Vemos millones de estrellas.",
+            "Vidimo milione zvezda."
+        ],
+        [
+            "la luna",
+            "mesec",
+            "La luna ilumina el lago.",
+            "Mesec osvetljava jezero."
+        ],
+        [
+            "el cielo",
+            "nebo",
+            "El cielo está despejado.",
+            "Nebo je vedro."
+        ],
+        [
+            "la sombra",
+            "senka",
+            "Descansamos a la sombra.",
+            "Odmaramo se u senci."
+        ],
+        [
+            "el sol",
+            "sunce",
+            "El sol calienta mucho.",
+            "Sunce jako greje."
+        ],
+        [
+            "la lluvia",
+            "kiša",
+            "La lluvia moja la tienda.",
+            "Kiša kvasi šator."
+        ],
+        [
+            "el paseo",
+            "šetnja",
+            "Damos un paseo por el lago.",
+            "Šetamo pored jezera."
+        ],
+        [
+            "la excursión",
+            "izlet",
+            "La excursión dura cuatro horas.",
+            "Izlet traje četiri sata."
+        ],
+        [
+            "la aventura",
+            "avantura",
+            "¡Qué gran aventura!",
+            "Kakva velika avantura!"
+        ],
+        [
+            "acampar",
+            "kampovati",
+            "Nos gusta acampar en verano.",
+            "Volimo da kampujemo leti."
+        ],
+        [
+            "montar",
+            "postaviti",
+            "Montamos la tienda juntos.",
+            "Zajedno postavljamo šator."
+        ],
+        [
+            "encender",
+            "upaliti",
+            "Papá enciende el fuego.",
+            "Tata pali vatru."
+        ],
+        [
+            "caminar",
+            "hodati",
+            "Caminamos por el bosque.",
+            "Hodamo kroz šumu."
+        ],
+        [
+            "nadar",
+            "plivati",
+            "Nadamos en el lago.",
+            "Plivamo u jezeru."
+        ],
+        [
+            "pescar",
+            "pecati",
+            "Mi abuelo pesca en el río.",
+            "Moj deda peca na reci."
+        ],
+        [
+            "cantar",
+            "pevati",
+            "Cantamos junto al fuego.",
+            "Pevamo kraj vatre."
+        ],
+        [
+            "dormir",
+            "spavati",
+            "Dormimos en la tienda.",
+            "Spavamo u šatoru."
+        ],
+        [
+            "tranquilo",
+            "miran",
+            "El lugar es muy tranquilo.",
+            "Mesto je veoma mirno."
+        ],
+        [
+            "frío",
+            "hladan",
+            "La noche es fría.",
+            "Noć je hladna."
+        ]
+    ],
+    "story": {
+        "title_es": "Un fin de semana en el campo",
+        "title_sr": "Vikend na selu",
+        "text": "El{—|el} sábado{u subotu|sábado} vamos{idemo|ir} de{—|de} camping{u kamp|camping} con{sa|con} mis{mojim|mi} padres{roditeljima|padre}. Llevamos{nosimo|llevar} una{jedan|un} tienda{šator|tienda}, tres{tri|tres} sacos{vreće|saco} de{—|de} dormir{za spavanje|dormir}, una{jedan|un} linterna{baterijsku lampu|linterna} y{i|y} mucha{mnogo|mucho} comida{hrane|comida}.\n\nLlegamos{stižemo|llegar} a{na|a} un{jedno|un} lago{jezero|lago} muy{veoma|muy} bonito{lepo|bonito}. Papá{tata|papá} monta{postavlja|montar} la{—|el} tienda{šator|tienda} y{i|y} yo{ja|yo} recojo{skupljam|recoger} leña{drva|leña} en{u|en} el{—|el} bosque{šumi|bosque}. Por{uveče|por} la{—|el} noche{noć|noche} encendemos{palimo|encender} una{jednu|un} hoguera{logorsku vatru|hoguera} y{i|y} cantamos{pevamo|cantar}.\n\nHace{je|hacer} frío{hladno|frío}, pero{ali|pero} el{—|el} saco{vreća|saco} es{je|ser} cálido{topla|cálido}. Miramos{gledamo|mirar} las{—|el} estrellas{zvezde|estrella} y{i|y} la{—|el} luna{mesec|luna}. Dormimos{spavamo|dormir} muy{veoma|muy} bien{dobro|bien}. ¡Es{je|ser} una{jedna|un} gran{velika|grande} aventura{avantura|aventura}!"
+    }
+}

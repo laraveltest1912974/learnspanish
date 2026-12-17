@@ -1,0 +1,313 @@
+{
+    "slug": "putovanje",
+    "name_es": "El viaje",
+    "name_sr": "Putovanje",
+    "description": "Aerodrom, hotel, karte, prtljag i putovanja po svetu",
+    "words": [
+        [
+            "el viaje",
+            "putovanje",
+            "Hacemos un viaje a España.",
+            "Putujemo u Španiju."
+        ],
+        [
+            "el viajero",
+            "putnik",
+            "El viajero lleva una maleta.",
+            "Putnik nosi kofer."
+        ],
+        [
+            "el turista",
+            "turista",
+            "Los turistas visitan el museo.",
+            "Turisti posećuju muzej."
+        ],
+        [
+            "las vacaciones",
+            "odmor",
+            "Pasamos las vacaciones en la playa.",
+            "Odmor provodimo na plaži."
+        ],
+        [
+            "el pasaporte",
+            "pasoš",
+            "Llevo el pasaporte en el bolso.",
+            "Pasoš nosim u torbi."
+        ],
+        [
+            "el billete",
+            "karta",
+            "He comprado un billete de avión.",
+            "Kupio sam avionsku kartu."
+        ],
+        [
+            "la reserva",
+            "rezervacija",
+            "Tengo la reserva del hotel.",
+            "Imam rezervaciju hotela."
+        ],
+        [
+            "el aeropuerto",
+            "aerodrom",
+            "El aeropuerto está lejos del centro.",
+            "Aerodrom je daleko od centra."
+        ],
+        [
+            "el avión",
+            "avion",
+            "El avión sale a las seis.",
+            "Avion polazi u šest."
+        ],
+        [
+            "el vuelo",
+            "let",
+            "El vuelo dura dos horas.",
+            "Let traje dva sata."
+        ],
+        [
+            "la puerta de embarque",
+            "izlaz za ukrcavanje",
+            "La puerta de embarque es la diez.",
+            "Izlaz za ukrcavanje je deset."
+        ],
+        [
+            "la tarjeta de embarque",
+            "karta za ukrcavanje",
+            "Tengo la tarjeta de embarque.",
+            "Imam kartu za ukrcavanje."
+        ],
+        [
+            "la maleta",
+            "kofer",
+            "La maleta es muy pesada.",
+            "Kofer je veoma težak."
+        ],
+        [
+            "el equipaje",
+            "prtljag",
+            "Facturo el equipaje.",
+            "Predajem prtljag."
+        ],
+        [
+            "la mochila",
+            "ranac",
+            "Llevo una mochila pequeña.",
+            "Nosim mali ranac."
+        ],
+        [
+            "el retraso",
+            "kašnjenje",
+            "El vuelo tiene un retraso.",
+            "Let ima kašnjenje."
+        ],
+        [
+            "la llegada",
+            "dolazak",
+            "La llegada es a las ocho.",
+            "Dolazak je u osam."
+        ],
+        [
+            "la salida",
+            "polazak",
+            "La salida es a las siete.",
+            "Polazak je u sedam."
+        ],
+        [
+            "el tren",
+            "voz",
+            "Viajamos en tren.",
+            "Putujemo vozom."
+        ],
+        [
+            "el barco",
+            "brod",
+            "El barco sale del puerto.",
+            "Brod isplovljava iz luke."
+        ],
+        [
+            "el coche de alquiler",
+            "iznajmljen auto",
+            "Alquilamos un coche.",
+            "Iznajmljujemo auto."
+        ],
+        [
+            "el hotel",
+            "hotel",
+            "El hotel está junto al mar.",
+            "Hotel je pored mora."
+        ],
+        [
+            "la habitación doble",
+            "dvokrevetna soba",
+            "Quiero una habitación doble.",
+            "Želim dvokrevetnu sobu."
+        ],
+        [
+            "la recepción",
+            "recepcija",
+            "En la recepción dan la llave.",
+            "Na recepciji daju ključ."
+        ],
+        [
+            "el recepcionista",
+            "recepcioner",
+            "El recepcionista habla inglés.",
+            "Recepcioner govori engleski."
+        ],
+        [
+            "la llave",
+            "ključ",
+            "Mi llave es la número cinco.",
+            "Moj ključ je broj pet."
+        ],
+        [
+            "el desayuno",
+            "doručak",
+            "El desayuno está incluido.",
+            "Doručak je uključen."
+        ],
+        [
+            "la playa",
+            "plaža",
+            "La playa es de arena blanca.",
+            "Plaža je od belog peska."
+        ],
+        [
+            "el mar",
+            "more",
+            "El mar está muy tranquilo.",
+            "More je veoma mirno."
+        ],
+        [
+            "la piscina",
+            "bazen",
+            "La piscina del hotel es grande.",
+            "Bazen u hotelu je velik."
+        ],
+        [
+            "la montaña",
+            "planina",
+            "Subimos a la montaña.",
+            "Penjemo se na planinu."
+        ],
+        [
+            "la isla",
+            "ostrvo",
+            "Visitamos una isla pequeña.",
+            "Posećujemo malo ostrvo."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "El museo cierra los lunes.",
+            "Muzej je zatvoren ponedeljkom."
+        ],
+        [
+            "la catedral",
+            "katedrala",
+            "La catedral es muy antigua.",
+            "Katedrala je veoma stara."
+        ],
+        [
+            "el mapa",
+            "mapa",
+            "Miro el mapa de la ciudad.",
+            "Gledam mapu grada."
+        ],
+        [
+            "la guía",
+            "vodič",
+            "La guía explica la historia.",
+            "Vodič objašnjava istoriju."
+        ],
+        [
+            "el recuerdo",
+            "suvenir",
+            "Compro un recuerdo para mi madre.",
+            "Kupujem suvenir za majku."
+        ],
+        [
+            "la foto",
+            "fotografija",
+            "Saco muchas fotos.",
+            "Slikam mnogo fotografija."
+        ],
+        [
+            "el cambio de moneda",
+            "menjačnica",
+            "Cambio dinero en el aeropuerto.",
+            "Menjam novac na aerodromu."
+        ],
+        [
+            "el idioma",
+            "jezik",
+            "Aprendo el idioma del país.",
+            "Učim jezik zemlje."
+        ],
+        [
+            "viajar",
+            "putovati",
+            "Me gusta viajar.",
+            "Volim da putujem."
+        ],
+        [
+            "volar",
+            "leteti",
+            "Volamos a Barcelona.",
+            "Letimo za Barselonu."
+        ],
+        [
+            "llegar",
+            "stići",
+            "Llegamos a las ocho.",
+            "Stižemo u osam."
+        ],
+        [
+            "salir",
+            "poći",
+            "Salimos mañana por la mañana.",
+            "Polazimo sutra ujutru."
+        ],
+        [
+            "reservar",
+            "rezervisati",
+            "Reservo una habitación.",
+            "Rezervišem sobu."
+        ],
+        [
+            "hacer la maleta",
+            "spakovati kofer",
+            "Hago la maleta por la noche.",
+            "Pakujem kofer uveče."
+        ],
+        [
+            "visitar",
+            "posetiti",
+            "Visitamos la catedral.",
+            "Posećujemo katedralu."
+        ],
+        [
+            "perder",
+            "izgubiti",
+            "He perdido mi billete.",
+            "Izgubio sam kartu."
+        ],
+        [
+            "alquilar",
+            "iznajmiti",
+            "Queremos alquilar una bicicleta.",
+            "Želimo da iznajmimo bicikl."
+        ],
+        [
+            "divertirse",
+            "zabavljati se",
+            "Nos divertimos mucho.",
+            "Mnogo se zabavljamo."
+        ]
+    ],
+    "story": {
+        "title_es": "Vacaciones en España",
+        "title_sr": "Odmor u Španiji",
+        "text": "Este{ovog|este} verano{leta|verano} viajamos{putujemo|viajar} a{u|a} España{Španiju|España}. Salimos{polazimo|salir} de{iz|de} casa{kuće|casa} muy{veoma|muy} temprano{rano|temprano} y{i|y} llegamos{stižemo|llegar} al{na|a} aeropuerto{aerodrom|aeropuerto} a{u|a} las{—|el} seis{šest|seis}. Facturamos{predajemo|facturar} las{—|el} maletas{kofere|maleta} y{i|y} pasamos{prolazimo|pasar} el{—|el} control{kontrolu|control}.\n\nEl{—|el} vuelo{let|vuelo} dura{traje|durar} dos{dva|dos} horas{sata|hora}. En{u|en} el{—|el} avión{avionu|avión} miro{gledam|mirar} por{kroz|por} la{—|el} ventana{prozor|ventana} y{i|y} veo{vidim|ver} el{—|el} mar{more|mar}. Cuando{kad|cuando} llegamos{stignemo|llegar}, tomamos{uzimamo|tomar} un{jedan|un} taxi{taksi|taxi} hasta{do|hasta} el{—|el} hotel{hotela|hotel}.\n\nEn{na|en} la{—|el} recepción{recepciji|recepción} nos{nam|nos} dan{daju|dar} la{—|el} llave{ključ|llave} de{od|de} la{—|el} habitación{sobe|habitación}. Por{ujutru|por} la{—|el} mañana{jutro|mañana} visitamos{posećujemo|visitar} la{—|el} catedral{katedralu|catedral} y{i|y} el{—|el} museo{muzej|museo}, y{i|y} por{popodne|por} la{—|el} tarde{popodne|tarde} vamos{idemo|ir} a{na|a} la{—|el} playa{plažu|playa}. ¡Nos{se|nos} divertimos{zabavljamo|divertirse} mucho{mnogo|mucho}!"
+    }
+}

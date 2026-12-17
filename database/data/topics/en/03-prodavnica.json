@@ -1,0 +1,210 @@
+{
+    "name": "The shop",
+    "description": "Shopping, prices, paying and talking to the shop assistant",
+    "words": [
+        [
+            "shop",
+            "The shop opens at nine."
+        ],
+        [
+            "supermarket",
+            "We shop at the supermarket."
+        ],
+        [
+            "market",
+            "The market is full of people."
+        ],
+        [
+            "bakery",
+            "The bakery smells of freshly baked bread."
+        ],
+        [
+            "butcher's",
+            "The butcher's closes early."
+        ],
+        [
+            "pharmacy",
+            "The pharmacy is next door."
+        ],
+        [
+            "shop assistant",
+            "The shop assistant is very kind."
+        ],
+        [
+            "customer",
+            "There are many customers today."
+        ],
+        [
+            "queue",
+            "There is a long queue."
+        ],
+        [
+            "till",
+            "I pay at the till."
+        ],
+        [
+            "cashier",
+            "The cashier gives me the receipt."
+        ],
+        [
+            "trolley",
+            "I push the trolley."
+        ],
+        [
+            "basket",
+            "I put the milk in the basket."
+        ],
+        [
+            "bag",
+            "Do you need a bag?"
+        ],
+        [
+            "price",
+            "The price is very low."
+        ],
+        [
+            "cheap",
+            "This cheese is cheap."
+        ],
+        [
+            "expensive",
+            "The coat is very expensive."
+        ],
+        [
+            "special offer",
+            "Today there is a special offer on fruit."
+        ],
+        [
+            "discount",
+            "They have a twenty per cent discount."
+        ],
+        [
+            "sales",
+            "There are sales in January."
+        ],
+        [
+            "money",
+            "I have no money."
+        ],
+        [
+            "cash",
+            "I pay in cash."
+        ],
+        [
+            "card",
+            "Can I pay by card?"
+        ],
+        [
+            "change",
+            "Here is your change."
+        ],
+        [
+            "receipt",
+            "Keep the receipt."
+        ],
+        [
+            "fruit",
+            "The fruit is fresh."
+        ],
+        [
+            "vegetables",
+            "I buy vegetables at the market."
+        ],
+        [
+            "apple",
+            "I want a kilo of apples."
+        ],
+        [
+            "banana",
+            "The banana is ripe."
+        ],
+        [
+            "orange",
+            "The oranges are sweet."
+        ],
+        [
+            "tomato",
+            "The tomatoes are red."
+        ],
+        [
+            "potato",
+            "I need two kilos of potatoes."
+        ],
+        [
+            "onion",
+            "I buy an onion."
+        ],
+        [
+            "kilo",
+            "A kilo of bread, please."
+        ],
+        [
+            "litre",
+            "A litre of milk."
+        ],
+        [
+            "packet",
+            "A packet of rice."
+        ],
+        [
+            "bottle",
+            "A bottle of water."
+        ],
+        [
+            "tin",
+            "A tin of tuna."
+        ],
+        [
+            "list",
+            "I have a shopping list."
+        ],
+        [
+            "shelf",
+            "The milk is on the bottom shelf."
+        ],
+        [
+            "fresh",
+            "The fish is very fresh."
+        ],
+        [
+            "to buy",
+            "I want to buy bread."
+        ],
+        [
+            "to sell",
+            "They sell fruit here."
+        ],
+        [
+            "to pay",
+            "I pay by card."
+        ],
+        [
+            "to cost",
+            "How much does this cost?"
+        ],
+        [
+            "to choose",
+            "It is hard to choose."
+        ],
+        [
+            "to try on",
+            "Can I try on the coat?"
+        ],
+        [
+            "to return",
+            "I want to return this jumper."
+        ],
+        [
+            "to save",
+            "I try to save money."
+        ],
+        [
+            "open",
+            "The shop is open."
+        ]
+    ],
+    "story": {
+        "title": "Shopping",
+        "text": "Hoy{today} voy{I go} de{—} compras{shopping} con{with} mi{my} madre{mother}. Primero{first} entramos{we enter} en{in} el{the} supermercado{supermarket}. Mamá{Mum} tiene{has} una{a} lista{list} y{and} coge{takes} un{a} carrito{trolley}.\n\nEn{in} la{the} sección{section} de{of} fruta{fruit} compramos{we buy} manzanas{apples}, naranjas{oranges} y{and} plátanos{bananas}. Las{the} naranjas{oranges} están{are} baratas{cheap}: hoy{today} hay{there is} una{a} oferta{special offer}. Después{then} buscamos{we look for} leche{milk}, pan{bread} y{and} queso{cheese}.\n\nEn{at} la{the} caja{till} hay{there is} una{a} cola{queue} larga{long}. Mamá{Mum} paga{pays} con{with} tarjeta{card}, y{and} el{the} cajero{cashier} le{her} da{gives} el{the} ticket{receipt}. Salimos{we leave} con{with} dos{two} bolsas{bags} llenas{full}."
+    }
+}

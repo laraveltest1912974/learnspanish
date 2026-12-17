@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#mint)"/>
+  <circle cx="290" cy="30" r="46" fill="#fff" opacity=".35"/>
+  <circle cx="30" cy="180" r="56" fill="#fff" opacity=".35"/>
+  <!-- first aid case -->
+  <rect x="42" y="56" width="128" height="104" rx="18" fill="#fff"/>
+  <rect x="84" y="42" width="44" height="18" rx="8" fill="none" stroke="#fff" stroke-width="7"/>
+  <rect x="93" y="76" width="26" height="64" rx="5" fill="#ef4444"/>
+  <rect x="74" y="95" width="64" height="26" rx="5" fill="#ef4444"/>
+  <!-- heart with pulse -->
+  <path d="M238 62 c-12 -20 -42 -8 -32 14 c5 12 20 22 32 32 c12 -10 27 -20 32 -32 c10 -22 -20 -34 -32 -14z" fill="#f43f5e"/>
+  <polyline points="200,80 222,80 230,66 240,94 248,74 254,80 278,80" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- pill -->
+  <g transform="rotate(-28 222 150)">
+    <rect x="192" y="138" width="60" height="24" rx="12" fill="#fff"/>
+    <path d="M222 138 h18 a12 12 0 0 1 0 24 h-18z" fill="#0ea5e9"/>
+  </g>
+  <!-- thermometer -->
+  <g transform="rotate(35 276 150)">
+    <rect x="272" y="112" width="9" height="60" rx="4.5" fill="#fff"/>
+    <rect x="275" y="136" width="3" height="30" fill="#ef4444"/>
+    <circle cx="276.5" cy="170" r="7" fill="#ef4444"/>
+  </g>
+</svg>

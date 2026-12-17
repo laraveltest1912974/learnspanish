@@ -1,0 +1,210 @@
+{
+    "name": "Health",
+    "description": "The body, illnesses, the doctor and the pharmacy",
+    "words": [
+        [
+            "health",
+            "Health is the most important thing."
+        ],
+        [
+            "doctor",
+            "The doctor examines me."
+        ],
+        [
+            "female doctor",
+            "The doctor is very kind."
+        ],
+        [
+            "nurse",
+            "The nurse gives me the injection."
+        ],
+        [
+            "patient",
+            "The patient waits for his turn."
+        ],
+        [
+            "hospital",
+            "My grandfather is in hospital."
+        ],
+        [
+            "health centre",
+            "The health centre is nearby."
+        ],
+        [
+            "surgery",
+            "The surgery is on the second floor."
+        ],
+        [
+            "appointment",
+            "I have an appointment at ten."
+        ],
+        [
+            "pharmacy",
+            "I am going to the pharmacy."
+        ],
+        [
+            "prescription",
+            "The doctor gives me a prescription."
+        ],
+        [
+            "medicine",
+            "I take the medicine twice a day."
+        ],
+        [
+            "pill",
+            "I take a pill after eating."
+        ],
+        [
+            "syrup",
+            "The syrup is for the cough."
+        ],
+        [
+            "injection",
+            "The injection doesn't hurt much."
+        ],
+        [
+            "vaccine",
+            "I get the flu vaccine."
+        ],
+        [
+            "plaster",
+            "I put a plaster on my finger."
+        ],
+        [
+            "thermometer",
+            "The thermometer reads thirty-eight."
+        ],
+        [
+            "fever",
+            "I have had a fever since yesterday."
+        ],
+        [
+            "flu",
+            "My brother has the flu."
+        ],
+        [
+            "cold",
+            "I have a bad cold."
+        ],
+        [
+            "cough",
+            "The cough doesn't let me sleep."
+        ],
+        [
+            "pain",
+            "I feel a strong pain."
+        ],
+        [
+            "headache",
+            "I have a headache."
+        ],
+        [
+            "sore throat",
+            "I have a sore throat."
+        ],
+        [
+            "stomach ache",
+            "The stomach ache is strong."
+        ],
+        [
+            "allergy",
+            "I am allergic to pollen."
+        ],
+        [
+            "wound",
+            "The wound is bleeding."
+        ],
+        [
+            "fracture",
+            "He has a fracture in his arm."
+        ],
+        [
+            "head",
+            "My head hurts."
+        ],
+        [
+            "neck",
+            "My neck hurts."
+        ],
+        [
+            "throat",
+            "My throat hurts."
+        ],
+        [
+            "chest",
+            "Breathe deeply and I'll examine your chest."
+        ],
+        [
+            "heart",
+            "The heart beats fast."
+        ],
+        [
+            "stomach",
+            "My stomach hurts."
+        ],
+        [
+            "back",
+            "My back hurts."
+        ],
+        [
+            "arm",
+            "My arm hurts."
+        ],
+        [
+            "hand",
+            "I wash my hands."
+        ],
+        [
+            "leg",
+            "My leg hurts."
+        ],
+        [
+            "foot",
+            "My foot hurts."
+        ],
+        [
+            "eye",
+            "My eye hurts."
+        ],
+        [
+            "tooth",
+            "A tooth hurts."
+        ],
+        [
+            "blood",
+            "They do a blood test for me."
+        ],
+        [
+            "to hurt",
+            "My head hurts a lot."
+        ],
+        [
+            "to cough",
+            "I cough at night."
+        ],
+        [
+            "to sneeze",
+            "I sneeze a lot in spring."
+        ],
+        [
+            "to recover",
+            "I recover soon."
+        ],
+        [
+            "to rest",
+            "You must rest at home."
+        ],
+        [
+            "to be ill",
+            "I have been ill since Monday."
+        ],
+        [
+            "healthy",
+            "A healthy life is important."
+        ]
+    ],
+    "story": {
+        "title": "At the doctor's",
+        "text": "Hoy{today} no{not} me{me} siento{I feel} bien{well}. Tengo{I have} fiebre{a fever}, tos{a cough} y{and} dolor{pain} de{in} cabeza{head}. Mi{my} madre{mother} me{me} mide{measures} la{the} temperatura{temperature} con{with} el{the} termómetro{thermometer} y{and} llama{calls} al{the} médico{doctor}.\n\nPor{in} la{the} tarde{afternoon} vamos{we go} al{to the} centro{centre} de{of} salud{health}. El{the} médico{doctor} me{me} examina{examines} la{the} garganta{throat} y{and} el{the} pecho{chest}. Dice{he says} que{that} tengo{I have} la{the} gripe{flu}.\n\nMe{me} da{gives} una{a} receta{prescription}, y{and} en{in} la{the} farmacia{pharmacy} compro{I buy} un{a} jarabe{syrup} y{and} unas{some} pastillas{pills}. Ahora{now} debo{I must} descansar{to rest} en{in} la{the} cama{bed}. Pronto{soon} estaré{I will be} sano{healthy}."
+    }
+}

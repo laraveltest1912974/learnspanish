@@ -1,0 +1,313 @@
+{
+    "slug": "zdravlje",
+    "name_es": "La salud",
+    "name_sr": "Zdravlje",
+    "description": "Telo, bolesti, lekar i apoteka",
+    "words": [
+        [
+            "la salud",
+            "zdravlje",
+            "La salud es lo más importante.",
+            "Zdravlje je najvažnije."
+        ],
+        [
+            "el médico",
+            "lekar",
+            "El médico me examina.",
+            "Lekar me pregleda."
+        ],
+        [
+            "la médica",
+            "lekarka",
+            "La médica es muy amable.",
+            "Lekarka je veoma ljubazna."
+        ],
+        [
+            "el enfermero",
+            "medicinski tehničar",
+            "El enfermero me pone la inyección.",
+            "Medicinski tehničar mi daje injekciju."
+        ],
+        [
+            "el paciente",
+            "pacijent",
+            "El paciente espera su turno.",
+            "Pacijent čeka svoj red."
+        ],
+        [
+            "el hospital",
+            "bolnica",
+            "Mi abuelo está en el hospital.",
+            "Moj deda je u bolnici."
+        ],
+        [
+            "el centro de salud",
+            "dom zdravlja",
+            "El centro de salud está cerca.",
+            "Dom zdravlja je blizu."
+        ],
+        [
+            "la consulta",
+            "ordinacija",
+            "La consulta está en el segundo piso.",
+            "Ordinacija je na drugom spratu."
+        ],
+        [
+            "la cita",
+            "zakazan termin",
+            "Tengo una cita a las diez.",
+            "Imam termin u deset."
+        ],
+        [
+            "la farmacia",
+            "apoteka",
+            "Voy a la farmacia.",
+            "Idem u apoteku."
+        ],
+        [
+            "la receta",
+            "recept",
+            "El médico me da una receta.",
+            "Lekar mi daje recept."
+        ],
+        [
+            "la medicina",
+            "lek",
+            "Tomo la medicina dos veces al día.",
+            "Uzimam lek dva puta dnevno."
+        ],
+        [
+            "la pastilla",
+            "tableta",
+            "Tomo una pastilla después de comer.",
+            "Uzimam tabletu posle jela."
+        ],
+        [
+            "el jarabe",
+            "sirup",
+            "El jarabe es para la tos.",
+            "Sirup je za kašalj."
+        ],
+        [
+            "la inyección",
+            "injekcija",
+            "La inyección no duele mucho.",
+            "Injekcija ne boli mnogo."
+        ],
+        [
+            "la vacuna",
+            "vakcina",
+            "Me pongo la vacuna contra la gripe.",
+            "Primam vakcinu protiv gripa."
+        ],
+        [
+            "la tirita",
+            "flaster",
+            "Me pongo una tirita en el dedo.",
+            "Stavljam flaster na prst."
+        ],
+        [
+            "el termómetro",
+            "termometar",
+            "El termómetro marca treinta y ocho.",
+            "Termometar pokazuje trideset osam."
+        ],
+        [
+            "la fiebre",
+            "temperatura",
+            "Tengo fiebre desde ayer.",
+            "Imam temperaturu od juče."
+        ],
+        [
+            "la gripe",
+            "grip",
+            "Mi hermano tiene la gripe.",
+            "Moj brat ima grip."
+        ],
+        [
+            "el resfriado",
+            "prehlada",
+            "Tengo un resfriado fuerte.",
+            "Imam jaku prehladu."
+        ],
+        [
+            "la tos",
+            "kašalj",
+            "La tos no me deja dormir.",
+            "Kašalj mi ne da da spavam."
+        ],
+        [
+            "el dolor",
+            "bol",
+            "Siento un dolor fuerte.",
+            "Osećam jak bol."
+        ],
+        [
+            "el dolor de cabeza",
+            "glavobolja",
+            "Tengo dolor de cabeza.",
+            "Boli me glava."
+        ],
+        [
+            "el dolor de garganta",
+            "bol u grlu",
+            "Tengo dolor de garganta.",
+            "Boli me grlo."
+        ],
+        [
+            "el dolor de estómago",
+            "bol u stomaku",
+            "El dolor de estómago es fuerte.",
+            "Bol u stomaku je jak."
+        ],
+        [
+            "la alergia",
+            "alergija",
+            "Tengo alergia al polen.",
+            "Imam alergiju na polen."
+        ],
+        [
+            "la herida",
+            "rana",
+            "La herida sangra.",
+            "Rana krvari."
+        ],
+        [
+            "la fractura",
+            "prelom",
+            "Tiene una fractura en el brazo.",
+            "Ima prelom ruke."
+        ],
+        [
+            "la cabeza",
+            "glava",
+            "Me duele la cabeza.",
+            "Boli me glava."
+        ],
+        [
+            "el cuello",
+            "vrat",
+            "Me duele el cuello.",
+            "Boli me vrat."
+        ],
+        [
+            "la garganta",
+            "grlo",
+            "Me duele la garganta.",
+            "Boli me grlo."
+        ],
+        [
+            "el pecho",
+            "grudi",
+            "Respire hondo y le miro el pecho.",
+            "Udahnite duboko, pregledaću vam grudi."
+        ],
+        [
+            "el corazón",
+            "srce",
+            "El corazón late rápido.",
+            "Srce brzo kuca."
+        ],
+        [
+            "el estómago",
+            "stomak",
+            "Me duele el estómago.",
+            "Boli me stomak."
+        ],
+        [
+            "la espalda",
+            "leđa",
+            "Me duele la espalda.",
+            "Bole me leđa."
+        ],
+        [
+            "el brazo",
+            "ruka",
+            "Me duele el brazo.",
+            "Boli me ruka."
+        ],
+        [
+            "la mano",
+            "šaka",
+            "Me lavo las manos.",
+            "Perem ruke."
+        ],
+        [
+            "la pierna",
+            "noga",
+            "Me duele la pierna.",
+            "Boli me noga."
+        ],
+        [
+            "el pie",
+            "stopalo",
+            "Me duele el pie.",
+            "Boli me stopalo."
+        ],
+        [
+            "el ojo",
+            "oko",
+            "Me duele el ojo.",
+            "Boli me oko."
+        ],
+        [
+            "el diente",
+            "zub",
+            "Me duele un diente.",
+            "Boli me zub."
+        ],
+        [
+            "la sangre",
+            "krv",
+            "Me hacen un análisis de sangre.",
+            "Rade mi analizu krvi."
+        ],
+        [
+            "doler",
+            "boleti",
+            "Me duele mucho la cabeza.",
+            "Mnogo me boli glava."
+        ],
+        [
+            "toser",
+            "kašljati",
+            "Toso por la noche.",
+            "Kašljem noću."
+        ],
+        [
+            "estornudar",
+            "kihati",
+            "Estornudo mucho en primavera.",
+            "Mnogo kišem u proleće."
+        ],
+        [
+            "curarse",
+            "izlečiti se",
+            "Me curo pronto.",
+            "Brzo ću se izlečiti."
+        ],
+        [
+            "descansar",
+            "odmarati se",
+            "Debes descansar en casa.",
+            "Treba da se odmaraš kod kuće."
+        ],
+        [
+            "estar enfermo",
+            "biti bolestan",
+            "Estoy enfermo desde el lunes.",
+            "Bolestan sam od ponedeljka."
+        ],
+        [
+            "sano",
+            "zdrav",
+            "Una vida sana es importante.",
+            "Zdrav život je važan."
+        ]
+    ],
+    "story": {
+        "title_es": "En el médico",
+        "title_sr": "Kod lekara",
+        "text": "Hoy{danas|hoy} no{ne|no} me{se|me} siento{osećam|sentir} bien{dobro|bien}. Tengo{imam|tener} fiebre{temperaturu|fiebre}, tos{kašalj|tos} y{i|y} dolor{bol|dolor} de{u|de} cabeza{glavi|cabeza}. Mi{moja|mi} madre{majka|madre} me{mi|me} mide{meri|medir} la{—|el} temperatura{temperaturu|temperatura} con{sa|con} el{—|el} termómetro{termometrom|termómetro} y{i|y} llama{zove|llamar} al{—|a} médico{lekara|médico}.\n\nPor{popodne|por} la{—|el} tarde{popodne|tarde} vamos{idemo|ir} al{u|a} centro{dom|centro} de{—|de} salud{zdravlja|salud}. El{—|el} médico{lekar|médico} me{me|me} examina{pregleda|examinar} la{—|el} garganta{grlo|garganta} y{i|y} el{—|el} pecho{grudi|pecho}. Dice{kaže|decir} que{da|que} tengo{imam|tener} la{—|el} gripe{grip|gripe}.\n\nMe{mi|me} da{daje|dar} una{jedan|un} receta{recept|receta}, y{i|y} en{u|en} la{—|el} farmacia{apoteci|farmacia} compro{kupujem|comprar} un{jedan|un} jarabe{sirup|jarabe} y{i|y} unas{nekoliko|un} pastillas{tableta|pastilla}. Ahora{sada|ahora} debo{moram|deber} descansar{da se odmaram|descansar} en{u|en} la{—|el} cama{krevetu|cama}. Pronto{uskoro|pronto} estaré{biću|estar} sano{zdrav|sano}."
+    }
+}

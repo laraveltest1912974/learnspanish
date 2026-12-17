@@ -1,0 +1,210 @@
+{
+    "name": "The city and transport",
+    "description": "Streets, public transport and finding your way around town",
+    "words": [
+        [
+            "city",
+            "Madrid is a big city."
+        ],
+        [
+            "centre",
+            "I live in the centre."
+        ],
+        [
+            "neighbourhood",
+            "My neighbourhood is quiet."
+        ],
+        [
+            "street",
+            "The street is full of people."
+        ],
+        [
+            "avenue",
+            "The avenue is very wide."
+        ],
+        [
+            "square",
+            "We meet in the square."
+        ],
+        [
+            "corner",
+            "The pharmacy is on the corner."
+        ],
+        [
+            "crossroads",
+            "Turn right at the crossroads."
+        ],
+        [
+            "traffic light",
+            "The traffic light is red."
+        ],
+        [
+            "pedestrian crossing",
+            "I cross at the pedestrian crossing."
+        ],
+        [
+            "pavement",
+            "I walk on the pavement."
+        ],
+        [
+            "bridge",
+            "The bridge crosses the river."
+        ],
+        [
+            "park",
+            "We stroll in the park."
+        ],
+        [
+            "building",
+            "The building has ten floors."
+        ],
+        [
+            "museum",
+            "The museum opens at ten."
+        ],
+        [
+            "town hall",
+            "The town hall is in the square."
+        ],
+        [
+            "hospital",
+            "The hospital is nearby."
+        ],
+        [
+            "school",
+            "The school is next door."
+        ],
+        [
+            "bank",
+            "The bank closes at three."
+        ],
+        [
+            "post office",
+            "I send a letter at the post office."
+        ],
+        [
+            "transport",
+            "Public transport is cheap."
+        ],
+        [
+            "bus",
+            "The bus is late."
+        ],
+        [
+            "stop",
+            "The stop is opposite."
+        ],
+        [
+            "underground",
+            "I go to work by underground."
+        ],
+        [
+            "tram",
+            "The tram comes every ten minutes."
+        ],
+        [
+            "train",
+            "The train leaves at eight."
+        ],
+        [
+            "station",
+            "The station is far away."
+        ],
+        [
+            "taxi",
+            "I take a taxi to the airport."
+        ],
+        [
+            "car",
+            "My father drives the car."
+        ],
+        [
+            "bicycle",
+            "I go to school by bicycle."
+        ],
+        [
+            "motorbike",
+            "My brother has a motorbike."
+        ],
+        [
+            "ticket",
+            "I buy a return ticket."
+        ],
+        [
+            "driver",
+            "The driver brakes suddenly."
+        ],
+        [
+            "passenger",
+            "The passengers wait at the stop."
+        ],
+        [
+            "traffic",
+            "There is a lot of traffic in the morning."
+        ],
+        [
+            "traffic jam",
+            "There is a traffic jam on the motorway."
+        ],
+        [
+            "car park",
+            "There is no free car park."
+        ],
+        [
+            "address",
+            "What is your address?"
+        ],
+        [
+            "left",
+            "Turn left."
+        ],
+        [
+            "right",
+            "The shop is on the right."
+        ],
+        [
+            "straight",
+            "Keep going straight."
+        ],
+        [
+            "near",
+            "The bank is near."
+        ],
+        [
+            "far",
+            "The airport is far."
+        ],
+        [
+            "to turn",
+            "Turn into the second street."
+        ],
+        [
+            "to cross",
+            "I cross the street carefully."
+        ],
+        [
+            "to wait",
+            "I wait for the bus."
+        ],
+        [
+            "to get lost",
+            "I got lost."
+        ],
+        [
+            "to ask",
+            "I ask about the museum."
+        ],
+        [
+            "to get off",
+            "I get off at the next stop."
+        ],
+        [
+            "to get on",
+            "We get on the tram."
+        ]
+    ],
+    "story": {
+        "title": "A day in the city",
+        "text": "Hoy{today} paso{I spend} el{the} día{day} en{in} el{the} centro{centre} de{of} la{the} ciudad{city}. Salgo{I leave} de{from} casa{home} y{and} voy{I go} a{to} la{the} parada{stop}. El{the} autobús{bus} llega{arrives} tarde{late}, pero{but} en{in} el{the} autobús{bus} hay{there is} sitio{room}.\n\nBajo{I get off} en{at} la{the} plaza{square}. Allí{there} está{is} el{the} museo{museum}. Para{to} llegar{get there} cruzo{I cross} la{the} calle{street} por{at} el{the} paso{crossing} de{for} peatones{pedestrians} y{and} giro{I turn} a{to} la{the} izquierda{left}.\n\nDespués{then} tomo{I take} el{the} metro{underground} hasta{to} la{the} estación{station}. Compro{I buy} un{a} billete{ticket} y{and} espero{I wait} el{the} tren{train}. ¡La{the} ciudad{city} es{is} grande{big}, pero{but} el{the} transporte{transport} funciona{works} muy{very} bien{well}!"
+    }
+}

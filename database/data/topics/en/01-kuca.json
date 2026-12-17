@@ -1,0 +1,210 @@
+{
+    "name": "The house",
+    "description": "Rooms, furniture and things around the house",
+    "words": [
+        [
+            "house",
+            "This is our new house."
+        ],
+        [
+            "flat",
+            "We live in a small flat."
+        ],
+        [
+            "room",
+            "The flat has three rooms."
+        ],
+        [
+            "door",
+            "Close the door, please."
+        ],
+        [
+            "window",
+            "The window looks onto the garden."
+        ],
+        [
+            "ceiling",
+            "The ceiling is very high."
+        ],
+        [
+            "floor",
+            "The floor is made of wood."
+        ],
+        [
+            "wall",
+            "The wall is white."
+        ],
+        [
+            "roof",
+            "The roof is red."
+        ],
+        [
+            "stairs",
+            "I go up the stairs."
+        ],
+        [
+            "lift",
+            "The lift is not working."
+        ],
+        [
+            "balcony",
+            "We drink coffee on the balcony."
+        ],
+        [
+            "garden",
+            "The garden is full of flowers."
+        ],
+        [
+            "garage",
+            "The car is in the garage."
+        ],
+        [
+            "living room",
+            "The family is in the living room."
+        ],
+        [
+            "bedroom",
+            "The bedroom is quiet."
+        ],
+        [
+            "bathroom",
+            "The bathroom is at the back."
+        ],
+        [
+            "kitchen",
+            "Mum makes dinner in the kitchen."
+        ],
+        [
+            "corridor",
+            "The corridor is long."
+        ],
+        [
+            "basement",
+            "We keep old things in the basement."
+        ],
+        [
+            "attic",
+            "There are boxes in the attic."
+        ],
+        [
+            "piece of furniture",
+            "This piece of furniture is very old."
+        ],
+        [
+            "table",
+            "The table is made of wood."
+        ],
+        [
+            "chair",
+            "One chair is missing."
+        ],
+        [
+            "sofa",
+            "The cat sleeps on the sofa."
+        ],
+        [
+            "armchair",
+            "Grandpa reads in the armchair."
+        ],
+        [
+            "bed",
+            "The bed is comfortable."
+        ],
+        [
+            "wardrobe",
+            "The clothes are in the wardrobe."
+        ],
+        [
+            "shelf",
+            "The books are on the shelf."
+        ],
+        [
+            "lamp",
+            "Turn on the lamp."
+        ],
+        [
+            "rug",
+            "The rug is soft."
+        ],
+        [
+            "curtain",
+            "Open the curtain."
+        ],
+        [
+            "mirror",
+            "The mirror is in the corridor."
+        ],
+        [
+            "picture",
+            "A picture hangs on the wall."
+        ],
+        [
+            "clock",
+            "The clock shows eight."
+        ],
+        [
+            "key",
+            "Where is the key?"
+        ],
+        [
+            "doorbell",
+            "The doorbell rings."
+        ],
+        [
+            "mailbox",
+            "There is a letter in the mailbox."
+        ],
+        [
+            "heating",
+            "The heating works well."
+        ],
+        [
+            "light",
+            "The light is on."
+        ],
+        [
+            "switch",
+            "The switch is next to the door."
+        ],
+        [
+            "neighbour",
+            "The neighbour is very kind."
+        ],
+        [
+            "rent",
+            "The rent is expensive."
+        ],
+        [
+            "to move house",
+            "We move house in May."
+        ],
+        [
+            "to live",
+            "We live in the centre."
+        ],
+        [
+            "to open",
+            "I open the window in the morning."
+        ],
+        [
+            "to close",
+            "I lock the door."
+        ],
+        [
+            "to clean",
+            "I clean the house on Saturdays."
+        ],
+        [
+            "comfortable",
+            "The sofa is very comfortable."
+        ],
+        [
+            "spacious",
+            "The living room is spacious."
+        ]
+    ],
+    "story": {
+        "title": "Our new house",
+        "text": "Nuestra{our} casa{house} es{is} nueva{new}. Está{it is} en{in} una{a} calle{street} tranquila{quiet}. Delante{in front} de{of} la{the} casa{house} hay{there is} un{a} jardín{garden} con{with} flores{flowers}.\n\nDentro{inside} hay{there are} tres{three} habitaciones{rooms}. La{the} sala{living room} es{is} grande{big} y{and} tiene{has} un{a} sofá{sofa} cómodo{comfortable}. En{on} la{the} pared{wall} cuelga{hangs} un{a} cuadro{picture}, y{and} la{the} ventana{window} da{looks} al{onto the} jardín{garden}.\n\nLa{the} cocina{kitchen} está{is} al{at the} lado{side}, y{and} el{the} baño{bathroom} está{is} al{at the} fondo{end} del{of the} pasillo{corridor}. Arriba{upstairs} está{is} el{the} dormitorio{bedroom}. Nos{us} gusta{likes} mucho{very much} nuestra{our} casa{house}."
+    }
+}

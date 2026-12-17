@@ -1,0 +1,51 @@
+# LearnSpanish
+
+LearnSpanish je aplikacija za učenje španskog vokabulara za govornike srpskog, izrađena u Laravelu. To je kopija aplikacije LearnRussian (`~/projects/learnrussian`) sa istom funkcionalnošću: reči se uče kroz situacije iz stvarnog života, svaka oblast ima pojmove sa primerima rečenica, kratku priču i sličicu. Interfejs i prevodi su dvojezični (srpski/engleski), a aplikacija radi i kao PWA.
+
+**Status:** lokalno radi na http://localhost:8050. Još nije postavljena na internet (nema GitHub repozitorijuma, Render servisa ni baze), a prijava preko Googlea i Facebooka čeka nove ključeve.
+
+## Sadržaj
+
+Trenutno ima **10 oblasti po 50 pojmova** (500 pojmova, 10 priča): kuća, kuhinja, prodavnica, kamp, porodica, grad i prevoz, restoran, zdravlje, posao, putovanje. Ostale oblasti se dodaju istim postupkom kao kod ruskog (plan je 200 oblasti, iste teme).
+
+Razlike u odnosu na ruski:
+- **Nema posebnih oznaka za naglasak.** Španski ima pisane akcente (á, é, í, ó, ú, ñ), koji su deo reči i ne uklanjaju se.
+- **Imenice sa članom** (`la casa`, `el piso`). U pričama se prepoznaju i bez člana: `StoryMarkupParser::normalize` uklanja vodeći član (`el, la, los, las, un, una`) i velika slova, ali čuva akcente (`esta` i `está` su različite reči).
+- **Članovi u pričama** imaju prevod „—“ (na srpskom nemaju pandan), na engleskom „the“.
+- **Izgovor** koristi govor ugrađen u browser (`es-ES`). Ako uređaj nema španski glas, na kartici se pojavljuje poruka.
+- **Pretraga** ignoriše velika slova, akcente i `ñ` (`cancion` pronalazi `canción`).
+- **Sličice oblasti** su iste kao u ruskoj aplikaciji (iste teme, iste slug oznake), pa se kopiraju iz `learnrussian/public/images/topics/`.
+
+## Pokretanje
+
+```bash
+cd ~/projects/learnspanish
+vendor/bin/sail up -d
+vendor/bin/sail artisan migrate --seed          # učitava oblasti (ContentSeeder) i pravi test nalog
+vendor/bin/sail npm run build                   # ili: vendor/bin/sail npm run dev
+```
+
+Portovi (različiti od ostalih projekata): aplikacija `8050`, Vite `5213`, MySQL `3350`, Redis `6350`, Mailpit `1165` / `8165`.
+
+## Kako se dodaje sadržaj
+
+Izvorni fajlovi oblasti su tekstualni (format je opisan na vrhu `.claude/build_topics.py`). Skripta ih proveri (50 pojmova, 6 polja, bez ćirilice, svaka reč priče mora biti token, najmanje 12 povezanih pojmova) i pravi `database/data/topics/NN-slug.json` plus `en/NN-slug.json`:
+
+```bash
+python3 .claude/build_topics.py IZVORI_DIR                       # samo provera
+python3 .claude/build_topics.py IZVORI_DIR database/data/topics  # provera i pisanje JSON-a
+vendor/bin/sail artisan db:seed --class=ContentSeeder --force
+```
+
+Sličica oblasti je `public/images/topics/<slug>.svg` (320×200). Sledeći broj za novu oblast je 11.
+
+## Testovi
+
+`vendor/bin/sail artisan test --compact` (115 testova). `ContentSeederTest` proverava kvalitet svih oblasti u `database/data/topics`.
+
+## Šta još treba
+
+1. Dodati preostale oblasti (11–200).
+2. GitHub repozitorijum, Render servis i TiDB baza (isti recept kao za LearnRussian, vidi `~/projects/radni-tokovi-i-alati.md`).
+3. Novi OAuth klijenti za Google i Facebook i novi Brevo podaci (ne koristiti ključeve ruske aplikacije).
+4. Pregled španskog teksta od strane izvornog govornika.

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#fef3c7"/>
+  <rect y="150" width="320" height="50" fill="#fcd34d"/>
+  <!-- lamp -->
+  <rect x="158" y="0" width="4" height="34" fill="#78350f"/>
+  <path d="M130 62 a30 30 0 0 1 60 0z" fill="#b91c1c"/>
+  <circle cx="160" cy="64" r="6" fill="#fef08a"/>
+  <path d="M130 62 l-24 60 h108 l-24 -60z" fill="#fef08a" opacity=".3"/>
+  <!-- window frames -->
+  <rect x="20" y="30" width="60" height="70" rx="6" fill="#fde68a"/>
+  <rect x="240" y="30" width="60" height="70" rx="6" fill="#fde68a"/>
+  <circle cx="50" cy="66" r="14" fill="#f97316" opacity=".55"/>
+  <path d="M252 86 l14 -26 l10 14 l8 -10 l10 22z" fill="#f97316" opacity=".55"/>
+  <!-- table -->
+  <rect x="150" y="150" width="20" height="40" fill="#92400e"/>
+  <ellipse cx="160" cy="146" rx="124" ry="26" fill="#fff"/>
+  <ellipse cx="160" cy="146" rx="124" ry="26" fill="none" stroke="#fca5a5" stroke-width="4" stroke-dasharray="10 8"/>
+  <!-- plate -->
+  <ellipse cx="160" cy="140" rx="46" ry="13" fill="#e2e8f0"/>
+  <ellipse cx="160" cy="139" rx="32" ry="8.5" fill="#f8fafc"/>
+  <ellipse cx="154" cy="137" rx="12" ry="4.5" fill="#b45309"/>
+  <ellipse cx="170" cy="139" rx="9" ry="3.5" fill="#22c55e"/>
+  <circle cx="162" cy="134" r="3" fill="#ef4444"/>
+  <!-- cutlery -->
+  <g stroke="#94a3b8" stroke-width="3" stroke-linecap="round">
+    <path d="M96 130 l10 20"/><path d="M90 131 l3 8 M96 130 l3 8 M102 129 l3 8"/>
+    <path d="M222 128 l-8 22"/>
+  </g>
+  <path d="M222 128 q8 6 0 16z" fill="#94a3b8"/>
+  <!-- wine glass -->
+  <path d="M250 96 h22 q0 22 -11 24 q-11 -2 -11 -24z" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M252 106 h18 q-2 12 -9 13 q-7 -1 -9 -13z" fill="#9f1239"/>
+  <rect x="260" y="120" width="2.5" height="18" fill="#cbd5e1"/>
+  <ellipse cx="261" cy="139" rx="9" ry="2.5" fill="#cbd5e1"/>
+  <!-- candle -->
+  <rect x="62" y="122" width="8" height="18" fill="#fef2f2"/>
+  <path d="M66 110 q5 7 0 12 q-5 -5 0 -12z" fill="#f59e0b"/>
+</svg>

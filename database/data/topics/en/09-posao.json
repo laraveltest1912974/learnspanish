@@ -1,0 +1,210 @@
+{
+    "name": "Work",
+    "description": "The office, colleagues, working hours and professions",
+    "words": [
+        [
+            "work",
+            "I like my job a lot."
+        ],
+        [
+            "profession",
+            "What is your profession?"
+        ],
+        [
+            "job",
+            "I am looking for a new job."
+        ],
+        [
+            "company",
+            "The company has a hundred employees."
+        ],
+        [
+            "office",
+            "The office is in the centre."
+        ],
+        [
+            "boss",
+            "The boss talks to the team."
+        ],
+        [
+            "female boss",
+            "The boss is very fair."
+        ],
+        [
+            "colleague",
+            "My colleague helps me a lot."
+        ],
+        [
+            "employee",
+            "The employees arrive at eight."
+        ],
+        [
+            "team",
+            "We work as a team."
+        ],
+        [
+            "client",
+            "The client calls by phone."
+        ],
+        [
+            "meeting",
+            "The meeting starts at ten."
+        ],
+        [
+            "schedule",
+            "My schedule is from nine to five."
+        ],
+        [
+            "salary",
+            "The salary arrives at the end of the month."
+        ],
+        [
+            "contract",
+            "I sign the contract today."
+        ],
+        [
+            "interview",
+            "Tomorrow I have an interview."
+        ],
+        [
+            "CV",
+            "I send my CV by email."
+        ],
+        [
+            "holiday",
+            "I take a holiday in August."
+        ],
+        [
+            "sick leave",
+            "He is on sick leave."
+        ],
+        [
+            "retirement",
+            "My grandfather enjoys his retirement."
+        ],
+        [
+            "computer",
+            "I work on the computer."
+        ],
+        [
+            "telephone",
+            "The telephone rings all day."
+        ],
+        [
+            "email",
+            "I send an email."
+        ],
+        [
+            "document",
+            "The document is on the table."
+        ],
+        [
+            "report",
+            "I finish the report today."
+        ],
+        [
+            "printer",
+            "The printer is not working."
+        ],
+        [
+            "desk",
+            "My desk is tidy."
+        ],
+        [
+            "doctor",
+            "My mother is a doctor."
+        ],
+        [
+            "teacher",
+            "The teacher explains the lesson."
+        ],
+        [
+            "engineer",
+            "My father is an engineer."
+        ],
+        [
+            "lawyer",
+            "The lawyer reads the contract."
+        ],
+        [
+            "cook",
+            "The cook works in a restaurant."
+        ],
+        [
+            "driver",
+            "The driver drives the bus."
+        ],
+        [
+            "bricklayer",
+            "The bricklayer builds a house."
+        ],
+        [
+            "electrician",
+            "The electrician fixes the light."
+        ],
+        [
+            "police officer",
+            "The police officer directs the traffic."
+        ],
+        [
+            "firefighter",
+            "The firefighter puts out the fire."
+        ],
+        [
+            "waiter",
+            "The waiter serves the food."
+        ],
+        [
+            "farmer",
+            "The farmer works in the field."
+        ],
+        [
+            "artist",
+            "The artist paints a picture."
+        ],
+        [
+            "to work",
+            "I work eight hours a day."
+        ],
+        [
+            "to earn",
+            "I earn little money."
+        ],
+        [
+            "to look for",
+            "I am looking for work."
+        ],
+        [
+            "to hire",
+            "The company hires three people."
+        ],
+        [
+            "to manage",
+            "She manages the company."
+        ],
+        [
+            "to be late",
+            "I am late for work."
+        ],
+        [
+            "to finish",
+            "I finish at five."
+        ],
+        [
+            "busy",
+            "Today I am very busy."
+        ],
+        [
+            "tired",
+            "I am tired after work."
+        ],
+        [
+            "important",
+            "It is an important meeting."
+        ]
+    ],
+    "story": {
+        "title": "A working day",
+        "text": "Me{me} levanto{I get up} a{at} las{the} siete{seven} y{and} voy{I go} a{to} la{the} oficina{office} en{by} metro{underground}. Trabajo{I work} en{in} una{a} empresa{company} pequeña{small} con{with} diez{ten} compañeros{colleagues}. Mi{my} horario{schedule} es{is} de{from} nueve{nine} a{to} cinco{five}.\n\nPor{in} la{the} mañana{morning} tengo{I have} una{a} reunión{meeting} con{with} el{the} jefe{boss} y{and} el{the} equipo{team}. Después{then} escribo{I write} un{a} informe{report} en{on} el{the} ordenador{computer} y{and} respondo{I reply} a{to} los{the} correos{emails}.\n\nA{at} la{the} una{one} comemos{we eat} con{with} los{the} compañeros{colleagues}. Por{in} la{the} tarde{afternoon} estoy{I am} muy{very} ocupado{busy}. Termino{I finish} a{at} las{the} cinco{five} y{and} vuelvo{I go back} a{to} casa{home}, un{a} poco{little} cansado{tired} pero{but} contento{happy}."
+    }
+}

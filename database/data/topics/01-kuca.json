@@ -1,0 +1,313 @@
+{
+    "slug": "kuca",
+    "name_es": "La casa",
+    "name_sr": "Kuća",
+    "description": "Prostorije, nameštaj i stvari u kući",
+    "words": [
+        [
+            "la casa",
+            "kuća",
+            "Esta es nuestra casa nueva.",
+            "Ovo je naša nova kuća."
+        ],
+        [
+            "el piso",
+            "stan",
+            "Vivimos en un piso pequeño.",
+            "Živimo u malom stanu."
+        ],
+        [
+            "la habitación",
+            "soba",
+            "El piso tiene tres habitaciones.",
+            "Stan ima tri sobe."
+        ],
+        [
+            "la puerta",
+            "vrata",
+            "Cierra la puerta, por favor.",
+            "Zatvori vrata, molim te."
+        ],
+        [
+            "la ventana",
+            "prozor",
+            "La ventana da al jardín.",
+            "Prozor gleda na baštu."
+        ],
+        [
+            "el techo",
+            "plafon",
+            "El techo es muy alto.",
+            "Plafon je veoma visok."
+        ],
+        [
+            "el suelo",
+            "pod",
+            "El suelo es de madera.",
+            "Pod je od drveta."
+        ],
+        [
+            "la pared",
+            "zid",
+            "La pared es blanca.",
+            "Zid je beo."
+        ],
+        [
+            "el tejado",
+            "krov",
+            "El tejado es rojo.",
+            "Krov je crven."
+        ],
+        [
+            "la escalera",
+            "stepenice",
+            "Subo por la escalera.",
+            "Penjem se stepenicama."
+        ],
+        [
+            "el ascensor",
+            "lift",
+            "El ascensor no funciona.",
+            "Lift ne radi."
+        ],
+        [
+            "el balcón",
+            "balkon",
+            "Tomamos café en el balcón.",
+            "Pijemo kafu na balkonu."
+        ],
+        [
+            "el jardín",
+            "bašta",
+            "El jardín está lleno de flores.",
+            "Bašta je puna cveća."
+        ],
+        [
+            "el garaje",
+            "garaža",
+            "El coche está en el garaje.",
+            "Auto je u garaži."
+        ],
+        [
+            "la sala",
+            "dnevna soba",
+            "La familia está en la sala.",
+            "Porodica je u dnevnoj sobi."
+        ],
+        [
+            "el dormitorio",
+            "spavaća soba",
+            "El dormitorio es tranquilo.",
+            "Spavaća soba je mirna."
+        ],
+        [
+            "el baño",
+            "kupatilo",
+            "El baño está al fondo.",
+            "Kupatilo je pozadi."
+        ],
+        [
+            "la cocina",
+            "kuhinja",
+            "Mamá prepara la cena en la cocina.",
+            "Mama sprema večeru u kuhinji."
+        ],
+        [
+            "el pasillo",
+            "hodnik",
+            "El pasillo es largo.",
+            "Hodnik je dugačak."
+        ],
+        [
+            "el sótano",
+            "podrum",
+            "En el sótano guardamos cosas viejas.",
+            "U podrumu čuvamo stare stvari."
+        ],
+        [
+            "el desván",
+            "tavan",
+            "Hay cajas en el desván.",
+            "Na tavanu ima kutija."
+        ],
+        [
+            "el mueble",
+            "komad nameštaja",
+            "Este mueble es muy antiguo.",
+            "Ovaj komad nameštaja je veoma star."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "La mesa es de madera.",
+            "Sto je od drveta."
+        ],
+        [
+            "la silla",
+            "stolica",
+            "Falta una silla.",
+            "Fali jedna stolica."
+        ],
+        [
+            "el sofá",
+            "kauč",
+            "El gato duerme en el sofá.",
+            "Mačka spava na kauču."
+        ],
+        [
+            "el sillón",
+            "fotelja",
+            "El abuelo lee en el sillón.",
+            "Deda čita u fotelji."
+        ],
+        [
+            "la cama",
+            "krevet",
+            "La cama es cómoda.",
+            "Krevet je udoban."
+        ],
+        [
+            "el armario",
+            "orman",
+            "La ropa está en el armario.",
+            "Odeća je u ormanu."
+        ],
+        [
+            "la estantería",
+            "polica",
+            "Los libros están en la estantería.",
+            "Knjige su na polici."
+        ],
+        [
+            "la lámpara",
+            "lampa",
+            "Enciende la lámpara.",
+            "Upali lampu."
+        ],
+        [
+            "la alfombra",
+            "tepih",
+            "La alfombra es suave.",
+            "Tepih je mekan."
+        ],
+        [
+            "la cortina",
+            "zavesa",
+            "Abre la cortina.",
+            "Otvori zavesu."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "El espejo está en el pasillo.",
+            "Ogledalo je u hodniku."
+        ],
+        [
+            "el cuadro",
+            "slika",
+            "Un cuadro cuelga en la pared.",
+            "Slika visi na zidu."
+        ],
+        [
+            "el reloj",
+            "sat",
+            "El reloj marca las ocho.",
+            "Sat pokazuje osam."
+        ],
+        [
+            "la llave",
+            "ključ",
+            "¿Dónde está la llave?",
+            "Gde je ključ?"
+        ],
+        [
+            "el timbre",
+            "zvono",
+            "Suena el timbre.",
+            "Zvoni zvono."
+        ],
+        [
+            "el buzón",
+            "poštansko sanduče",
+            "Hay una carta en el buzón.",
+            "U poštanskom sandučetu je pismo."
+        ],
+        [
+            "la calefacción",
+            "grejanje",
+            "La calefacción funciona bien.",
+            "Grejanje dobro radi."
+        ],
+        [
+            "la luz",
+            "svetlo",
+            "La luz está encendida.",
+            "Svetlo je upaljeno."
+        ],
+        [
+            "el interruptor",
+            "prekidač",
+            "El interruptor está junto a la puerta.",
+            "Prekidač je pored vrata."
+        ],
+        [
+            "el vecino",
+            "komšija",
+            "El vecino es muy amable.",
+            "Komšija je veoma ljubazan."
+        ],
+        [
+            "el alquiler",
+            "kirija",
+            "El alquiler es caro.",
+            "Kirija je skupa."
+        ],
+        [
+            "mudarse",
+            "seliti se",
+            "Nos mudamos en mayo.",
+            "Selimo se u maju."
+        ],
+        [
+            "vivir",
+            "živeti",
+            "Vivimos en el centro.",
+            "Živimo u centru."
+        ],
+        [
+            "abrir",
+            "otvoriti",
+            "Abro la ventana por la mañana.",
+            "Otvaram prozor ujutru."
+        ],
+        [
+            "cerrar",
+            "zatvoriti",
+            "Cierro la puerta con llave.",
+            "Zaključavam vrata."
+        ],
+        [
+            "limpiar",
+            "čistiti",
+            "Limpio la casa los sábados.",
+            "Čistim kuću subotom."
+        ],
+        [
+            "cómodo",
+            "udoban",
+            "El sofá es muy cómodo.",
+            "Kauč je veoma udoban."
+        ],
+        [
+            "espacioso",
+            "prostran",
+            "El salón es espacioso.",
+            "Salon je prostran."
+        ]
+    ],
+    "story": {
+        "title_es": "Nuestra casa nueva",
+        "title_sr": "Naša nova kuća",
+        "text": "Nuestra{naša|nuestro} casa{kuća|casa} es{je|ser} nueva{nova|nuevo}. Está{nalazi se|estar} en{u|en} una{jednoj|un} calle{ulici|calle} tranquila{mirnoj|tranquilo}. Delante{ispred|delante} de{—|de} la{—|el} casa{kuće|casa} hay{ima|haber} un{jedna|un} jardín{bašta|jardín} con{sa|con} flores{cvećem|flor}.\n\nDentro{unutra|dentro} hay{ima|haber} tres{tri|tres} habitaciones{sobe|habitación}. La{—|el} sala{dnevna soba|sala} es{je|ser} grande{velika|grande} y{i|y} tiene{ima|tener} un{jedan|un} sofá{kauč|sofá} cómodo{udoban|cómodo}. En{na|en} la{—|el} pared{zidu|pared} cuelga{visi|colgar} un{jedna|un} cuadro{slika|cuadro}, y{i|y} la{—|el} ventana{prozor|ventana} da{gleda|dar} al{na|a} jardín{baštu|jardín}.\n\nLa{—|el} cocina{kuhinja|cocina} está{nalazi se|estar} al{na|a} lado{strani|lado}, y{i|y} el{—|el} baño{kupatilo|baño} está{nalazi se|estar} al{na|a} fondo{kraju|fondo} del{—|de} pasillo{hodnika|pasillo}. Arriba{gore|arriba} está{nalazi se|estar} el{—|el} dormitorio{spavaća soba|dormitorio}. Nos{nam|nos} gusta{sviđa se|gustar} mucho{veoma|mucho} nuestra{naša|nuestro} casa{kuća|casa}."
+    }
+}

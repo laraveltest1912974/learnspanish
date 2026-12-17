@@ -1,0 +1,313 @@
+{
+    "slug": "restoran",
+    "name_es": "El restaurante",
+    "name_sr": "Restoran",
+    "description": "Naručivanje hrane, jelovnik, konobar i račun",
+    "words": [
+        [
+            "el restaurante",
+            "restoran",
+            "Cenamos en un restaurante.",
+            "Večeramo u restoranu."
+        ],
+        [
+            "el bar",
+            "kafana",
+            "Tomo un café en el bar.",
+            "Pijem kafu u kafani."
+        ],
+        [
+            "la cafetería",
+            "kafić",
+            "La cafetería abre temprano.",
+            "Kafić se otvara rano."
+        ],
+        [
+            "la terraza",
+            "terasa",
+            "Comemos en la terraza.",
+            "Jedemo na terasi."
+        ],
+        [
+            "la reserva",
+            "rezervacija",
+            "Tengo una reserva para las nueve.",
+            "Imam rezervaciju za devet."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "¿Tienen una mesa para cuatro?",
+            "Imate li sto za četvoro?"
+        ],
+        [
+            "el camarero",
+            "konobar",
+            "El camarero trae el menú.",
+            "Konobar donosi jelovnik."
+        ],
+        [
+            "la camarera",
+            "konobarica",
+            "La camarera es muy simpática.",
+            "Konobarica je veoma simpatična."
+        ],
+        [
+            "el cocinero",
+            "kuvar",
+            "El cocinero prepara la paella.",
+            "Kuvar sprema paelju."
+        ],
+        [
+            "el menú",
+            "jelovnik",
+            "¿Me trae el menú, por favor?",
+            "Možete li mi doneti jelovnik?"
+        ],
+        [
+            "la carta",
+            "karta jela",
+            "La carta tiene muchos platos.",
+            "Karta ima mnogo jela."
+        ],
+        [
+            "el menú del día",
+            "dnevni meni",
+            "El menú del día cuesta diez euros.",
+            "Dnevni meni košta deset evra."
+        ],
+        [
+            "el entrante",
+            "predjelo",
+            "De entrante tomo una ensalada.",
+            "Za predjelo uzimam salatu."
+        ],
+        [
+            "el primer plato",
+            "prvo jelo",
+            "De primero hay sopa.",
+            "Za prvo jelo ima supe."
+        ],
+        [
+            "el segundo plato",
+            "drugo jelo",
+            "De segundo tomo pescado.",
+            "Za drugo jelo uzimam ribu."
+        ],
+        [
+            "el postre",
+            "dezert",
+            "De postre quiero un helado.",
+            "Za dezert želim sladoled."
+        ],
+        [
+            "la bebida",
+            "piće",
+            "¿Qué quiere de beber?",
+            "Šta želite da pijete?"
+        ],
+        [
+            "el agua",
+            "voda",
+            "Una botella de agua, por favor.",
+            "Flašu vode, molim."
+        ],
+        [
+            "el vino",
+            "vino",
+            "Una copa de vino tinto.",
+            "Čašu crnog vina."
+        ],
+        [
+            "la cerveza",
+            "pivo",
+            "Una cerveza fría, por favor.",
+            "Hladno pivo, molim."
+        ],
+        [
+            "el café",
+            "kafa",
+            "Un café solo, por favor.",
+            "Jednu crnu kafu, molim."
+        ],
+        [
+            "el té",
+            "čaj",
+            "Un té con limón.",
+            "Čaj sa limunom."
+        ],
+        [
+            "la paella",
+            "paelja",
+            "La paella lleva arroz y mariscos.",
+            "Paelja se pravi od pirinča i plodova mora."
+        ],
+        [
+            "la tortilla",
+            "španski omlet",
+            "La tortilla lleva patatas y huevos.",
+            "Tortilja se pravi od krompira i jaja."
+        ],
+        [
+            "las tapas",
+            "tapas",
+            "Pedimos varias tapas.",
+            "Naručujemo nekoliko tapasa."
+        ],
+        [
+            "la ensalada",
+            "salata",
+            "La ensalada lleva tomate y cebolla.",
+            "Salata ima paradajz i luk."
+        ],
+        [
+            "la sopa",
+            "supa",
+            "La sopa está caliente.",
+            "Supa je vruća."
+        ],
+        [
+            "el pollo",
+            "piletina",
+            "El pollo con patatas está muy rico.",
+            "Piletina sa krompirom je veoma ukusna."
+        ],
+        [
+            "el filete",
+            "odrezak",
+            "Quiero el filete poco hecho.",
+            "Želim odrezak slabije pečen."
+        ],
+        [
+            "las patatas fritas",
+            "pomfrit",
+            "Las patatas fritas están crujientes.",
+            "Pomfrit je hrskav."
+        ],
+        [
+            "el helado",
+            "sladoled",
+            "El helado de chocolate es mi favorito.",
+            "Sladoled od čokolade je moj omiljeni."
+        ],
+        [
+            "la tarta",
+            "torta",
+            "La tarta de queso es riquísima.",
+            "Torta od sira je odlična."
+        ],
+        [
+            "el plato",
+            "jelo",
+            "Este plato es típico de aquí.",
+            "Ovo jelo je tipično za ovde."
+        ],
+        [
+            "la copa",
+            "čaša za vino",
+            "La copa está vacía.",
+            "Čaša je prazna."
+        ],
+        [
+            "la servilleta",
+            "salveta",
+            "Necesito otra servilleta.",
+            "Treba mi još jedna salveta."
+        ],
+        [
+            "la cuenta",
+            "račun",
+            "La cuenta, por favor.",
+            "Račun, molim."
+        ],
+        [
+            "la propina",
+            "napojnica",
+            "Dejo una propina al camarero.",
+            "Ostavljam napojnicu konobaru."
+        ],
+        [
+            "el precio",
+            "cena",
+            "Los precios son razonables.",
+            "Cene su razumne."
+        ],
+        [
+            "el sabor",
+            "ukus",
+            "El sabor es excelente.",
+            "Ukus je odličan."
+        ],
+        [
+            "vegetariano",
+            "vegetarijanac",
+            "Soy vegetariano.",
+            "Ja sam vegetarijanac."
+        ],
+        [
+            "pedir",
+            "naručiti",
+            "Quiero pedir una paella.",
+            "Želim da naručim paelju."
+        ],
+        [
+            "traer",
+            "doneti",
+            "¿Me trae agua, por favor?",
+            "Možete li mi doneti vode?"
+        ],
+        [
+            "recomendar",
+            "preporučiti",
+            "¿Qué recomienda?",
+            "Šta preporučujete?"
+        ],
+        [
+            "probar",
+            "probati",
+            "Quiero probar el vino de la casa.",
+            "Želim da probam kućno vino."
+        ],
+        [
+            "compartir",
+            "deliti",
+            "Compartimos las tapas.",
+            "Delimo tapase."
+        ],
+        [
+            "beber",
+            "piti",
+            "Bebo agua con la comida.",
+            "Pijem vodu uz jelo."
+        ],
+        [
+            "comer",
+            "jesti",
+            "Comemos a las dos.",
+            "Jedemo u dva."
+        ],
+        [
+            "pagar",
+            "platiti",
+            "¿Puedo pagar con tarjeta?",
+            "Mogu li da platim karticom?"
+        ],
+        [
+            "rico",
+            "ukusan",
+            "La comida está muy rica.",
+            "Hrana je veoma ukusna."
+        ],
+        [
+            "picante",
+            "ljut",
+            "La salsa es muy picante.",
+            "Sos je veoma ljut."
+        ]
+    ],
+    "story": {
+        "title_es": "Cenamos fuera",
+        "title_sr": "Večera u restoranu",
+        "text": "Esta{ove|este} noche{večeri|noche} cenamos{večeramo|cenar} en{u|en} un{jednom|un} restaurante{restoranu|restaurante} pequeño{malom|pequeño}. Tenemos{imamo|tener} una{jednu|un} reserva{rezervaciju|reserva} para{za|para} cuatro{četvoro|cuatro}. El{—|el} camarero{konobar|camarero} nos{nam|nos} lleva{vodi|llevar} a{do|a} una{jednog|un} mesa{stola|mesa} en{na|en} la{—|el} terraza{terasi|terraza}.\n\nPedimos{naručujemo|pedir} la{—|el} carta{jelovnik|carta}. De{za|de} entrante{predjelo|entrante} tomamos{uzimamo|tomar} una{jednu|un} ensalada{salatu|ensalada}, y{i|y} de{za|de} segundo{drugo jelo|segundo} yo{ja|yo} pido{naručujem|pedir} pescado{ribu|pescado}. Mi{moj|mi} padre{otac|padre} bebe{pije|beber} vino{vino|vino} y{i|y} mi{moja|mi} madre{majka|madre} bebe{pije|beber} agua{vodu|agua}.\n\nTodo{sve|todo} está{je|estar} muy{veoma|muy} rico{ukusno|rico}. De{za|de} postre{dezert|postre} compartimos{delimo|compartir} una{jednu|un} tarta{tortu|tarta}. Al{na|a} final{kraju|final} pedimos{tražimo|pedir} la{—|el} cuenta{račun|cuenta} y{i|y} dejamos{ostavljamo|dejar} una{jednu|un} propina{napojnicu|propina}."
+    }
+}

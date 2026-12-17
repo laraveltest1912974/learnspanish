@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#dc2626">
+    <title>LearnSpanish</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            background: #faf7f2;
+            color: #44403c;
+            font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+            text-align: center;
+        }
+        .logo {
+            width: 56px;
+            height: 56px;
+            margin: 0 auto 20px;
+            border-radius: 16px;
+            background: #dc2626;
+            color: #fff;
+            font-weight: 800;
+            font-size: 30px;
+            line-height: 56px;
+        }
+        h1 { margin: 0 0 8px; font-size: 20px; font-weight: 700; color: #1c1917; }
+        p { margin: 0 0 20px; font-size: 15px; color: #78716c; }
+        button {
+            padding: 10px 20px;
+            border: 0;
+            border-radius: 12px;
+            background: #dc2626;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="logo">Ñ</div>
+        <h1 id="title">Niste na mreži</h1>
+        <p id="message">LearnSpanish treba internet konekciju da učita oblasti i vaš napredak. Proverite konekciju i pokušajte ponovo.</p>
+        <button id="retry" type="button">Pokušaj ponovo</button>
+    </main>
+    <script>
+        if (!/^(sr|hr|bs|me)/i.test(navigator.language || '')) {
+            document.documentElement.lang = 'en';
+            document.getElementById('title').textContent = 'You are offline';
+            document.getElementById('message').textContent = 'LearnSpanish needs a connection to load the topics and your progress. Check your internet and try again.';
+            document.getElementById('retry').textContent = 'Try again';
+        }
+        document.getElementById('retry').addEventListener('click', function () { location.reload(); });
+    </script>
+</body>
+</html>

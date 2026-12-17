@@ -1,0 +1,313 @@
+{
+    "slug": "grad-i-prevoz",
+    "name_es": "La ciudad y el transporte",
+    "name_sr": "Grad i prevoz",
+    "description": "Ulice, gradski prevoz, orijentacija u gradu",
+    "words": [
+        [
+            "la ciudad",
+            "grad",
+            "Madrid es una ciudad grande.",
+            "Madrid je veliki grad."
+        ],
+        [
+            "el centro",
+            "centar",
+            "Vivo en el centro.",
+            "Živim u centru."
+        ],
+        [
+            "el barrio",
+            "kraj, kvart",
+            "Mi barrio es tranquilo.",
+            "Moj kvart je miran."
+        ],
+        [
+            "la calle",
+            "ulica",
+            "La calle está llena de gente.",
+            "Ulica je puna ljudi."
+        ],
+        [
+            "la avenida",
+            "bulevar",
+            "La avenida es muy ancha.",
+            "Bulevar je veoma širok."
+        ],
+        [
+            "la plaza",
+            "trg",
+            "Quedamos en la plaza.",
+            "Nalazimo se na trgu."
+        ],
+        [
+            "la esquina",
+            "ugao",
+            "La farmacia está en la esquina.",
+            "Apoteka je na uglu."
+        ],
+        [
+            "el cruce",
+            "raskrsnica",
+            "Gira a la derecha en el cruce.",
+            "Skreni desno na raskrsnici."
+        ],
+        [
+            "el semáforo",
+            "semafor",
+            "El semáforo está en rojo.",
+            "Semafor je crven."
+        ],
+        [
+            "el paso de peatones",
+            "pešački prelaz",
+            "Cruzo por el paso de peatones.",
+            "Prelazim preko pešačkog prelaza."
+        ],
+        [
+            "la acera",
+            "trotoar",
+            "Camino por la acera.",
+            "Hodam trotoarom."
+        ],
+        [
+            "el puente",
+            "most",
+            "El puente cruza el río.",
+            "Most prelazi reku."
+        ],
+        [
+            "el parque",
+            "park",
+            "Paseamos por el parque.",
+            "Šetamo parkom."
+        ],
+        [
+            "el edificio",
+            "zgrada",
+            "El edificio tiene diez pisos.",
+            "Zgrada ima deset spratova."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "El museo abre a las diez.",
+            "Muzej se otvara u deset."
+        ],
+        [
+            "el ayuntamiento",
+            "opština",
+            "El ayuntamiento está en la plaza.",
+            "Opština je na trgu."
+        ],
+        [
+            "el hospital",
+            "bolnica",
+            "El hospital está cerca.",
+            "Bolnica je blizu."
+        ],
+        [
+            "la escuela",
+            "škola",
+            "La escuela está al lado.",
+            "Škola je pored."
+        ],
+        [
+            "el banco",
+            "banka",
+            "El banco cierra a las tres.",
+            "Banka se zatvara u tri."
+        ],
+        [
+            "la oficina de correos",
+            "pošta",
+            "Envío una carta en correos.",
+            "Šaljem pismo na pošti."
+        ],
+        [
+            "el transporte",
+            "prevoz",
+            "El transporte público es barato.",
+            "Javni prevoz je jeftin."
+        ],
+        [
+            "el autobús",
+            "autobus",
+            "El autobús llega tarde.",
+            "Autobus kasni."
+        ],
+        [
+            "la parada",
+            "stanica",
+            "La parada está enfrente.",
+            "Stanica je preko puta."
+        ],
+        [
+            "el metro",
+            "metro",
+            "Voy al trabajo en metro.",
+            "Idem na posao metroom."
+        ],
+        [
+            "el tranvía",
+            "tramvaj",
+            "El tranvía pasa cada diez minutos.",
+            "Tramvaj prolazi na svakih deset minuta."
+        ],
+        [
+            "el tren",
+            "voz",
+            "El tren sale a las ocho.",
+            "Voz polazi u osam."
+        ],
+        [
+            "la estación",
+            "stanica",
+            "La estación está lejos.",
+            "Stanica je daleko."
+        ],
+        [
+            "el taxi",
+            "taksi",
+            "Tomo un taxi al aeropuerto.",
+            "Uzimam taksi do aerodroma."
+        ],
+        [
+            "el coche",
+            "auto",
+            "Mi padre conduce el coche.",
+            "Moj otac vozi auto."
+        ],
+        [
+            "la bicicleta",
+            "bicikl",
+            "Voy en bicicleta a la escuela.",
+            "U školu idem biciklom."
+        ],
+        [
+            "la moto",
+            "motor",
+            "Mi hermano tiene una moto.",
+            "Moj brat ima motor."
+        ],
+        [
+            "el billete",
+            "karta",
+            "Compro un billete de ida y vuelta.",
+            "Kupujem povratnu kartu."
+        ],
+        [
+            "el conductor",
+            "vozač",
+            "El conductor frena de repente.",
+            "Vozač naglo koči."
+        ],
+        [
+            "el pasajero",
+            "putnik",
+            "Los pasajeros esperan en la parada.",
+            "Putnici čekaju na stanici."
+        ],
+        [
+            "el tráfico",
+            "saobraćaj",
+            "Hay mucho tráfico por la mañana.",
+            "Ujutru je velika gužva."
+        ],
+        [
+            "el atasco",
+            "gužva",
+            "Hay un atasco en la autopista.",
+            "Na auto-putu je gužva."
+        ],
+        [
+            "el aparcamiento",
+            "parking",
+            "No hay aparcamiento libre.",
+            "Nema slobodnog parkinga."
+        ],
+        [
+            "la dirección",
+            "adresa",
+            "¿Cuál es su dirección?",
+            "Koja je vaša adresa?"
+        ],
+        [
+            "la izquierda",
+            "levo",
+            "Gira a la izquierda.",
+            "Skreni levo."
+        ],
+        [
+            "la derecha",
+            "desno",
+            "La tienda está a la derecha.",
+            "Prodavnica je desno."
+        ],
+        [
+            "recto",
+            "pravo",
+            "Sigue todo recto.",
+            "Idi pravo."
+        ],
+        [
+            "cerca",
+            "blizu",
+            "El banco está cerca.",
+            "Banka je blizu."
+        ],
+        [
+            "lejos",
+            "daleko",
+            "El aeropuerto está lejos.",
+            "Aerodrom je daleko."
+        ],
+        [
+            "girar",
+            "skretati",
+            "Gira en la segunda calle.",
+            "Skreni u drugoj ulici."
+        ],
+        [
+            "cruzar",
+            "prelaziti",
+            "Cruzo la calle con cuidado.",
+            "Pažljivo prelazim ulicu."
+        ],
+        [
+            "esperar",
+            "čekati",
+            "Espero el autobús.",
+            "Čekam autobus."
+        ],
+        [
+            "perderse",
+            "izgubiti se",
+            "Me he perdido.",
+            "Izgubio sam se."
+        ],
+        [
+            "preguntar",
+            "pitati",
+            "Pregunto por el museo.",
+            "Pitam za muzej."
+        ],
+        [
+            "bajar",
+            "sići",
+            "Bajo en la próxima parada.",
+            "Silazim na sledećoj stanici."
+        ],
+        [
+            "subir",
+            "popeti se",
+            "Subimos al tranvía.",
+            "Ulazimo u tramvaj."
+        ]
+    ],
+    "story": {
+        "title_es": "Un día en la ciudad",
+        "title_sr": "Dan u gradu",
+        "text": "Hoy{danas|hoy} paso{provodim|pasar} el{—|el} día{dan|día} en{u|en} el{—|el} centro{centru|centro} de{—|de} la{—|el} ciudad{grada|ciudad}. Salgo{izlazim|salir} de{iz|de} casa{kuće|casa} y{i|y} voy{idem|ir} a{do|a} la{—|el} parada{stanice|parada}. El{—|el} autobús{autobus|autobús} llega{stiže|llegar} tarde{kasno|tarde}, pero{ali|pero} en{u|en} el{—|el} autobús{autobusu|autobús} hay{ima|haber} sitio{mesta|sitio}.\n\nBajo{silazim|bajar} en{na|en} la{—|el} plaza{trgu|plaza}. Allí{tamo|allí} está{nalazi se|estar} el{—|el} museo{muzej|museo}. Para{da|para} llegar{stignem|llegar} cruzo{prelazim|cruzar} la{—|el} calle{ulicu|calle} por{preko|por} el{—|el} paso{prelaza|paso} de{za|de} peatones{pešake|peatón} y{i|y} giro{skrećem|girar} a{u|a} la{—|el} izquierda{levo|izquierda}.\n\nDespués{posle|después} tomo{uzimam|tomar} el{—|el} metro{metro|metro} hasta{do|hasta} la{—|el} estación{stanice|estación}. Compro{kupujem|comprar} un{jednu|un} billete{kartu|billete} y{i|y} espero{čekam|esperar} el{—|el} tren{voz|tren}. ¡La{—|el} ciudad{grad|ciudad} es{je|ser} grande{velik|grande}, pero{ali|pero} el{—|el} transporte{prevoz|transporte} funciona{radi|funcionar} muy{veoma|muy} bien{dobro|bien}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "The restaurant",
+    "description": "Ordering food, the menu, the waiter and the bill",
+    "words": [
+        [
+            "restaurant",
+            "We have dinner at a restaurant."
+        ],
+        [
+            "bar",
+            "I have a coffee at the bar."
+        ],
+        [
+            "café",
+            "The café opens early."
+        ],
+        [
+            "terrace",
+            "We eat on the terrace."
+        ],
+        [
+            "reservation",
+            "I have a reservation for nine."
+        ],
+        [
+            "table",
+            "Do you have a table for four?"
+        ],
+        [
+            "waiter",
+            "The waiter brings the menu."
+        ],
+        [
+            "waitress",
+            "The waitress is very nice."
+        ],
+        [
+            "cook",
+            "The cook is preparing the paella."
+        ],
+        [
+            "menu",
+            "Could you bring me the menu?"
+        ],
+        [
+            "à la carte menu",
+            "The menu has many dishes."
+        ],
+        [
+            "set menu",
+            "The set menu costs ten euros."
+        ],
+        [
+            "starter",
+            "For a starter I have a salad."
+        ],
+        [
+            "first course",
+            "For the first course there is soup."
+        ],
+        [
+            "main course",
+            "For the main course I have fish."
+        ],
+        [
+            "dessert",
+            "For dessert I want an ice cream."
+        ],
+        [
+            "drink",
+            "What would you like to drink?"
+        ],
+        [
+            "water",
+            "A bottle of water, please."
+        ],
+        [
+            "wine",
+            "A glass of red wine."
+        ],
+        [
+            "beer",
+            "A cold beer, please."
+        ],
+        [
+            "coffee",
+            "A black coffee, please."
+        ],
+        [
+            "tea",
+            "A tea with lemon."
+        ],
+        [
+            "paella",
+            "Paella is made with rice and seafood."
+        ],
+        [
+            "Spanish omelette",
+            "The tortilla is made with potatoes and eggs."
+        ],
+        [
+            "tapas",
+            "We order several tapas."
+        ],
+        [
+            "salad",
+            "The salad has tomato and onion."
+        ],
+        [
+            "soup",
+            "The soup is hot."
+        ],
+        [
+            "chicken",
+            "The chicken with potatoes is very tasty."
+        ],
+        [
+            "steak",
+            "I want the steak rare."
+        ],
+        [
+            "chips",
+            "The chips are crispy."
+        ],
+        [
+            "ice cream",
+            "Chocolate ice cream is my favourite."
+        ],
+        [
+            "cake",
+            "The cheesecake is delicious."
+        ],
+        [
+            "dish",
+            "This dish is typical of here."
+        ],
+        [
+            "glass",
+            "The glass is empty."
+        ],
+        [
+            "napkin",
+            "I need another napkin."
+        ],
+        [
+            "bill",
+            "The bill, please."
+        ],
+        [
+            "tip",
+            "I leave the waiter a tip."
+        ],
+        [
+            "price",
+            "The prices are reasonable."
+        ],
+        [
+            "flavour",
+            "The flavour is excellent."
+        ],
+        [
+            "vegetarian",
+            "I am a vegetarian."
+        ],
+        [
+            "to order",
+            "I want to order a paella."
+        ],
+        [
+            "to bring",
+            "Could you bring me some water?"
+        ],
+        [
+            "to recommend",
+            "What do you recommend?"
+        ],
+        [
+            "to try",
+            "I want to try the house wine."
+        ],
+        [
+            "to share",
+            "We share the tapas."
+        ],
+        [
+            "to drink",
+            "I drink water with the meal."
+        ],
+        [
+            "to eat",
+            "We eat at two."
+        ],
+        [
+            "to pay",
+            "Can I pay by card?"
+        ],
+        [
+            "tasty",
+            "The food is very tasty."
+        ],
+        [
+            "spicy",
+            "The sauce is very spicy."
+        ]
+    ],
+    "story": {
+        "title": "Dinner out",
+        "text": "Esta{this} noche{evening} cenamos{we have dinner} en{in} un{a} restaurante{restaurant} pequeño{small}. Tenemos{we have} una{a} reserva{reservation} para{for} cuatro{four}. El{the} camarero{waiter} nos{us} lleva{takes} a{to} una{a} mesa{table} en{on} la{the} terraza{terrace}.\n\nPedimos{we order} la{the} carta{menu}. De{for} entrante{starter} tomamos{we have} una{a} ensalada{salad}, y{and} de{for} segundo{main course} yo{I} pido{order} pescado{fish}. Mi{my} padre{father} bebe{drinks} vino{wine} y{and} mi{my} madre{mother} bebe{drinks} agua{water}.\n\nTodo{everything} está{is} muy{very} rico{tasty}. De{for} postre{dessert} compartimos{we share} una{a} tarta{cake}. Al{at the} final{end} pedimos{we ask for} la{the} cuenta{bill} y{and} dejamos{we leave} una{a} propina{tip}."
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "kuhinja",
+    "name_es": "La cocina",
+    "name_sr": "Kuhinja",
+    "description": "Posuđe, aparati, hrana i kuvanje",
+    "words": [
+        [
+            "la nevera",
+            "frižider",
+            "La leche está en la nevera.",
+            "Mleko je u frižideru."
+        ],
+        [
+            "el horno",
+            "rerna",
+            "El horno está caliente.",
+            "Rerna je vruća."
+        ],
+        [
+            "la cocina de gas",
+            "šporet",
+            "La cocina de gas tiene cuatro fuegos.",
+            "Šporet ima četiri ringle."
+        ],
+        [
+            "el microondas",
+            "mikrotalasna",
+            "Caliento la sopa en el microondas.",
+            "Grejem supu u mikrotalasnoj."
+        ],
+        [
+            "el fregadero",
+            "sudopera",
+            "Los platos están en el fregadero.",
+            "Tanjiri su u sudoperi."
+        ],
+        [
+            "el grifo",
+            "slavina",
+            "El grifo gotea.",
+            "Slavina curi."
+        ],
+        [
+            "el lavavajillas",
+            "mašina za sudove",
+            "El lavavajillas lava los platos.",
+            "Mašina za sudove pere tanjire."
+        ],
+        [
+            "la olla",
+            "lonac",
+            "La olla está llena de sopa.",
+            "Lonac je pun supe."
+        ],
+        [
+            "la sartén",
+            "tiganj",
+            "Frío un huevo en la sartén.",
+            "Pržim jaje u tiganju."
+        ],
+        [
+            "el cazo",
+            "šerpica",
+            "Hiervo la leche en un cazo.",
+            "Kuvam mleko u šerpici."
+        ],
+        [
+            "el plato",
+            "tanjir",
+            "El plato está limpio.",
+            "Tanjir je čist."
+        ],
+        [
+            "el cuenco",
+            "činija",
+            "El cuenco es de cerámica.",
+            "Činija je od keramike."
+        ],
+        [
+            "el vaso",
+            "čaša",
+            "Quiero un vaso de agua.",
+            "Želim čašu vode."
+        ],
+        [
+            "la taza",
+            "šolja",
+            "La taza de café está caliente.",
+            "Šolja kafe je vruća."
+        ],
+        [
+            "el tenedor",
+            "viljuška",
+            "El tenedor está a la izquierda.",
+            "Viljuška je sa leve strane."
+        ],
+        [
+            "el cuchillo",
+            "nož",
+            "El cuchillo está afilado.",
+            "Nož je oštar."
+        ],
+        [
+            "la cuchara",
+            "kašika",
+            "Tomo la sopa con la cuchara.",
+            "Jedem supu kašikom."
+        ],
+        [
+            "la cucharilla",
+            "kašičica",
+            "Añade una cucharilla de azúcar.",
+            "Dodaj kašičicu šećera."
+        ],
+        [
+            "la tabla de cortar",
+            "daska za sečenje",
+            "Corto el pan en la tabla de cortar.",
+            "Sečem hleb na dasci."
+        ],
+        [
+            "el abrelatas",
+            "otvarač za konzerve",
+            "Necesito el abrelatas.",
+            "Treba mi otvarač za konzerve."
+        ],
+        [
+            "el delantal",
+            "kecelja",
+            "Mamá lleva un delantal.",
+            "Mama nosi keceljicu."
+        ],
+        [
+            "la comida",
+            "hrana",
+            "La comida está lista.",
+            "Hrana je gotova."
+        ],
+        [
+            "el desayuno",
+            "doručak",
+            "El desayuno es a las ocho.",
+            "Doručak je u osam."
+        ],
+        [
+            "el almuerzo",
+            "ručak",
+            "Almorzamos a las dos.",
+            "Ručamo u dva."
+        ],
+        [
+            "la cena",
+            "večera",
+            "La cena es ligera.",
+            "Večera je lagana."
+        ],
+        [
+            "la sopa",
+            "supa",
+            "La sopa de verduras huele bien.",
+            "Supa od povrća lepo miriše."
+        ],
+        [
+            "la ensalada",
+            "salata",
+            "Preparo una ensalada de tomate.",
+            "Pravim salatu od paradajza."
+        ],
+        [
+            "el arroz",
+            "pirinač",
+            "El arroz con pollo es mi plato favorito.",
+            "Pirinač sa piletinom je moje omiljeno jelo."
+        ],
+        [
+            "la pasta",
+            "testenina",
+            "La pasta se hierve diez minutos.",
+            "Testenina se kuva deset minuta."
+        ],
+        [
+            "la carne",
+            "meso",
+            "La carne está en el horno.",
+            "Meso je u rerni."
+        ],
+        [
+            "el pescado",
+            "riba",
+            "El pescado fresco es muy sano.",
+            "Sveža riba je veoma zdrava."
+        ],
+        [
+            "el huevo",
+            "jaje",
+            "Quiero un huevo frito.",
+            "Želim prženo jaje."
+        ],
+        [
+            "el pan",
+            "hleb",
+            "El pan está recién hecho.",
+            "Hleb je sveže ispečen."
+        ],
+        [
+            "la mantequilla",
+            "puter",
+            "Unto mantequilla en el pan.",
+            "Mažem puter na hleb."
+        ],
+        [
+            "el aceite",
+            "ulje",
+            "Frío las patatas con aceite.",
+            "Pržim krompir u ulju."
+        ],
+        [
+            "la sal",
+            "so",
+            "Falta sal en la sopa.",
+            "U supi fali soli."
+        ],
+        [
+            "el azúcar",
+            "šećer",
+            "No tomo azúcar con el café.",
+            "Ne stavljam šećer u kafu."
+        ],
+        [
+            "la pimienta",
+            "biber",
+            "Añade un poco de pimienta.",
+            "Dodaj malo bibera."
+        ],
+        [
+            "el queso",
+            "sir",
+            "El queso está en la nevera.",
+            "Sir je u frižideru."
+        ],
+        [
+            "la leche",
+            "mleko",
+            "La leche está fría.",
+            "Mleko je hladno."
+        ],
+        [
+            "el zumo",
+            "sok",
+            "Bebo zumo de naranja.",
+            "Pijem sok od pomorandže."
+        ],
+        [
+            "cocinar",
+            "kuvati",
+            "Me gusta cocinar con mi madre.",
+            "Volim da kuvam sa mamom."
+        ],
+        [
+            "cortar",
+            "seći",
+            "Corto las cebollas.",
+            "Sečem crni luk."
+        ],
+        [
+            "hervir",
+            "kuvati u vodi",
+            "El agua hierve.",
+            "Voda ključa."
+        ],
+        [
+            "freír",
+            "pržiti",
+            "Frío las patatas.",
+            "Pržim krompir."
+        ],
+        [
+            "hornear",
+            "peći",
+            "Horneo una tarta.",
+            "Pečem tortu."
+        ],
+        [
+            "mezclar",
+            "mešati",
+            "Mezcla la harina con los huevos.",
+            "Pomešaj brašno sa jajima."
+        ],
+        [
+            "probar",
+            "probati",
+            "¿Quieres probar la sopa?",
+            "Želiš li da probaš supu?"
+        ],
+        [
+            "lavar los platos",
+            "prati sudove",
+            "Después de la cena lavo los platos.",
+            "Posle večere perem sudove."
+        ],
+        [
+            "delicioso",
+            "ukusan",
+            "¡Qué sopa tan deliciosa!",
+            "Kakva ukusna supa!"
+        ]
+    ],
+    "story": {
+        "title_es": "La cena de mamá",
+        "title_sr": "Mamina večera",
+        "text": "Mamá{mama|mamá} prepara{sprema|preparar} la{—|el} cena{večeru|cena} en{u|en} la{—|el} cocina{kuhinji|cocina}. Lleva{nosi|llevar} un{jednu|un} delantal{keceljicu|delantal} y{i|y} corta{seče|cortar} las{—|el} cebollas{crni luk|cebolla}. En{na|en} el{—|el} fuego{ringli|fuego} hay{ima|haber} una{jedan|un} olla{lonac|olla} con{sa|con} sopa{supom|sopa}.\n\nDespués{posle|después} abre{otvara|abrir} la{—|el} nevera{frižider|nevera} y{i|y} saca{vadi|sacar} la{—|el} carne{meso|carne}. Mezcla{meša|mezclar} la{—|el} harina{brašno|harina} con{sa|con} los{—|el} huevos{jajima|huevo} y{i|y} pone{stavlja|poner} la{—|el} sartén{tiganj|sartén} al{na|a} fuego{vatru|fuego}. Con{sa|con} un{malo|un} poco{malo|poco} de{—|de} sal{soli|sal} y{i|y} pimienta{biberom|pimienta} todo{sve|todo} huele{miriše|oler} muy{veoma|muy} bien{lepo|bien}.\n\nA{u|a} las{—|el} nueve{devet|nueve} toda{cela|todo} la{—|el} familia{porodica|familia} se{se|se} sienta{seda|sentarse} a{za|a} la{—|el} mesa{sto|mesa}. Papá{tata|papá} pone{stavlja|poner} los{—|el} platos{tanjire|plato}, los{—|el} vasos{čaše|vaso} y{i|y} los{—|el} tenedores{viljuške|tenedor}. ¡Todo{sve|todo} está{je|estar} delicioso{ukusno|delicioso}!"
+    }
+}

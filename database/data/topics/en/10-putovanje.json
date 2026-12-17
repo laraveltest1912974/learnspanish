@@ -1,0 +1,210 @@
+{
+    "name": "Travel",
+    "description": "The airport, the hotel, tickets, luggage and travelling the world",
+    "words": [
+        [
+            "trip",
+            "We are taking a trip to Spain."
+        ],
+        [
+            "traveller",
+            "The traveller carries a suitcase."
+        ],
+        [
+            "tourist",
+            "The tourists visit the museum."
+        ],
+        [
+            "holiday",
+            "We spend the holiday on the beach."
+        ],
+        [
+            "passport",
+            "I carry my passport in my bag."
+        ],
+        [
+            "ticket",
+            "I bought a plane ticket."
+        ],
+        [
+            "booking",
+            "I have the hotel booking."
+        ],
+        [
+            "airport",
+            "The airport is far from the centre."
+        ],
+        [
+            "plane",
+            "The plane leaves at six."
+        ],
+        [
+            "flight",
+            "The flight lasts two hours."
+        ],
+        [
+            "gate",
+            "The gate is number ten."
+        ],
+        [
+            "boarding pass",
+            "I have my boarding pass."
+        ],
+        [
+            "suitcase",
+            "The suitcase is very heavy."
+        ],
+        [
+            "luggage",
+            "I check in the luggage."
+        ],
+        [
+            "backpack",
+            "I carry a small backpack."
+        ],
+        [
+            "delay",
+            "The flight has a delay."
+        ],
+        [
+            "arrival",
+            "The arrival is at eight."
+        ],
+        [
+            "departure",
+            "The departure is at seven."
+        ],
+        [
+            "train",
+            "We travel by train."
+        ],
+        [
+            "ship",
+            "The ship leaves the port."
+        ],
+        [
+            "rental car",
+            "We rent a car."
+        ],
+        [
+            "hotel",
+            "The hotel is by the sea."
+        ],
+        [
+            "double room",
+            "I want a double room."
+        ],
+        [
+            "reception",
+            "They give the key at reception."
+        ],
+        [
+            "receptionist",
+            "The receptionist speaks English."
+        ],
+        [
+            "key",
+            "My key is number five."
+        ],
+        [
+            "breakfast",
+            "Breakfast is included."
+        ],
+        [
+            "beach",
+            "The beach has white sand."
+        ],
+        [
+            "sea",
+            "The sea is very calm."
+        ],
+        [
+            "swimming pool",
+            "The hotel swimming pool is big."
+        ],
+        [
+            "mountain",
+            "We climb the mountain."
+        ],
+        [
+            "island",
+            "We visit a small island."
+        ],
+        [
+            "museum",
+            "The museum is closed on Mondays."
+        ],
+        [
+            "cathedral",
+            "The cathedral is very old."
+        ],
+        [
+            "map",
+            "I look at the city map."
+        ],
+        [
+            "guide",
+            "The guide explains the history."
+        ],
+        [
+            "souvenir",
+            "I buy a souvenir for my mother."
+        ],
+        [
+            "photo",
+            "I take lots of photos."
+        ],
+        [
+            "currency exchange",
+            "I change money at the airport."
+        ],
+        [
+            "language",
+            "I learn the language of the country."
+        ],
+        [
+            "to travel",
+            "I like to travel."
+        ],
+        [
+            "to fly",
+            "We fly to Barcelona."
+        ],
+        [
+            "to arrive",
+            "We arrive at eight."
+        ],
+        [
+            "to leave",
+            "We leave tomorrow morning."
+        ],
+        [
+            "to book",
+            "I book a room."
+        ],
+        [
+            "to pack",
+            "I pack my suitcase in the evening."
+        ],
+        [
+            "to visit",
+            "We visit the cathedral."
+        ],
+        [
+            "to lose",
+            "I have lost my ticket."
+        ],
+        [
+            "to rent",
+            "We want to rent a bicycle."
+        ],
+        [
+            "to have fun",
+            "We have a lot of fun."
+        ]
+    ],
+    "story": {
+        "title": "Holiday in Spain",
+        "text": "Este{this} verano{summer} viajamos{we travel} a{to} España{Spain}. Salimos{we leave} de{from} casa{home} muy{very} temprano{early} y{and} llegamos{we arrive} al{at the} aeropuerto{airport} a{at} las{the} seis{six}. Facturamos{we check in} las{the} maletas{suitcases} y{and} pasamos{we go through} el{the} control{check}.\n\nEl{the} vuelo{flight} dura{lasts} dos{two} horas{hours}. En{in} el{the} avión{plane} miro{I look} por{through} la{the} ventana{window} y{and} veo{I see} el{the} mar{sea}. Cuando{when} llegamos{we arrive}, tomamos{we take} un{a} taxi{taxi} hasta{to} el{the} hotel{hotel}.\n\nEn{at} la{the} recepción{reception} nos{us} dan{they give} la{the} llave{key} de{of} la{the} habitación{room}. Por{in} la{the} mañana{morning} visitamos{we visit} la{the} catedral{cathedral} y{and} el{the} museo{museum}, y{and} por{in} la{the} tarde{afternoon} vamos{we go} a{to} la{the} playa{beach}. ¡Nos{—} divertimos{we have fun} mucho{a lot}!"
+    }
+}
