@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdf2f8"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="164" width="320" height="36" fill="#c4b5fd" opacity=".4"/>
+  <!-- table with tablecloth -->
+  <g transform="translate(160 164)">
+    <rect x="-130" y="-56" width="260" height="14" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M-130 -42 h260 l-8 34 h-244z" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M-110 -42 v34 M-70 -42 v34 M-30 -42 v34 M10 -42 v34 M50 -42 v34 M90 -42 v34" stroke="#fda4af" stroke-width="2"/>
+  </g>
+  <!-- plate, fork, knife, napkin -->
+  <g transform="translate(160 106)">
+    <ellipse rx="40" ry="10" fill="#fff" stroke="#94a3b8" stroke-width="3"/><ellipse rx="26" ry="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+    <g stroke="#64748b" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-62 -6 v-14 M-68 -6 v-12 M-56 -6 v-12 M-62 -6 v26"/></g>
+    <path d="M58 -22 q8 4 6 20 l-6 4 v22" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/>
+  </g>
+  <!-- glass with flowers -->
+  <g transform="translate(250 112)">
+    <path d="M-14 0 h28 q0 28 -14 28 q-14 0 -14 -28z" fill="#bae6fd" opacity=".8" stroke="#7dd3fc" stroke-width="3"/>
+    <path d="M0 -4 v-30 M-8 -4 v-22 M8 -4 v-26" stroke="#16a34a" stroke-width="3"/>
+    <circle cx="0" cy="-40" r="9" fill="#f472b6"/><circle cx="-10" cy="-30" r="8" fill="#fda4af"/><circle cx="10" cy="-34" r="8" fill="#fb7185"/>
+  </g>
+  <!-- gift -->
+  <g transform="translate(66 112)"><rect x="-20" y="-6" width="40" height="30" fill="#8b5cf6"/><rect x="-3" y="-6" width="6" height="30" fill="#fde047"/><rect x="-23" y="-16" width="46" height="11" fill="#a78bfa"/><path d="M0 -16 q-14 -16 -18 -6 q6 8 18 6z M0 -16 q14 -16 18 -6 q-6 8 -18 6z" fill="#fde047"/></g>
+  <!-- heart and speech -->
+  <path d="M160 50 q-18 -12 -12 -24 q8 -8 12 2 q4 -10 12 -2 q6 12 -12 24z" fill="#ef4444"/>
+  <g transform="translate(40 40)"><rect width="56" height="30" rx="10" fill="#fff"/><path d="M12 30 l-6 12 l20 -12z" fill="#fff"/><path d="M10 12 h36 M10 20 h24" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/></g>
+</svg>

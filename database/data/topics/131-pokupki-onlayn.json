@@ -1,0 +1,313 @@
+{
+    "slug": "pokupki-onlayn",
+    "name_es": "Compras en línea",
+    "name_sr": "Kupovina preko interneta",
+    "description": "Porudžbina, plaćanje, dostava i povraćaj robe",
+    "words": [
+        [
+            "la tienda",
+            "prodavnica",
+            "Esta tienda funciona en línea.",
+            "Ova prodavnica radi na internetu."
+        ],
+        [
+            "el sitio web",
+            "sajt",
+            "El sitio web de la tienda es muy cómodo.",
+            "Sajt prodavnice je veoma pregledan."
+        ],
+        [
+            "el catálogo",
+            "katalog",
+            "En el catálogo hay mil productos.",
+            "U katalogu ima hiljadu artikala."
+        ],
+        [
+            "el artículo",
+            "artikal",
+            "El artículo ya está en stock.",
+            "Artikal je već u skladištu."
+        ],
+        [
+            "la cesta",
+            "korpa",
+            "Pongo el libro en la cesta.",
+            "Stavio sam knjigu u korpu."
+        ],
+        [
+            "el pedido",
+            "porudžbina",
+            "Mi pedido ya está hecho.",
+            "Moja porudžbina je već napravljena."
+        ],
+        [
+            "el pago",
+            "plaćanje",
+            "El pago se realizó.",
+            "Plaćanje je uspelo."
+        ],
+        [
+            "la tarjeta",
+            "kartica",
+            "Pago con tarjeta bancaria.",
+            "Plaćam bankovnom karticom."
+        ],
+        [
+            "el precio",
+            "cena",
+            "El precio del artículo ha bajado.",
+            "Cena artikla je niža."
+        ],
+        [
+            "el descuento",
+            "popust",
+            "Hoy hay un descuento del veinte por ciento.",
+            "Danas je popust dvadeset procenata."
+        ],
+        [
+            "la oferta",
+            "akcija",
+            "La tienda tiene ahora una oferta.",
+            "U prodavnici je sada akcija."
+        ],
+        [
+            "el código promocional",
+            "promo kod",
+            "Introduce el código promocional.",
+            "Unesite promo kod."
+        ],
+        [
+            "la reseña",
+            "recenzija",
+            "Leo las reseñas.",
+            "Pročitao sam recenzije."
+        ],
+        [
+            "la valoración",
+            "ocena",
+            "El artículo tiene una valoración alta.",
+            "Artikal ima visoku ocenu."
+        ],
+        [
+            "el envío",
+            "dostava",
+            "El envío tarda tres días.",
+            "Dostava traje tri dana."
+        ],
+        [
+            "el repartidor",
+            "kurir",
+            "El repartidor llama al timbre.",
+            "Kurir zvoni na vrata."
+        ],
+        [
+            "el paquete",
+            "paket",
+            "El paquete llegó ayer.",
+            "Paket je stigao juče."
+        ],
+        [
+            "correos",
+            "pošta",
+            "El paquete está en correos.",
+            "Paket je u pošti."
+        ],
+        [
+            "la dirección",
+            "adresa",
+            "Comprueba la dirección de entrega.",
+            "Proverite adresu dostave."
+        ],
+        [
+            "el número",
+            "broj",
+            "El número del pedido llegó por correo.",
+            "Broj porudžbine je stigao u mejlu."
+        ],
+        [
+            "la devolución",
+            "povraćaj",
+            "La devolución es posible en un mes.",
+            "Povraćaj je moguć u roku od mesec dana."
+        ],
+        [
+            "el cambio",
+            "zamena",
+            "El cambio de talla es gratuito.",
+            "Zamena veličine je besplatna."
+        ],
+        [
+            "la garantía",
+            "garancija",
+            "El artículo tiene garantía.",
+            "Na artikal ima garancija."
+        ],
+        [
+            "el recibo",
+            "račun",
+            "El recibo está en la caja.",
+            "Račun je u kutiji."
+        ],
+        [
+            "la talla",
+            "veličina",
+            "¿Qué talla necesitas?",
+            "Koja veličina vam treba?"
+        ],
+        [
+            "el color",
+            "boja",
+            "Elige un color.",
+            "Izaberite boju."
+        ],
+        [
+            "la descripción",
+            "opis",
+            "La descripción es muy detallada.",
+            "Opis je veoma detaljan."
+        ],
+        [
+            "las características",
+            "karakteristika",
+            "Lee las características del artículo.",
+            "Pročitaj karakteristike artikla."
+        ],
+        [
+            "la disponibilidad",
+            "dostupnost",
+            "Se comprueba la disponibilidad del artículo.",
+            "Dostupnost artikla je proverena."
+        ],
+        [
+            "el almacén",
+            "skladište",
+            "El almacén está cerca de la ciudad.",
+            "Skladište je blizu grada."
+        ],
+        [
+            "el embalaje",
+            "ambalaža",
+            "El embalaje es seguro.",
+            "Ambalaža je pouzdana."
+        ],
+        [
+            "la caja",
+            "kutija",
+            "La caja llegó intacta.",
+            "Kutija je stigla čitava."
+        ],
+        [
+            "la bolsa",
+            "kesa",
+            "El artículo está en una bolsa.",
+            "Artikal je u kesi."
+        ],
+        [
+            "el peso",
+            "težina",
+            "El peso del paquete es de dos kilos.",
+            "Težina paketa je dva kilograma."
+        ],
+        [
+            "el plazo",
+            "rok",
+            "El plazo de entrega es de cinco días.",
+            "Rok isporuke je pet dana."
+        ],
+        [
+            "gratuito",
+            "besplatan",
+            "El envío es gratuito.",
+            "Dostava je besplatna."
+        ],
+        [
+            "de pago",
+            "plaćen",
+            "Este servicio es de pago.",
+            "Ova usluga se plaća."
+        ],
+        [
+            "ventajoso",
+            "povoljan",
+            "Es una compra ventajosa.",
+            "Ovo je povoljna kupovina."
+        ],
+        [
+            "caro",
+            "skup",
+            "No hace falta un artículo caro.",
+            "Skup artikal nije potreban."
+        ],
+        [
+            "barato",
+            "jeftin",
+            "El teléfono barato se estropeó pronto.",
+            "Jeftin telefon se brzo pokvario."
+        ],
+        [
+            "de calidad",
+            "kvalitetan",
+            "La chaqueta es de calidad.",
+            "Jakna je kvalitetna."
+        ],
+        [
+            "pedir",
+            "poručivati",
+            "Pido libros en línea.",
+            "Poručujem knjige na internetu."
+        ],
+        [
+            "elegir",
+            "birati",
+            "Elegimos un regalo.",
+            "Biramo poklon."
+        ],
+        [
+            "añadir",
+            "dodavati",
+            "Añade el artículo a la cesta.",
+            "Dodaj artikal u korpu."
+        ],
+        [
+            "pagar",
+            "plaćati",
+            "El pedido se paga con tarjeta.",
+            "Porudžbinu treba platiti karticom."
+        ],
+        [
+            "esperar",
+            "čekati",
+            "Espero el paquete.",
+            "Čekam paket."
+        ],
+        [
+            "recibir",
+            "primati",
+            "Recibimos el pedido mañana.",
+            "Porudžbinu primamo sutra."
+        ],
+        [
+            "comprobar",
+            "proveravati",
+            "Comprueba la talla antes de pagar.",
+            "Proveri veličinu pre plaćanja."
+        ],
+        [
+            "devolver",
+            "vraćati",
+            "El artículo hay que devolverlo en su embalaje.",
+            "Artikal treba vratiti u ambalaži."
+        ],
+        [
+            "cancelar",
+            "otkazivati",
+            "El pedido se puede cancelar antes del envío.",
+            "Porudžbina se može otkazati do slanja."
+        ]
+    ],
+    "story": {
+        "title_es": "Un pedido de internet",
+        "title_sr": "Porudžbina sa interneta",
+        "text": "Hoy{danas|hoy} hago{pravim|hacer} un{jednu|un} pedido{porudžbinu|pedido} en{na|en} una{jednom|un} tienda{prodavnici|tienda} en{—|en} línea{—|línea}. En{u|en} el{—|el} catálogo{katalogu|catálogo} elijo{biram|elegir} una{jednu|un} chaqueta{jaknu|chaqueta}. Leo{čitam|leer} la{—|el} descripción{opis|descripción} y{i|y} las{—|el} reseñas{recenzije|reseña}, y{i|y} elijo{biram|elegir} la{—|el} talla{veličinu|talla} y{i|y} el{—|el} color{boju|color}.\n\nAñado{dodajem|añadir} la{—|el} chaqueta{jaknu|chaqueta} a{u|a} la{—|el} cesta{korpu|cesta}. Hay{ima|haber} un{jedan|un} descuento{popust|descuento}, así{pa|así} que{—|que} el{—|el} precio{cena|precio} es{je|ser} bueno{dobra|bueno}. Pago{plaćam|pagar} con{sa|con} tarjeta{karticom|tarjeta} y{i|y} el{—|el} pago{plaćanje|pago} se{se|se} realiza{izvršava|realizarse}. El{—|el} envío{dostava|envío} es{je|ser} gratuito{besplatna|gratuito}.\n\nTres{tri|tres} días{dana|día} después{posle|después} el{—|el} repartidor{kurir|repartidor} llama{zvoni|llamar} al{na|a} timbre{zvono|timbre}. Abro{otvaram|abrir} el{—|el} paquete{paket|paquete}. La{—|el} chaqueta{jakna|chaqueta} es{je|ser} de{—|de} calidad{kvalitetna|calidad}, pero{ali|pero} la{—|el} talla{veličina|talla} es{je|ser} pequeña{mala|pequeño}. ¡Hago{pravim|hacer} el{—|el} cambio{zamenu|cambio}!"
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "name": "Fashion and style",
+    "description": "Fashion trends, clothes, accessories and shopping for clothes",
+    "words": [
+        [
+            "fashion",
+            "Fashion changes quickly."
+        ],
+        [
+            "style",
+            "She has her own style."
+        ],
+        [
+            "trend",
+            "This is the new trend of the season."
+        ],
+        [
+            "collection",
+            "The new collection is already in the shop."
+        ],
+        [
+            "brand",
+            "This brand is very famous."
+        ],
+        [
+            "designer",
+            "The designer came up with this dress."
+        ],
+        [
+            "model",
+            "The model walks down the catwalk."
+        ],
+        [
+            "show",
+            "The fashion show begins at seven."
+        ],
+        [
+            "catwalk",
+            "The catwalk is lit."
+        ],
+        [
+            "magazine",
+            "I read a fashion magazine."
+        ],
+        [
+            "clothes",
+            "Clothes should be comfortable."
+        ],
+        [
+            "dress",
+            "This dress suits me."
+        ],
+        [
+            "skirt",
+            "The skirt is long."
+        ],
+        [
+            "blouse",
+            "The blouse is made of silk."
+        ],
+        [
+            "shirt",
+            "The shirt is white."
+        ],
+        [
+            "trousers",
+            "The trousers are too long."
+        ],
+        [
+            "jeans",
+            "The jeans are comfortable."
+        ],
+        [
+            "suit",
+            "He is in a dark suit."
+        ],
+        [
+            "jacket",
+            "The jacket fits well."
+        ],
+        [
+            "coat",
+            "The coat is warm."
+        ],
+        [
+            "jacket",
+            "The jacket has a zip."
+        ],
+        [
+            "jumper",
+            "The jumper is made of wool."
+        ],
+        [
+            "scarf",
+            "The scarf is red."
+        ],
+        [
+            "hat",
+            "A hat with a wide brim."
+        ],
+        [
+            "cap",
+            "The cap protects from the sun."
+        ],
+        [
+            "gloves",
+            "The gloves are leather."
+        ],
+        [
+            "belt",
+            "The belt is black."
+        ],
+        [
+            "tie",
+            "The tie is striped."
+        ],
+        [
+            "bag",
+            "The bag is very handy."
+        ],
+        [
+            "jewellery",
+            "The jewellery sparkles."
+        ],
+        [
+            "earrings",
+            "The earrings are gold."
+        ],
+        [
+            "ring",
+            "The ring is too big for me."
+        ],
+        [
+            "chain",
+            "A thin chain is around her neck."
+        ],
+        [
+            "watch",
+            "The watch is stylish."
+        ],
+        [
+            "glasses",
+            "The sunglasses are fashionable."
+        ],
+        [
+            "perfume",
+            "The perfume smells of flowers."
+        ],
+        [
+            "fitting room",
+            "The fitting room is free."
+        ],
+        [
+            "mirror",
+            "Look in the mirror."
+        ],
+        [
+            "size",
+            "What size are you?"
+        ],
+        [
+            "colour",
+            "I like this colour."
+        ],
+        [
+            "pattern",
+            "The pattern on the fabric is beautiful."
+        ],
+        [
+            "stripe",
+            "The shirt is striped."
+        ],
+        [
+            "check",
+            "The skirt is checked."
+        ],
+        [
+            "fabric",
+            "The fabric is soft."
+        ],
+        [
+            "silk",
+            "Silk is very delicate."
+        ],
+        [
+            "cotton",
+            "Cotton breathes."
+        ],
+        [
+            "fashionable",
+            "This is a fashionable jacket."
+        ],
+        [
+            "elegant",
+            "An elegant dress is right for dinner."
+        ],
+        [
+            "comfortable",
+            "Comfortable clothes matter more than fashion."
+        ],
+        [
+            "bright",
+            "A bright scarf attracts attention."
+        ]
+    ],
+    "story": {
+        "title": "In the fitting room",
+        "text": "Me{me} gusta{I like} la{the} moda{fashion}. Hoy{today} voy{I go} a{to} una{a} tienda{shop} a{to} ver{see} la{the} nueva{new} colección{collection}. Hay{there are} vestidos{dresses}, faldas{skirts}, blusas{blouses} y{and} chaquetas{jackets} de{in} muchos{many} colores{colours}.\n\nElijo{I choose} un{a} vestido{dress} elegante{elegant} y{and} voy{I go} al{to the} probador{fitting room}. Me{myself} miro{I look} en{in} el{the} espejo{mirror}: la{the} talla{size} es{is} buena{good}, pero{but} el{the} estampado{pattern} es{is} demasiado{too} llamativo{bold}. Pruebo{I try on} otro{another} vestido{dress} de{of} seda{silk}.\n\nEste{this} me{me} gusta{I like} más{more}. Compro{I buy} también{also} un{a} bolso{bag}, unos{some} pendientes{earrings} y{and} una{a} bufanda{scarf}. ¡Ahora{now} voy{I go} a{to} la{the} moda{fashion} con{with} mi{my} propio{—} estilo{style}!"
+    }
+}

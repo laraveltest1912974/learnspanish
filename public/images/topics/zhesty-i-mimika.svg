@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#fce7f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <!-- smiling face -->
+  <g transform="translate(76 90)">
+    <circle r="46" fill="#fde047" stroke="#f59e0b" stroke-width="4"/>
+    <path d="M-24 -18 q8 -8 16 0 M8 -18 q8 -8 16 0" stroke="#1e293b" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="-16" cy="-8" r="5" fill="#1e293b"/><circle cx="16" cy="-8" r="5" fill="#1e293b"/>
+    <path d="M-24 10 q24 28 48 0" stroke="#1e293b" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- surprised face -->
+  <g transform="translate(168 76)">
+    <circle r="34" fill="#fde68a" stroke="#f59e0b" stroke-width="4"/>
+    <path d="M-20 -26 q8 -12 16 -2 M4 -28 q8 -10 16 2" stroke="#1e293b" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="-11" cy="-8" r="6" fill="#fff" stroke="#1e293b" stroke-width="2"/><circle cx="11" cy="-8" r="6" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+    <circle cx="-11" cy="-8" r="2.5" fill="#1e293b"/><circle cx="11" cy="-8" r="2.5" fill="#1e293b"/>
+    <ellipse cx="0" cy="14" rx="7" ry="9" fill="#1e293b"/>
+  </g>
+  <!-- thumbs up -->
+  <g transform="translate(250 100)">
+    <rect x="-8" y="-6" width="52" height="44" rx="8" fill="#fcd9a8" stroke="#d6a98a" stroke-width="3" transform="translate(-22 4)"/>
+    <path d="M-20 0 v-22 q0 -12 8 -14 q6 8 0 26" fill="#fcd9a8" stroke="#d6a98a" stroke-width="3"/>
+    <rect x="-38" y="2" width="12" height="38" rx="4" fill="#38bdf8"/>
+  </g>
+  <!-- waving hand -->
+  <g transform="translate(120 170)" fill="#fcd9a8" stroke="#d6a98a" stroke-width="3">
+    <rect x="-18" y="-6" width="36" height="34" rx="12"/>
+    <rect x="-18" y="-36" width="8" height="34" rx="4"/><rect x="-8" y="-44" width="8" height="40" rx="4"/><rect x="2" y="-40" width="8" height="38" rx="4"/><rect x="12" y="-30" width="8" height="30" rx="4"/>
+  </g>
+  <g fill="none" stroke="#6366f1" stroke-width="4" stroke-linecap="round"><path d="M148 150 q10 10 0 24 M158 142 q18 22 0 40"/></g>
+  <path d="M290 40 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z" fill="#f59e0b"/>
+</svg>

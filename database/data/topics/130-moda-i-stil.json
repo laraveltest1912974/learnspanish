@@ -1,0 +1,313 @@
+{
+    "slug": "moda-i-stil",
+    "name_es": "La moda y el estilo",
+    "name_sr": "Moda i stil",
+    "description": "Modni trendovi, odeća, dodaci i kupovina odeće",
+    "words": [
+        [
+            "la moda",
+            "moda",
+            "La moda cambia rápido.",
+            "Moda se brzo menja."
+        ],
+        [
+            "el estilo",
+            "stil",
+            "Ella tiene su propio estilo.",
+            "Ona ima svoj stil."
+        ],
+        [
+            "la tendencia",
+            "trend",
+            "Es la nueva tendencia de la temporada.",
+            "Ovo je novi trend sezone."
+        ],
+        [
+            "la colección",
+            "kolekcija",
+            "La nueva colección ya está en la tienda.",
+            "Nova kolekcija je već u prodavnici."
+        ],
+        [
+            "la marca",
+            "brend",
+            "Esta marca es muy famosa.",
+            "Ovaj brend je veoma poznat."
+        ],
+        [
+            "el diseñador",
+            "dizajner",
+            "El diseñador creó este vestido.",
+            "Dizajner je smislio ovu haljinu."
+        ],
+        [
+            "la modelo",
+            "manekenka",
+            "La modelo camina por la pasarela.",
+            "Manekenka ide po pisti."
+        ],
+        [
+            "el desfile",
+            "revija",
+            "El desfile de moda empieza a las siete.",
+            "Modna revija počinje u sedam."
+        ],
+        [
+            "la pasarela",
+            "pista",
+            "La pasarela está iluminada.",
+            "Pista je osvetljena."
+        ],
+        [
+            "la revista",
+            "časopis",
+            "Leo una revista de moda.",
+            "Čitam modni časopis."
+        ],
+        [
+            "la ropa",
+            "odeća",
+            "La ropa debe ser cómoda.",
+            "Odeća treba da je udobna."
+        ],
+        [
+            "el vestido",
+            "haljina",
+            "Este vestido me sienta bien.",
+            "Ova haljina mi pristaje."
+        ],
+        [
+            "la falda",
+            "suknja",
+            "La falda es larga.",
+            "Suknja je duga."
+        ],
+        [
+            "la blusa",
+            "bluza",
+            "La blusa es de seda.",
+            "Bluza je od svile."
+        ],
+        [
+            "la camisa",
+            "košulja",
+            "La camisa es blanca.",
+            "Košulja je bela."
+        ],
+        [
+            "los pantalones",
+            "pantalone",
+            "Los pantalones son demasiado largos.",
+            "Pantalone su predugačke."
+        ],
+        [
+            "los vaqueros",
+            "farmerke",
+            "Los vaqueros son cómodos.",
+            "Farmerke su udobne."
+        ],
+        [
+            "el traje",
+            "odelo",
+            "Lleva un traje oscuro.",
+            "On je u tamnom odelu."
+        ],
+        [
+            "la americana",
+            "sako",
+            "La americana le sienta bien.",
+            "Sako dobro stoji."
+        ],
+        [
+            "el abrigo",
+            "kaput",
+            "El abrigo es cálido.",
+            "Kaput je topao."
+        ],
+        [
+            "la chaqueta",
+            "jakna",
+            "La chaqueta tiene cremallera.",
+            "Jakna ima rajsferšlus."
+        ],
+        [
+            "el jersey",
+            "džemper",
+            "El jersey es de lana.",
+            "Džemper je od vune."
+        ],
+        [
+            "la bufanda",
+            "šal",
+            "La bufanda es roja.",
+            "Šal je crven."
+        ],
+        [
+            "el sombrero",
+            "šešir",
+            "Un sombrero de ala ancha.",
+            "Šešir sa širokim obodom."
+        ],
+        [
+            "la gorra",
+            "kačket",
+            "La gorra protege del sol.",
+            "Kačket štiti od sunca."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Los guantes son de cuero.",
+            "Rukavice su kožne."
+        ],
+        [
+            "el cinturón",
+            "kaiš",
+            "El cinturón es negro.",
+            "Kaiš je crn."
+        ],
+        [
+            "la corbata",
+            "kravata",
+            "La corbata es de rayas.",
+            "Kravata je prugasta."
+        ],
+        [
+            "el bolso",
+            "torba",
+            "El bolso es muy práctico.",
+            "Torba je veoma udobna."
+        ],
+        [
+            "las joyas",
+            "nakit",
+            "Las joyas brillan.",
+            "Nakit sija."
+        ],
+        [
+            "los pendientes",
+            "minđuše",
+            "Los pendientes son de oro.",
+            "Minđuše su zlatne."
+        ],
+        [
+            "el anillo",
+            "prsten",
+            "El anillo me queda grande.",
+            "Prsten mi je velik."
+        ],
+        [
+            "la cadenita",
+            "lančić",
+            "Lleva una cadenita fina en el cuello.",
+            "Oko vrata je tanak lančić."
+        ],
+        [
+            "el reloj",
+            "sat",
+            "El reloj es elegante.",
+            "Sat je stilski."
+        ],
+        [
+            "las gafas",
+            "naočare",
+            "Las gafas de sol están de moda.",
+            "Sunčane naočare su moderne."
+        ],
+        [
+            "el perfume",
+            "parfem",
+            "El perfume huele a flores.",
+            "Parfem miriše na cveće."
+        ],
+        [
+            "el probador",
+            "kabina za probu",
+            "El probador está libre.",
+            "Kabina za probu je slobodna."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "Mírate en el espejo.",
+            "Pogledaj u ogledalo."
+        ],
+        [
+            "la talla",
+            "broj (veličina)",
+            "¿Qué talla tienes?",
+            "Koja je vaša veličina?"
+        ],
+        [
+            "el color",
+            "boja",
+            "Me gusta este color.",
+            "Sviđa mi se ova boja."
+        ],
+        [
+            "el estampado",
+            "šara",
+            "El estampado de la tela es precioso.",
+            "Šara na tkanini je lepa."
+        ],
+        [
+            "la raya",
+            "pruga",
+            "La camisa es de rayas.",
+            "Košulja je prugasta."
+        ],
+        [
+            "los cuadros",
+            "karo",
+            "La falda es de cuadros.",
+            "Suknja je karirana."
+        ],
+        [
+            "la tela",
+            "tkanina",
+            "La tela es suave.",
+            "Tkanina je meka."
+        ],
+        [
+            "la seda",
+            "svila",
+            "La seda es muy delicada.",
+            "Svila je veoma nežna."
+        ],
+        [
+            "el algodón",
+            "pamuk",
+            "El algodón transpira.",
+            "Pamuk diše."
+        ],
+        [
+            "de moda",
+            "moderan",
+            "Es una chaqueta de moda.",
+            "Ovo je moderna jakna."
+        ],
+        [
+            "elegante",
+            "elegantan",
+            "Un vestido elegante va bien para la cena.",
+            "Elegantna haljina je za večeru."
+        ],
+        [
+            "cómodo",
+            "udoban",
+            "La ropa cómoda importa más que la moda.",
+            "Udobna odeća je važnija od mode."
+        ],
+        [
+            "llamativo",
+            "jarak",
+            "Una bufanda llamativa atrae la atención.",
+            "Jarak šal privlači pažnju."
+        ]
+    ],
+    "story": {
+        "title_es": "En el probador",
+        "title_sr": "U kabini za probu",
+        "text": "Me{mi|me} gusta{sviđa se|gustar} la{—|el} moda{moda|moda}. Hoy{danas|hoy} voy{idem|ir} a{u|a} una{jednu|un} tienda{prodavnicu|tienda} a{da|a} ver{vidim|ver} la{—|el} nueva{novu|nuevo} colección{kolekciju|colección}. Hay{ima|haber} vestidos{haljina|vestido}, faldas{suknji|falda}, blusas{bluza|blusa} y{i|y} chaquetas{jakni|chaqueta} de{u|de} muchos{mnogo|mucho} colores{boja|color}.\n\nElijo{biram|elegir} un{jedan|un} vestido{haljinu|vestido} elegante{elegantnu|elegante} y{i|y} voy{idem|ir} al{u|a} probador{kabinu|probador}. Me{se|me} miro{gledam|mirar} en{u|en} el{—|el} espejo{ogledalo|espejo}: la{—|el} talla{broj|talla} es{je|ser} buena{dobar|bueno}, pero{ali|pero} el{—|el} estampado{šara|estampado} es{je|ser} demasiado{previše|demasiado} llamativo{upadljiva|llamativo}. Pruebo{probam|probar} otro{drugu|otro} vestido{haljinu|vestido} de{od|de} seda{svile|seda}.\n\nEste{ova|este} me{mi|me} gusta{sviđa se|gustar} más{više|más}. Compro{kupujem|comprar} también{takođe|también} un{jedan|un} bolso{torbu|bolso}, unos{jedne|uno} pendientes{minđuše|pendiente} y{i|y} una{jednu|un} bufanda{šal|bufanda}. ¡Ahora{sada|ahora} voy{idem|ir} a{na|a} la{—|el} moda{modu|moda} con{sa|con} mi{svojim|mi} propio{—|propio} estilo{stilom|estilo}!"
+    }
+}

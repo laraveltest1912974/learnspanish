@@ -1,0 +1,313 @@
+{
+    "slug": "vezhlivost-i-etiket",
+    "name_es": "Cortesía y etiqueta",
+    "name_sr": "Učtivost i bonton",
+    "description": "Lepo ponašanje, pozdravi, gosti i pravila učtivosti",
+    "words": [
+        [
+            "la cortesía",
+            "učtivost",
+            "La cortesía adorna a la persona.",
+            "Učtivost krasi čoveka."
+        ],
+        [
+            "la etiqueta",
+            "bonton",
+            "En la mesa hay etiqueta.",
+            "Za stolom postoji svoj bonton."
+        ],
+        [
+            "los modales",
+            "manire",
+            "Tiene buenos modales.",
+            "On ima lepe manire."
+        ],
+        [
+            "el respeto",
+            "poštovanje",
+            "Tratamos a los mayores con respeto.",
+            "Prema starijima se odnosimo sa poštovanjem."
+        ],
+        [
+            "la gratitud",
+            "zahvalnost",
+            "Expreso mi gratitud.",
+            "Izražavam zahvalnost."
+        ],
+        [
+            "la disculpa",
+            "izvinjenje",
+            "Acepta mis disculpas.",
+            "Prihvati moje izvinjenje."
+        ],
+        [
+            "el ruego",
+            "molba",
+            "Tengo un ruego para ti.",
+            "Imam molbu za vas."
+        ],
+        [
+            "la invitación",
+            "pozivnica",
+            "La invitación llegó por correo.",
+            "Pozivnica je stigla poštom."
+        ],
+        [
+            "el saludo",
+            "pozdrav",
+            "Un saludo debe ser cálido.",
+            "Pozdrav treba da bude topao."
+        ],
+        [
+            "la despedida",
+            "oproštaj",
+            "La despedida fue breve.",
+            "Oproštaj je bio kratak."
+        ],
+        [
+            "el invitado",
+            "gost",
+            "El invitado llegó puntual.",
+            "Gost je došao na vreme."
+        ],
+        [
+            "el anfitrión",
+            "domaćin",
+            "El anfitrión recibe a los invitados.",
+            "Domaćin dočekuje goste."
+        ],
+        [
+            "la anfitriona",
+            "domaćica",
+            "La anfitriona pone la mesa.",
+            "Domaćica postavlja sto."
+        ],
+        [
+            "la mesa",
+            "sto",
+            "La mesa está puesta para la cena.",
+            "Sto je postavljen za večeru."
+        ],
+        [
+            "la servilleta",
+            "salveta",
+            "La servilleta está junto al plato.",
+            "Salveta leži pored tanjira."
+        ],
+        [
+            "los cubiertos",
+            "escajg",
+            "Los cubiertos están a la derecha y a la izquierda.",
+            "Escajg leži s desne i leve strane."
+        ],
+        [
+            "el cumplido",
+            "kompliment",
+            "Le hizo un cumplido.",
+            "Napravio joj je kompliment."
+        ],
+        [
+            "el regalo",
+            "poklon",
+            "El invitado trajo un regalo.",
+            "Gost je doneo poklon."
+        ],
+        [
+            "las flores",
+            "cveće",
+            "A la anfitriona se le regalan flores.",
+            "Domaćici se poklanja cveće."
+        ],
+        [
+            "el retraso",
+            "kašnjenje",
+            "Llegar con retraso es de mala educación.",
+            "Kašnjenje je neučtivo."
+        ],
+        [
+            "la cola",
+            "red",
+            "Hay que esperar en la cola.",
+            "U redu treba čekati."
+        ],
+        [
+            "el asiento",
+            "mesto",
+            "Cede el asiento a una persona mayor.",
+            "Ustupite mesto starijem čoveku."
+        ],
+        [
+            "el mayor",
+            "stariji",
+            "A un mayor se le ayuda.",
+            "Starijem se pomaže."
+        ],
+        [
+            "el menor",
+            "mlađi",
+            "El menor escucha al mayor.",
+            "Mlađi sluša starijeg."
+        ],
+        [
+            "el adulto",
+            "odrastao",
+            "Un adulto da ejemplo.",
+            "Odrastao daje primer."
+        ],
+        [
+            "el niño",
+            "dete",
+            "A un niño se le enseña cortesía.",
+            "Dete se uči učtivosti."
+        ],
+        [
+            "el tono",
+            "ton",
+            "Habla en un tono tranquilo.",
+            "Govori mirnim tonom."
+        ],
+        [
+            "la voz",
+            "glas",
+            "No levantes la voz.",
+            "Ne povisuj glas."
+        ],
+        [
+            "la palabra",
+            "reč",
+            "Una palabra amable es agradable.",
+            "Lepa reč prija."
+        ],
+        [
+            "saludar",
+            "pozdravljati se",
+            "Hay que saludar a los vecinos.",
+            "Treba se pozdravljati sa komšijama."
+        ],
+        [
+            "despedirse",
+            "opraštati se",
+            "El invitado se despide de los anfitriones.",
+            "Gost se oprašta od domaćina."
+        ],
+        [
+            "agradecer",
+            "zahvaljivati",
+            "No olvides dar las gracias.",
+            "Ne zaboravi da zahvaljuješ."
+        ],
+        [
+            "disculparse",
+            "izvinjavati se",
+            "Quiero disculparme por llegar tarde.",
+            "Hoću da se izvinim zbog kašnjenja."
+        ],
+        [
+            "pedir",
+            "moliti",
+            "Pide con educación.",
+            "Moli učtivo."
+        ],
+        [
+            "ceder",
+            "ustupati",
+            "En el autobús se cede el asiento.",
+            "U autobusu se ustupa mesto."
+        ],
+        [
+            "ayudar",
+            "pomagati",
+            "Ayuda a los mayores.",
+            "Pomaži starijima."
+        ],
+        [
+            "escuchar",
+            "slušati",
+            "Hay que escuchar al otro.",
+            "Treba slušati sagovornika."
+        ],
+        [
+            "interrumpir",
+            "prekidati",
+            "No interrumpas a los mayores.",
+            "Ne prekidaj starije."
+        ],
+        [
+            "llegar tarde",
+            "kasniti",
+            "No llegues tarde a una visita.",
+            "Ne kasni u goste."
+        ],
+        [
+            "invitar",
+            "pozivati",
+            "Invitamos a los amigos a cenar.",
+            "Pozivamo prijatelje na večeru."
+        ],
+        [
+            "convidar",
+            "častiti",
+            "La anfitriona convida a los invitados a té.",
+            "Domaćica časti goste čajem."
+        ],
+        [
+            "callar",
+            "ćutati",
+            "A veces es mejor callar.",
+            "Ponekad je bolje ćutati."
+        ],
+        [
+            "educado",
+            "učtiv",
+            "Es un chico muy educado.",
+            "On je veoma učtiv dečak."
+        ],
+        [
+            "grosero",
+            "grub",
+            "Una respuesta grosera ofende.",
+            "Grub odgovor vređa."
+        ],
+        [
+            "bien criado",
+            "vaspitan",
+            "Una persona bien criada no hace ruido.",
+            "Vaspitan čovek ne pravi buku."
+        ],
+        [
+            "discreto",
+            "taktičan",
+            "Es un hombre discreto.",
+            "On je taktičan čovek."
+        ],
+        [
+            "modesto",
+            "skroman",
+            "Ella es una chica modesta.",
+            "Ona je skromna devojka."
+        ],
+        [
+            "agradable",
+            "prijatan",
+            "Es una conversación agradable.",
+            "Ovo je prijatan razgovor."
+        ],
+        [
+            "el comportamiento",
+            "ponašanje",
+            "Su comportamiento es impecable.",
+            "Njegovo ponašanje je besprekorno."
+        ],
+        [
+            "la regla",
+            "pravilo",
+            "Es una regla sencilla de cortesía.",
+            "Ovo je jednostavno pravilo učtivosti."
+        ]
+    ],
+    "story": {
+        "title_es": "Buenos modales",
+        "title_sr": "Lepo ponašanje",
+        "text": "Mi{moja|mi} abuela{baka|abuela} dice{kaže|decir}: «La{—|el} cortesía{učtivost|cortesía} adorna{krasi|adornar} a{—|a} la{—|el} persona{čoveka|persona}». Hay{ima|haber} reglas{pravila|regla} sencillas{jednostavna|sencillo}: hay{treba|haber} que{—|que} saludar{pozdraviti|saludar} a{—|a} los{—|el} vecinos{komšije|vecino}, agradecer{zahvaliti|agradecer} y{i|y} pedir{moliti|pedir} las{—|el} cosas{stvari|cosa} con{sa|con} educación{učtivošću|educación}.\n\nHoy{danas|hoy} vienen{dolaze|venir} invitados{gosti|invitado} a{na|a} cenar{večeru|cenar}. Mamá{mama|mamá} es{je|ser} la{—|el} anfitriona{domaćica|anfitriona} y{i|y} papá{tata|papá} es{je|ser} el{—|el} anfitrión{domaćin|anfitrión}. Los{—|el} invitados{gosti|invitado} traen{donose|traer} flores{cveće|flor} y{i|y} un{jedan|un} regalo{poklon|regalo}. Llegan{stižu|llegar} puntuales{tačno|puntual}: llegar{kasniti|llegar} tarde{—|tarde} es{je|ser} de{—|de} mala{nepristojno|malo} educación{—|educación}.\n\nEn{za|en} la{—|el} mesa{stolom|mesa} los{—|el} cubiertos{escajg|cubierto} están{su|estar} a{sa|a} los{—|el} lados{strana|lado} del{—|de} plato{tanjira|plato}. No{ne|no} hay{treba|haber} que{—|que} interrumpir{prekidati|interrumpir} a{—|a} los{—|el} mayores{starije|mayor}. Un{jedan|un} niño{dečak|niño} educado{vaspitan|educado} escucha{sluša|escuchar} y{i|y} ayuda{pomaže|ayudar}. ¡Los{—|el} buenos{dobri|bueno} modales{manire|modal} son{su|ser} importantes{važne|importante}!"
+    }
+}

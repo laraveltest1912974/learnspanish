@@ -1,0 +1,210 @@
+{
+    "name": "Online shopping",
+    "description": "Ordering, paying, delivery and returning goods",
+    "words": [
+        [
+            "shop",
+            "This shop works online."
+        ],
+        [
+            "website",
+            "The shop's website is very convenient."
+        ],
+        [
+            "catalogue",
+            "The catalogue has a thousand goods."
+        ],
+        [
+            "item",
+            "The item is already in stock."
+        ],
+        [
+            "basket",
+            "I put the book in the basket."
+        ],
+        [
+            "order",
+            "My order has already been placed."
+        ],
+        [
+            "payment",
+            "The payment went through."
+        ],
+        [
+            "card",
+            "I pay by bank card."
+        ],
+        [
+            "price",
+            "The price of the item is lower."
+        ],
+        [
+            "discount",
+            "Today there is a twenty percent discount."
+        ],
+        [
+            "sale",
+            "The shop has a sale now."
+        ],
+        [
+            "promo code",
+            "Enter the promo code."
+        ],
+        [
+            "review",
+            "I read the reviews."
+        ],
+        [
+            "rating",
+            "The item has a high rating."
+        ],
+        [
+            "delivery",
+            "Delivery takes three days."
+        ],
+        [
+            "courier",
+            "The courier rings the doorbell."
+        ],
+        [
+            "parcel",
+            "The parcel arrived yesterday."
+        ],
+        [
+            "post",
+            "The parcel is at the post office."
+        ],
+        [
+            "address",
+            "Check the delivery address."
+        ],
+        [
+            "number",
+            "The order number came in an email."
+        ],
+        [
+            "return",
+            "A return is possible within a month."
+        ],
+        [
+            "exchange",
+            "Exchanging the size is free."
+        ],
+        [
+            "warranty",
+            "The item has a warranty."
+        ],
+        [
+            "receipt",
+            "The receipt is in the box."
+        ],
+        [
+            "size",
+            "What size do you need?"
+        ],
+        [
+            "colour",
+            "Choose a colour."
+        ],
+        [
+            "description",
+            "The description is very detailed."
+        ],
+        [
+            "specification",
+            "Read the specifications of the item."
+        ],
+        [
+            "availability",
+            "The availability of the item is checked."
+        ],
+        [
+            "warehouse",
+            "The warehouse is near the city."
+        ],
+        [
+            "packaging",
+            "The packaging is secure."
+        ],
+        [
+            "box",
+            "The box arrived intact."
+        ],
+        [
+            "bag",
+            "The item is in a bag."
+        ],
+        [
+            "weight",
+            "The weight of the parcel is two kilograms."
+        ],
+        [
+            "deadline",
+            "The delivery time is five days."
+        ],
+        [
+            "free",
+            "Delivery is free."
+        ],
+        [
+            "paid",
+            "This service is paid."
+        ],
+        [
+            "advantageous",
+            "This is a good purchase."
+        ],
+        [
+            "expensive",
+            "An expensive item isn't needed."
+        ],
+        [
+            "cheap",
+            "The cheap phone broke quickly."
+        ],
+        [
+            "high-quality",
+            "The jacket is of good quality."
+        ],
+        [
+            "to order",
+            "I order books online."
+        ],
+        [
+            "to choose",
+            "We are choosing a gift."
+        ],
+        [
+            "to add",
+            "Add the item to the basket."
+        ],
+        [
+            "to pay for",
+            "The order must be paid by card."
+        ],
+        [
+            "to wait",
+            "I am waiting for the parcel."
+        ],
+        [
+            "to receive",
+            "We receive the order tomorrow."
+        ],
+        [
+            "to check",
+            "Check the size before paying."
+        ],
+        [
+            "to return",
+            "The item must be returned in its packaging."
+        ],
+        [
+            "to cancel",
+            "The order can be cancelled before dispatch."
+        ]
+    ],
+    "story": {
+        "title": "An order from the internet",
+        "text": "Hoy{today} hago{I make} un{a} pedido{order} en{on} una{a} tienda{shop} en{—} línea{—}. En{in} el{the} catálogo{catalogue} elijo{I choose} una{a} chaqueta{jacket}. Leo{I read} la{the} descripción{description} y{and} las{the} reseñas{reviews}, y{and} elijo{I choose} la{the} talla{size} y{and} el{the} color{colour}.\n\nAñado{I add} la{the} chaqueta{jacket} a{to} la{the} cesta{basket}. Hay{there is} un{a} descuento{discount}, así{so} que{—} el{the} precio{price} es{is} bueno{good}. Pago{I pay} con{with} tarjeta{card} y{and} el{the} pago{payment} se{—} realiza{goes through}. El{the} envío{delivery} es{is} gratuito{free}.\n\nTres{three} días{days} después{later} el{the} repartidor{courier} llama{rings} al{at the} timbre{doorbell}. Abro{I open} el{the} paquete{parcel}. La{the} chaqueta{jacket} es{is} de{—} calidad{—}, pero{but} la{the} talla{size} es{is} pequeña{small}. ¡Hago{I make} el{the} cambio{exchange}!"
+    }
+}

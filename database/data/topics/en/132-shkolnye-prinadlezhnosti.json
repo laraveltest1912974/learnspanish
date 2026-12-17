@@ -1,0 +1,210 @@
+{
+    "name": "School supplies",
+    "description": "Pencil case, notebooks, pens and everything needed for school",
+    "words": [
+        [
+            "backpack",
+            "The backpack is very heavy."
+        ],
+        [
+            "pencil case",
+            "Pens are in the pencil case."
+        ],
+        [
+            "exercise book",
+            "I write in an exercise book."
+        ],
+        [
+            "notepad",
+            "The notepad is in the bag."
+        ],
+        [
+            "school diary",
+            "Marks are written in the diary."
+        ],
+        [
+            "textbook",
+            "The maths textbook is new."
+        ],
+        [
+            "book",
+            "I borrowed a book from the library."
+        ],
+        [
+            "pen",
+            "The pen writes in blue."
+        ],
+        [
+            "pencil",
+            "The pencil needs sharpening."
+        ],
+        [
+            "eraser",
+            "The eraser rubs out pencil."
+        ],
+        [
+            "sharpener",
+            "The sharpener is in the pencil case."
+        ],
+        [
+            "ruler",
+            "You draw a straight line with a ruler."
+        ],
+        [
+            "compass",
+            "A circle is drawn with compasses."
+        ],
+        [
+            "set square",
+            "A set square is needed in geometry."
+        ],
+        [
+            "protractor",
+            "Angles are measured with a protractor."
+        ],
+        [
+            "calculator",
+            "A calculator is needed in the test."
+        ],
+        [
+            "felt-tip pen",
+            "The felt-tip pens are bright."
+        ],
+        [
+            "marker",
+            "One writes on the board with a marker."
+        ],
+        [
+            "chalk",
+            "The chalk is white."
+        ],
+        [
+            "paints",
+            "The paints are in the box."
+        ],
+        [
+            "brush",
+            "The brush is wet."
+        ],
+        [
+            "sketchbook",
+            "I draw in a sketchbook."
+        ],
+        [
+            "paper",
+            "The paper is white."
+        ],
+        [
+            "glue",
+            "Glue dries quickly."
+        ],
+        [
+            "scissors",
+            "The scissors are sharp."
+        ],
+        [
+            "paper clip",
+            "A paper clip holds sheets."
+        ],
+        [
+            "stapler",
+            "A stapler fastens paper."
+        ],
+        [
+            "folder",
+            "The work is in a folder."
+        ],
+        [
+            "bookmark",
+            "The bookmark is in the book."
+        ],
+        [
+            "cover",
+            "There is a cover on the textbook."
+        ],
+        [
+            "sticker",
+            "The sticker sparkles."
+        ],
+        [
+            "bag",
+            "The bag with the PE kit."
+        ],
+        [
+            "uniform",
+            "The school uniform is blue."
+        ],
+        [
+            "indoor shoes",
+            "The indoor shoes are in the bag."
+        ],
+        [
+            "bottle",
+            "A bottle of water is in the backpack."
+        ],
+        [
+            "packed lunch",
+            "Mom packed a lunch."
+        ],
+        [
+            "timetable",
+            "The timetable hangs on the wall."
+        ],
+        [
+            "lesson",
+            "The first lesson is maths."
+        ],
+        [
+            "break",
+            "We play at break."
+        ],
+        [
+            "bell",
+            "The bell rang."
+        ],
+        [
+            "satchel",
+            "The satchel stands by the desk."
+        ],
+        [
+            "top mark",
+            "I got a five."
+        ],
+        [
+            "mark",
+            "The mark is good."
+        ],
+        [
+            "task",
+            "The task was easy."
+        ],
+        [
+            "to write",
+            "We are writing a test."
+        ],
+        [
+            "to draw",
+            "I like drawing."
+        ],
+        [
+            "to count",
+            "The little one is learning to count."
+        ],
+        [
+            "to read",
+            "We read the text aloud."
+        ],
+        [
+            "to pack",
+            "I put textbooks into the backpack."
+        ],
+        [
+            "to sharpen",
+            "You need to sharpen the pencil."
+        ]
+    ],
+    "story": {
+        "title": "Getting ready for school",
+        "text": "Mañana{tomorrow} empieza{starts} el{the} colegio{school}. Preparo{I prepare} la{the} mochila{backpack}. Guardo{I put} los{the} libros{books} de{—} texto{textbooks} y{and} los{the} cuadernos{exercise books}, y{and} pongo{I put} el{the} estuche{pencil case} con{with} el{the} bolígrafo{pen}, el{the} lápiz{pencil}, la{the} goma{eraser} y{and} el{the} sacapuntas{sharpener}.\n\nTambién{also} llevo{I take} la{the} regla{ruler}, el{the} compás{compass}, las{the} tijeras{scissors} y{and} el{the} pegamento{glue}. Mamá{Mum} prepara{prepares} el{the} almuerzo{packed lunch} y{and} una{a} botella{bottle} de{of} agua{water}.\n\nEn{in} la{the} pared{wall} cuelga{hangs} el{the} horario{timetable}. La{the} primera{first} clase{lesson} es{is} de{—} matemáticas{—}. En{at} el{the} recreo{break} jugamos{we play} y{and} cuando{when} suena{rings} el{the} timbre{bell} volvemos{we go back} a{to} clase{class}. ¡Espero{I hope} sacar{to get} un{a} diez{ten}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "zhesty-i-mimika",
+    "name_es": "Gestos y expresiones",
+    "name_sr": "Gestovi i mimika",
+    "description": "Govor tela, izrazi lica i neverbalna komunikacija",
+    "words": [
+        [
+            "el gesto",
+            "gest",
+            "Este gesto lo entiende todo el mundo.",
+            "Ovaj gest je svima razumljiv."
+        ],
+        [
+            "la expresión facial",
+            "mimika",
+            "El actor tiene una expresión facial rica.",
+            "Glumac ima bogatu mimiku."
+        ],
+        [
+            "la sonrisa",
+            "osmeh",
+            "Ella tiene una sonrisa cálida.",
+            "Ona ima topao osmeh."
+        ],
+        [
+            "la risa",
+            "smeh",
+            "Se oye una risa fuerte.",
+            "Čuje se glasan smeh."
+        ],
+        [
+            "la mirada",
+            "pogled",
+            "Tiene una mirada amable.",
+            "On ima dobar pogled."
+        ],
+        [
+            "la postura",
+            "poza",
+            "Su postura es tranquila.",
+            "Poza mu je mirna."
+        ],
+        [
+            "el asentimiento",
+            "klimanje glavom",
+            "Respondió con un asentimiento.",
+            "Odgovorio je klimanjem glave."
+        ],
+        [
+            "el apretón de manos",
+            "stisak ruke",
+            "El apretón de manos fue firme.",
+            "Stisak ruke je bio čvrst."
+        ],
+        [
+            "el abrazo",
+            "zagrljaj",
+            "Se encontraron con un abrazo.",
+            "Sreli su se u zagrljaju."
+        ],
+        [
+            "el beso",
+            "poljubac",
+            "Mamá me dio un beso.",
+            "Mama me poljubila."
+        ],
+        [
+            "la reverencia",
+            "naklon",
+            "El artista hizo una reverencia.",
+            "Umetnik se naklonio."
+        ],
+        [
+            "el aplauso",
+            "aplauz",
+            "Resonó un aplauso.",
+            "Začuo se aplauz."
+        ],
+        [
+            "el dedo",
+            "prst",
+            "Mostró el dedo pulgar hacia arriba.",
+            "Pokazao je palac."
+        ],
+        [
+            "el puño",
+            "pesnica",
+            "Apretó el puño.",
+            "Stisnuo je pesnicu."
+        ],
+        [
+            "la palma",
+            "dlan",
+            "Extiende la palma.",
+            "Pruži dlan."
+        ],
+        [
+            "el hombro",
+            "rame",
+            "Se encogió de hombros.",
+            "Slegnuo je ramenima."
+        ],
+        [
+            "la ceja",
+            "obrva",
+            "Ella levantó una ceja.",
+            "Podigla je obrvu."
+        ],
+        [
+            "la frente",
+            "čelo",
+            "En la frente apareció una arruga.",
+            "Na čelu se pojavila bora."
+        ],
+        [
+            "la mejilla",
+            "obraz",
+            "La mejilla se puso roja.",
+            "Obraz je pocrveneo."
+        ],
+        [
+            "los labios",
+            "usne",
+            "Los labios tiemblan.",
+            "Usne drhte."
+        ],
+        [
+            "la barbilla",
+            "brada",
+            "La barbilla está levantada.",
+            "Brada je podignuta."
+        ],
+        [
+            "el ojo",
+            "oko",
+            "El ojo guiñó.",
+            "Oko je namignulo."
+        ],
+        [
+            "la nariz",
+            "nos",
+            "Arruga la nariz.",
+            "On mršti nos."
+        ],
+        [
+            "la mano",
+            "ruka",
+            "Levantó la mano.",
+            "Podigao je ruku."
+        ],
+        [
+            "la cabeza",
+            "glava",
+            "Ella negó con la cabeza.",
+            "Odmahnula je glavom."
+        ],
+        [
+            "la sorpresa",
+            "iznenađenje",
+            "En la cara hay sorpresa.",
+            "Na licu je iznenađenje."
+        ],
+        [
+            "la alegría",
+            "radost",
+            "En los ojos hay alegría.",
+            "U očima je radost."
+        ],
+        [
+            "la tristeza",
+            "tuga",
+            "En la voz hay tristeza.",
+            "U glasu je tuga."
+        ],
+        [
+            "el enfado",
+            "ljutnja",
+            "El enfado se ve en la cara.",
+            "Ljutnja se vidi na licu."
+        ],
+        [
+            "el miedo",
+            "strah",
+            "En los ojos hay miedo.",
+            "U očima je strah."
+        ],
+        [
+            "el interés",
+            "interesovanje",
+            "Escucha con interés.",
+            "On sluša sa interesovanjem."
+        ],
+        [
+            "el acuerdo",
+            "slaganje",
+            "Un asentimiento significa acuerdo.",
+            "Klimanje znači slaganje."
+        ],
+        [
+            "la negativa",
+            "odbijanje",
+            "Negar con la cabeza es una negativa.",
+            "Odmahivanje glavom je odbijanje."
+        ],
+        [
+            "el saludo",
+            "pozdrav",
+            "Intercambiamos saludos.",
+            "Razmenili smo pozdrav."
+        ],
+        [
+            "la despedida",
+            "oproštaj",
+            "La despedida fue triste.",
+            "Oproštaj je bio tužan."
+        ],
+        [
+            "sonreír",
+            "osmehivati se",
+            "A ella le gusta sonreír.",
+            "Ona voli da se osmehuje."
+        ],
+        [
+            "reír",
+            "smejati se",
+            "Todos empezaron a reír.",
+            "Svi su počeli da se smeju."
+        ],
+        [
+            "asentir",
+            "klimati",
+            "Asiente en respuesta.",
+            "On klima u odgovor."
+        ],
+        [
+            "negar",
+            "odmahivati",
+            "Ella niega con la cabeza.",
+            "Ona odmahuje glavom."
+        ],
+        [
+            "saludar con la mano",
+            "mahati",
+            "Los niños saludan con la mano.",
+            "Deca mašu rukom."
+        ],
+        [
+            "señalar",
+            "pokazivati",
+            "Señala con el dedo.",
+            "On pokazuje prstom."
+        ],
+        [
+            "apretar",
+            "stiskati",
+            "Le aprieta la mano.",
+            "On stiska ruku."
+        ],
+        [
+            "abrazar",
+            "grliti",
+            "Mamá abraza a su hija.",
+            "Mama grli ćerku."
+        ],
+        [
+            "fruncir el ceño",
+            "mrštiti se",
+            "Frunce el ceño por el cansancio.",
+            "On se mršti od umora."
+        ],
+        [
+            "sorprenderse",
+            "čuditi se",
+            "Me sorprendo con tu respuesta.",
+            "Čudim se tvom odgovoru."
+        ],
+        [
+            "entender",
+            "razumeti",
+            "Nos entendemos sin palabras.",
+            "Razumemo se bez reči."
+        ],
+        [
+            "expresar",
+            "izražavati",
+            "La cara expresa alegría.",
+            "Lice izražava radost."
+        ],
+        [
+            "abierto",
+            "otvoren",
+            "Ella tiene una mirada abierta.",
+            "Ona ima otvoren pogled."
+        ],
+        [
+            "alegre",
+            "veseo",
+            "Es una persona alegre.",
+            "On je veseo čovek."
+        ],
+        [
+            "serio",
+            "ozbiljan",
+            "Tiene la cara seria.",
+            "On ima ozbiljno lice."
+        ]
+    ],
+    "story": {
+        "title_es": "Sin palabras",
+        "title_sr": "Bez reči",
+        "text": "A{ponekad|a} veces{—|vez} no{ne|no} hacen{trebaju|hacer} falta{—|falta} palabras{reči|palabra}. Un{jedan|un} gesto{gest|gesto} o{ili|o} una{jedan|un} sonrisa{osmeh|sonrisa} lo{sve|lo} dicen{kažu|decir} todo{—|todo}. Cuando{kad|cuando} alguien{neko|alguien} asiente{klimne|asentir} con{sa|con} la{—|el} cabeza{glavom|cabeza}, quiere{želi|querer} decir{da kaže|decir} «sí{da|sí}».\n\nSi{ako|si} niega{odmahne|negar} con{sa|con} la{—|el} cabeza{glavom|cabeza}, es{to je|ser} una{jedno|un} negativa{odbijanje|negativa}. Al{na|a} saludar{pozdravu|saludar} damos{damo|dar} un{jedan|un} apretón{stisak|apretón} de{—|de} manos{ruke|mano} o{ili|o} un{jedan|un} abrazo{zagrljaj|abrazo}. Los{—|el} niños{deca|niño} saludan{mašu|saludar} con{sa|con} la{—|el} mano{rukom|mano}.\n\nLa{—|el} cara{lice|cara} expresa{izražava|expresar} la{—|el} alegría{radost|alegría}, la{—|el} sorpresa{iznenađenje|sorpresa}, el{—|el} miedo{strah|miedo} o{ili|o} el{—|el} enfado{ljutnju|enfado}. Frunce{mršti|fruncir} el{—|el} ceño{čelo|ceño} cuando{kad|cuando} está{je|estar} serio{ozbiljan|serio}. ¡Nos{se|nos} entendemos{razumemo|entender} sin{bez|sin} palabras{reči|palabra}!"
+    }
+}

@@ -1,0 +1,313 @@
+{
+    "slug": "shkolnye-prinadlezhnosti",
+    "name_es": "El material escolar",
+    "name_sr": "Školski pribor",
+    "description": "Pernica, sveske, olovke i sve što treba za školu",
+    "words": [
+        [
+            "la mochila",
+            "ranac",
+            "La mochila pesa mucho.",
+            "Ranac je veoma težak."
+        ],
+        [
+            "el estuche",
+            "pernica",
+            "Los bolígrafos están en el estuche.",
+            "U pernici su olovke."
+        ],
+        [
+            "el cuaderno",
+            "sveska",
+            "Escribo en un cuaderno.",
+            "Pišem u svesci."
+        ],
+        [
+            "el bloc",
+            "blok",
+            "El bloc está en la bolsa.",
+            "Blok je u torbi."
+        ],
+        [
+            "la agenda escolar",
+            "đački dnevnik",
+            "Las notas se escriben en la agenda.",
+            "Ocene se upisuju u dnevnik."
+        ],
+        [
+            "el libro de texto",
+            "udžbenik",
+            "El libro de texto de matemáticas es nuevo.",
+            "Udžbenik matematike je nov."
+        ],
+        [
+            "el libro",
+            "knjiga",
+            "Saqué un libro de la biblioteca.",
+            "Uzeo sam knjigu iz biblioteke."
+        ],
+        [
+            "el bolígrafo",
+            "hemijska olovka",
+            "El bolígrafo escribe en azul.",
+            "Hemijska olovka piše plavo."
+        ],
+        [
+            "el lápiz",
+            "olovka",
+            "Hay que sacar punta al lápiz.",
+            "Olovku treba naoštriti."
+        ],
+        [
+            "la goma",
+            "gumica",
+            "La goma borra el lápiz.",
+            "Gumica briše olovku."
+        ],
+        [
+            "el sacapuntas",
+            "šiljilo",
+            "El sacapuntas está en el estuche.",
+            "Šiljilo je u pernici."
+        ],
+        [
+            "la regla",
+            "lenjir",
+            "Con una regla se traza una línea recta.",
+            "Lenjirom se povlači prava linija."
+        ],
+        [
+            "el compás",
+            "šestar",
+            "Con el compás se dibuja un círculo.",
+            "Šestarom se crta krug."
+        ],
+        [
+            "la escuadra",
+            "trougao",
+            "En geometría hace falta una escuadra.",
+            "Trougao treba na geometriji."
+        ],
+        [
+            "el transportador",
+            "uglomer",
+            "Los ángulos se miden con un transportador.",
+            "Uglomerom se mere uglovi."
+        ],
+        [
+            "la calculadora",
+            "kalkulator",
+            "En el examen hace falta una calculadora.",
+            "Kalkulator treba na kontrolnom."
+        ],
+        [
+            "el rotulador",
+            "flomaster",
+            "Los rotuladores son de colores vivos.",
+            "Flomasteri su jarki."
+        ],
+        [
+            "el marcador",
+            "marker",
+            "En la pizarra se escribe con un marcador.",
+            "Markerom se piše na tabli."
+        ],
+        [
+            "la tiza",
+            "kreda",
+            "La tiza es blanca.",
+            "Kreda je bela."
+        ],
+        [
+            "las pinturas",
+            "boje",
+            "Las pinturas están en la caja.",
+            "Boje su u kutiji."
+        ],
+        [
+            "el pincel",
+            "četkica",
+            "El pincel está mojado.",
+            "Četkica je mokra."
+        ],
+        [
+            "el cuaderno de dibujo",
+            "blok za crtanje",
+            "Dibujo en un cuaderno de dibujo.",
+            "U bloku za crtanje crtam."
+        ],
+        [
+            "el papel",
+            "papir",
+            "El papel es blanco.",
+            "Papir je beo."
+        ],
+        [
+            "el pegamento",
+            "lepak",
+            "El pegamento se seca rápido.",
+            "Lepak se brzo suši."
+        ],
+        [
+            "las tijeras",
+            "makaze",
+            "Las tijeras cortan bien.",
+            "Makaze su oštre."
+        ],
+        [
+            "el clip",
+            "spajalica",
+            "Un clip sujeta las hojas.",
+            "Spajalica drži listove."
+        ],
+        [
+            "la grapadora",
+            "heftalica",
+            "La grapadora une el papel.",
+            "Heftalica spaja papir."
+        ],
+        [
+            "la carpeta",
+            "fascikla",
+            "El trabajo está en una carpeta.",
+            "Rad je u fascikli."
+        ],
+        [
+            "el marcapáginas",
+            "obeleživač",
+            "El marcapáginas está en el libro.",
+            "Obeleživač je u knjizi."
+        ],
+        [
+            "el forro",
+            "korice",
+            "El libro de texto lleva un forro.",
+            "Na udžbeniku su korice."
+        ],
+        [
+            "la pegatina",
+            "nalepnica",
+            "La pegatina brilla.",
+            "Nalepnica sija."
+        ],
+        [
+            "la bolsa de deporte",
+            "torba",
+            "La bolsa de deporte con el equipo.",
+            "Torba sa opremom za fizičko."
+        ],
+        [
+            "el uniforme",
+            "uniforma",
+            "El uniforme escolar es azul.",
+            "Školska uniforma je plava."
+        ],
+        [
+            "las zapatillas de interior",
+            "patike za unutra",
+            "Las zapatillas de interior están en la bolsa.",
+            "Patike za unutra su u vreći."
+        ],
+        [
+            "la botella",
+            "flaša",
+            "Hay una botella de agua en la mochila.",
+            "Flaša vode je u rancu."
+        ],
+        [
+            "el almuerzo",
+            "užina",
+            "Mamá preparó el almuerzo.",
+            "Mama je spremila užinu."
+        ],
+        [
+            "el horario",
+            "raspored časova",
+            "El horario cuelga en la pared.",
+            "Raspored časova visi na zidu."
+        ],
+        [
+            "la clase",
+            "čas",
+            "La primera clase es matemáticas.",
+            "Prvi čas je matematika."
+        ],
+        [
+            "el recreo",
+            "odmor",
+            "En el recreo jugamos.",
+            "Na odmoru se igramo."
+        ],
+        [
+            "el timbre",
+            "zvono",
+            "Sonó el timbre.",
+            "Zazvonilo je zvono."
+        ],
+        [
+            "la cartera",
+            "školska torba",
+            "La cartera está junto al pupitre.",
+            "Školska torba stoji kraj stola."
+        ],
+        [
+            "el diez",
+            "petica",
+            "Saqué un diez.",
+            "Dobio sam peticu."
+        ],
+        [
+            "la nota",
+            "ocena",
+            "La nota es buena.",
+            "Ocena je dobra."
+        ],
+        [
+            "la tarea",
+            "zadatak",
+            "La tarea fue fácil.",
+            "Zadatak je bio lak."
+        ],
+        [
+            "escribir",
+            "pisati",
+            "Escribimos un examen.",
+            "Pišemo kontrolni."
+        ],
+        [
+            "dibujar",
+            "crtati",
+            "Me gusta dibujar.",
+            "Volim da crtam."
+        ],
+        [
+            "contar",
+            "računati",
+            "El pequeño aprende a contar.",
+            "Mališan uči da računa."
+        ],
+        [
+            "leer",
+            "čitati",
+            "Leemos el texto en voz alta.",
+            "Čitamo tekst naglas."
+        ],
+        [
+            "guardar",
+            "slagati",
+            "Guardo los libros en la mochila.",
+            "Slažem udžbenike u ranac."
+        ],
+        [
+            "sacar punta",
+            "oštriti",
+            "Hay que sacar punta al lápiz.",
+            "Treba oštriti olovku."
+        ]
+    ],
+    "story": {
+        "title_es": "Preparándonos para el colegio",
+        "title_sr": "Spremanje za školu",
+        "text": "Mañana{sutra|mañana} empieza{počinje|empezar} el{—|el} colegio{škola|colegio}. Preparo{pripremam|preparar} la{—|el} mochila{ranac|mochila}. Guardo{stavljam|guardar} los{—|el} libros{knjige|libro} de{—|de} texto{udžbenike|texto} y{i|y} los{—|el} cuadernos{sveske|cuaderno}, y{i|y} pongo{stavljam|poner} el{—|el} estuche{pernicu|estuche} con{sa|con} el{—|el} bolígrafo{hemijskom olovkom|bolígrafo}, el{—|el} lápiz{olovkom|lápiz}, la{—|el} goma{gumicom|goma} y{i|y} el{—|el} sacapuntas{šiljilom|sacapuntas}.\n\nTambién{takođe|también} llevo{nosim|llevar} la{—|el} regla{lenjir|regla}, el{—|el} compás{šestar|compás}, las{—|el} tijeras{makaze|tijera} y{i|y} el{—|el} pegamento{lepak|pegamento}. Mamá{mama|mamá} prepara{priprema|preparar} el{—|el} almuerzo{užinu|almuerzo} y{i|y} una{jednu|un} botella{flašu|botella} de{—|de} agua{vode|agua}.\n\nEn{u|en} la{—|el} pared{zidu|pared} cuelga{visi|colgar} el{—|el} horario{raspored|horario}. La{—|el} primera{prvi|primero} clase{čas|clase} es{je|ser} de{—|de} matemáticas{matematika|matemáticas}. En{na|en} el{—|el} recreo{odmoru|recreo} jugamos{igramo se|jugar} y{i|y} cuando{kad|cuando} suena{zvoni|sonar} el{—|el} timbre{zvono|timbre} volvemos{vraćamo se|volver} a{u|a} clase{razred|clase}. ¡Espero{nadam se|esperar} sacar{da dobijem|sacar} un{jedan|un} diez{desetku|diez}!"
+    }
+}
