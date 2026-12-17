@@ -1,0 +1,313 @@
+{
+    "slug": "avtosport",
+    "name_es": "El automovilismo",
+    "name_sr": "Auto-trke",
+    "description": "Trkački automobil, staza, pilot, boks, start i uzbuđenje velikih trka",
+    "words": [
+        [
+            "el automovilismo",
+            "auto-trke",
+            "El automovilismo reúne a miles de espectadores.",
+            "Auto-trke okupljaju hiljade gledalaca."
+        ],
+        [
+            "la carrera",
+            "trka",
+            "La carrera empieza a las dos.",
+            "Trka počinje u dva sata."
+        ],
+        [
+            "el piloto de carreras",
+            "trkač",
+            "El piloto de carreras es muy valiente.",
+            "Trkač je veoma hrabar."
+        ],
+        [
+            "el conductor",
+            "vozač",
+            "El conductor está sentado en el habitáculo.",
+            "Vozač sedi u kabini."
+        ],
+        [
+            "el monoplaza",
+            "bolid",
+            "El monoplaza va muy rápido.",
+            "Bolid ide veoma brzo."
+        ],
+        [
+            "el coche",
+            "automobil",
+            "El coche es rojo y brillante.",
+            "Automobil je crven i sjajan."
+        ],
+        [
+            "el motor",
+            "motor",
+            "El motor ruge.",
+            "Motor riče."
+        ],
+        [
+            "los neumáticos",
+            "gume",
+            "Los neumáticos son muy anchos.",
+            "Gume su veoma široke."
+        ],
+        [
+            "la rueda",
+            "točak",
+            "La rueda se cambió en dos segundos.",
+            "Točak je promenjen za dve sekunde."
+        ],
+        [
+            "el volante",
+            "volan",
+            "El volante dirige el coche.",
+            "Volan upravlja automobilom."
+        ],
+        [
+            "el habitáculo",
+            "kabina",
+            "En el habitáculo se está apretado.",
+            "U kabini je tesno."
+        ],
+        [
+            "el casco",
+            "kaciga",
+            "El casco protege la cabeza.",
+            "Kaciga štiti glavu."
+        ],
+        [
+            "el mono",
+            "kombinezon",
+            "El mono es ignífugo.",
+            "Kombinezon je vatrostalan."
+        ],
+        [
+            "los guantes",
+            "rukavice",
+            "Los guantes son finos.",
+            "Rukavice su tanke."
+        ],
+        [
+            "el circuito",
+            "staza",
+            "El circuito es largo y difícil.",
+            "Staza je duga i teška."
+        ],
+        [
+            "la vuelta",
+            "krug",
+            "Los pilotos dieron diez vueltas.",
+            "Trkači su prešli deset krugova."
+        ],
+        [
+            "la curva",
+            "krivina",
+            "La curva es muy peligrosa.",
+            "Krivina je veoma opasna."
+        ],
+        [
+            "la recta",
+            "ravnina",
+            "En la recta la velocidad es máxima.",
+            "Na ravnini je brzina maksimalna."
+        ],
+        [
+            "la salida",
+            "start",
+            "La salida la dan los semáforos.",
+            "Start daje semafor."
+        ],
+        [
+            "la meta",
+            "cilj",
+            "La meta ya está cerca.",
+            "Cilj je već blizu."
+        ],
+        [
+            "la bandera",
+            "zastava",
+            "La bandera a cuadros significa el final.",
+            "Šarena zastava znači cilj."
+        ],
+        [
+            "los semáforos",
+            "semafor",
+            "Los semáforos se apagan y empieza la carrera.",
+            "Semafor se gasi i trka počinje."
+        ],
+        [
+            "la clasificación",
+            "kvalifikacije",
+            "La clasificación es el día anterior.",
+            "Kvalifikacije se održavaju dan ranije."
+        ],
+        [
+            "la parada en boxes",
+            "pit-stop",
+            "Una parada en boxes dura dos segundos.",
+            "Pit-stop traje dve sekunde."
+        ],
+        [
+            "los boxes",
+            "bokseva",
+            "Los mecánicos esperan en los boxes.",
+            "Mehaničari čekaju u boksovima."
+        ],
+        [
+            "el mecánico",
+            "mehaničar",
+            "El mecánico cambia las ruedas.",
+            "Mehaničar menja točkove."
+        ],
+        [
+            "el equipo",
+            "tim",
+            "El equipo trabaja en armonía.",
+            "Tim radi usklađeno."
+        ],
+        [
+            "el ingeniero",
+            "inženjer",
+            "El ingeniero mira los datos.",
+            "Inženjer gleda podatke."
+        ],
+        [
+            "el combustible",
+            "gorivo",
+            "En los boxes se echa combustible.",
+            "Gorivo se sipa u boksovima."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad es de trescientos kilómetros por hora.",
+            "Brzina je tri stotine kilometara na sat."
+        ],
+        [
+            "el adelantamiento",
+            "preticanje",
+            "El adelantamiento fue espectacular.",
+            "Preticanje je bilo efektno."
+        ],
+        [
+            "el líder",
+            "lider",
+            "El líder de la carrera va delante.",
+            "Lider trke je ispred."
+        ],
+        [
+            "el rival",
+            "protivnik",
+            "El rival va detrás.",
+            "Protivnik ide pozadi."
+        ],
+        [
+            "el choque",
+            "sudar",
+            "Hubo un choque en la carrera.",
+            "U trci je došlo do sudara."
+        ],
+        [
+            "el podio",
+            "podijum",
+            "El piloto sube al podio.",
+            "Trkač se penje na podijum."
+        ],
+        [
+            "el trofeo",
+            "pehar",
+            "El ganador recibe un trofeo.",
+            "Pobednik dobija pehar."
+        ],
+        [
+            "el champán",
+            "šampanjac",
+            "Los ganadores se rocían con champán.",
+            "Pobednici se polivaju šampanjcem."
+        ],
+        [
+            "el campeón",
+            "šampion",
+            "El campeón del año recibe un premio.",
+            "Šampion godine dobija nagradu."
+        ],
+        [
+            "el aficionado",
+            "navijač",
+            "Los aficionados gritan.",
+            "Navijači viču."
+        ],
+        [
+            "la grada",
+            "tribina",
+            "La grada está llena de gente.",
+            "Tribine su pune ljudi."
+        ],
+        [
+            "conducir",
+            "voziti",
+            "Conduce muy rápido.",
+            "On vozi veoma brzo."
+        ],
+        [
+            "correr",
+            "juriti",
+            "El piloto corre por el circuito.",
+            "Trkač juri stazom."
+        ],
+        [
+            "adelantar",
+            "prestizati",
+            "Adelanta a su rival.",
+            "On prestiže protivnika."
+        ],
+        [
+            "frenar",
+            "kočiti",
+            "Se frena antes de la curva.",
+            "Pred krivinu se koči."
+        ],
+        [
+            "acelerar",
+            "ubrzavati",
+            "Tras la curva se acelera.",
+            "Posle krivine se ubrzava."
+        ],
+        [
+            "cambiar",
+            "menjati",
+            "Los mecánicos cambian las ruedas.",
+            "Mehaničari menjaju točkove."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "Gana la carrera.",
+            "On pobeđuje u trci."
+        ],
+        [
+            "rápido",
+            "brz",
+            "El monoplaza es muy rápido.",
+            "Bolid je veoma brz."
+        ],
+        [
+            "peligroso",
+            "opasan",
+            "El automovilismo es peligroso.",
+            "Auto-trke su opasne."
+        ],
+        [
+            "valiente",
+            "hrabar",
+            "El piloto es valiente.",
+            "Trkač je hrabar."
+        ]
+    ],
+    "story": {
+        "title_es": "El Gran Premio",
+        "title_sr": "Velika nagrada",
+        "text": "Hoy{danas|hoy} es{je|ser} el{—|el} Gran{Veliku|grande} Premio{nagradu|premio}. Miles{hiljade|mil} de{—|de} aficionados{navijača|aficionado} llenan{ispunjavaju|llenar} la{—|el} grada{tribinu|grada}. En{na|en} el{—|el} circuito{stazi|circuito} están{su|estar} los{—|el} monoplazas{bolidi|monoplaza}. Cada{svaki|cada} piloto{vozač|piloto} lleva{nosi|llevar} un{jednu|un} casco{kacigu|casco}, un{jedan|un} mono{kombinezon|mono} ignífugo{—|ignífugo} y{i|y} guantes{rukavice|guante}.\n\nSe{se|se} apagan{gase|apagarse} los{—|el} semáforos{svetla|semáforo} y{i|y} empieza{počinje|empezar} la{—|el} carrera{trka|carrera}. Los{—|el} motores{motori|motor} rugen{riču|rugir}. En{u|en} la{—|el} recta{pravcu|recta} la{—|el} velocidad{brzina|velocidad} es{je|ser} máxima{maksimalna|máximo}. Antes{pre|antes} de{—|de} la{—|el} curva{krivine|curva} los{—|el} pilotos{vozači|piloto} frenan{koče|frenar} y{i|y} después{posle|después} aceleran{ubrzavaju|acelerar}. Mi{moj|mi} favorito{omiljeni|favorito} adelanta{pretiče|adelantar} a{—|a} su{svog|su} rival{protivnika|rival}.\n\nHace{radi|hacer} una{jedan|un} parada{pit-stop|parada} en{u|en} los{—|el} boxes{bokseve|box}: los{—|el} mecánicos{mehaničari|mecánico} cambian{menjaju|cambiar} las{—|el} ruedas{točkove|rueda} en{za|en} dos{dve|dos} segundos{sekunde|segundo}. Al{na|a} final{kraju|final} cruza{prelazi|cruzar} la{—|el} meta{cilj|meta} el{—|el} primero{prvi|primero}. ¡Sube{penje se|subir} al{na|a} podio{podijum|podio} y{i|y} recibe{prima|recibir} un{jedan|un} trofeo{pehar|trofeo}! ¡Es{je|ser} el{—|el} campeón{šampion|campeón}!"
+    }
+}

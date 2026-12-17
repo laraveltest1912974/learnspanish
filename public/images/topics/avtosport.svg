@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fecaca"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <rect y="138" width="320" height="62" fill="#334155"/>
+  <path d="M0 140 h320" stroke="#fff" stroke-width="4"/>
+  <path d="M0 170 H320" stroke="#fef9c3" stroke-width="4" stroke-dasharray="22 14"/>
+  <!-- stands -->
+  <rect x="0" y="86" width="320" height="52" fill="#94a3b8"/>
+  <g fill="#e2e8f0"><circle cx="30" cy="108" r="6"/><circle cx="80" cy="112" r="6"/><circle cx="140" cy="106" r="6"/><circle cx="210" cy="112" r="6"/><circle cx="270" cy="106" r="6"/></g>
+  <!-- race car -->
+  <g transform="translate(70 0)">
+    <path d="M20 156 L40 138 H120 L170 148 V164 H20z" fill="#dc2626" stroke="#7f1d1d" stroke-width="3"/>
+    <path d="M70 138 q10 -22 30 -22 q18 0 20 22z" fill="#1e293b"/>
+    <circle cx="92" cy="122" r="9" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+    <rect x="6" y="124" width="26" height="30" fill="#1e293b"/><rect x="2" y="120" width="34" height="8" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+    <rect x="150" y="156" width="36" height="8" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+    <circle cx="52" cy="164" r="16" fill="#1e293b"/><circle cx="52" cy="164" r="6" fill="#94a3b8"/>
+    <circle cx="140" cy="164" r="16" fill="#1e293b"/><circle cx="140" cy="164" r="6" fill="#94a3b8"/>
+  </g>
+  <!-- checkered flag -->
+  <path d="M290 100 V40" stroke="#475569" stroke-width="4"/>
+  <g><rect x="290" y="40" width="26" height="20" fill="#fff" stroke="#475569" stroke-width="1.5"/><path d="M290 40 h9 v10 h-9z M308 40 h8 v10 h-8z M299 50 h9 v10 h-9z" fill="#1c1917"/></g>
+</svg>

@@ -28,6 +28,7 @@ abuelos	deda i baka	abuelo	grandparents
 acaba	troši	acabar	runs out
 accidente	nesreća	accidente	accident
 aceite	ulje	aceite	oil
+aceleran	ubrzavaju	acelerar	accelerate
 acerco	prislanjam	acercar	I touch
 acero	čelik	acero	steel
 acertijo	zagonetku	acertijo	riddle
@@ -46,6 +47,7 @@ acuestan	liježu	acostarse	go to bed
 acuesto	ležem	acostarse	go to bed
 acusación	optužbu	acusación	accusation
 acusado	optuženi	acusado	defendant
+adelanta	pretiče	adelantar	overtakes
 adhesiva	—	adhesivo	—
 adiestrador	dreser	adiestrador	trainer
 adivina	pogađa	adivinar	guesses
@@ -152,6 +154,7 @@ anuncio	oglas	anuncio	advert
 anunció	najavio je	anunciar	announced
 análisis	analizu	análisis	test
 apagamos	isključujemo	apagar	we turn off
+apagan	gase	apagarse	go out
 apagaron	ugasili su	apagar	put out
 aparatos	sprava	aparato	apparatus
 aparece	pojavljuje se	aparecer	appears
@@ -377,6 +380,7 @@ boto	vodim	botar	I dribble
 botones	nosač	botones	porter
 botón	dugme	botón	button
 boxeo	boks	boxeo	boxing
+boxes	bokseve	box	pits
 braza	prsno	braza	breaststroke
 brazos	ruke	brazo	arms
 brida	uzde	brida	bridle
@@ -453,6 +457,7 @@ camarotes	kabine	camarote	cabins
 camas	kreveta	cama	beds
 cambia	menja	cambiar	changes
 cambiamos	menjamo	cambiar	we change
+cambian	menjaju	cambiar	change
 cambiar	da se zameni	cambiar	to change
 cambio	kusur	cambio	change
 cambió	zamenio je	cambiar	changed
@@ -597,6 +602,7 @@ cine	bioskop	cine	cinema
 cinta	selotejpom	cinta	tape
 cinturón	pojas	cinturón	belt
 circo	cirkus	circo	circus
+circuito	stazi	circuito	track
 ciruelas	šljiva	ciruela	plums
 ciruelos	šljive	ciruelo	plum trees
 cirujano	hirurg	cirujano	surgeon
@@ -1318,6 +1324,7 @@ fotosíntesis	fotosintezi	fotosíntesis	photosynthesis
 frambuesas	maline	frambuesa	raspberries
 francés	Francuzom	francés	Frenchman
 fregona	džogerom	fregona	mop
+frenan	koče	frenar	brake
 frenar	kočimo	frenar	brake
 freno	kočim	frenar	I brake
 frenos	kočnice	freno	brakes
@@ -1763,6 +1770,7 @@ llegar	stignem	llegar	get there
 llego	stižem	llegar	I arrive
 llegó	stigao je	llegar	arrived
 llena	ispunjava	llenar	fills
+llenan	ispunjavaju	llenar	fill
 llenas	pune	lleno	full
 lleno	pun	lleno	full
 llenos	punim	lleno	full
@@ -1880,6 +1888,7 @@ me	se	me	me
 mechero	gorioniku	mechero	burner
 mecánica	—	mecánico	—
 mecánico	mehaničar	mecánico	mechanic
+mecánicos	mehaničari	mecánico	mechanics
 medalla	medalju	medalla	medal
 medianoche	ponoć	medianoche	midnight
 medicamento	lek	medicamento	medicine
@@ -1946,6 +1955,8 @@ molinillo	mlinu	molinillo	grinder
 moneda	novčić	moneda	coin
 monedas	novčića	moneda	coins
 monitor	instruktor	monitor	instructor
+mono	kombinezon	mono	race suit
+monoplazas	bolidi	monoplaza	race cars
 monos	majmuni	mono	monkeys
 monstruo	čudovište	monstruo	monster
 monta	postavlja	montar	pitches
@@ -1959,6 +1970,7 @@ morada	ljubičast	morado	purple
 morsas	morže	morsa	walruses
 moscú	Moskva	Moscú	Moscow
 motor	motor	motor	motor
+motores	motori	motor	engines
 movimientos	pokrete	movimiento	movements
 mozos	nosači	mozo	loaders
 mucha	mnogo	mucho	a lot of
@@ -1992,6 +2004,7 @@ mármol	mermera	mármol	marble
 más	više	más	more
 máscara	masku	máscara	mask
 máster	master	máster	master's
+máxima	maksimalna	máximo	maximum
 médico	lekara	médico	doctor
 métrica	—	métrico	—
 mí	mene	mí	me
@@ -2304,6 +2317,7 @@ piezas	figure	pieza	pieces
 pijama	pidžamu	pijama	pyjamas
 pilas	baterije	pila	batteries
 piloto	pilot	piloto	pilot
+pilotos	vozači	piloto	drivers
 pimienta	biberom	pimienta	pepper
 pincel	četkicom	pincel	brush
 pingüino	pingvin	pingüino	penguin
@@ -2623,6 +2637,8 @@ rosas	ruža	rosa	roses
 rublos	rubalja	rublo	roubles
 rubí	rubin	rubí	ruby
 rueda	točak	rueda	wheel
+ruedas	točkove	rueda	wheels
+rugen	riču	rugir	roar
 rugir	riče	rugir	roar
 ruido	buke	ruido	noise
 ruidosa	bučna	ruidoso	noisy
@@ -2715,6 +2731,7 @@ semana	nedelja	semana	week
 semanas	nedelje	semana	weeks
 sembramos	sejemo	sembrar	we sow
 semáforo	semafor	semáforo	traffic light
+semáforos	svetla	semáforo	lights
 sencilla	jednostavno	sencillo	simple
 sencillas	jednostavna	sencillo	simple
 sendero	stazi	sendero	path
@@ -2982,6 +2999,7 @@ trineo	sankama	trineo	sledges
 triple	trostruki	triple	triple
 tripulación	posada	tripulación	crew
 triángulo	trouglom	triángulo	triangle
+trofeo	pehar	trofeo	trophy
 tronco	stablo	tronco	trunk
 trono	prestolu	trono	throne
 tropical	tropskom	tropical	tropical

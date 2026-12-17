@@ -1,0 +1,210 @@
+{
+    "name": "Motor racing",
+    "description": "The race car, the track, the driver, the pit stop, the start and the excitement of big races",
+    "words": [
+        [
+            "motor racing",
+            "Motor racing gathers thousands of spectators."
+        ],
+        [
+            "race",
+            "The race starts at two o'clock."
+        ],
+        [
+            "racer",
+            "The racer is very brave."
+        ],
+        [
+            "driver",
+            "The driver sits in the cockpit."
+        ],
+        [
+            "race car",
+            "The race car goes very fast."
+        ],
+        [
+            "car",
+            "The car is red and shiny."
+        ],
+        [
+            "engine",
+            "The engine roars."
+        ],
+        [
+            "tyres",
+            "The tyres are very wide."
+        ],
+        [
+            "wheel",
+            "The wheel was changed in two seconds."
+        ],
+        [
+            "steering wheel",
+            "The steering wheel controls the car."
+        ],
+        [
+            "cockpit",
+            "It is cramped in the cockpit."
+        ],
+        [
+            "helmet",
+            "The helmet protects the head."
+        ],
+        [
+            "race suit",
+            "The race suit is fireproof."
+        ],
+        [
+            "gloves",
+            "The gloves are thin."
+        ],
+        [
+            "track",
+            "The track is long and difficult."
+        ],
+        [
+            "lap",
+            "The racers completed ten laps."
+        ],
+        [
+            "corner",
+            "The corner is very dangerous."
+        ],
+        [
+            "straight",
+            "On the straight the speed is maximum."
+        ],
+        [
+            "start",
+            "The start is given by the lights."
+        ],
+        [
+            "finish",
+            "The finish is already near."
+        ],
+        [
+            "flag",
+            "The chequered flag means the finish."
+        ],
+        [
+            "lights",
+            "The lights go out and the race begins."
+        ],
+        [
+            "qualifying",
+            "Qualifying takes place the day before."
+        ],
+        [
+            "pit stop",
+            "A pit stop lasts two seconds."
+        ],
+        [
+            "pits",
+            "The mechanics wait in the pits."
+        ],
+        [
+            "mechanic",
+            "The mechanic changes the wheels."
+        ],
+        [
+            "team",
+            "The team works in harmony."
+        ],
+        [
+            "engineer",
+            "The engineer looks at the data."
+        ],
+        [
+            "fuel",
+            "Fuel is added in the pits."
+        ],
+        [
+            "speed",
+            "The speed is three hundred kilometers per hour."
+        ],
+        [
+            "overtake",
+            "The overtake was spectacular."
+        ],
+        [
+            "leader",
+            "The race leader is ahead."
+        ],
+        [
+            "rival",
+            "The rival is behind."
+        ],
+        [
+            "crash",
+            "There was a crash in the race."
+        ],
+        [
+            "podium",
+            "The racer climbs onto the podium."
+        ],
+        [
+            "trophy",
+            "The winner receives a trophy."
+        ],
+        [
+            "champagne",
+            "The winners spray each other with champagne."
+        ],
+        [
+            "champion",
+            "The champion of the year receives a prize."
+        ],
+        [
+            "fan",
+            "The fans shout."
+        ],
+        [
+            "stand",
+            "The stands are full of people."
+        ],
+        [
+            "to drive",
+            "He drives very fast."
+        ],
+        [
+            "to race",
+            "The racer races along the track."
+        ],
+        [
+            "to overtake",
+            "He overtakes his rival."
+        ],
+        [
+            "to brake",
+            "You brake before the corner."
+        ],
+        [
+            "to accelerate",
+            "After the corner you accelerate."
+        ],
+        [
+            "to change",
+            "Mechanics change the wheels."
+        ],
+        [
+            "to win",
+            "He wins the race."
+        ],
+        [
+            "fast",
+            "The race car is very fast."
+        ],
+        [
+            "dangerous",
+            "Motor racing is dangerous."
+        ],
+        [
+            "brave",
+            "The racer is brave."
+        ]
+    ],
+    "story": {
+        "title": "The Grand Prix",
+        "text": "Hoy{today} es{is} el{the} Gran{Grand} Premio{Prix}. Miles{thousands} de{of} aficionados{fans} llenan{fill} la{the} grada{stands}. En{on} el{the} circuito{track} están{are} los{the} monoplazas{race cars}. Cada{every} piloto{driver} lleva{wears} un{a} casco{helmet}, un{a} mono{race suit} ignífugo{—} y{and} guantes{gloves}.\n\nSe{—} apagan{go out} los{the} semáforos{lights} y{and} empieza{starts} la{the} carrera{race}. Los{the} motores{engines} rugen{roar}. En{in} la{the} recta{straight} la{the} velocidad{speed} es{is} máxima{maximum}. Antes{before} de{of} la{the} curva{corner} los{the} pilotos{drivers} frenan{brake} y{and} después{after} aceleran{accelerate}. Mi{my} favorito{favourite} adelanta{overtakes} a{—} su{his} rival{rival}.\n\nHace{does} una{a} parada{pit stop} en{in} los{the} boxes{pits}: los{the} mecánicos{mechanics} cambian{change} las{the} ruedas{wheels} en{in} dos{two} segundos{seconds}. Al{at the} final{end} cruza{crosses} la{the} meta{finish} el{the} primero{first}. ¡Sube{he goes up} al{onto the} podio{podium} y{and} recibe{receives} un{a} trofeo{trophy}! ¡Es{is} el{the} campeón{champion}!"
+    }
+}
