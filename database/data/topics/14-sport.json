@@ -1,0 +1,313 @@
+{
+    "slug": "sport",
+    "name_es": "El deporte",
+    "name_sr": "Sport",
+    "description": "Igre, treninzi i takmičenja",
+    "words": [
+        [
+            "el deporte",
+            "sport",
+            "El deporte es bueno para la salud.",
+            "Sport je dobar za zdravlje."
+        ],
+        [
+            "el fútbol",
+            "fudbal",
+            "Los chicos juegan al fútbol.",
+            "Dečaci igraju fudbal."
+        ],
+        [
+            "el baloncesto",
+            "košarka",
+            "El baloncesto es un juego popular en Serbia.",
+            "Košarka je popularna igra u Srbiji."
+        ],
+        [
+            "el voleibol",
+            "odbojka",
+            "Jugamos al voleibol en la playa.",
+            "Na plaži igramo odbojku."
+        ],
+        [
+            "el tenis",
+            "tenis",
+            "Juega al tenis los sábados.",
+            "On igra tenis subotom."
+        ],
+        [
+            "la natación",
+            "plivanje",
+            "La natación fortalece la espalda.",
+            "Plivanje jača leđa."
+        ],
+        [
+            "la carrera",
+            "trčanje",
+            "Una carrera por la mañana da energía.",
+            "Jutarnje trčanje daje snagu."
+        ],
+        [
+            "la gimnasia",
+            "gimnastika",
+            "Mi hija hace gimnasia.",
+            "Ćerka trenira gimnastiku."
+        ],
+        [
+            "el hockey",
+            "hokej",
+            "El hockey es muy querido en Rusia.",
+            "U Rusiji veoma vole hokej."
+        ],
+        [
+            "los esquís",
+            "skije",
+            "En invierno vamos a esquiar.",
+            "Zimi se skijamo."
+        ],
+        [
+            "los patines",
+            "klizaljke",
+            "Le he comprado patines a mi hijo.",
+            "Kupio sam sinu klizaljke."
+        ],
+        [
+            "la bicicleta",
+            "bicikl",
+            "Voy en bicicleta todos los días.",
+            "Vozim bicikl svaki dan."
+        ],
+        [
+            "el balón",
+            "lopta",
+            "El balón voló por encima de la valla.",
+            "Lopta je odletela preko ograde."
+        ],
+        [
+            "la portería",
+            "gol (konstrukcija)",
+            "El balón va directo a la portería.",
+            "Lopta leti pravo u gol."
+        ],
+        [
+            "el tanto",
+            "gol (pogodak)",
+            "Marcó dos goles.",
+            "Dao je dva gola."
+        ],
+        [
+            "el equipo",
+            "tim",
+            "Nuestro equipo juega bien.",
+            "Naš tim igra dobro."
+        ],
+        [
+            "el jugador",
+            "igrač",
+            "En un equipo hay once jugadores.",
+            "U timu je jedanaest igrača."
+        ],
+        [
+            "el entrenador",
+            "trener",
+            "El entrenador está contento con el partido.",
+            "Trener je zadovoljan igrom."
+        ],
+        [
+            "el árbitro",
+            "sudija",
+            "El árbitro sacó tarjeta roja.",
+            "Sudija je pokazao crveni karton."
+        ],
+        [
+            "el aficionado",
+            "navijač",
+            "Hay miles de aficionados en el estadio.",
+            "Na stadionu su hiljade navijača."
+        ],
+        [
+            "el estadio",
+            "stadion",
+            "El partido será en el estadio nuevo.",
+            "Utakmica će biti na novom stadionu."
+        ],
+        [
+            "el gimnasio",
+            "sportska sala, teretana",
+            "Voy al gimnasio tres veces por semana.",
+            "Idem u teretanu tri puta nedeljno."
+        ],
+        [
+            "la piscina",
+            "bazen",
+            "El agua de la piscina está caliente.",
+            "U bazenu je topla voda."
+        ],
+        [
+            "el entrenamiento",
+            "trening",
+            "El entrenamiento empieza a las seis.",
+            "Trening počinje u šest."
+        ],
+        [
+            "la competición",
+            "takmičenje",
+            "El domingo hay una competición.",
+            "U nedelju je takmičenje."
+        ],
+        [
+            "el partido",
+            "utakmica",
+            "El partido terminó en empate.",
+            "Utakmica je završena nerešeno."
+        ],
+        [
+            "la victoria",
+            "pobeda",
+            "Fue una victoria difícil.",
+            "To je bila teška pobeda."
+        ],
+        [
+            "la derrota",
+            "poraz",
+            "El equipo no esperaba una derrota.",
+            "Tim nije očekivao poraz."
+        ],
+        [
+            "el empate",
+            "nerešen rezultat",
+            "El juego acabó en empate.",
+            "Igra se završila nerešeno."
+        ],
+        [
+            "el resultado",
+            "rezultat",
+            "¿Cuál es el resultado ahora?",
+            "Koji je sada rezultat?"
+        ],
+        [
+            "la medalla",
+            "medalja",
+            "Ganó una medalla de oro.",
+            "Dobila je zlatnu medalju."
+        ],
+        [
+            "la copa",
+            "pehar",
+            "El equipo ganó la copa.",
+            "Tim je osvojio pehar."
+        ],
+        [
+            "el campeón",
+            "šampion",
+            "Es el campeón mundial de ajedrez.",
+            "On je svetski šampion u šahu."
+        ],
+        [
+            "el récord",
+            "rekord",
+            "El atleta batió el récord mundial.",
+            "Sportista je oborio svetski rekord."
+        ],
+        [
+            "la camiseta del equipo",
+            "dres, sportska oprema",
+            "Nuestro equipo tiene la camiseta azul.",
+            "Naš tim ima plave dresove."
+        ],
+        [
+            "las zapatillas",
+            "patike",
+            "Me he dejado las zapatillas en casa.",
+            "Zaboravio sam patike kod kuće."
+        ],
+        [
+            "la gimnasia matutina",
+            "jutarnja gimnastika",
+            "Hago gimnasia todas las mañanas.",
+            "Svako jutro radim gimnastiku."
+        ],
+        [
+            "los músculos",
+            "mišići",
+            "Me duelen los músculos después del entrenamiento.",
+            "Posle treninga bole mišići."
+        ],
+        [
+            "la fuerza",
+            "snaga",
+            "Tiene mucha fuerza.",
+            "On ima mnogo snage."
+        ],
+        [
+            "la velocidad",
+            "brzina",
+            "La velocidad es importante al correr.",
+            "U trčanju je važna brzina."
+        ],
+        [
+            "jugar",
+            "igrati",
+            "Jugamos al baloncesto en el patio.",
+            "Igramo košarku u dvorištu."
+        ],
+        [
+            "correr",
+            "trčati",
+            "Por las mañanas corro por el parque.",
+            "Trčim u parku ujutru."
+        ],
+        [
+            "saltar",
+            "skakati",
+            "Los niños saltan a la comba.",
+            "Deca preskaču konopac."
+        ],
+        [
+            "nadar",
+            "plivati",
+            "Está aprendiendo a nadar.",
+            "On uči da pliva."
+        ],
+        [
+            "lanzar",
+            "bacati",
+            "El jugador lanza el balón a la canasta.",
+            "Igrač baca loptu u koš."
+        ],
+        [
+            "atrapar",
+            "hvatati",
+            "El portero atrapa el balón.",
+            "Golman hvata loptu."
+        ],
+        [
+            "ganar",
+            "pobeđivati",
+            "Nuestro equipo gana a menudo.",
+            "Naš tim često pobeđuje."
+        ],
+        [
+            "perder",
+            "gubiti",
+            "A nadie le gusta perder.",
+            "Niko ne voli da gubi."
+        ],
+        [
+            "entrenar",
+            "trenirati",
+            "Los deportistas entrenan todos los días.",
+            "Sportisti treniraju svaki dan."
+        ],
+        [
+            "animar",
+            "navijati (za nekoga)",
+            "Animo a nuestro equipo.",
+            "Navijam za naš tim."
+        ]
+    ],
+    "story": {
+        "title_es": "El gran partido",
+        "title_sr": "Velika utakmica",
+        "text": "Hoy{danas|hoy} es{je|ser} el{—|el} gran{veliki|grande} partido{meč|partido}. Nuestro{naš|nuestro} equipo{tim|equipo} juega{igra|jugar} al{—|a} fútbol{fudbal|fútbol} en{na|en} el{—|el} estadio{stadionu|estadio}. Hay{ima|haber} miles{hiljade|mil} de{—|de} aficionados{navijača|aficionado} y{i|y} todos{svi|todo} animan{bodre|animar} al{—|a} equipo{tim|equipo}.\n\nEl{—|el} árbitro{sudija|árbitro} pita{svira|pitar} y{i|y} empieza{počinje|empezar} el{—|el} partido{meč|partido}. Un{jedan|un} jugador{igrač|jugador} corre{trči|correr} muy{veoma|muy} rápido{brzo|rápido}, salta{skače|saltar} y{i|y} lanza{šutira|lanzar} el{—|el} balón{loptu|balón} hacia{ka|hacia} la{—|el} portería{golu|portería}. ¡Es{je|ser} gol{gol|gol}!\n\nAl{na|a} final{kraju|final} el{—|el} resultado{rezultat|resultado} es{je|ser} dos{dva|dos} a{prema|a} uno{jedan|uno}. Nuestro{naš|nuestro} equipo{tim|equipo} gana{pobeđuje|ganar} la{—|el} copa{pehar|copa} y{i|y} el{—|el} entrenador{trener|entrenador} está{je|estar} muy{veoma|muy} contento{zadovoljan|contento}. ¡Qué{kakva|qué} victoria{pobeda|victoria}!"
+    }
+}

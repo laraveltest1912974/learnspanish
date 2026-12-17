@@ -1,0 +1,210 @@
+{
+    "name": "School",
+    "description": "Lessons, subjects and school supplies",
+    "words": [
+        [
+            "school",
+            "The children are going to school."
+        ],
+        [
+            "teacher (male)",
+            "The teacher is explaining a new topic."
+        ],
+        [
+            "teacher (female)",
+            "Our teacher is very kind."
+        ],
+        [
+            "pupil (boy)",
+            "There are twenty pupils in the class."
+        ],
+        [
+            "pupil (girl)",
+            "She is the best pupil in the class."
+        ],
+        [
+            "class; classroom; grade",
+            "My son is in the third grade."
+        ],
+        [
+            "lesson",
+            "The lesson starts at eight."
+        ],
+        [
+            "break (at school)",
+            "The children play during the break."
+        ],
+        [
+            "school desk",
+            "We share a desk."
+        ],
+        [
+            "blackboard",
+            "The teacher is writing on the board."
+        ],
+        [
+            "chalk",
+            "Give me the chalk, please."
+        ],
+        [
+            "textbook",
+            "Open the textbook at page ten."
+        ],
+        [
+            "exercise book",
+            "I left my exercise book at home."
+        ],
+        [
+            "school diary, record book",
+            "The teacher wrote the mark in the diary."
+        ],
+        [
+            "pen",
+            "Write with a pen, not a pencil."
+        ],
+        [
+            "pencil",
+            "My pencil is broken."
+        ],
+        [
+            "rubber, eraser",
+            "Do you have a rubber?"
+        ],
+        [
+            "ruler",
+            "A line is drawn with a ruler."
+        ],
+        [
+            "school bag, backpack",
+            "The pupil's backpack is very heavy."
+        ],
+        [
+            "pencil case",
+            "The pens are in the pencil case."
+        ],
+        [
+            "timetable",
+            "There are five lessons on the timetable today."
+        ],
+        [
+            "subject",
+            "What is your favourite subject?"
+        ],
+        [
+            "mathematics",
+            "Maths comes easily to me."
+        ],
+        [
+            "history",
+            "In history we talked about Ancient Rome."
+        ],
+        [
+            "geography",
+            "In geography we look at the map."
+        ],
+        [
+            "biology",
+            "Biology studies living nature."
+        ],
+        [
+            "physics",
+            "Physics is a difficult subject."
+        ],
+        [
+            "chemistry",
+            "In chemistry we do experiments."
+        ],
+        [
+            "literature",
+            "In literature we read Pushkin."
+        ],
+        [
+            "physical education",
+            "In PE we play football."
+        ],
+        [
+            "drawing, art",
+            "My daughter loves art lessons."
+        ],
+        [
+            "music",
+            "In music the children sing songs."
+        ],
+        [
+            "task, assignment",
+            "This task is very difficult."
+        ],
+        [
+            "homework",
+            "I have already done my homework."
+        ],
+        [
+            "mark, grade",
+            "He got a good mark."
+        ],
+        [
+            "exam",
+            "We have an exam tomorrow."
+        ],
+        [
+            "test",
+            "There will be a test on Friday."
+        ],
+        [
+            "mistake",
+            "There is a mistake in this word."
+        ],
+        [
+            "question",
+            "I have a question."
+        ],
+        [
+            "answer",
+            "This is the right answer."
+        ],
+        [
+            "school holidays",
+            "The summer holidays last three months."
+        ],
+        [
+            "head teacher, principal",
+            "The head teacher is talking to the parents."
+        ],
+        [
+            "library",
+            "There are many books in the school library."
+        ],
+        [
+            "canteen",
+            "The children have lunch in the canteen."
+        ],
+        [
+            "to learn; to teach",
+            "I am learning Russian words."
+        ],
+        [
+            "to study",
+            "She studies at university."
+        ],
+        [
+            "to read",
+            "The children are reading aloud."
+        ],
+        [
+            "to write",
+            "The pupil is writing in the exercise book."
+        ],
+        [
+            "to count, to calculate",
+            "The little one counts to ten."
+        ],
+        [
+            "to explain",
+            "The teacher explains well."
+        ]
+    ],
+    "story": {
+        "title": "The first day at school",
+        "text": "Hoy{today} es{is} el{the} primer{first} día{day} de{of} clase{class}. Mi{my} hijo{son} se{—} pone{puts} la{the} mochila{backpack}: dentro{inside} lleva{he carries} un{a} cuaderno{exercise book}, un{a} lápiz{pencil} y{and} un{a} estuche{pencil case}.\n\nEn{in} la{the} escuela{school} conoce{he meets} a{—} la{the} profesora{teacher}. Ella{she} escribe{writes} en{on} la{the} pizarra{board} y{and} explica{explains} la{the} primera{first} lección{lesson}. Los{the} alumnos{pupils} escuchan{listen} con{with} atención{attention} y{and} leen{read} en{aloud} voz{—} alta{—}.\n\nEn{at} el{the} recreo{break} juega{he plays} con{with} sus{his} compañeros{classmates}. Después{then} come{he eats} en{in} el{the} comedor{canteen}. Por{in} la{the} tarde{afternoon} vuelve{he returns} a{—} casa{home} y{and} hace{does} los{the} deberes{homework}. ¡Le{him} gusta{likes} aprender{to learn}!"
+    }
+}

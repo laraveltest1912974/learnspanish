@@ -9,6 +9,7 @@
         Turn "lite" files (NN-name.lite) into full source files (NN-name.txt) for build_topics.py.
 
     python3 .claude/lite_tools.py seed SOURCE_DIR
+    python3 .claude/lite_tools.py add "form|sr|lemma|en" ...   (add glosses to the lexicon)
         Add the glossed words of existing source files to the lexicon.
 
 A lite file only has the Spanish parts:
@@ -171,6 +172,13 @@ if __name__ == '__main__':
         prep(int(sys.argv[2]), int(sys.argv[3]))
     elif command == 'convert':
         sys.exit(convert(sys.argv[2], sys.argv[3]))
+    elif command == 'add':
+        lexicon = load_lexicon()
+        for entry in sys.argv[2:]:
+            form, sr, lemma, en = (entry.split('|') + ['', '', ''])[:4]
+            lexicon[form.strip().lower()] = [sr.strip(), lemma.strip(), en.strip()]
+        save_lexicon(lexicon)
+        print(f'lexicon has {len(lexicon)} forms')
     elif command == 'seed':
         seed(sys.argv[2])
     else:

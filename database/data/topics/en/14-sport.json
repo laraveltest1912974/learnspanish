@@ -1,0 +1,210 @@
+{
+    "name": "Sport",
+    "description": "Games, training and competitions",
+    "words": [
+        [
+            "sport",
+            "Sport is good for your health."
+        ],
+        [
+            "football",
+            "The boys are playing football."
+        ],
+        [
+            "basketball",
+            "Basketball is a popular game in Serbia."
+        ],
+        [
+            "volleyball",
+            "We play volleyball on the beach."
+        ],
+        [
+            "tennis",
+            "He plays tennis on Saturdays."
+        ],
+        [
+            "swimming",
+            "Swimming strengthens the back."
+        ],
+        [
+            "running",
+            "A morning run gives you energy."
+        ],
+        [
+            "gymnastics",
+            "My daughter does gymnastics."
+        ],
+        [
+            "ice hockey",
+            "Hockey is much loved in Russia."
+        ],
+        [
+            "skis",
+            "In winter we go skiing."
+        ],
+        [
+            "ice skates",
+            "I bought my son ice skates."
+        ],
+        [
+            "bicycle",
+            "I ride my bicycle every day."
+        ],
+        [
+            "ball",
+            "The ball flew over the fence."
+        ],
+        [
+            "goal (the frame)",
+            "The ball is flying straight into the goal."
+        ],
+        [
+            "goal (a score)",
+            "He scored two goals."
+        ],
+        [
+            "team",
+            "Our team plays well."
+        ],
+        [
+            "player",
+            "There are eleven players in a team."
+        ],
+        [
+            "coach",
+            "The coach is pleased with the game."
+        ],
+        [
+            "referee",
+            "The referee showed a red card."
+        ],
+        [
+            "fan, supporter",
+            "There are thousands of fans at the stadium."
+        ],
+        [
+            "stadium",
+            "The match will be at the new stadium."
+        ],
+        [
+            "gym, sports hall",
+            "I go to the gym three times a week."
+        ],
+        [
+            "swimming pool",
+            "The water in the pool is warm."
+        ],
+        [
+            "training session",
+            "Training starts at six."
+        ],
+        [
+            "competition",
+            "There is a competition on Sunday."
+        ],
+        [
+            "match",
+            "The match ended in a draw."
+        ],
+        [
+            "victory",
+            "It was a hard-won victory."
+        ],
+        [
+            "defeat",
+            "The team did not expect a defeat."
+        ],
+        [
+            "draw",
+            "The game ended in a draw."
+        ],
+        [
+            "score",
+            "What is the score now?"
+        ],
+        [
+            "medal",
+            "She won a gold medal."
+        ],
+        [
+            "cup, trophy",
+            "The team won the cup."
+        ],
+        [
+            "champion",
+            "He is the world chess champion."
+        ],
+        [
+            "record",
+            "The athlete broke the world record."
+        ],
+        [
+            "kit, sports uniform",
+            "Our team has a blue kit."
+        ],
+        [
+            "trainers, sneakers",
+            "I left my trainers at home."
+        ],
+        [
+            "morning exercises",
+            "I do exercises every morning."
+        ],
+        [
+            "muscles",
+            "My muscles ache after training."
+        ],
+        [
+            "strength",
+            "He has a lot of strength."
+        ],
+        [
+            "speed",
+            "Speed is important in running."
+        ],
+        [
+            "to play",
+            "We play basketball in the yard."
+        ],
+        [
+            "to run",
+            "I run in the park in the mornings."
+        ],
+        [
+            "to jump",
+            "The children are skipping rope."
+        ],
+        [
+            "to swim",
+            "He is learning to swim."
+        ],
+        [
+            "to throw",
+            "The player throws the ball into the basket."
+        ],
+        [
+            "to catch",
+            "The goalkeeper catches the ball."
+        ],
+        [
+            "to win",
+            "Our team often wins."
+        ],
+        [
+            "to lose",
+            "Nobody likes to lose."
+        ],
+        [
+            "to train",
+            "Athletes train every day."
+        ],
+        [
+            "to support (a team)",
+            "I support our team."
+        ]
+    ],
+    "story": {
+        "title": "The big match",
+        "text": "Hoy{today} es{is} el{the} gran{big} partido{match}. Nuestro{our} equipo{team} juega{plays} al{—} fútbol{football} en{at} el{the} estadio{stadium}. Hay{there are} miles{thousands} de{of} aficionados{fans} y{and} todos{everyone} animan{cheer} al{the} equipo{team}.\n\nEl{the} árbitro{referee} pita{blows the whistle} y{and} empieza{starts} el{the} partido{match}. Un{a} jugador{player} corre{runs} muy{very} rápido{fast}, salta{jumps} y{and} lanza{kicks} el{the} balón{ball} hacia{towards} la{the} portería{goal}. ¡Es{it is} gol{a goal}!\n\nAl{at the} final{end} el{the} resultado{score} es{is} dos{two} a{to} uno{one}. Nuestro{our} equipo{team} gana{wins} la{the} copa{cup} y{and} el{the} entrenador{coach} está{is} muy{very} contento{happy}. ¡Qué{what a} victoria{victory}!"
+    }
+}

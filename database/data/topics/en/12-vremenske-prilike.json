@@ -1,0 +1,210 @@
+{
+    "name": "Weather",
+    "description": "Rain, sun, snow and the seasons",
+    "words": [
+        [
+            "weather",
+            "What is the weather like today?"
+        ],
+        [
+            "forecast",
+            "The forecast promises rain."
+        ],
+        [
+            "sun",
+            "The sun shines all day."
+        ],
+        [
+            "cloud",
+            "There is not a single cloud in the sky."
+        ],
+        [
+            "dark rain cloud",
+            "There is a black cloud over the city."
+        ],
+        [
+            "rain",
+            "It has been raining since morning."
+        ],
+        [
+            "downpour",
+            "We were caught in a heavy downpour."
+        ],
+        [
+            "snow",
+            "The first snow fell last night."
+        ],
+        [
+            "hail",
+            "The hail destroyed the flowers in the garden."
+        ],
+        [
+            "thunderstorm",
+            "Thunderstorms are common in summer."
+        ],
+        [
+            "thunder",
+            "The child is afraid of thunder."
+        ],
+        [
+            "lightning",
+            "Lightning struck a tree."
+        ],
+        [
+            "wind",
+            "A strong wind is blowing today."
+        ],
+        [
+            "fog",
+            "There was thick fog this morning."
+        ],
+        [
+            "rainbow",
+            "A rainbow appeared after the rain."
+        ],
+        [
+            "ice",
+            "There is already ice on the river."
+        ],
+        [
+            "frost",
+            "There is a hard frost today."
+        ],
+        [
+            "heat",
+            "It is very hot in July."
+        ],
+        [
+            "cold",
+            "I do not like the cold."
+        ],
+        [
+            "warm; warmth",
+            "It is warm outside today."
+        ],
+        [
+            "temperature",
+            "The temperature dropped to zero."
+        ],
+        [
+            "degree",
+            "It is twenty degrees above zero now."
+        ],
+        [
+            "sky",
+            "The sky is grey today."
+        ],
+        [
+            "air",
+            "The air is fresh after the rain."
+        ],
+        [
+            "climate",
+            "This country has a mild climate."
+        ],
+        [
+            "season",
+            "My favourite season is autumn."
+        ],
+        [
+            "spring",
+            "In spring the snow melts."
+        ],
+        [
+            "summer",
+            "Summer is hot this year."
+        ],
+        [
+            "autumn",
+            "It often rains in autumn."
+        ],
+        [
+            "winter",
+            "Winter in Russia is long."
+        ],
+        [
+            "puddle",
+            "The children are jumping in the puddles."
+        ],
+        [
+            "mud",
+            "After the rain there is mud in the yard."
+        ],
+        [
+            "snowdrift",
+            "A big snowdrift has grown by the house."
+        ],
+        [
+            "icicle",
+            "Icicles hang from the roof."
+        ],
+        [
+            "dew",
+            "There is dew on the grass in the morning."
+        ],
+        [
+            "hoarfrost",
+            "The trees are covered with hoarfrost."
+        ],
+        [
+            "umbrella",
+            "I left my umbrella at home."
+        ],
+        [
+            "sunny",
+            "Tomorrow will be a sunny day."
+        ],
+        [
+            "overcast, gloomy",
+            "Today is an overcast day."
+        ],
+        [
+            "rainy",
+            "October was rainy."
+        ],
+        [
+            "windy",
+            "The weather is windy at the seaside."
+        ],
+        [
+            "cold (adjective)",
+            "There is a cold wind today."
+        ],
+        [
+            "warm (adjective)",
+            "What a warm evening!"
+        ],
+        [
+            "hot",
+            "It was the hottest day of the summer."
+        ],
+        [
+            "wet",
+            "The grass is wet after the rain."
+        ],
+        [
+            "dry",
+            "The firewood must be dry."
+        ],
+        [
+            "to melt",
+            "The snow starts to melt in March."
+        ],
+        [
+            "to freeze",
+            "The river freezes in winter."
+        ],
+        [
+            "to blow",
+            "The wind blows from the north."
+        ],
+        [
+            "to shine",
+            "The moon is shining very brightly."
+        ]
+    ],
+    "story": {
+        "title": "The four seasons",
+        "text": "En{in} primavera{spring} hace{it is} buen{good} tiempo{weather}. El{the} sol{sun} brilla{shines}, la{the} nieve{snow} se{—} derrite{melts} y{and} en{in} el{the} cielo{sky} no{there is no} hay{—} ni{not even} una{a} nube{cloud}.\n\nEn{in} verano{summer} hace{it is} calor{hot}, pero{but} a{at} veces{times} hay{there is} tormentas{storms}. Se{—} oye{you hear} el{the} trueno{thunder}, se{—} ve{you see} el{the} rayo{lightning} y{and} cae{falls} un{a} fuerte{strong} chaparrón{downpour}. Después{then} sale{comes out} el{the} arcoíris{rainbow}.\n\nEn{in} otoño{autumn} llueve{it rains} a{—} menudo{often} y{and} hay{there is} niebla{fog} y{and} charcos{puddles}. En{in} invierno{winter} hace{it is} frío{cold}: hay{there is} hielo{ice} y{and} heladas{frosts}. ¡Me{me} gustan{I like} las{the} cuatro{four} estaciones{seasons}!"
+    }
+}

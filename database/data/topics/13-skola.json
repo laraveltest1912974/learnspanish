@@ -1,0 +1,313 @@
+{
+    "slug": "skola",
+    "name_es": "La escuela",
+    "name_sr": "Škola",
+    "description": "Časovi, predmeti i školski pribor",
+    "words": [
+        [
+            "la escuela",
+            "škola",
+            "Los niños van a la escuela.",
+            "Deca idu u školu."
+        ],
+        [
+            "el profesor",
+            "učitelj, nastavnik",
+            "El profesor explica un tema nuevo.",
+            "Nastavnik objašnjava novu temu."
+        ],
+        [
+            "la profesora",
+            "učiteljica, nastavnica",
+            "Nuestra profesora es muy amable.",
+            "Naša učiteljica je veoma dobra."
+        ],
+        [
+            "el alumno",
+            "učenik",
+            "Hay veinte alumnos en la clase.",
+            "U razredu je dvadeset učenika."
+        ],
+        [
+            "la alumna",
+            "učenica",
+            "Es la mejor alumna de la clase.",
+            "Ona je najbolja učenica u razredu."
+        ],
+        [
+            "la clase",
+            "razred; učionica",
+            "Mi hijo está en tercer curso.",
+            "Moj sin ide u treći razred."
+        ],
+        [
+            "la lección",
+            "čas",
+            "La lección empieza a las ocho.",
+            "Čas počinje u osam."
+        ],
+        [
+            "el recreo",
+            "školski odmor",
+            "Durante el recreo los niños juegan.",
+            "Na odmoru se deca igraju."
+        ],
+        [
+            "el pupitre",
+            "školska klupa",
+            "Compartimos el pupitre.",
+            "Sedimo u istoj klupi."
+        ],
+        [
+            "la pizarra",
+            "tabla",
+            "La profesora escribe en la pizarra.",
+            "Nastavnik piše na tabli."
+        ],
+        [
+            "la tiza",
+            "kreda",
+            "Dame la tiza, por favor.",
+            "Daj mi kredu, molim te."
+        ],
+        [
+            "el libro de texto",
+            "udžbenik",
+            "Abre el libro de texto por la página diez.",
+            "Otvorite udžbenik na desetoj strani."
+        ],
+        [
+            "el cuaderno",
+            "sveska",
+            "Me he dejado el cuaderno en casa.",
+            "Zaboravio sam svesku kod kuće."
+        ],
+        [
+            "la libreta de notas",
+            "đačka knjižica, dnevnik",
+            "La profesora escribió la nota en la libreta.",
+            "Nastavnik je upisao ocenu u đačku knjižicu."
+        ],
+        [
+            "el bolígrafo",
+            "hemijska olovka",
+            "Escribe con bolígrafo, no con lápiz.",
+            "Pišite hemijskom, a ne olovkom."
+        ],
+        [
+            "el lápiz",
+            "olovka",
+            "Se me ha roto el lápiz.",
+            "Moja olovka se slomila."
+        ],
+        [
+            "la goma",
+            "gumica",
+            "¿Tienes una goma de borrar?",
+            "Imaš li gumicu?"
+        ],
+        [
+            "la regla",
+            "lenjir",
+            "Se dibuja una línea con la regla.",
+            "Linija se povlači lenjirom."
+        ],
+        [
+            "la mochila",
+            "ranac",
+            "La mochila del alumno pesa mucho.",
+            "Učenički ranac je veoma težak."
+        ],
+        [
+            "el estuche",
+            "pernica",
+            "Los bolígrafos están en el estuche.",
+            "Hemijske olovke su u pernici."
+        ],
+        [
+            "el horario",
+            "raspored časova",
+            "Hoy hay cinco clases en el horario.",
+            "Danas je po rasporedu pet časova."
+        ],
+        [
+            "la asignatura",
+            "predmet",
+            "¿Cuál es tu asignatura favorita?",
+            "Koji ti je omiljeni predmet?"
+        ],
+        [
+            "las matemáticas",
+            "matematika",
+            "Las matemáticas se me dan bien.",
+            "Matematika mi ide lako."
+        ],
+        [
+            "la historia",
+            "istorija",
+            "En historia hablamos de la antigua Roma.",
+            "Na istoriji smo govorili o starom Rimu."
+        ],
+        [
+            "la geografía",
+            "geografija",
+            "En geografía miramos el mapa.",
+            "Na geografiji gledamo mapu."
+        ],
+        [
+            "la biología",
+            "biologija",
+            "La biología estudia la naturaleza viva.",
+            "Biologija proučava živu prirodu."
+        ],
+        [
+            "la física",
+            "fizika",
+            "La física es una asignatura difícil.",
+            "Fizika je težak predmet."
+        ],
+        [
+            "la química",
+            "hemija",
+            "En química hacemos experimentos.",
+            "Na hemiji radimo oglede."
+        ],
+        [
+            "la literatura",
+            "književnost",
+            "En literatura leemos a Pushkin.",
+            "Na književnosti čitamo Puškina."
+        ],
+        [
+            "la educación física",
+            "fizičko vaspitanje",
+            "En educación física jugamos al fútbol.",
+            "Na fizičkom igramo fudbal."
+        ],
+        [
+            "la plástica",
+            "likovno, crtanje",
+            "A mi hija le encanta la plástica.",
+            "Ćerka voli časove likovnog."
+        ],
+        [
+            "la música",
+            "muzika; muzičko",
+            "En música los niños cantan canciones.",
+            "Na muzičkom deca pevaju pesme."
+        ],
+        [
+            "el ejercicio",
+            "zadatak",
+            "Este ejercicio es muy difícil.",
+            "Ovaj zadatak je veoma težak."
+        ],
+        [
+            "los deberes",
+            "domaći zadatak",
+            "Ya he hecho los deberes.",
+            "Već sam uradio domaći zadatak."
+        ],
+        [
+            "la nota",
+            "ocena",
+            "Ha sacado una buena nota.",
+            "Dobio je dobru ocenu."
+        ],
+        [
+            "el examen",
+            "ispit",
+            "Mañana tenemos un examen.",
+            "Sutra imamo ispit."
+        ],
+        [
+            "el control",
+            "kontrolni zadatak",
+            "El viernes habrá un control.",
+            "U petak je kontrolni."
+        ],
+        [
+            "el error",
+            "greška",
+            "Hay un error en esta palabra.",
+            "U ovoj reči ima greška."
+        ],
+        [
+            "la pregunta",
+            "pitanje",
+            "Tengo una pregunta.",
+            "Imam pitanje."
+        ],
+        [
+            "la respuesta",
+            "odgovor",
+            "Esta es la respuesta correcta.",
+            "Ovo je tačan odgovor."
+        ],
+        [
+            "las vacaciones escolares",
+            "raspust",
+            "Las vacaciones de verano duran tres meses.",
+            "Letnji raspust traje tri meseca."
+        ],
+        [
+            "el director",
+            "direktor",
+            "El director habla con los padres.",
+            "Direktor škole razgovara sa roditeljima."
+        ],
+        [
+            "la biblioteca",
+            "biblioteka",
+            "Hay muchos libros en la biblioteca del colegio.",
+            "U školskoj biblioteci ima mnogo knjiga."
+        ],
+        [
+            "el comedor",
+            "trpezarija, menza",
+            "Los niños comen en el comedor.",
+            "Deca ručaju u trpezariji."
+        ],
+        [
+            "aprender",
+            "učiti (gradivo); predavati",
+            "Estoy aprendiendo palabras rusas.",
+            "Učim ruske reči."
+        ],
+        [
+            "estudiar",
+            "učiti, školovati se",
+            "Ella estudia en la universidad.",
+            "Ona studira na univerzitetu."
+        ],
+        [
+            "leer",
+            "čitati",
+            "Los niños leen en voz alta.",
+            "Deca čitaju naglas."
+        ],
+        [
+            "escribir",
+            "pisati",
+            "El alumno escribe en el cuaderno.",
+            "Učenik piše u svesci."
+        ],
+        [
+            "contar",
+            "računati, brojati",
+            "El pequeño cuenta hasta diez.",
+            "Mališan broji do deset."
+        ],
+        [
+            "explicar",
+            "objašnjavati",
+            "La profesora explica muy bien.",
+            "Nastavnik dobro objašnjava."
+        ]
+    ],
+    "story": {
+        "title_es": "El primer día de clase",
+        "title_sr": "Prvi dan u školi",
+        "text": "Hoy{danas|hoy} es{je|ser} el{—|el} primer{prvi|primero} día{dan|día} de{—|de} clase{nastave|clase}. Mi{moj|mi} hijo{sin|hijo} se{se|se} pone{stavlja|poner} la{—|el} mochila{ranac|mochila}: dentro{unutra|dentro} lleva{nosi|llevar} un{jednu|un} cuaderno{svesku|cuaderno}, un{jednu|un} lápiz{olovku|lápiz} y{i|y} un{jedan|un} estuche{pernicu|estuche}.\n\nEn{u|en} la{—|el} escuela{školi|escuela} conoce{upoznaje|conocer} a{—|a} la{—|el} profesora{profesorku|profesora}. Ella{ona|ella} escribe{piše|escribir} en{na|en} la{—|el} pizarra{tabli|pizarra} y{i|y} explica{objašnjava|explicar} la{—|el} primera{prvu|primero} lección{lekciju|lección}. Los{—|el} alumnos{učenici|alumno} escuchan{slušaju|escuchar} con{sa|con} atención{pažnjom|atención} y{i|y} leen{čitaju|leer} en{naglas|en} voz{—|voz} alta{—|alto}.\n\nEn{na|en} el{—|el} recreo{odmoru|recreo} juega{igra se|jugar} con{sa|con} sus{svojim|su} compañeros{drugarima|compañero}. Después{posle|después} come{jede|comer} en{u|en} el{—|el} comedor{trpezariji|comedor}. Por{popodne|por} la{—|el} tarde{popodne|tarde} vuelve{vraća se|volver} a{—|a} casa{kući|casa} y{i|y} hace{radi|hacer} los{—|el} deberes{domaći|deber}. ¡Le{mu|le} gusta{sviđa se|gustar} aprender{da uči|aprender}!"
+    }
+}
