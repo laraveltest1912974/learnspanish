@@ -1,0 +1,313 @@
+{
+    "slug": "lepota-i-nega",
+    "name_es": "Belleza y cuidado personal",
+    "name_sr": "Lepota i nega",
+    "description": "Frizer, kozmetika i lična higijena",
+    "words": [
+        [
+            "la belleza",
+            "lepota",
+            "La belleza salvará el mundo.",
+            "Lepota će spasiti svet."
+        ],
+        [
+            "la peluquería",
+            "frizerski salon",
+            "Tengo hora en la peluquería a las cinco.",
+            "Zakazala sam frizera u pet."
+        ],
+        [
+            "el peluquero",
+            "frizer",
+            "Mi peluquero trabaja los sábados.",
+            "Moj frizer radi subotom."
+        ],
+        [
+            "el corte de pelo",
+            "šišanje, frizura",
+            "Este corte de pelo te favorece.",
+            "Stoji ti ova frizura."
+        ],
+        [
+            "el peinado",
+            "frizura",
+            "Hoy lleva un peinado nuevo.",
+            "Ona danas ima novu frizuru."
+        ],
+        [
+            "el pelo",
+            "kosa",
+            "Tiene el pelo largo y oscuro.",
+            "Ona ima dugu tamnu kosu."
+        ],
+        [
+            "la barba",
+            "brada",
+            "Se ha dejado barba.",
+            "Pustio je bradu."
+        ],
+        [
+            "el bigote",
+            "brkovi",
+            "El abuelo tiene un bigote gris.",
+            "Deda ima sede brkove."
+        ],
+        [
+            "el flequillo",
+            "šiške",
+            "El flequillo me molesta en los ojos.",
+            "Šiške upadaju u oči."
+        ],
+        [
+            "el peine",
+            "češalj",
+            "¿Dónde está mi peine?",
+            "Gde je moj češalj?"
+        ],
+        [
+            "las tijeras",
+            "makaze",
+            "El peluquero cogió las tijeras.",
+            "Frizer je uzeo makaze."
+        ],
+        [
+            "el secador",
+            "fen",
+            "Me seco el pelo con el secador.",
+            "Sušim kosu fenom."
+        ],
+        [
+            "el champú",
+            "šampon",
+            "Este champú huele bien.",
+            "Ovaj šampon lepo miriše."
+        ],
+        [
+            "el jabón",
+            "sapun",
+            "Lávate las manos con jabón.",
+            "Operi ruke sapunom."
+        ],
+        [
+            "el gel de ducha",
+            "gel za tuširanje",
+            "Se ha acabado el gel de ducha.",
+            "Gel za tuširanje se potrošio."
+        ],
+        [
+            "la crema",
+            "krema",
+            "En invierno hace falta crema de manos.",
+            "Zimi je potrebna krema za ruke."
+        ],
+        [
+            "el cepillo de dientes",
+            "četkica za zube",
+            "Necesito un cepillo de dientes nuevo.",
+            "Treba mi nova četkica za zube."
+        ],
+        [
+            "la pasta de dientes",
+            "pasta za zube",
+            "La pasta de dientes está en el estante.",
+            "Pasta za zube je na polici."
+        ],
+        [
+            "la maquinilla de afeitar",
+            "brijač",
+            "Esta maquinilla ya no corta.",
+            "Ovaj brijač je već tup."
+        ],
+        [
+            "la espuma de afeitar",
+            "pena za brijanje",
+            "Compra espuma de afeitar, por favor.",
+            "Kupi penu za brijanje, molim te."
+        ],
+        [
+            "el desodorante",
+            "dezodorans",
+            "Me he dejado el desodorante en casa.",
+            "Zaboravio sam dezodorans kod kuće."
+        ],
+        [
+            "el perfume",
+            "parfem",
+            "Este perfume tiene un olor agradable.",
+            "Ovaj parfem ima prijatan miris."
+        ],
+        [
+            "los cosméticos",
+            "kozmetika, šminka",
+            "Ella no usa cosméticos.",
+            "Ona ne koristi šminku."
+        ],
+        [
+            "el pintalabios",
+            "karmin",
+            "El pintalabios rojo le queda bien.",
+            "Stoji joj crveni karmin."
+        ],
+        [
+            "el rímel",
+            "maskara",
+            "El rímel se corrió con la lluvia.",
+            "Maskara se razmazala od kiše."
+        ],
+        [
+            "los polvos",
+            "puder",
+            "Los polvos están en el bolso.",
+            "Puder je u torbi."
+        ],
+        [
+            "el esmalte de uñas",
+            "lak za nokte",
+            "Le gusta el esmalte de uñas rojo.",
+            "Sviđa joj se crveni lak za nokte."
+        ],
+        [
+            "la uña",
+            "nokat",
+            "Me he roto una uña.",
+            "Slomila sam nokat."
+        ],
+        [
+            "la manicura",
+            "manikir",
+            "Se hace la manicura una vez al mes.",
+            "Ona radi manikir jednom mesečno."
+        ],
+        [
+            "la piel",
+            "koža",
+            "Un niño tiene la piel delicada.",
+            "Dete ima nežnu kožu."
+        ],
+        [
+            "la cara",
+            "lice",
+            "Lávate la cara con agua fría.",
+            "Umij lice hladnom vodom."
+        ],
+        [
+            "la mascarilla",
+            "maska (za lice)",
+            "Una vez por semana me pongo una mascarilla.",
+            "Jednom nedeljno stavljam masku."
+        ],
+        [
+            "el masaje",
+            "masaža",
+            "Después del trabajo un masaje sienta bien.",
+            "Posle posla prija masaža."
+        ],
+        [
+            "la sauna",
+            "sauna",
+            "El hotel tiene sauna.",
+            "U hotelu postoji sauna."
+        ],
+        [
+            "la banya",
+            "rusko parno kupatilo",
+            "El sábado vamos a la banya.",
+            "U subotu idemo u rusko parno kupatilo."
+        ],
+        [
+            "el espejo",
+            "ogledalo",
+            "Mírate en el espejo.",
+            "Pogledaj se u ogledalo."
+        ],
+        [
+            "el pañuelo",
+            "maramica",
+            "Dame un pañuelo húmedo.",
+            "Daj mi vlažnu maramicu."
+        ],
+        [
+            "el algodón",
+            "vata",
+            "Quita el esmalte con algodón.",
+            "Skini lak vatom."
+        ],
+        [
+            "lavarse",
+            "kupati se, prati se",
+            "Los niños se lavan antes de dormir.",
+            "Deca se kupaju pred spavanje."
+        ],
+        [
+            "cepillarse los dientes",
+            "prati zube",
+            "Cepíllate los dientes dos veces al día.",
+            "Peri zube dva puta dnevno."
+        ],
+        [
+            "afeitarse",
+            "brijati se",
+            "Se afeita todas las mañanas.",
+            "On se brije svako jutro."
+        ],
+        [
+            "peinarse",
+            "češljati se",
+            "Ella se peina delante del espejo.",
+            "Ona se češlja pred ogledalom."
+        ],
+        [
+            "cortar el pelo",
+            "šišati",
+            "Mamá corta el pelo a su hijo ella misma.",
+            "Mama sama šiša sina."
+        ],
+        [
+            "teñirse",
+            "farbati (kosu)",
+            "Se tiñe el pelo de rojo.",
+            "Ona farba kosu u riđe."
+        ],
+        [
+            "secar",
+            "sušiti",
+            "No seques el pelo con aire demasiado caliente.",
+            "Ne suši kosu previše vrelim vazduhom."
+        ],
+        [
+            "maquillarse",
+            "šminkati se",
+            "Se maquilla muy rápido.",
+            "Ona se šminka veoma brzo."
+        ],
+        [
+            "cuidar",
+            "negovati",
+            "Hay que cuidar la piel.",
+            "Kožu treba negovati."
+        ],
+        [
+            "hermoso",
+            "lep",
+            "¡Qué color de pelo tan hermoso!",
+            "Kakva lepa boja kose!"
+        ],
+        [
+            "aseado",
+            "uredan",
+            "Siempre va aseado y limpio.",
+            "On je uvek uredan i čist."
+        ],
+        [
+            "fresco",
+            "svež",
+            "Después de la ducha me siento fresco.",
+            "Posle tuširanja se osećam sveže."
+        ]
+    ],
+    "story": {
+        "title_es": "En la peluquería",
+        "title_sr": "Kod frizera",
+        "text": "Hoy{danas|hoy} voy{idem|ir} a{u|a} la{—|el} peluquería{frizerski salon|peluquería}. El{—|el} peluquero{frizer|peluquero} me{mi|me} lava{pere|lavar} el{—|el} pelo{kosu|pelo} con{sa|con} un{jednim|un} champú{šamponom|champú} que{koji|que} huele{miriše|oler} muy{veoma|muy} bien{lepo|bien}. Después{posle|después} coge{uzima|coger} las{—|el} tijeras{makaze|tijera} y{i|y} me{mi|me} corta{šiša|cortar} el{—|el} flequillo{šiške|flequillo}.\n\nCon{sa|con} el{—|el} secador{fenom|secador} me{mi|me} seca{suši|secar} el{—|el} pelo{kosu|pelo} y{i|y} con{sa|con} el{—|el} peine{češljem|peine} me{me|me} hace{pravi|hacer} un{jednu|un} peinado{frizuru|peinado} nuevo{novu|nuevo}. Me{se|me} miro{gledam|mirar} en{u|en} el{—|el} espejo{ogledalo|espejo}: ¡qué{kakav|qué} corte{kroj|corte} de{—|de} pelo{kose|pelo} tan{tako|tan} bonito{lep|bonito}!\n\nMi{moja|mi} madre{majka|madre} se{se|se} pinta{farba|pintarse} las{—|el} uñas{nokte|uña} y{i|y} se{se|se} pone{stavlja|poner} perfume{parfem|perfume}. Mi{moj|mi} padre{otac|padre} se{se|se} afeita{brije|afeitarse} la{—|el} barba{bradu|barba} con{sa|con} espuma{penom|espuma}. ¡Cuidar{brinuti|cuidar} la{—|el} piel{kožu|piel} es{je|ser} importante{važno|importante}!"
+    }
+}

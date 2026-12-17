@@ -1,0 +1,210 @@
+{
+    "name": "Garden and plants",
+    "description": "Flowers, trees and gardening",
+    "words": [
+        [
+            "garden",
+            "There are many flowers in our garden."
+        ],
+        [
+            "plant",
+            "This plant loves the sun."
+        ],
+        [
+            "flower",
+            "What a beautiful flower!"
+        ],
+        [
+            "tree",
+            "My grandfather planted this tree."
+        ],
+        [
+            "bush, shrub",
+            "A raspberry bush grows by the fence."
+        ],
+        [
+            "grass",
+            "The grass has grown very tall."
+        ],
+        [
+            "leaf",
+            "The leaves are yellow in autumn."
+        ],
+        [
+            "branch",
+            "A bird is sitting on the branch."
+        ],
+        [
+            "root",
+            "The oak has deep roots."
+        ],
+        [
+            "trunk",
+            "The trunk of this tree is very thick."
+        ],
+        [
+            "bark",
+            "The bark of a birch is white."
+        ],
+        [
+            "seed",
+            "A flower will grow from the seed."
+        ],
+        [
+            "fruit (of a plant)",
+            "The fruits of this tree are not edible."
+        ],
+        [
+            "rose",
+            "Red roses are in the vase."
+        ],
+        [
+            "tulip",
+            "Tulips bloom in spring."
+        ],
+        [
+            "daisy, camomile",
+            "There are many daisies in the field."
+        ],
+        [
+            "sunflower",
+            "The sunflower turns towards the sun."
+        ],
+        [
+            "lilac",
+            "In May it smells of lilac."
+        ],
+        [
+            "lily",
+            "White lilies are very beautiful."
+        ],
+        [
+            "carnation",
+            "He bought a bouquet of carnations."
+        ],
+        [
+            "violet",
+            "There is a violet on the windowsill."
+        ],
+        [
+            "lily of the valley",
+            "Lilies of the valley bloom in the forest."
+        ],
+        [
+            "dandelion",
+            "The children blow on dandelions."
+        ],
+        [
+            "birch",
+            "The birch is a symbol of Russia."
+        ],
+        [
+            "oak",
+            "This oak is two hundred years old."
+        ],
+        [
+            "pine",
+            "The forest smells of pine."
+        ],
+        [
+            "fir, spruce",
+            "Mushrooms grow under the fir tree."
+        ],
+        [
+            "maple",
+            "The maple is red in autumn."
+        ],
+        [
+            "linden, lime tree",
+            "Linden tea is good for you."
+        ],
+        [
+            "poplar",
+            "Poplars grow along the road."
+        ],
+        [
+            "willow",
+            "The willow grows by the water."
+        ],
+        [
+            "lawn",
+            "Do not walk on the lawn."
+        ],
+        [
+            "flower bed",
+            "Roses grow in the flower bed."
+        ],
+        [
+            "vegetable bed",
+            "Onions grow in the bed."
+        ],
+        [
+            "greenhouse",
+            "Tomatoes grow in the greenhouse."
+        ],
+        [
+            "flowerpot",
+            "The flower is in a big pot."
+        ],
+        [
+            "watering can",
+            "Pour water into the watering can."
+        ],
+        [
+            "hose",
+            "Water the garden with the hose."
+        ],
+        [
+            "secateurs, pruning shears",
+            "Roses are pruned with secateurs."
+        ],
+        [
+            "fertiliser",
+            "Fertiliser is added to the soil in spring."
+        ],
+        [
+            "soil",
+            "The soil is good here."
+        ],
+        [
+            "shade",
+            "We are sitting in the shade of a tree."
+        ],
+        [
+            "weed",
+            "There are many weeds in the vegetable garden."
+        ],
+        [
+            "to bloom",
+            "Apple trees bloom in May."
+        ],
+        [
+            "to grow",
+            "These flowers grow fast."
+        ],
+        [
+            "to plant",
+            "Tulips are planted in autumn."
+        ],
+        [
+            "to water",
+            "Flowers need watering every day."
+        ],
+        [
+            "to weed",
+            "Grandma is weeding the beds."
+        ],
+        [
+            "to prune",
+            "Trees are pruned in spring."
+        ],
+        [
+            "to wilt, to wither",
+            "Flowers wilt without water."
+        ]
+    ],
+    "story": {
+        "title": "Mum's garden",
+        "text": "Mi{my} madre{mother} tiene{has} un{a} jardín{garden} precioso{lovely}. En{in} primavera{spring} florecen{bloom} los{the} tulipanes{tulips} y{and} las{the} lilas{lilacs}. En{in} verano{summer} hay{there are} rosas{roses}, claveles{carnations} y{and} margaritas{daisies}.\n\nCada{every} día{day} mamá{Mum} riega{waters} las{the} flores{flowers} con{with} la{the} regadera{watering can}. También{also} desherba{weeds} el{the} parterre{flower bed} y{and} poda{prunes} el{the} arbusto{bush}. Junto{next} a{to} la{the} valla{fence} crece{grows} un{a} roble{oak} grande{big} y{and} bajo{under} el{the} árbol{tree} hay{there is} sombra{shade}.\n\nEn{in} el{the} invernadero{greenhouse} crecen{grow} tomates{tomatoes}. En{in} otoño{autumn} las{the} hojas{leaves} del{of the} arce{maple} se{—} vuelven{turn} rojas{red}. ¡Me{me} encanta{I love} nuestro{our} jardín{garden}!"
+    }
+}

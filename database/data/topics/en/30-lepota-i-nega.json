@@ -1,0 +1,210 @@
+{
+    "name": "Beauty and care",
+    "description": "Hairdresser, cosmetics and personal hygiene",
+    "words": [
+        [
+            "beauty",
+            "Beauty will save the world."
+        ],
+        [
+            "hairdresser's, salon",
+            "I have an appointment at the hairdresser's at five."
+        ],
+        [
+            "hairdresser",
+            "My hairdresser works on Saturdays."
+        ],
+        [
+            "haircut",
+            "This haircut suits you."
+        ],
+        [
+            "hairstyle",
+            "She has a new hairstyle today."
+        ],
+        [
+            "hair",
+            "She has long dark hair."
+        ],
+        [
+            "beard",
+            "He has grown a beard."
+        ],
+        [
+            "moustache",
+            "Grandpa has a grey moustache."
+        ],
+        [
+            "fringe, bangs",
+            "The fringe is getting in my eyes."
+        ],
+        [
+            "comb",
+            "Where is my comb?"
+        ],
+        [
+            "scissors",
+            "The hairdresser took the scissors."
+        ],
+        [
+            "hairdryer",
+            "I dry my hair with a hairdryer."
+        ],
+        [
+            "shampoo",
+            "This shampoo smells nice."
+        ],
+        [
+            "soap",
+            "Wash your hands with soap."
+        ],
+        [
+            "shower gel",
+            "The shower gel has run out."
+        ],
+        [
+            "cream",
+            "You need hand cream in winter."
+        ],
+        [
+            "toothbrush",
+            "I need a new toothbrush."
+        ],
+        [
+            "toothpaste",
+            "The toothpaste is on the shelf."
+        ],
+        [
+            "razor",
+            "This razor is already blunt."
+        ],
+        [
+            "shaving foam",
+            "Please buy some shaving foam."
+        ],
+        [
+            "deodorant",
+            "I left my deodorant at home."
+        ],
+        [
+            "perfume",
+            "This perfume has a pleasant scent."
+        ],
+        [
+            "cosmetics, make-up",
+            "She does not use make-up."
+        ],
+        [
+            "lipstick",
+            "Red lipstick suits her."
+        ],
+        [
+            "mascara",
+            "The mascara ran in the rain."
+        ],
+        [
+            "face powder",
+            "The powder is in the bag."
+        ],
+        [
+            "nail polish",
+            "She likes red nail polish."
+        ],
+        [
+            "fingernail",
+            "I broke a nail."
+        ],
+        [
+            "manicure",
+            "She has a manicure once a month."
+        ],
+        [
+            "skin",
+            "A child has delicate skin."
+        ],
+        [
+            "face",
+            "Wash your face with cold water."
+        ],
+        [
+            "face mask",
+            "Once a week I do a face mask."
+        ],
+        [
+            "massage",
+            "A massage is nice after work."
+        ],
+        [
+            "sauna",
+            "The hotel has a sauna."
+        ],
+        [
+            "banya (Russian steam bath)",
+            "On Saturday we go to the banya."
+        ],
+        [
+            "mirror",
+            "Look at yourself in the mirror."
+        ],
+        [
+            "tissue, wipe",
+            "Give me a wet wipe."
+        ],
+        [
+            "cotton wool",
+            "Remove the polish with cotton wool."
+        ],
+        [
+            "to wash oneself",
+            "The children wash before bed."
+        ],
+        [
+            "to brush one's teeth",
+            "Brush your teeth twice a day."
+        ],
+        [
+            "to shave",
+            "He shaves every morning."
+        ],
+        [
+            "to comb one's hair",
+            "She combs her hair in front of the mirror."
+        ],
+        [
+            "to cut (hair)",
+            "Mum cuts her son's hair herself."
+        ],
+        [
+            "to dye (hair)",
+            "She dyes her hair red."
+        ],
+        [
+            "to dry",
+            "Do not dry your hair with air that is too hot."
+        ],
+        [
+            "to put on make-up",
+            "She puts on her make-up very quickly."
+        ],
+        [
+            "to take care of",
+            "You need to take care of your skin."
+        ],
+        [
+            "beautiful",
+            "What a beautiful hair colour!"
+        ],
+        [
+            "neat, tidy",
+            "He is always neat and clean."
+        ],
+        [
+            "fresh",
+            "I feel fresh after a shower."
+        ]
+    ],
+    "story": {
+        "title": "At the hairdresser's",
+        "text": "Hoy{today} voy{I go} a{to} la{the} peluquería{hairdresser's}. El{the} peluquero{hairdresser} me{me} lava{washes} el{the} pelo{hair} con{with} un{a} champú{shampoo} que{that} huele{smells} muy{very} bien{good}. Después{then} coge{takes} las{the} tijeras{scissors} y{and} me{me} corta{cuts} el{the} flequillo{fringe}.\n\nCon{with} el{the} secador{hairdryer} me{me} seca{dries} el{the} pelo{hair} y{and} con{with} el{the} peine{comb} me{me} hace{makes} un{a} peinado{hairstyle} nuevo{new}. Me{myself} miro{I look} en{in} el{the} espejo{mirror}: ¡qué{what a} corte{cut} de{of} pelo{hair} tan{so} bonito{nice}!\n\nMi{my} madre{mother} se{—} pinta{paints} las{the} uñas{nails} y{and} se{—} pone{puts on} perfume{perfume}. Mi{my} padre{father} se{—} afeita{shaves} la{the} barba{beard} con{with} espuma{foam}. ¡Cuidar{to take care} la{the} piel{skin} es{is} importante{important}!"
+    }
+}

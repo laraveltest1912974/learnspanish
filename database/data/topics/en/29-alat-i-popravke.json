@@ -1,0 +1,210 @@
+{
+    "name": "Tools and repairs",
+    "description": "DIY jobs around the house",
+    "words": [
+        [
+            "renovation, repair",
+            "We are renovating the flat."
+        ],
+        [
+            "tool",
+            "The tools are in the garage."
+        ],
+        [
+            "hammer",
+            "Give me the hammer."
+        ],
+        [
+            "nail",
+            "Hammer a nail into the wall."
+        ],
+        [
+            "screwdriver",
+            "I need a small screwdriver."
+        ],
+        [
+            "screw",
+            "The shelf is held by four screws."
+        ],
+        [
+            "nut",
+            "Tighten the nut harder."
+        ],
+        [
+            "spanner, wrench",
+            "The spanner is in the toolbox."
+        ],
+        [
+            "saw",
+            "The saw is very sharp."
+        ],
+        [
+            "drill",
+            "The neighbour has been drilling since morning."
+        ],
+        [
+            "pliers",
+            "Pull the nail out with pliers."
+        ],
+        [
+            "tape measure",
+            "Measure the wall with the tape measure."
+        ],
+        [
+            "spirit level",
+            "Check the shelf with a level."
+        ],
+        [
+            "stepladder",
+            "You cannot reach the ceiling without a stepladder."
+        ],
+        [
+            "paintbrush",
+            "Paint the corners with a brush."
+        ],
+        [
+            "paint roller",
+            "Walls are painted with a roller."
+        ],
+        [
+            "paint",
+            "The paint is not dry yet."
+        ],
+        [
+            "varnish",
+            "The floor was varnished."
+        ],
+        [
+            "glue",
+            "This glue holds firmly."
+        ],
+        [
+            "wallpaper",
+            "We chose light wallpaper."
+        ],
+        [
+            "tiles",
+            "There are new tiles in the bathroom."
+        ],
+        [
+            "cement",
+            "We need to buy a bag of cement."
+        ],
+        [
+            "brick",
+            "The house is built of brick."
+        ],
+        [
+            "board, plank",
+            "This board is too short."
+        ],
+        [
+            "pipe",
+            "A pipe is leaking in the bathroom."
+        ],
+        [
+            "tap",
+            "The kitchen tap is dripping."
+        ],
+        [
+            "wire, cable",
+            "Do not touch this wire."
+        ],
+        [
+            "socket",
+            "The socket does not work."
+        ],
+        [
+            "switch",
+            "The switch is by the door."
+        ],
+        [
+            "light bulb",
+            "The bulb in the corridor has blown."
+        ],
+        [
+            "lock",
+            "The lock needs changing."
+        ],
+        [
+            "door handle",
+            "The door handle is broken."
+        ],
+        [
+            "hinge",
+            "The door creaks: oil the hinges."
+        ],
+        [
+            "tradesman, repairman",
+            "The repairman is coming on Friday."
+        ],
+        [
+            "plumber",
+            "Call a plumber, the pipe is leaking."
+        ],
+        [
+            "electrician",
+            "The electrician fixed the socket."
+        ],
+        [
+            "house painter",
+            "The painter is painting the ceiling."
+        ],
+        [
+            "dust",
+            "There is dust everywhere after the renovation."
+        ],
+        [
+            "rubble, rubbish",
+            "The rubble was taken away yesterday."
+        ],
+        [
+            "to build",
+            "They are building a new house."
+        ],
+        [
+            "to repair, to fix",
+            "Dad fixes the tap himself."
+        ],
+        [
+            "to paint",
+            "We are painting the walls white."
+        ],
+        [
+            "to drill",
+            "You must not drill here: there is a wire."
+        ],
+        [
+            "to saw",
+            "Grandpa is sawing boards."
+        ],
+        [
+            "to hammer in",
+            "He hammers in nails with a hammer."
+        ],
+        [
+            "to measure",
+            "Measure first, then cut."
+        ],
+        [
+            "to glue, to hang (wallpaper)",
+            "Tomorrow we are hanging wallpaper."
+        ],
+        [
+            "to change, to replace",
+            "It is time to replace the old windows."
+        ],
+        [
+            "to leak, to flow",
+            "Water is leaking from the pipe."
+        ],
+        [
+            "to break down",
+            "The drill has broken."
+        ]
+    ],
+    "story": {
+        "title": "Renovating the flat",
+        "text": "Estamos{we are} haciendo{doing} una{a} reforma{renovation} en{in} el{the} piso{flat}. Papá{Dad} trae{brings} las{the} herramientas{tools}: un{a} martillo{hammer}, un{a} destornillador{screwdriver}, una{a} sierra{saw} y{and} un{a} taladro{drill}.\n\nPrimero{first} medimos{we measure} la{the} pared{wall} con{with} el{the} metro{tape measure}. Después{then} clavamos{we hammer in} clavos{nails} y{and} ponemos{we put} tornillos{screws}. En{in} el{the} baño{bathroom} el{the} fontanero{plumber} arregla{fixes} el{the} grifo{tap} y{and} la{the} tubería{pipe}. El{the} electricista{electrician} cambia{changes} el{the} enchufe{socket} y{and} la{the} bombilla{bulb}.\n\nLuego{later} pintamos{we paint} las{the} paredes{walls} con{with} el{the} rodillo{roller} y{and} la{the} brocha{brush}. Hay{there is} polvo{dust} por{everywhere} todas{—} partes{—}, pero{but} el{the} piso{flat} queda{becomes} precioso{lovely}."
+    }
+}

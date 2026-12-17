@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#1c1917"/>
+  <!-- spotlight -->
+  <path d="M160 0 l-70 170 h140z" fill="#fef08a" opacity=".22"/>
+  <ellipse cx="160" cy="170" rx="80" ry="14" fill="#fef08a" opacity=".35"/>
+  <!-- stage -->
+  <rect y="168" width="320" height="32" fill="#78350f"/>
+  <rect y="168" width="320" height="6" fill="#92400e"/>
+  <!-- curtains -->
+  <path d="M0 0 h96 q-10 80 -40 170 h-56z" fill="#b91c1c"/>
+  <path d="M320 0 h-96 q10 80 40 170 h56z" fill="#b91c1c"/>
+  <g stroke="#7f1d1d" stroke-width="4" fill="none">
+    <path d="M26 0 q4 90 -6 170 M60 0 q0 80 -26 170 M294 0 q-4 90 6 170 M260 0 q0 80 26 170"/>
+  </g>
+  <rect width="320" height="16" fill="#7f1d1d"/>
+  <path d="M0 16 q20 16 40 0 q20 16 40 0 q20 16 40 0 q20 16 40 0 q20 16 40 0 q20 16 40 0 q20 16 40 0 q20 16 40 0" fill="#fde047"/>
+  <!-- masks -->
+  <path d="M112 70 h48 v30 q0 30 -24 34 q-24 -4 -24 -34z" fill="#fef3c7"/>
+  <circle cx="126" cy="90" r="5" fill="#1c1917"/><circle cx="146" cy="90" r="5" fill="#1c1917"/>
+  <path d="M124 108 q12 14 24 0" fill="none" stroke="#1c1917" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M164 84 h48 v30 q0 30 -24 34 q-24 -4 -24 -34z" fill="#bfdbfe"/>
+  <circle cx="178" cy="104" r="5" fill="#1c1917"/><circle cx="198" cy="104" r="5" fill="#1c1917"/>
+  <path d="M176 130 q12 -14 24 0" fill="none" stroke="#1c1917" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- note -->
+  <g fill="#fde047">
+    <ellipse cx="92" cy="150" rx="8" ry="6"/><rect x="98" y="118" width="3.5" height="32"/><path d="M98 118 q14 2 14 14 q-6 -6 -14 -6z"/>
+  </g>
+</svg>

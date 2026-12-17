@@ -1,0 +1,313 @@
+{
+    "slug": "basta",
+    "name_es": "El jardín y las plantas",
+    "name_sr": "Bašta i biljke",
+    "description": "Cveće, drveće i baštenski poslovi",
+    "words": [
+        [
+            "el jardín",
+            "bašta, vrt",
+            "En nuestro jardín hay muchas flores.",
+            "U našoj bašti ima mnogo cveća."
+        ],
+        [
+            "la planta",
+            "biljka",
+            "A esta planta le encanta el sol.",
+            "Ova biljka voli sunce."
+        ],
+        [
+            "la flor",
+            "cvet",
+            "¡Qué flor tan bonita!",
+            "Kakav lep cvet!"
+        ],
+        [
+            "el árbol",
+            "drvo",
+            "Mi abuelo plantó este árbol.",
+            "Ovo drvo je posadio moj deda."
+        ],
+        [
+            "el arbusto",
+            "žbun",
+            "Junto a la valla crece un frambueso.",
+            "Pored ograde raste žbun maline."
+        ],
+        [
+            "la hierba",
+            "trava",
+            "La hierba ha crecido mucho.",
+            "Trava je narasla veoma visoka."
+        ],
+        [
+            "la hoja",
+            "list",
+            "En otoño las hojas son amarillas.",
+            "U jesen je lišće žuto."
+        ],
+        [
+            "la rama",
+            "grana",
+            "Un pájaro está posado en la rama.",
+            "Na grani sedi ptica."
+        ],
+        [
+            "la raíz",
+            "koren",
+            "El roble tiene raíces profundas.",
+            "Hrast ima dubok koren."
+        ],
+        [
+            "el tronco",
+            "stablo",
+            "El tronco de este árbol es muy grueso.",
+            "Stablo ovog drveta je veoma debelo."
+        ],
+        [
+            "la corteza",
+            "kora",
+            "La corteza del abedul es blanca.",
+            "Kora breze je bela."
+        ],
+        [
+            "la semilla",
+            "seme",
+            "De la semilla crecerá una flor.",
+            "Iz semena će izrasti cvet."
+        ],
+        [
+            "el fruto",
+            "plod",
+            "Los frutos de este árbol no son comestibles.",
+            "Plodovi ovog drveta nisu jestivi."
+        ],
+        [
+            "la rosa",
+            "ruža",
+            "Hay rosas rojas en el jarrón.",
+            "Crvene ruže su u vazi."
+        ],
+        [
+            "el tulipán",
+            "lala",
+            "Los tulipanes florecen en primavera.",
+            "U proleće cvetaju lale."
+        ],
+        [
+            "la margarita",
+            "bela rada, kamilica",
+            "En el campo hay muchas margaritas.",
+            "U polju ima mnogo belih rada."
+        ],
+        [
+            "el girasol",
+            "suncokret",
+            "El girasol se vuelve hacia el sol.",
+            "Suncokret se okreće ka suncu."
+        ],
+        [
+            "la lila",
+            "jorgovan",
+            "En mayo huele a lilas.",
+            "U maju miriše jorgovan."
+        ],
+        [
+            "el lirio",
+            "ljiljan",
+            "Los lirios blancos son muy bonitos.",
+            "Beli ljiljani su veoma lepi."
+        ],
+        [
+            "el clavel",
+            "karanfil",
+            "Compró un ramo de claveles.",
+            "Kupio je buket karanfila."
+        ],
+        [
+            "la violeta",
+            "ljubičica",
+            "En el alféizar hay una violeta.",
+            "Na prozoru je ljubičica."
+        ],
+        [
+            "el muguete",
+            "đurđevak",
+            "En el bosque florecen los muguetes.",
+            "U šumi cvetaju đurđevci."
+        ],
+        [
+            "el diente de león",
+            "maslačak",
+            "Los niños soplan los dientes de león.",
+            "Deca duvaju u maslačke."
+        ],
+        [
+            "el abedul",
+            "breza",
+            "El abedul es un símbolo de Rusia.",
+            "Breza je simbol Rusije."
+        ],
+        [
+            "el roble",
+            "hrast",
+            "Este roble tiene doscientos años.",
+            "Ovaj hrast ima dvesta godina."
+        ],
+        [
+            "el pino",
+            "bor",
+            "El bosque huele a pino.",
+            "U šumi miriše bor."
+        ],
+        [
+            "el abeto",
+            "jela, smrča",
+            "Bajo el abeto crecen setas.",
+            "Ispod jele rastu pečurke."
+        ],
+        [
+            "el arce",
+            "javor",
+            "En otoño el arce está rojo.",
+            "U jesen je javor crven."
+        ],
+        [
+            "el tilo",
+            "lipa",
+            "El té de tilo es sano.",
+            "Čaj od lipe je zdrav."
+        ],
+        [
+            "el álamo",
+            "topola",
+            "Los álamos crecen a lo largo de la carretera.",
+            "Pored puta rastu topole."
+        ],
+        [
+            "el sauce",
+            "vrba",
+            "El sauce crece junto al agua.",
+            "Vrba raste pored vode."
+        ],
+        [
+            "el césped",
+            "travnjak",
+            "No pises el césped.",
+            "Ne gazite travnjak."
+        ],
+        [
+            "el parterre",
+            "cvetna leja",
+            "En el parterre crecen rosas.",
+            "Na cvetnoj leji rastu ruže."
+        ],
+        [
+            "el bancal",
+            "leja (za povrće)",
+            "En el bancal crecen cebollas.",
+            "Na leji raste luk."
+        ],
+        [
+            "el invernadero",
+            "staklenik, plastenik",
+            "En el invernadero crecen tomates.",
+            "Paradajz raste u plasteniku."
+        ],
+        [
+            "la maceta",
+            "saksija",
+            "La flor está en una maceta grande.",
+            "Cvet je u velikoj saksiji."
+        ],
+        [
+            "la regadera",
+            "kanta za zalivanje",
+            "Echa agua en la regadera.",
+            "Sipaj vodu u kantu za zalivanje."
+        ],
+        [
+            "la manguera",
+            "crevo (baštensko)",
+            "Riega el jardín con la manguera.",
+            "Zalivaj baštu crevom."
+        ],
+        [
+            "las tijeras de podar",
+            "baštenske makaze",
+            "Las rosas se podan con tijeras de podar.",
+            "Ruže se orezuju baštenskim makazama."
+        ],
+        [
+            "el abono",
+            "đubrivo",
+            "En primavera se añade abono a la tierra.",
+            "U proleće se u zemlju dodaje đubrivo."
+        ],
+        [
+            "el suelo",
+            "zemljište",
+            "El suelo aquí es bueno.",
+            "Ovde je dobro zemljište."
+        ],
+        [
+            "la sombra",
+            "hlad, senka",
+            "Nos sentamos a la sombra de un árbol.",
+            "Sedimo u hladu drveta."
+        ],
+        [
+            "la mala hierba",
+            "korov",
+            "En la huerta hay mucha mala hierba.",
+            "U povrtnjaku ima mnogo korova."
+        ],
+        [
+            "florecer",
+            "cvetati",
+            "Los manzanos florecen en mayo.",
+            "Jabuke cvetaju u maju."
+        ],
+        [
+            "crecer",
+            "rasti",
+            "Estas flores crecen rápido.",
+            "Ovo cveće brzo raste."
+        ],
+        [
+            "plantar",
+            "saditi",
+            "Los tulipanes se plantan en otoño.",
+            "U jesen se sade lale."
+        ],
+        [
+            "regar",
+            "zalivati",
+            "Las flores hay que regarlas todos los días.",
+            "Cveće treba zalivati svaki dan."
+        ],
+        [
+            "desherbar",
+            "pleviti",
+            "La abuela está desherbando los bancales.",
+            "Baka plevi leje."
+        ],
+        [
+            "podar",
+            "orezivati",
+            "Los árboles se podan en primavera.",
+            "U proleće se orezuje drveće."
+        ],
+        [
+            "marchitarse",
+            "venuti",
+            "Las flores se marchitan sin agua.",
+            "Bez vode cveće vene."
+        ]
+    ],
+    "story": {
+        "title_es": "El jardín de mamá",
+        "title_sr": "Mamina bašta",
+        "text": "Mi{moja|mi} madre{majka|madre} tiene{ima|tener} un{jednu|un} jardín{baštu|jardín} precioso{prelepu|precioso}. En{u|en} primavera{proleće|primavera} florecen{cvetaju|florecer} los{—|el} tulipanes{lale|tulipán} y{i|y} las{—|el} lilas{jorgovani|lila}. En{u|en} verano{leto|verano} hay{ima|haber} rosas{ruža|rosa}, claveles{karanfila|clavel} y{i|y} margaritas{bele rade|margarita}.\n\nCada{svakog|cada} día{dana|día} mamá{mama|mamá} riega{zaliva|regar} las{—|el} flores{cveće|flor} con{sa|con} la{—|el} regadera{kantom|regadera}. También{takođe|también} desherba{plevi|desherbar} el{—|el} parterre{leju|parterre} y{i|y} poda{orezuje|podar} el{—|el} arbusto{žbun|arbusto}. Junto{pored|junto} a{—|a} la{—|el} valla{ograde|valla} crece{raste|crecer} un{jedan|un} roble{hrast|roble} grande{veliki|grande} y{i|y} bajo{ispod|bajo} el{—|el} árbol{drveta|árbol} hay{ima|haber} sombra{hlada|sombra}.\n\nEn{u|en} el{—|el} invernadero{stakleniku|invernadero} crecen{rastu|crecer} tomates{paradajzi|tomate}. En{u|en} otoño{jesen|otoño} las{—|el} hojas{lišće|hoja} del{—|de} arce{javora|arce} se{se|se} vuelven{postaje|volverse} rojas{crveno|rojo}. ¡Me{mi|me} encanta{sviđa se|encantar} nuestro{naša|nuestro} jardín{bašta|jardín}!"
+    }
+}

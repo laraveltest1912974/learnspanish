@@ -1,0 +1,210 @@
+{
+    "name": "Culture and art",
+    "description": "Theatre, music, painting and literature",
+    "words": [
+        [
+            "art",
+            "She studies the history of art."
+        ],
+        [
+            "culture",
+            "Russian culture is known all over the world."
+        ],
+        [
+            "theatre",
+            "The Bolshoi Theatre is in Moscow."
+        ],
+        [
+            "performance, play",
+            "The performance lasts three hours."
+        ],
+        [
+            "actor",
+            "This actor is in a new film."
+        ],
+        [
+            "actress",
+            "The actress received an award."
+        ],
+        [
+            "director (film, theatre)",
+            "The director is shooting a new film."
+        ],
+        [
+            "stage",
+            "The actors come onto the stage."
+        ],
+        [
+            "curtain (theatre)",
+            "The curtain goes up at seven."
+        ],
+        [
+            "spectator, viewer",
+            "The audience applauded for a long time."
+        ],
+        [
+            "ticket",
+            "I bought two theatre tickets."
+        ],
+        [
+            "cinema; film",
+            "I love old Soviet cinema."
+        ],
+        [
+            "film",
+            "This film won many awards."
+        ],
+        [
+            "orchestra",
+            "The orchestra is playing Tchaikovsky."
+        ],
+        [
+            "conductor",
+            "The conductor raised his hands."
+        ],
+        [
+            "singer (male)",
+            "This singer is very popular."
+        ],
+        [
+            "singer (female)",
+            "The singer has a beautiful voice."
+        ],
+        [
+            "choir",
+            "My daughter sings in the school choir."
+        ],
+        [
+            "opera",
+            "Yesterday we listened to an opera."
+        ],
+        [
+            "ballet",
+            "Everyone knows Russian ballet."
+        ],
+        [
+            "concert",
+            "The concert was wonderful."
+        ],
+        [
+            "melody, tune",
+            "I know this tune."
+        ],
+        [
+            "instrument",
+            "Which instrument do you play?"
+        ],
+        [
+            "violin",
+            "She has played the violin since childhood."
+        ],
+        [
+            "drum",
+            "The neighbour plays the drum."
+        ],
+        [
+            "painting (the art)",
+            "I like modern painting."
+        ],
+        [
+            "picture, painting",
+            "This painting hangs in the Hermitage."
+        ],
+        [
+            "artist, painter",
+            "The artist is painting a portrait."
+        ],
+        [
+            "portrait",
+            "A portrait of grandpa hangs on the wall."
+        ],
+        [
+            "landscape",
+            "This landscape was painted by Levitan."
+        ],
+        [
+            "sculpture",
+            "There is an old sculpture in the park."
+        ],
+        [
+            "monument",
+            "This is a monument to Pushkin."
+        ],
+        [
+            "museum",
+            "Entry to the museum is free today."
+        ],
+        [
+            "exhibition",
+            "The exhibition runs until the end of the month."
+        ],
+        [
+            "gallery",
+            "The Tretyakov Gallery is a famous museum."
+        ],
+        [
+            "literature",
+            "I love Russian literature."
+        ],
+        [
+            "writer",
+            "Tolstoy is a great writer."
+        ],
+        [
+            "poet",
+            "Pushkin is Russia's favourite poet."
+        ],
+        [
+            "novel",
+            "I have read this novel twice."
+        ],
+        [
+            "short story",
+            "Chekhov wrote short stories."
+        ],
+        [
+            "poems, verse",
+            "She recites poems by heart."
+        ],
+        [
+            "fairy tale",
+            "Grandma is telling a fairy tale."
+        ],
+        [
+            "hero, main character",
+            "The hero of the novel is a student."
+        ],
+        [
+            "author",
+            "Who is the author of this book?"
+        ],
+        [
+            "architecture",
+            "The architecture of St Petersburg is very beautiful."
+        ],
+        [
+            "cathedral",
+            "The cathedral stands on the main square."
+        ],
+        [
+            "palace",
+            "Tsars lived in this palace."
+        ],
+        [
+            "applause",
+            "The audience greeted the actors with applause."
+        ],
+        [
+            "talent",
+            "This boy has great talent."
+        ],
+        [
+            "masterpiece",
+            "This painting is a real masterpiece."
+        ]
+    ],
+    "story": {
+        "title": "An evening at the theatre",
+        "text": "Esta{this} noche{evening} vamos{we go} al{to the} teatro{theatre}. Tengo{I have} dos{two} entradas{tickets} para{for} la{the} ópera{opera}. En{in} la{the} sala{hall} hay{there are} muchos{many} espectadores{spectators} y{and} la{the} orquesta{orchestra} toca{plays} una{a} melodía{melody} preciosa{lovely}.\n\nEl{the} telón{curtain} se{—} levanta{rises} y{and} los{the} actores{actors} salen{come out} al{onto the} escenario{stage}. La{the} cantante{singer} tiene{has} una{a} voz{voice} bonita{beautiful} y{and} el{the} coro{choir} canta{sings} muy{very} bien{well}. El{the} director{director} ha{has} hecho{made} una{a} obra{work} maestra{masterpiece}.\n\nAl{at the} final{end} el{the} público{audience} da{gives} un{a} gran{big} aplauso{applause}. ¡Qué{what a} talento{talent}! Mañana{tomorrow} visitamos{we visit} el{the} museo{museum} y{and} la{the} galería{gallery}."
+    }
+}

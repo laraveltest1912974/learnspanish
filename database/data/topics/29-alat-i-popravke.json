@@ -1,0 +1,313 @@
+{
+    "slug": "alat-i-popravke",
+    "name_es": "Herramientas y reparaciones",
+    "name_sr": "Alat i popravke",
+    "description": "Majstorski poslovi u kući",
+    "words": [
+        [
+            "la reforma",
+            "renoviranje, popravka",
+            "Estamos haciendo una reforma en el piso.",
+            "Renoviramo stan."
+        ],
+        [
+            "la herramienta",
+            "alat",
+            "Las herramientas están en el garaje.",
+            "Alat je u garaži."
+        ],
+        [
+            "el martillo",
+            "čekić",
+            "Dame el martillo.",
+            "Daj mi čekić."
+        ],
+        [
+            "el clavo",
+            "ekser",
+            "Clava un clavo en la pared.",
+            "Zakucaj ekser u zid."
+        ],
+        [
+            "el destornillador",
+            "šrafciger",
+            "Necesito un destornillador pequeño.",
+            "Treba mi mali šrafciger."
+        ],
+        [
+            "el tornillo",
+            "šraf",
+            "La estantería se sujeta con cuatro tornillos.",
+            "Polica se drži na četiri šrafa."
+        ],
+        [
+            "la tuerca",
+            "matica",
+            "Aprieta más la tuerca.",
+            "Zategni maticu jače."
+        ],
+        [
+            "la llave inglesa",
+            "ključ za matice",
+            "La llave inglesa está en la caja de herramientas.",
+            "Ključ za matice je u kutiji."
+        ],
+        [
+            "la sierra",
+            "testera",
+            "La sierra está muy afilada.",
+            "Testera je veoma oštra."
+        ],
+        [
+            "el taladro",
+            "bušilica",
+            "El vecino lleva taladrando desde la mañana.",
+            "Komšija buši od jutra."
+        ],
+        [
+            "los alicates",
+            "klešta",
+            "Saca el clavo con los alicates.",
+            "Izvuci ekser kleštima."
+        ],
+        [
+            "el metro",
+            "metar (traka)",
+            "Mide la pared con el metro.",
+            "Izmeri zid metrom."
+        ],
+        [
+            "el nivel",
+            "libela",
+            "Comprueba la estantería con el nivel.",
+            "Proveri policu libelom."
+        ],
+        [
+            "la escalera de tijera",
+            "dvokrake merdevine",
+            "Sin escalera de tijera no llegas al techo.",
+            "Bez merdevina se ne može do plafona."
+        ],
+        [
+            "la brocha",
+            "četka (farbarska)",
+            "Pinta las esquinas con la brocha.",
+            "Uglove farbaj četkom."
+        ],
+        [
+            "el rodillo",
+            "valjak",
+            "Las paredes se pintan con rodillo.",
+            "Zidovi se kreče valjkom."
+        ],
+        [
+            "la pintura",
+            "farba",
+            "La pintura aún no está seca.",
+            "Farba se još nije osušila."
+        ],
+        [
+            "el barniz",
+            "lak",
+            "Se barnizó el suelo.",
+            "Pod je prelakiran."
+        ],
+        [
+            "el pegamento",
+            "lepak",
+            "Este pegamento sujeta firmemente.",
+            "Ovaj lepak dobro drži."
+        ],
+        [
+            "el papel pintado",
+            "tapete",
+            "Elegimos un papel pintado claro.",
+            "Izabrali smo svetle tapete."
+        ],
+        [
+            "los azulejos",
+            "pločice",
+            "En el baño hay azulejos nuevos.",
+            "U kupatilu su nove pločice."
+        ],
+        [
+            "el cemento",
+            "cement",
+            "Hay que comprar un saco de cemento.",
+            "Treba kupiti džak cementa."
+        ],
+        [
+            "el ladrillo",
+            "cigla",
+            "La casa está hecha de ladrillo.",
+            "Kuća je sagrađena od cigle."
+        ],
+        [
+            "la tabla",
+            "daska",
+            "Esta tabla es demasiado corta.",
+            "Ova daska je prekratka."
+        ],
+        [
+            "la tubería",
+            "cev",
+            "En el baño gotea una tubería.",
+            "U kupatilu curi cev."
+        ],
+        [
+            "el grifo",
+            "slavina",
+            "El grifo de la cocina gotea.",
+            "Slavina u kuhinji kaplje."
+        ],
+        [
+            "el cable",
+            "kabl, žica",
+            "No toques este cable.",
+            "Ne diraj ovaj kabl."
+        ],
+        [
+            "el enchufe",
+            "utičnica",
+            "El enchufe no funciona.",
+            "Utičnica ne radi."
+        ],
+        [
+            "el interruptor",
+            "prekidač",
+            "El interruptor está junto a la puerta.",
+            "Prekidač je pored vrata."
+        ],
+        [
+            "la bombilla",
+            "sijalica",
+            "La bombilla del pasillo se ha fundido.",
+            "U hodniku je pregorela sijalica."
+        ],
+        [
+            "la cerradura",
+            "brava",
+            "Hay que cambiar la cerradura.",
+            "Treba zameniti bravu."
+        ],
+        [
+            "el pomo",
+            "kvaka",
+            "El pomo de la puerta está roto.",
+            "Kvaka na vratima se polomila."
+        ],
+        [
+            "la bisagra",
+            "šarka",
+            "La puerta chirría: engrasa las bisagras.",
+            "Vrata škripe: podmaži šarke."
+        ],
+        [
+            "el manitas",
+            "majstor",
+            "El manitas viene el viernes.",
+            "Majstor dolazi u petak."
+        ],
+        [
+            "el fontanero",
+            "vodoinstalater",
+            "Llama a un fontanero, la tubería pierde.",
+            "Pozovi vodoinstalatera, curi cev."
+        ],
+        [
+            "el electricista",
+            "električar",
+            "El electricista arregló el enchufe.",
+            "Električar je popravio utičnicu."
+        ],
+        [
+            "el pintor de brocha gorda",
+            "moler",
+            "El pintor está pintando el techo.",
+            "Moler kreči plafon."
+        ],
+        [
+            "el polvo",
+            "prašina",
+            "Después de la reforma hay polvo por todas partes.",
+            "Posle renoviranja je svuda prašina."
+        ],
+        [
+            "los escombros",
+            "šut, smeće",
+            "Ayer se llevaron los escombros.",
+            "Šut je juče odvezen."
+        ],
+        [
+            "construir",
+            "graditi",
+            "Están construyendo una casa nueva.",
+            "Oni grade novu kuću."
+        ],
+        [
+            "arreglar",
+            "popravljati",
+            "Papá arregla el grifo él mismo.",
+            "Tata sam popravlja slavinu."
+        ],
+        [
+            "pintar",
+            "farbati, krečiti",
+            "Pintamos las paredes de blanco.",
+            "Krečimo zidove u belo."
+        ],
+        [
+            "taladrar",
+            "bušiti",
+            "Aquí no se puede taladrar: hay un cable.",
+            "Ovde se ne sme bušiti: kabl."
+        ],
+        [
+            "serrar",
+            "testerisati",
+            "El abuelo sierra tablas.",
+            "Deda testeriše daske."
+        ],
+        [
+            "clavar",
+            "zakucavati",
+            "Clava clavos con el martillo.",
+            "On zakucava eksere čekićem."
+        ],
+        [
+            "medir",
+            "meriti",
+            "Primero mide y después corta.",
+            "Prvo se meri, pa se seče."
+        ],
+        [
+            "pegar",
+            "lepiti",
+            "Mañana pegamos el papel pintado.",
+            "Sutra lepimo tapete."
+        ],
+        [
+            "cambiar",
+            "menjati",
+            "Es hora de cambiar las ventanas viejas.",
+            "Vreme je da se zamene stari prozori."
+        ],
+        [
+            "gotear",
+            "curiti",
+            "Del tubo gotea agua.",
+            "Voda curi iz cevi."
+        ],
+        [
+            "estropearse",
+            "pokvariti se, polomiti se",
+            "El taladro se ha estropeado.",
+            "Bušilica se pokvarila."
+        ]
+    ],
+    "story": {
+        "title_es": "La reforma del piso",
+        "title_sr": "Renoviranje stana",
+        "text": "Estamos{smo|estar} haciendo{radimo|hacer} una{jednu|un} reforma{renoviranje|reforma} en{u|en} el{—|el} piso{stanu|piso}. Papá{tata|papá} trae{donosi|traer} las{—|el} herramientas{alat|herramienta}: un{jedan|un} martillo{čekić|martillo}, un{jedan|un} destornillador{šrafciger|destornillador}, una{jednu|un} sierra{testeru|sierra} y{i|y} un{jedan|un} taladro{bušilicu|taladro}.\n\nPrimero{prvo|primero} medimos{merimo|medir} la{—|el} pared{zid|pared} con{sa|con} el{—|el} metro{metrom|metro}. Después{posle|después} clavamos{zakucavamo|clavar} clavos{eksere|clavo} y{i|y} ponemos{stavljamo|poner} tornillos{šrafove|tornillo}. En{u|en} el{—|el} baño{kupatilu|baño} el{—|el} fontanero{vodoinstalater|fontanero} arregla{popravlja|arreglar} el{—|el} grifo{slavinu|grifo} y{i|y} la{—|el} tubería{cev|tubería}. El{—|el} electricista{električar|electricista} cambia{menja|cambiar} el{—|el} enchufe{utičnicu|enchufe} y{i|y} la{—|el} bombilla{sijalicu|bombilla}.\n\nLuego{zatim|luego} pintamos{farbamo|pintar} las{—|el} paredes{zidove|pared} con{sa|con} el{—|el} rodillo{valjkom|rodillo} y{i|y} la{—|el} brocha{četkom|brocha}. Hay{ima|haber} polvo{prašine|polvo} por{svuda|por} todas{—|todo} partes{—|parte}, pero{ali|pero} el{—|el} piso{stan|piso} queda{postaje|quedar} precioso{prelep|precioso}."
+    }
+}

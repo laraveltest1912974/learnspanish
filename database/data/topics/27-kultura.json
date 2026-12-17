@@ -1,0 +1,313 @@
+{
+    "slug": "kultura",
+    "name_es": "Cultura y arte",
+    "name_sr": "Kultura i umetnost",
+    "description": "Pozorište, muzika, slikarstvo i književnost",
+    "words": [
+        [
+            "el arte",
+            "umetnost",
+            "Ella estudia historia del arte.",
+            "Ona studira istoriju umetnosti."
+        ],
+        [
+            "la cultura",
+            "kultura",
+            "La cultura rusa es conocida en todo el mundo.",
+            "Ruska kultura je poznata u celom svetu."
+        ],
+        [
+            "el teatro",
+            "pozorište",
+            "El teatro Bolshói está en Moscú.",
+            "Boljšoj teatar se nalazi u Moskvi."
+        ],
+        [
+            "la representación",
+            "predstava",
+            "La representación dura tres horas.",
+            "Predstava traje tri sata."
+        ],
+        [
+            "el actor",
+            "glumac",
+            "Este actor sale en una película nueva.",
+            "Ovaj glumac igra u novom filmu."
+        ],
+        [
+            "la actriz",
+            "glumica",
+            "La actriz recibió un premio.",
+            "Glumica je dobila nagradu."
+        ],
+        [
+            "el director",
+            "reditelj",
+            "El director rueda una película nueva.",
+            "Reditelj snima nov film."
+        ],
+        [
+            "el escenario",
+            "scena, pozornica",
+            "Los actores salen al escenario.",
+            "Na scenu izlaze glumci."
+        ],
+        [
+            "el telón",
+            "zavesa (pozorišna)",
+            "El telón se levanta a las siete.",
+            "Zavesa se diže u sedam."
+        ],
+        [
+            "el espectador",
+            "gledalac",
+            "El público aplaudió durante mucho tiempo.",
+            "Gledaoci su dugo aplaudirali."
+        ],
+        [
+            "la entrada",
+            "karta",
+            "He comprado dos entradas de teatro.",
+            "Kupio sam dve karte za pozorište."
+        ],
+        [
+            "el cine",
+            "film; bioskop",
+            "Me encanta el cine soviético antiguo.",
+            "Volim stari sovjetski film."
+        ],
+        [
+            "la película",
+            "film",
+            "Esta película ganó muchos premios.",
+            "Ovaj film je dobio mnogo nagrada."
+        ],
+        [
+            "la orquesta",
+            "orkestar",
+            "La orquesta toca a Chaikovski.",
+            "Orkestar svira Čajkovskog."
+        ],
+        [
+            "el director de orquesta",
+            "dirigent",
+            "El director de orquesta levantó las manos.",
+            "Dirigent je podigao ruke."
+        ],
+        [
+            "el solista",
+            "pevač",
+            "Este solista es muy popular.",
+            "Ovaj pevač je veoma popularan."
+        ],
+        [
+            "la cantante",
+            "pevačica",
+            "La cantante tiene una voz preciosa.",
+            "Pevačica ima lep glas."
+        ],
+        [
+            "el coro",
+            "hor",
+            "Mi hija canta en el coro del colegio.",
+            "Ćerka peva u školskom horu."
+        ],
+        [
+            "la ópera",
+            "opera",
+            "Ayer escuchamos una ópera.",
+            "Juče smo slušali operu."
+        ],
+        [
+            "el ballet",
+            "balet",
+            "Todo el mundo conoce el ballet ruso.",
+            "Ruski balet svi znaju."
+        ],
+        [
+            "el concierto",
+            "koncert",
+            "El concierto fue maravilloso.",
+            "Koncert je bio divan."
+        ],
+        [
+            "la melodía",
+            "melodija",
+            "Conozco esta melodía.",
+            "Znam ovu melodiju."
+        ],
+        [
+            "el instrumento",
+            "instrument",
+            "¿Qué instrumento tocas?",
+            "Koji instrument sviraš?"
+        ],
+        [
+            "el violín",
+            "violina",
+            "Toca el violín desde niña.",
+            "Ona svira violinu od detinjstva."
+        ],
+        [
+            "el tambor",
+            "bubanj",
+            "El vecino toca el tambor.",
+            "Komšija svira bubanj."
+        ],
+        [
+            "la pintura",
+            "slikarstvo",
+            "Me gusta la pintura moderna.",
+            "Sviđa mi se savremeno slikarstvo."
+        ],
+        [
+            "el cuadro",
+            "slika",
+            "Este cuadro cuelga en el Hermitage.",
+            "Ova slika visi u Ermitažu."
+        ],
+        [
+            "el pintor",
+            "slikar",
+            "El pintor hace un retrato.",
+            "Slikar slika portret."
+        ],
+        [
+            "el retrato",
+            "portret",
+            "En la pared hay un retrato del abuelo.",
+            "Na zidu visi dedin portret."
+        ],
+        [
+            "el paisaje",
+            "pejzaž",
+            "Este paisaje lo pintó Levitán.",
+            "Ovaj pejzaž je naslikao Levitan."
+        ],
+        [
+            "la escultura",
+            "skulptura",
+            "En el parque hay una escultura antigua.",
+            "U parku je stara skulptura."
+        ],
+        [
+            "el monumento",
+            "spomenik",
+            "Este es el monumento a Pushkin.",
+            "Ovo je spomenik Puškinu."
+        ],
+        [
+            "el museo",
+            "muzej",
+            "Hoy la entrada al museo es gratuita.",
+            "U muzeju je danas besplatan ulaz."
+        ],
+        [
+            "la exposición",
+            "izložba",
+            "La exposición dura hasta fin de mes.",
+            "Izložba traje do kraja meseca."
+        ],
+        [
+            "la galería",
+            "galerija",
+            "La galería Tretiakov es un museo famoso.",
+            "Tretjakovska galerija je poznat muzej."
+        ],
+        [
+            "la literatura",
+            "književnost",
+            "Me encanta la literatura rusa.",
+            "Volim rusku književnost."
+        ],
+        [
+            "el escritor",
+            "pisac",
+            "Tolstói es un gran escritor.",
+            "Tolstoj je veliki pisac."
+        ],
+        [
+            "el poeta",
+            "pesnik",
+            "Pushkin es el poeta más querido de Rusia.",
+            "Puškin je omiljeni pesnik Rusije."
+        ],
+        [
+            "la novela",
+            "roman",
+            "He leído esta novela dos veces.",
+            "Ovaj roman sam čitao dvaput."
+        ],
+        [
+            "el cuento",
+            "pripovetka, kratka priča",
+            "Chéjov escribió cuentos.",
+            "Čehov je pisao kratke priče."
+        ],
+        [
+            "los poemas",
+            "pesme, stihovi",
+            "Recita poemas de memoria.",
+            "Ona recituje pesme napamet."
+        ],
+        [
+            "el cuento de hadas",
+            "bajka",
+            "La abuela cuenta un cuento de hadas.",
+            "Baka priča bajku."
+        ],
+        [
+            "el protagonista",
+            "junak",
+            "El protagonista de la novela es un estudiante.",
+            "Glavni junak romana je student."
+        ],
+        [
+            "el autor",
+            "autor",
+            "¿Quién es el autor de este libro?",
+            "Ko je autor ove knjige?"
+        ],
+        [
+            "la arquitectura",
+            "arhitektura",
+            "La arquitectura de San Petersburgo es muy bonita.",
+            "Arhitektura Peterburga je veoma lepa."
+        ],
+        [
+            "la catedral",
+            "saborna crkva, katedrala",
+            "La catedral está en la plaza principal.",
+            "Saborna crkva je na glavnom trgu."
+        ],
+        [
+            "el palacio",
+            "dvorac, palata",
+            "En este palacio vivían los zares.",
+            "U ovom dvorcu su živeli carevi."
+        ],
+        [
+            "el aplauso",
+            "aplauz",
+            "El público recibió a los actores con aplausos.",
+            "Sala je dočekala glumce aplauzom."
+        ],
+        [
+            "el talento",
+            "talenat",
+            "Este chico tiene mucho talento.",
+            "Ovaj dečak ima veliki talenat."
+        ],
+        [
+            "la obra maestra",
+            "remek-delo",
+            "Este cuadro es una auténtica obra maestra.",
+            "Ova slika je pravo remek-delo."
+        ]
+    ],
+    "story": {
+        "title_es": "Una tarde en el teatro",
+        "title_sr": "Veče u pozorištu",
+        "text": "Esta{ove|este} noche{večeri|noche} vamos{idemo|ir} al{u|a} teatro{pozorište|teatro}. Tengo{imam|tener} dos{dve|dos} entradas{karte|entrada} para{za|para} la{—|el} ópera{operu|ópera}. En{u|en} la{—|el} sala{sali|sala} hay{ima|haber} muchos{mnogo|mucho} espectadores{gledalaca|espectador} y{i|y} la{—|el} orquesta{orkestar|orquesta} toca{svira|tocar} una{jednu|un} melodía{melodiju|melodía} preciosa{prelepu|precioso}.\n\nEl{—|el} telón{zavesa|telón} se{se|se} levanta{diže|levantarse} y{i|y} los{—|el} actores{glumci|actor} salen{izlaze|salir} al{na|a} escenario{scenu|escenario}. La{—|el} cantante{pevačica|cantante} tiene{ima|tener} una{jedan|un} voz{glas|voz} bonita{lep|bonito} y{i|y} el{—|el} coro{hor|coro} canta{peva|cantar} muy{veoma|muy} bien{dobro|bien}. El{—|el} director{reditelj|director} ha{je|haber} hecho{napravio|hacer} una{jednu|un} obra{delo|obra} maestra{remek|maestro}.\n\nAl{na|a} final{kraju|final} el{—|el} público{publika|público} da{daje|dar} un{jedan|un} gran{veliki|grande} aplauso{aplauz|aplauso}. ¡Qué{kakav|qué} talento{talenat|talento}! Mañana{sutra|mañana} visitamos{posećujemo|visitar} el{—|el} museo{muzej|museo} y{i|y} la{—|el} galería{galeriju|galería}."
+    }
+}
