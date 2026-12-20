@@ -6,7 +6,12 @@ Aplikacija za učenje španskog vokabulara za govornike srpskog. Napravljena kao
 
 - Lokalno: http://localhost:8050 (Sail; portovi 8050 / 5213 / 3350 / 6350 / 1165 / 8165).
 - **200 oblasti** (10 000 pojmova, 200 priča), iste teme, redosled i sličice kao kod ruskog. Sledeći broj za novu oblast je 201.
-- Git: lokalni repozitorijum (`main`), bez udaljenog. Render, TiDB, GitHub, OAuth i Brevo nisu podešeni.
+- **LIVE (od 2026-12-20): https://learnspanish-mfmp.onrender.com** (Render Free, Frankfurt, servis `srv-dcjqrjjncjis73asvc60`, Blueprint `exs-dcjqpnbncjis73aspk5g`; Auto-Deploy na svaki push u `main`).
+- GitHub (javan): https://github.com/laraveltest1912974/learnspanish
+- TiDB Cloud: Starter klaster `learnspanish` (`10157052758376483009`, nalog xsaero@gmail.com, org Nikola's Org), baza `learnspanish`, host `gateway01.eu-central-1.prod.aws.tidbcloud.com`, port 4000, korisnik `27p6HDqfvNCUXCT.root`. Lozinka je samo u Renderu (nije u repou).
+- Provera posle deploya: `/up`, `/login`, `/privacy`, manifest (`application/manifest+json`) — sve 200; u bazi 200 tema / 10 000 reči / 200 priča.
+- **Seeder u `deploy/start.sh` radi u pozadini** (`( ... ) &`): prvo učitavanje svih 200 tema preko mreže traje mnogo minuta i sinhrono je probijalo Renderov limit od 15 min za otvaranje porta (deploy je zato pao jednom). Transakcija je po temi, pa se prekinuto učitavanje nastavlja.
+- **Nije podešeno:** prijava preko Googlea i Facebooka (`GOOGLE_*`/`FACEBOOK_*` prazni; traži novi Google projekat i novu Meta aplikaciju za LearnSpanish) i Brevo mejl (`MAIL_*` prazni, reset lozinke ne šalje mejl). Prijava lozinkom radi.
 - 115 testova prolazi, Pint čist.
 
 ## Šta je prilagođeno u odnosu na LearnRussian
@@ -40,5 +45,5 @@ Isti popis i redosled kao kod ruskog (`database/data/topics/NN-slug.json`, `NN` 
 
 ## Sledeći koraci
 
-1. Postavka na internet (GitHub, Render, TiDB, OAuth, Brevo) tek kad korisnik odluči.
+1. Google i Facebook prijava (novi OAuth klijenti, redirect `https://learnspanish-mfmp.onrender.com/auth/{google,facebook}/callback`) i Brevo SMTP (port 2525, poseban SMTP login) — tek kad korisnik odluči.
 2. Pregled španskog teksta od strane izvornog govornika.
